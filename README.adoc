@@ -7,9 +7,13 @@ the BSI Shopify storefront's Algolia search index — the same index the
 == Layout
 
 - `lib/bsi_fetcher.rb` — the fetcher. `Catalog` walks the Algolia
-  `shopify_products` index with a `numericFilters: ["id > cursor"]` cursor
-  (~188 pages of 1000 for ~188k records; the search-only key cannot
-  `browse` and paginates at most one page per query). `Build` maps each hit
+  `shopify_products` index by id-range partitioning: a range whose query
+  returns a full page splits at its midpoint, recursively, until every
+  leaf range fits one page (~188k records; the search-only key cannot
+  `browse` and paginates at most one page per query — and a plain
+  "id > cursor" walk does not work, because Algolia answers in its own
+  ranking order, so a page's largest id is not the catalogue's next
+  cursor). `Build` maps each hit
   onto `Relaton::Bsi::ItemData` with the flavor's own model classes,
   mirroring `Relaton::Bsi::Scraper` for every field the catalogue carries;
   the Scraper's GraphQL-only enrichment (abstract, committee contributor,
