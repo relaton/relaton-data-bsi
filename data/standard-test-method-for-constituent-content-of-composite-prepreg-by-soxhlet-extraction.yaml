@@ -1,0 +1,61 @@
+---
+id: ASTMC61319
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Constituent Content of Composite Prepreg by Soxhlet
+    Extraction
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Constituent Content of Composite Prepreg by Soxhlet
+    Extraction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-constituent-content-of-composite-prepreg-by-soxhlet-extraction
+docidentifier:
+- content: ASTM C613 - 19
+  type: BSI
+  primary: true
+docnumber: '613'
+date:
+- type: published
+  from: '2019-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.100.01
+    text: Materials for the reinforcement of composites in general
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+  - project_number:
+      content: ASTM C613 - 19

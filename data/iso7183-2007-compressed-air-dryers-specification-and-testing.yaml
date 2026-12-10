@@ -1,0 +1,58 @@
+---
+id: ISO71832007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO7183 : 2007 Compressed air dryers. Specification and testing'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO7183 : 2007 Compressed air dryers. Specification and testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7183-2007-compressed-air-dryers-specification-and-testing
+docidentifier:
+- content: ISO 7183:2007
+  type: BSI
+  primary: true
+docnumber: '7183'
+date:
+- type: published
+  from: '2007-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 7183

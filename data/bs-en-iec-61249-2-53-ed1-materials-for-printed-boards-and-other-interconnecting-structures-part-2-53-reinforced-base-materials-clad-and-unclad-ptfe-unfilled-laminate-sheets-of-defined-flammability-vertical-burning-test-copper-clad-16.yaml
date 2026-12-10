@@ -1,0 +1,81 @@
+---
+id: 2330481622DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 61249-2-53 ED1 Materials for printed boards and other interconnecting
+    structures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2-53. Reinforced base materials clad and unclad. Ptfe unfilled laminate
+    sheets of defined flammability (vertical burning test), copper-clad
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 61249-2-53 ED1 Materials for printed boards and other interconnecting
+    structures - Part 2-53. Reinforced base materials clad and unclad. Ptfe unfilled
+    laminate sheets of defined flammability (vertical burning test), copper-clad
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-61249-2-53-ed1-materials-for-printed-boards-and-other-interconnecting-structures-part-2-53-reinforced-base-materials-clad-and-unclad-ptfe-unfilled-laminate-sheets-of-defined-flammability-vertical-burning-test-copper-clad-16
+docidentifier:
+- content: 23/30481622 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-10-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - project_number:
+      content: 23/30481622 DC

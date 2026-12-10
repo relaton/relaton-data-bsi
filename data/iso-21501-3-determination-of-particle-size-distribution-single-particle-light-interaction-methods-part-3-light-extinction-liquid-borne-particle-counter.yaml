@@ -1,0 +1,67 @@
+---
+id: ISO2150132007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 21501-3 Determination of particle size distribution
+  type: title-intro
+- language: en
+  script: Latn
+  content: Single particle light-interaction methods
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 3: Light extinction liquid-borne particle counter"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 21501-3 Determination of particle size distribution - Single particle
+    light-interaction methods - - Part 3: Light extinction liquid-borne particle counter'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-21501-3-determination-of-particle-size-distribution-single-particle-light-interaction-methods-part-3-light-extinction-liquid-borne-particle-counter
+docidentifier:
+- content: ISO 21501-3:2007
+  type: BSI
+  primary: true
+docnumber: '21501'
+date:
+- type: published
+  from: '2007-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 21501-3

@@ -1,0 +1,60 @@
+---
+id: ISO2772002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO277 : 2002 Binders for paints and varnishes- Raw tung oil- Requirements
+    and methods of test'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO277 : 2002 Binders for paints and varnishes- Raw tung oil- Requirements
+    and methods of test'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso277-2002-binders-for-paints-and-varnishes-raw-tung-oil-requirements-and-methods-of-test
+docidentifier:
+- content: ISO 277:2002
+  type: BSI
+  primary: true
+docnumber: '277'
+date:
+- type: published
+  from: '2002-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 87.060.20
+    text: Binders
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 277

@@ -1,0 +1,63 @@
+---
+id: ISO1625812015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Workplace air. Analysis of respirable crystalline silica by X-ray diffraction
+  type: title-intro
+- language: en
+  script: Latn
+  content: Direct-on-filter method
+  type: title-main
+- language: en
+  script: Latn
+  content: Workplace air. Analysis of respirable crystalline silica by X-ray diffraction
+    - Direct-on-filter method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/workplace-air-analysis-of-respirable-crystalline-silica-by-x-ray-diffraction-direct-on-filter-method-1
+docidentifier:
+- content: ISO 16258-1:2015
+  type: BSI
+  primary: true
+docnumber: '16258'
+date:
+- type: published
+  from: '2015-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 16258-1

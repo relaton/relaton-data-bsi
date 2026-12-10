@@ -1,0 +1,64 @@
+---
+id: SAEAMS3328D2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Elastomer: Fluorosilicone Rubber (Fvmq) Fuel And Oil Resistant 35'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 45 Type ?A? Durometer Hardness For Products Used In Engine Oil Systems/Fuel
+    Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Elastomer: Fluorosilicone Rubber (Fvmq) Fuel And Oil Resistant 35 - 45
+    Type ?A? Durometer Hardness For Products Used In Engine Oil Systems/Fuel Systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/elastomer-fluorosilicone-rubber-fvmq-fuel-and-oil-resistant-35-45-type-a-durometer-hardness-for-products-used-in-engine-oil-systems-fuel-systems
+docidentifier:
+- content: SAE AMS 3328D:2022
+  type: BSI
+  primary: true
+docnumber: '3328'
+date:
+- type: published
+  from: '2022-05-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 3328D

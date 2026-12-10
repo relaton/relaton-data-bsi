@@ -1,0 +1,60 @@
+---
+id: ISO77041985R15
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Evaluation of membrane filters used for microbiological
+    analyses
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Evaluation of membrane filters used for microbiological
+    analyses
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-evaluation-of-membrane-filters-used-for-microbiological-analyses
+docidentifier:
+- content: ISO 7704:1985 (R15)
+  type: BSI
+  primary: true
+docnumber: '7704'
+date:
+- type: published
+  from: '1985-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  structuredidentifier:
+  - project_number:
+      origyr: 1985 (R15)
+      content: ISO 7704

@@ -1,0 +1,67 @@
+---
+id: SAEAMS4338C2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extrusions 4.0Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.3Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.60Mn (2026-T3511) Solution Heat Treated And Stress Relieved By Stretching
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extrusions 4.0Cu - 1.3Mg - 0.60Mn (2026-T3511) Solution
+    Heat Treated And Stress Relieved By Stretching
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-extrusions-4-0cu-1-3mg-0-60mn-2026-t3511-solution-heat-treated-and-stress-relieved-by-stretching
+docidentifier:
+- content: SAE AMS 4338C:2024
+  type: BSI
+  primary: true
+docnumber: '4338'
+date:
+- type: published
+  from: '2024-10-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4338C

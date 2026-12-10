@@ -1,0 +1,69 @@
+---
+id: ISO1452721999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14527-2 Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Free-flowing urea-formaldehyde (UF) compression- and injection-moulding
+    materials
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Preparation of test specimens and determination of properties'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 14527-2 Plastics - Free-flowing urea-formaldehyde (UF) compression-
+    and injection-moulding materials - Part 2: Preparation of test specimens and determination
+    of properties'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14527-2-plastics-free-flowing-urea-formaldehyde-uf-compression-and-injection-moulding-materials-part-2-preparation-of-test-specimens-and-determination-of-properties
+docidentifier:
+- content: ISO 14527-2:1999
+  type: BSI
+  primary: true
+docnumber: '14527'
+date:
+- type: published
+  from: '1999-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 14527-2

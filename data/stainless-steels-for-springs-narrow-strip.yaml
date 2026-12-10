@@ -1,0 +1,62 @@
+---
+id: ISO693122005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stainless steels for springs
+  type: title-intro
+- language: en
+  script: Latn
+  content: Narrow strip
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless steels for springs - Narrow strip
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stainless-steels-for-springs-narrow-strip
+docidentifier:
+- content: ISO 6931-2:2005
+  type: BSI
+  primary: true
+docnumber: '6931'
+date:
+- type: published
+  from: '2005-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.25
+    text: Spring steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 6931-2

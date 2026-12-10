@@ -1,0 +1,58 @@
+---
+id: SAEJ542_1991061991
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Starting Motor Mountings
+  type: title-main
+- language: en
+  script: Latn
+  content: Starting Motor Mountings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/starting-motor-mountings
+docidentifier:
+- content: SAE J542_199106:1991
+  type: BSI
+  primary: true
+docnumber: '542'
+date:
+- type: published
+  from: '1987-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: SAE J542_199106

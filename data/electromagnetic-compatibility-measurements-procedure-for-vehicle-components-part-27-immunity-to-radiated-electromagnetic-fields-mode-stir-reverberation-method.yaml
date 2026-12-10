@@ -1,0 +1,70 @@
+---
+id: SAEJ111327_2023032023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic Compatibility Measurements Procedure For Vehicle Components
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 27: Immunity To Radiated Electromagnetic Fields'
+  type: title-main
+- language: en
+  script: Latn
+  content: Mode Stir Reverberation Method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic Compatibility Measurements Procedure For Vehicle Components
+    - Part 27: Immunity To Radiated Electromagnetic Fields - Mode Stir Reverberation
+    Method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electromagnetic-compatibility-measurements-procedure-for-vehicle-components-part-27-immunity-to-radiated-electromagnetic-fields-mode-stir-reverberation-method
+docidentifier:
+- content: SAE J1113/27_202303:2023
+  type: BSI
+  primary: true
+docnumber: '1113'
+date:
+- type: published
+  from: '2023-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J1113/27_202303

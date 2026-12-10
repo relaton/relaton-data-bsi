@@ -1,0 +1,76 @@
+---
+id: BSAU1641977
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for measurement of impact velocity in collision tests on
+    road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for measurement of impact velocity in collision tests on
+    road vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-measurement-of-impact-velocity-in-collision-tests-on-road-vehicles
+docidentifier:
+- content: BS AU 164:1977
+  type: BSI
+  primary: true
+docnumber: '164'
+date:
+- type: published
+  from: '1977-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1977'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1977'
+      content: BS AU 164

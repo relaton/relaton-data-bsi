@@ -1,0 +1,74 @@
+---
+id: BS4501932
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bright countersunk, round and cheese head screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Bright countersunk, round and cheese head screws
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bright-countersunk-round-and-cheese-head-screws
+docidentifier:
+- content: BS 450:1932
+  type: BSI
+  primary: true
+docnumber: '450'
+date:
+- type: published
+  from: '1932-05-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1932'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '1932'
+      content: BS 450

@@ -1,0 +1,60 @@
+---
+id: CWA181762025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Decision Support System for highway maintenance planning
+  type: title-main
+- language: en
+  script: Latn
+  content: Decision Support System for highway maintenance planning
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/decision-support-system-for-highway-maintenance-planning
+docidentifier:
+- content: CWA 18176:2025
+  type: BSI
+  primary: true
+docnumber: '18176'
+date:
+- type: published
+  from: '2025-01-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 93.080.10
+    text: Road construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: CWA 18176

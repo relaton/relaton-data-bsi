@@ -1,0 +1,60 @@
+---
+id: ISO117812025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Molecular biomarker analysis. Requirements and guidance for single-laboratory
+    validation of qualitative real-time polymerase chain reaction (PCR) methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Molecular biomarker analysis. Requirements and guidance for single-laboratory
+    validation of qualitative real-time polymerase chain reaction (PCR) methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/molecular-biomarker-analysis-requirements-and-guidance-for-single-laboratory-validation-of-qualitative-real-time-polymerase-chain-reaction-pcr-methods
+docidentifier:
+- content: ISO 11781:2025
+  type: BSI
+  primary: true
+docnumber: '11781'
+date:
+- type: published
+  from: '2025-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 11781

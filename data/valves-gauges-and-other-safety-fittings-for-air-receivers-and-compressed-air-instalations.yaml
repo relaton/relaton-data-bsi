@@ -1,0 +1,76 @@
+---
+id: BS11231950
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Valves, gauges and other safety fittings for air receivers and compressed
+    air instalations
+  type: title-main
+- language: en
+  script: Latn
+  content: Valves, gauges and other safety fittings for air receivers and compressed
+    air instalations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/valves-gauges-and-other-safety-fittings-for-air-receivers-and-compressed-air-instalations
+docidentifier:
+- content: BS 1123:1950
+  type: BSI
+  primary: true
+docnumber: '1123'
+date:
+- type: published
+  from: '1950-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1950'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.240'
+    text: Protection against excessive pressure
+  structuredidentifier:
+  - project_number:
+      origyr: '1950'
+      content: BS 1123

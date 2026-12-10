@@ -1,0 +1,63 @@
+---
+id: ISO1653232010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Paper and board. Determination of grease resistance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Turpentine test for voids in glassine and greaseproof papers
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper and board. Determination of grease resistance - Turpentine test for
+    voids in glassine and greaseproof papers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/paper-and-board-determination-of-grease-resistance-turpentine-test-for-voids-in-glassine-and-greaseproof-papers-1
+docidentifier:
+- content: ISO 16532-3:2010
+  type: BSI
+  primary: true
+docnumber: '16532'
+date:
+- type: published
+  from: '2010-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 16532-3

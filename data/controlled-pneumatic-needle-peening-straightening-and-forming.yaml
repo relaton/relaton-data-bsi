@@ -1,0 +1,60 @@
+---
+id: SAEAMS2545A2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Controlled Pneumatic Needle Peening, Straightening And Forming
+  type: title-main
+- language: en
+  script: Latn
+  content: Controlled Pneumatic Needle Peening, Straightening And Forming
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/controlled-pneumatic-needle-peening-straightening-and-forming
+docidentifier:
+- content: SAE AMS 2545A:2021
+  type: BSI
+  primary: true
+docnumber: '2545'
+date:
+- type: published
+  from: '2021-04-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 2545A

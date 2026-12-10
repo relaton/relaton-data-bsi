@@ -1,0 +1,66 @@
+---
+id: ISO1743822024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Indoor navigation for personal and vehicle
+    ITS stations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements and specification for indoor maps
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Indoor navigation for personal and vehicle
+    ITS stations - Requirements and specification for indoor maps
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-indoor-navigation-for-personal-and-vehicle-its-stations-requirements-and-specification-for-indoor-maps-1
+docidentifier:
+- content: ISO 17438-2:2024
+  type: BSI
+  primary: true
+docnumber: '17438'
+date:
+- type: published
+  from: '2024-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 17438-2

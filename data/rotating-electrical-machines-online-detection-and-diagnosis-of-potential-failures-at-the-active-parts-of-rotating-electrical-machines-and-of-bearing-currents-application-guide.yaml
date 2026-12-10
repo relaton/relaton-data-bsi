@@ -1,0 +1,81 @@
+---
+id: DDCLCTS60034242011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Online detection and diagnosis of potential failures at the active parts
+    of rotating electrical machines and of bearing currents. Application guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Rotating electrical machines - Online detection and diagnosis of potential
+    failures at the active parts of rotating electrical machines and of bearing currents.
+    Application guide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rotating-electrical-machines-online-detection-and-diagnosis-of-potential-failures-at-the-active-parts-of-rotating-electrical-machines-and-of-bearing-currents-application-guide
+docidentifier:
+- content: DD CLC/TS 60034-24:2011
+  type: BSI
+  primary: true
+docnumber: '60034'
+date:
+- type: published
+  from: '2011-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: DD CLC/TS 60034-24

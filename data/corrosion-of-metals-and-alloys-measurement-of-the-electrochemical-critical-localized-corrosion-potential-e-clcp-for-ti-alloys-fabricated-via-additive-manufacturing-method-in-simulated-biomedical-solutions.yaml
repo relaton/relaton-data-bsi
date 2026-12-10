@@ -1,0 +1,62 @@
+---
+id: ISO46312023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys. Measurement of the electrochemical critical
+    localized corrosion potential (E-CLCP) for Ti alloys fabricated via additive manufacturing
+    method in simulated biomedical solutions
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys. Measurement of the electrochemical critical
+    localized corrosion potential (E-CLCP) for Ti alloys fabricated via additive manufacturing
+    method in simulated biomedical solutions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/corrosion-of-metals-and-alloys-measurement-of-the-electrochemical-critical-localized-corrosion-potential-e-clcp-for-ti-alloys-fabricated-via-additive-manufacturing-method-in-simulated-biomedical-solutions
+docidentifier:
+- content: ISO 4631:2023
+  type: BSI
+  primary: true
+docnumber: '4631'
+date:
+- type: published
+  from: '2023-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 4631

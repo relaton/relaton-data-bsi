@@ -1,0 +1,76 @@
+---
+id: PDCENTR181042024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space. SBAS receivers performances for maritime applications. MARESS Test
+    report
+  type: title-main
+- language: en
+  script: Latn
+  content: Space. SBAS receivers performances for maritime applications. MARESS Test
+    report
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-sbas-receivers-performances-for-maritime-applications-maress-test-report
+docidentifier:
+- content: PD CEN/TR 18104:2024
+  type: BSI
+  primary: true
+docnumber: '18104'
+date:
+- type: published
+  from: '2024-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: PD CEN/TR 18104

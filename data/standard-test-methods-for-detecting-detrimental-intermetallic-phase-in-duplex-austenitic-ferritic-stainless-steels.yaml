@@ -1,0 +1,61 @@
+---
+id: ASTMA92314
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for Detecting Detrimental Intermetallic Phase in
+    Duplex Austenitic/Ferritic Stainless Steels
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for Detecting Detrimental Intermetallic Phase in
+    Duplex Austenitic/Ferritic Stainless Steels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-methods-for-detecting-detrimental-intermetallic-phase-in-duplex-austenitic-ferritic-stainless-steels
+docidentifier:
+- content: ASTM A923 - 14
+  type: BSI
+  primary: true
+docnumber: '923'
+date:
+- type: published
+  from: '2014-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.040.99
+    text: Other methods of testing of metals
+  - code: 77.140.20
+    text: Stainless steels
+  structuredidentifier:
+  - project_number:
+      content: ASTM A923 - 14

@@ -1,0 +1,80 @@
+---
+id: BSENIEC624932010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assessment of lighting equipment related to human exposure to electromagnetic
+    fields
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment of lighting equipment related to human exposure to electromagnetic
+    fields
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/assessment-of-lighting-equipment-related-to-human-exposure-to-electromagnetic-fields
+docidentifier:
+- content: BS EN IEC 62493:2010
+  type: BSI
+  primary: true
+docnumber: '62493'
+date:
+- type: published
+  from: '2010-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.140.01
+    text: Lamps in general
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN 62493

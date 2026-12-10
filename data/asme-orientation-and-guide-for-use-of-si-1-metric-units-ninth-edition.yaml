@@ -1,0 +1,57 @@
+---
+id: ASMESI11982
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ASME Orientation and Guide for Use of SI-1 (Metric) Units-Ninth Edition
+  type: title-main
+- language: en
+  script: Latn
+  content: ASME Orientation and Guide for Use of SI-1 (Metric) Units-Ninth Edition
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/asme-orientation-and-guide-for-use-of-si-1-metric-units-ninth-edition
+docidentifier:
+- content: ASME SI-1-1982
+  type: BSI
+  primary: true
+docnumber: '1'
+date:
+- type: published
+  from: '1982-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1982'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME SI-1-1982

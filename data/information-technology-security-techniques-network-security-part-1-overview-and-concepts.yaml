@@ -1,0 +1,63 @@
+---
+id: ISOIEC2703312009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Security techniques. Network security
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Overview and concepts'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Security techniques. Network security - Part 1:
+    Overview and concepts'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-security-techniques-network-security-part-1-overview-and-concepts
+docidentifier:
+- content: ISO/IEC 27033-1:2009
+  type: BSI
+  primary: true
+docnumber: '27033'
+date:
+- type: published
+  from: '2009-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO/IEC 27033-1

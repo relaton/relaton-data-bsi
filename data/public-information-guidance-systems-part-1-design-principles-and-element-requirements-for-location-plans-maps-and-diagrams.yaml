@@ -1,0 +1,63 @@
+---
+id: ISO2856412026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public information guidance systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: Design principles and element requirements for location plans, maps and diagrams"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Public information guidance systems — - Part 1: Design principles and
+    element requirements for location plans, maps and diagrams'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/public-information-guidance-systems-part-1-design-principles-and-element-requirements-for-location-plans-maps-and-diagrams
+docidentifier:
+- content: ISO 28564-1:2026
+  type: BSI
+  primary: true
+docnumber: '28564'
+date:
+- type: published
+  from: '2026-07-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 28564-1

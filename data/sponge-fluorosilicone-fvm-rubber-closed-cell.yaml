@@ -1,0 +1,58 @@
+---
+id: SAEAMS3323B2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sponge, Fluorosilicone (Fvm) Rubber Closed Cell
+  type: title-main
+- language: en
+  script: Latn
+  content: Sponge, Fluorosilicone (Fvm) Rubber Closed Cell
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sponge-fluorosilicone-fvm-rubber-closed-cell
+docidentifier:
+- content: SAE AMS 3323B:2021
+  type: BSI
+  primary: true
+docnumber: '3323'
+date:
+- type: published
+  from: '2021-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 3323B

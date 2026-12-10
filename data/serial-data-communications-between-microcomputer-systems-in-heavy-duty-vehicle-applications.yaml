@@ -1,0 +1,62 @@
+---
+id: SAEJ1708_2016092016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Serial Data Communications Between Microcomputer Systems In Heavy-Duty
+    Vehicle Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Serial Data Communications Between Microcomputer Systems In Heavy-Duty
+    Vehicle Applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/serial-data-communications-between-microcomputer-systems-in-heavy-duty-vehicle-applications
+docidentifier:
+- content: SAE J1708_201609:2016
+  type: BSI
+  primary: true
+docnumber: '1708'
+date:
+- type: published
+  from: '1993-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE J1708_201609

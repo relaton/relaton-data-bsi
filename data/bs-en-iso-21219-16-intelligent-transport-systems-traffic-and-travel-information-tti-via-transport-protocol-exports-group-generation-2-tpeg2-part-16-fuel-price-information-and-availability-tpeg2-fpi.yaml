@@ -1,0 +1,82 @@
+---
+id: 2030408370DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 21219-16. Intelligent transport systems. Traffic and travel information
+    (TTI) via transport protocol exports group, generation 2 (TPEG2)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 16. Fuel price information and availability (TPEG2-FPI)
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 21219-16. Intelligent transport systems. Traffic and travel information
+    (TTI) via transport protocol exports group, generation 2 (TPEG2) - Part 16. Fuel
+    price information and availability (TPEG2-FPI)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-21219-16-intelligent-transport-systems-traffic-and-travel-information-tti-via-transport-protocol-exports-group-generation-2-tpeg2-part-16-fuel-price-information-and-availability-tpeg2-fpi
+docidentifier:
+- content: 20/30408370 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-07-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      content: 20/30408370 DC

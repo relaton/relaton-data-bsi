@@ -1,0 +1,69 @@
+---
+id: ISO155411999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15541 : 2001 Ships and marine technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fire resistance of hose assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for the test bench
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15541 : 2001 Ships and marine technology - Fire resistance of hose
+    assemblies - Requirements for the test bench'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15541-2001-ships-and-marine-technology-fire-resistance-of-hose-assemblies-requirements-for-the-test-bench
+docidentifier:
+- content: ISO 15541:1999
+  type: BSI
+  primary: true
+docnumber: '15541'
+date:
+- type: published
+  from: '1999-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.30
+    text: Piping systems
+  - code: 83.140.40
+    text: Hoses
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 15541

@@ -1,0 +1,63 @@
+---
+id: ISO134501996COR12001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO13450 CORRIGENDUM Photography
+  type: title-intro
+- language: en
+  script: Latn
+  content: 110-size cartridge, film and backing paper- Dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO13450 CORRIGENDUM Photography - 110-size cartridge, film and backing
+    paper- Dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13450-corrigendum-photography-110-size-cartridge-film-and-backing-paper-dimensions
+docidentifier:
+- content: ISO 13450:1996/COR 1:2001
+  type: BSI
+  primary: true
+docnumber: '13450'
+date:
+- type: published
+  from: '2001-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: 1996/COR 1
+      content: ISO 13450

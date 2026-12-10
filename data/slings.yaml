@@ -1,0 +1,57 @@
+---
+id: ASMEB3092018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Slings
+  type: title-main
+- language: en
+  script: Latn
+  content: Slings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/slings
+docidentifier:
+- content: ASME B30.9-2018
+  type: BSI
+  primary: true
+docnumber: '30'
+date:
+- type: published
+  from: '2018-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B30.9-2018

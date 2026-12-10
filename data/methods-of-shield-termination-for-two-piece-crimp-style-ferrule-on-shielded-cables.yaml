@@ -1,0 +1,60 @@
+---
+id: SAEARP75032020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods Of Shield Termination For Two-Piece, Crimp-Style Ferrule On Shielded
+    Cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods Of Shield Termination For Two-Piece, Crimp-Style Ferrule On Shielded
+    Cables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-shield-termination-for-two-piece-crimp-style-ferrule-on-shielded-cables
+docidentifier:
+- content: SAE ARP 7503:2020
+  type: BSI
+  primary: true
+docnumber: '7503'
+date:
+- type: published
+  from: '2020-11-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE ARP 7503

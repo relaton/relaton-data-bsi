@@ -1,0 +1,57 @@
+---
+id: ASTMUOP102518
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Density of Viscous Liquids and Semi-Solid Hydrocarbons by Nitrogen Displacement
+  type: title-main
+- language: en
+  script: Latn
+  content: Density of Viscous Liquids and Semi-Solid Hydrocarbons by Nitrogen Displacement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/density-of-viscous-liquids-and-semi-solid-hydrocarbons-by-nitrogen-displacement
+docidentifier:
+- content: ASTM UOP1025 - 18
+  type: BSI
+  primary: true
+docnumber: '1025'
+date:
+- type: published
+  from: '2018-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      content: ASTM UOP1025 - 18

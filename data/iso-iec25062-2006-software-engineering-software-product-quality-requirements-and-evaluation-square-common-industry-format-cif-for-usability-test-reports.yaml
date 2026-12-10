@@ -1,0 +1,67 @@
+---
+id: ISOIEC250622006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC25062 : 2006 Software engineering'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Software product Quality Requirements and Evaluation (SQuaRE)
+  type: title-main
+- language: en
+  script: Latn
+  content: Common Industry Format (CIF) for usability test reports
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC25062 : 2006 Software engineering - Software product Quality Requirements
+    and Evaluation (SQuaRE) - Common Industry Format (CIF) for usability test reports'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec25062-2006-software-engineering-software-product-quality-requirements-and-evaluation-square-common-industry-format-cif-for-usability-test-reports
+docidentifier:
+- content: ISO/IEC 25062:2006
+  type: BSI
+  primary: true
+docnumber: '25062'
+date:
+- type: published
+  from: '2006-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/IEC 25062

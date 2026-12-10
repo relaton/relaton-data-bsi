@@ -1,0 +1,59 @@
+---
+id: ASTMA1044A1044M052010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Steel Stud Assemblies for Shear Reinforcement
+    of Concrete
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Steel Stud Assemblies for Shear Reinforcement
+    of Concrete
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-steel-stud-assemblies-for-shear-reinforcement-of-concrete-1
+docidentifier:
+- content: ASTM A1044/A1044M - 05(2010)
+  type: BSI
+  primary: true
+docnumber: '1044'
+date:
+- type: published
+  from: '2010-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - project_number:
+      content: ASTM A1044/A1044M - 05(2010)

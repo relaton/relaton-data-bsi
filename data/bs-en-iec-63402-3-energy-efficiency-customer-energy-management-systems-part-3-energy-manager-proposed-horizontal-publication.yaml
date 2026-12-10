@@ -1,0 +1,86 @@
+---
+id: 2630532661DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 63402-3 Energy Efficiency
+  type: title-intro
+- language: en
+  script: Latn
+  content: Customer Energy Management Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Energy Manager (Proposed horizontal publication)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN IEC 63402-3 Energy Efficiency - Customer Energy Management Systems
+    - Part 3: Energy Manager (Proposed horizontal publication)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-63402-3-energy-efficiency-customer-energy-management-systems-part-3-energy-manager-proposed-horizontal-publication
+docidentifier:
+- content: 26/30532661 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-06-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - project_number:
+      content: 26/30532661 DC

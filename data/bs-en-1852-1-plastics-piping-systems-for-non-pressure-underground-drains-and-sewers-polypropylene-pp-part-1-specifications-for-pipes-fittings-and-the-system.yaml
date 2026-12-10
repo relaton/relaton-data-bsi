@@ -1,0 +1,84 @@
+---
+id: 2630557564DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 1852-1 Plastics piping systems for non-pressure underground drains
+    and sewers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Polypropylene (PP)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Specifications for pipes, fittings and the system'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 1852-1 Plastics piping systems for non-pressure underground drains
+    and sewers - Polypropylene (PP) - Part 1: Specifications for pipes, fittings and
+    the system'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-1852-1-plastics-piping-systems-for-non-pressure-underground-drains-and-sewers-polypropylene-pp-part-1-specifications-for-pipes-fittings-and-the-system
+docidentifier:
+- content: 26/30557564 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.05
+    text: Pipelines and its parts for external sewage systems
+  structuredidentifier:
+  - project_number:
+      content: 26/30557564 DC

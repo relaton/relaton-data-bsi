@@ -1,0 +1,64 @@
+---
+id: ISOTS1523022023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical vibration and shock. Coupling forces at the man-machine interface
+    for hand-transmitted vibration
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for the evaluation of coupling forces
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration and shock. Coupling forces at the man-machine interface
+    for hand-transmitted vibration - Guidelines for the evaluation of coupling forces
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-vibration-and-shock-coupling-forces-at-the-man-machine-interface-for-hand-transmitted-vibration-guidelines-for-the-evaluation-of-coupling-forces
+docidentifier:
+- content: ISO/TS 15230-2:2023
+  type: BSI
+  primary: true
+docnumber: '15230'
+date:
+- type: published
+  from: '2023-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/TS 15230-2

@@ -1,0 +1,76 @@
+---
+id: BS396251972
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clear finishes for wooden furniture. Resistance to marking by oils and
+    fats
+  type: title-main
+- language: en
+  script: Latn
+  content: Clear finishes for wooden furniture. Resistance to marking by oils and
+    fats
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/clear-finishes-for-wooden-furniture-resistance-to-marking-by-oils-and-fats
+docidentifier:
+- content: BS 3962-5:1972
+  type: BSI
+  primary: true
+docnumber: '3962'
+date:
+- type: published
+  from: '1972-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1972'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+  - project_number:
+      origyr: '1972'
+      content: BS 3962-5

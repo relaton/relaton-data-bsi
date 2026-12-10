@@ -1,0 +1,67 @@
+---
+id: ISO141162008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14116 Protective clothing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Protection against heat and flame
+  type: title-main
+- language: en
+  script: Latn
+  content: Limited flame spread materials, material assemblies and clothing
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 14116 Protective clothing - Protection against heat and flame - Limited
+    flame spread materials, material assemblies and clothing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14116-protective-clothing-protection-against-heat-and-flame-limited-flame-spread-materials-material-assemblies-and-clothing
+docidentifier:
+- content: ISO 14116:2008
+  type: BSI
+  primary: true
+docnumber: '14116'
+date:
+- type: published
+  from: '2008-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 14116

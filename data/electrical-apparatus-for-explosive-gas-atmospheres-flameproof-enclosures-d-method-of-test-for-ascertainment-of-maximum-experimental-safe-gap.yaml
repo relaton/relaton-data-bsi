@@ -1,0 +1,64 @@
+---
+id: IEC60079112002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical apparatus for explosive gas atmospheres
+  type: title-intro
+- language: en
+  script: Latn
+  content: Flameproof enclosures "d". Method of test for ascertainment of maximum
+    experimental safe gap
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical apparatus for explosive gas atmospheres - Flameproof enclosures
+    "d". Method of test for ascertainment of maximum experimental safe gap
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-apparatus-for-explosive-gas-atmospheres-flameproof-enclosures-d-method-of-test-for-ascertainment-of-maximum-experimental-safe-gap
+docidentifier:
+- content: IEC 60079-1-1:2002
+  type: BSI
+  primary: true
+docnumber: '60079'
+date:
+- type: published
+  from: '2002-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: IEC 60079-1-1

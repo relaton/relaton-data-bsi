@@ -1,0 +1,65 @@
+---
+id: ISO388812018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Passenger cars. Test track for a severe lane-change manoeuvre
+  type: title-intro
+- language: en
+  script: Latn
+  content: Double lane-change
+  type: title-main
+- language: en
+  script: Latn
+  content: Passenger cars. Test track for a severe lane-change manoeuvre - Double
+    lane-change
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/passenger-cars-test-track-for-a-severe-lane-change-manoeuvre-double-lane-change-2
+docidentifier:
+- content: ISO 3888-1:2018
+  type: BSI
+  primary: true
+docnumber: '3888'
+date:
+- type: published
+  from: '2018-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.100'
+    text: Passenger cars. Caravans and light trailers
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 3888-1

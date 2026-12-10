@@ -1,0 +1,79 @@
+---
+id: BSENISO11148122012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hand-held non-electric power tools. Safety requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Circular, oscillating and reciprocating saws
+  type: title-main
+- language: en
+  script: Latn
+  content: Hand-held non-electric power tools. Safety requirements - Circular, oscillating
+    and reciprocating saws
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hand-held-non-electric-power-tools-safety-requirements-circular-oscillating-and-reciprocating-saws
+docidentifier:
+- content: BS EN ISO 11148-12:2012
+  type: BSI
+  primary: true
+docnumber: '11148'
+date:
+- type: published
+  from: '2013-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.10
+    text: Pneumatic tools
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS EN ISO 11148-12

@@ -1,0 +1,67 @@
+---
+id: SAEAMS4222H2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy Castings, Sand, Moderate Heat Resistance 4.0Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.0Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.5Mg -- 0.12Ti (242.0P) Solution Heat Treated And Stabilized
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy Castings, Sand, Moderate Heat Resistance 4.0Cu - 2.0Ni -
+    1.5Mg - 0.12Ti (242.0P) Solution Heat Treated And Stabilized
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-castings-sand-moderate-heat-resistance-4-0cu-2-0ni-1-5mg-0-12ti-242-0p-solution-heat-treated-and-stabilized
+docidentifier:
+- content: SAE AMS 4222H:2017
+  type: BSI
+  primary: true
+docnumber: '4222'
+date:
+- type: published
+  from: '2017-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 4222H

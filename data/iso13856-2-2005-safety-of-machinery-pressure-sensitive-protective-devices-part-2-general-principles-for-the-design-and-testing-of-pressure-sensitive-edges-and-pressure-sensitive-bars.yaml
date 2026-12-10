@@ -1,0 +1,68 @@
+---
+id: ISO1385622005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13856-2 : 2005 Safety of machinery'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pressure-sensitive protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 2: General principles for the design and testing of pressure-sensitive edges and pressure-sensitive bars"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO13856-2 : 2005 Safety of machinery - Pressure-sensitive protective
+    devices - - Part 2: General principles for the design and testing of pressure-sensitive
+    edges and pressure-sensitive bars'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13856-2-2005-safety-of-machinery-pressure-sensitive-protective-devices-part-2-general-principles-for-the-design-and-testing-of-pressure-sensitive-edges-and-pressure-sensitive-bars
+docidentifier:
+- content: ISO 13856-2:2005
+  type: BSI
+  primary: true
+docnumber: '13856'
+date:
+- type: published
+  from: '2005-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 13856-2

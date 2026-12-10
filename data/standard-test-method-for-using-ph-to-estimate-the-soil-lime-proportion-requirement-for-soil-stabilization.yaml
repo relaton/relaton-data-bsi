@@ -1,0 +1,61 @@
+---
+id: ASTMD627619
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Using pH to Estimate the Soil-Lime Proportion
+    Requirement for Soil Stabilization
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Using pH to Estimate the Soil-Lime Proportion
+    Requirement for Soil Stabilization
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-using-ph-to-estimate-the-soil-lime-proportion-requirement-for-soil-stabilization
+docidentifier:
+- content: ASTM D6276 - 19
+  type: BSI
+  primary: true
+docnumber: '6276'
+date:
+- type: published
+  from: '2019-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  - code: 13.080.99
+    text: Other standards related to soil quality
+  structuredidentifier:
+  - project_number:
+      content: ASTM D6276 - 19

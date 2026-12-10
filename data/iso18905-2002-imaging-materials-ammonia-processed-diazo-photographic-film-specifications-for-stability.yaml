@@ -1,0 +1,64 @@
+---
+id: ISO189052002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO18905 : 2002 Imaging materials- Ammonia-processed diazo photographic
+    film'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications for stability
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO18905 : 2002 Imaging materials- Ammonia-processed diazo photographic
+    film - Specifications for stability'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso18905-2002-imaging-materials-ammonia-processed-diazo-photographic-film-specifications-for-stability
+docidentifier:
+- content: ISO 18905:2002
+  type: BSI
+  primary: true
+docnumber: '18905'
+date:
+- type: published
+  from: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 18905

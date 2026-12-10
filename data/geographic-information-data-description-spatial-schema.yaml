@@ -1,0 +1,76 @@
+---
+id: DDENV121601998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information. Data description. Spatial schema
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information. Data description. Spatial schema
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geographic-information-data-description-spatial-schema
+docidentifier:
+- content: DD ENV 12160:1998
+  type: BSI
+  primary: true
+docnumber: '12160'
+date:
+- type: published
+  from: '1998-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: DD ENV 12160

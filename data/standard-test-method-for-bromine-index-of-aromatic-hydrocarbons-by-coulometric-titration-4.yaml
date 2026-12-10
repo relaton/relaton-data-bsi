@@ -1,0 +1,59 @@
+---
+id: ASTMD149226
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Bromine Index of Aromatic Hydrocarbons by Coulometric
+    Titration
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Bromine Index of Aromatic Hydrocarbons by Coulometric
+    Titration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-bromine-index-of-aromatic-hydrocarbons-by-coulometric-titration-4
+docidentifier:
+- content: ASTM D1492 - 26
+  type: BSI
+  primary: true
+docnumber: '1492'
+date:
+- type: published
+  from: '2026-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.080.15
+    text: Aromatic hydrocarbons
+  structuredidentifier:
+  - project_number:
+      content: ASTM D1492 - 26

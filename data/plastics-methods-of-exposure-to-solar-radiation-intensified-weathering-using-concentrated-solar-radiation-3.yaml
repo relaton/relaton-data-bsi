@@ -1,0 +1,63 @@
+---
+id: ISO87732018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Methods of exposure to solar radiation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Intensified weathering using concentrated solar radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Methods of exposure to solar radiation - Intensified weathering
+    using concentrated solar radiation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-methods-of-exposure-to-solar-radiation-intensified-weathering-using-concentrated-solar-radiation-3
+docidentifier:
+- content: ISO 877-3:2018
+  type: BSI
+  primary: true
+docnumber: '877'
+date:
+- type: published
+  from: '2018-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 877-3

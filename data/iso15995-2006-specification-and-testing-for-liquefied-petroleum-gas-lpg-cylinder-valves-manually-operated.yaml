@@ -1,0 +1,64 @@
+---
+id: ISO159952006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15995 : 2006 Specification and testing for liquefied petroleum gas
+    (LPG) cylinder valves'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Manually operated
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15995 : 2006 Specification and testing for liquefied petroleum gas
+    (LPG) cylinder valves - Manually operated'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15995-2006-specification-and-testing-for-liquefied-petroleum-gas-lpg-cylinder-valves-manually-operated
+docidentifier:
+- content: ISO 15995:2006
+  type: BSI
+  primary: true
+docnumber: '15995'
+date:
+- type: published
+  from: '2006-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.35
+    text: Gas cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 15995

@@ -1,0 +1,68 @@
+---
+id: ISO1304172004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13041-7 Machine tools
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test conditions for numerically controlled turning machines and turning
+    centres
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Accuracy of a finished test piece'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 13041-7 Machine tools - Test conditions for numerically controlled
+    turning machines and turning centres - Part 7: Accuracy of a finished test piece'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13041-7-machine-tools-test-conditions-for-numerically-controlled-turning-machines-and-turning-centres-part-7-accuracy-of-a-finished-test-piece
+docidentifier:
+- content: ISO 13041-7:2004
+  type: BSI
+  primary: true
+docnumber: '13041'
+date:
+- type: published
+  from: '2004-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 13041-7

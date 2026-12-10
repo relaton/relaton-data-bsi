@@ -1,0 +1,82 @@
+---
+id: PDIECTR6090912002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Short-circuit currents in three-phase a.c. systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Factors for the calculation of short-circuit currents according to IEC
+    60909-0
+  type: title-main
+- language: en
+  script: Latn
+  content: Short-circuit currents in three-phase a.c. systems - Factors for the calculation
+    of short-circuit currents according to IEC 60909-0
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/short-circuit-currents-in-three-phase-a-c-systems-factors-for-the-calculation-of-short-circuit-currents-according-to-iec-60909-0
+docidentifier:
+- content: PD IEC TR 60909-1:2002
+  type: BSI
+  primary: true
+docnumber: '60909'
+date:
+- type: published
+  from: '2002-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: PD IEC TR 60909-1

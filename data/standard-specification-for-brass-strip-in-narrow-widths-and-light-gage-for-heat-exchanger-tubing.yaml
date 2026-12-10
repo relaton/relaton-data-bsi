@@ -1,0 +1,59 @@
+---
+id: ASTMB56914
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Brass Strip in Narrow Widths and Light Gage
+    for Heat-Exchanger Tubing
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Brass Strip in Narrow Widths and Light Gage
+    for Heat-Exchanger Tubing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-brass-strip-in-narrow-widths-and-light-gage-for-heat-exchanger-tubing
+docidentifier:
+- content: ASTM B569 - 14
+  type: BSI
+  primary: true
+docnumber: '569'
+date:
+- type: published
+  from: '2014-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B569 - 14

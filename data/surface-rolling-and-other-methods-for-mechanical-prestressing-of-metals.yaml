@@ -1,0 +1,60 @@
+---
+id: SAEJ811_2017062017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface Rolling And Other Methods For Mechanical Prestressing Of Metals
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface Rolling And Other Methods For Mechanical Prestressing Of Metals
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-rolling-and-other-methods-for-mechanical-prestressing-of-metals
+docidentifier:
+- content: SAE J811_201706:2017
+  type: BSI
+  primary: true
+docnumber: '811'
+date:
+- type: published
+  from: '1981-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.060'
+    text: Mechanical testing
+  - code: 79.060.20
+    text: Fibre and particle boards
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE J811_201706

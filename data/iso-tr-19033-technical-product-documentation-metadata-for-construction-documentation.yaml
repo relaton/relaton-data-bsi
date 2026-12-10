@@ -1,0 +1,65 @@
+---
+id: ISOTR190332000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TR 19033 Technical product documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metadata for construction documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO/TR 19033 Technical product documentation - Metadata for construction
+    documentation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr-19033-technical-product-documentation-metadata-for-construction-documentation
+docidentifier:
+- content: ISO/TR 19033:2000
+  type: BSI
+  primary: true
+docnumber: '19033'
+date:
+- type: published
+  from: '2000-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO/TR 19033

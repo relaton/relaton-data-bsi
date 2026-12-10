@@ -1,0 +1,63 @@
+---
+id: ISO825312010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics. Audiometric test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pure-tone air and bone conduction audiometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics. Audiometric test methods - Pure-tone air and bone conduction
+    audiometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acoustics-audiometric-test-methods-pure-tone-air-and-bone-conduction-audiometry-1
+docidentifier:
+- content: ISO 8253-1:2010
+  type: BSI
+  primary: true
+docnumber: '8253'
+date:
+- type: published
+  from: '2010-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 8253-1

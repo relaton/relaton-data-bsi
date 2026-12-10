@@ -1,0 +1,84 @@
+---
+id: 2630565876DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 50174-2 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cabling installation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Installation planning and practices inside buildings'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 50174-2 Information technology - Cabling installation - Part 2:
+    Installation planning and practices inside buildings'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-50174-2-information-technology-cabling-installation-part-2-installation-planning-and-practices-inside-buildings
+docidentifier:
+- content: 26/30565876 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-07-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      content: 26/30565876 DC

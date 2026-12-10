@@ -1,0 +1,60 @@
+---
+id: SAEAS7210B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pins, Cotter, Steel, Corrosion Resistant Uns S30200 Procurement Specification
+    For
+  type: title-main
+- language: en
+  script: Latn
+  content: Pins, Cotter, Steel, Corrosion Resistant Uns S30200 Procurement Specification
+    For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pins-cotter-steel-corrosion-resistant-uns-s30200-procurement-specification-for
+docidentifier:
+- content: SAE AS 7210B:2024
+  type: BSI
+  primary: true
+docnumber: '7210'
+date:
+- type: published
+  from: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 7210B

@@ -1,0 +1,58 @@
+---
+id: ISO215722013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Foodstuffs. Molecular biomarker analysis. Protein-based methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Foodstuffs. Molecular biomarker analysis. Protein-based methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/foodstuffs-molecular-biomarker-analysis-protein-based-methods-1
+docidentifier:
+- content: ISO 21572:2013
+  type: BSI
+  primary: true
+docnumber: '21572'
+date:
+- type: published
+  from: '2013-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 21572

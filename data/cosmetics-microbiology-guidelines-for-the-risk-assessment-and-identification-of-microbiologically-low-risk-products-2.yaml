@@ -1,0 +1,64 @@
+---
+id: ISO296212010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cosmetics. Microbiology. Guidelines for the risk assessment and identification
+    of microbiologically low-risk products
+  type: title-main
+- language: en
+  script: Latn
+  content: Cosmetics. Microbiology. Guidelines for the risk assessment and identification
+    of microbiologically low-risk products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cosmetics-microbiology-guidelines-for-the-risk-assessment-and-identification-of-microbiologically-low-risk-products-2
+docidentifier:
+- content: ISO 29621:2010
+  type: BSI
+  primary: true
+docnumber: '29621'
+date:
+- type: published
+  from: '2010-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.40
+    text: Cosmetics microbiology
+  - code: 07.100.99
+    text: Other standards related to microbiology
+  - code: 71.100.70
+    text: Cosmetics. Toiletries
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 29621

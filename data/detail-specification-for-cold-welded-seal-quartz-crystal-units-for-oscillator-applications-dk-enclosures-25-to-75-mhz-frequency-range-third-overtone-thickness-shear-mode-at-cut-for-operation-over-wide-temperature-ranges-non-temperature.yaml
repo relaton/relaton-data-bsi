@@ -1,0 +1,78 @@
+---
+id: BS9612N0121979
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Detail specification for cold-welded seal quartz crystal units for oscillator
+    applications. DK enclosures, 25 to 75 MHz frequency range. Third overtone thickness-shear
+    mode, AT-cut, for operation over wide temperature ranges (non-temperature…
+  type: title-main
+- language: en
+  script: Latn
+  content: Detail specification for cold-welded seal quartz crystal units for oscillator
+    applications. DK enclosures, 25 to 75 MHz frequency range. Third overtone thickness-shear
+    mode, AT-cut, for operation over wide temperature ranges (non-temperature…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/detail-specification-for-cold-welded-seal-quartz-crystal-units-for-oscillator-applications-dk-enclosures-25-to-75-mhz-frequency-range-third-overtone-thickness-shear-mode-at-cut-for-operation-over-wide-temperature-ranges-non-temperature
+docidentifier:
+- content: BS 9612 N012:1979
+  type: BSI
+  primary: true
+docnumber: '9612'
+date:
+- type: published
+  from: '1979-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1979'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+  - project_number:
+      origyr: '1979'
+      content: BS 9612 N012

@@ -1,0 +1,61 @@
+---
+id: ASTMF324321
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Implementing Communications Impairments on A-UGV
+    Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Implementing Communications Impairments on A-UGV
+    Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-implementing-communications-impairments-on-a-ugv-systems
+docidentifier:
+- content: ASTM F3243 - 21
+  type: BSI
+  primary: true
+docnumber: '3243'
+date:
+- type: published
+  from: '2021-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3243 - 21

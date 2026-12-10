@@ -1,0 +1,63 @@
+---
+id: ISO449112023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic powders. Determination of oxygen content by reduction methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: General guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic powders. Determination of oxygen content by reduction methods
+    - General guidelines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/metallic-powders-determination-of-oxygen-content-by-reduction-methods-general-guidelines-1
+docidentifier:
+- content: ISO 4491-1:2023
+  type: BSI
+  primary: true
+docnumber: '4491'
+date:
+- type: published
+  from: '2023-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 4491-1

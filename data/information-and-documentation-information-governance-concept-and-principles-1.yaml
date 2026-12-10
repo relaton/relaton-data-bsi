@@ -1,0 +1,58 @@
+---
+id: ISO241432022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation. Information Governance. Concept and principles
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation. Information Governance. Concept and principles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-documentation-information-governance-concept-and-principles-1
+docidentifier:
+- content: ISO 24143:2022
+  type: BSI
+  primary: true
+docnumber: '24143'
+date:
+- type: published
+  from: '2022-05-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 24143

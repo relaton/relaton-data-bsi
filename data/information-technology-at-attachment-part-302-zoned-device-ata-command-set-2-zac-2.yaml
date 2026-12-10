@@ -1,0 +1,63 @@
+---
+id: ISOIEC177603022025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. AT Attachment.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 302: Zoned Device ATA Command Set-2-(ZAC-2)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. AT Attachment. - Part 302: Zoned Device ATA Command
+    Set-2-(ZAC-2)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-at-attachment-part-302-zoned-device-ata-command-set-2-zac-2
+docidentifier:
+- content: ISO/IEC 17760-302:2025
+  type: BSI
+  primary: true
+docnumber: '17760'
+date:
+- type: published
+  from: '2025-10-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO/IEC 17760-302

@@ -1,0 +1,62 @@
+---
+id: SAEJ3244_2022082022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Common Port Connections Used In Truck And Bus Air Brake Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Common Port Connections Used In Truck And Bus Air Brake Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/common-port-connections-used-in-truck-and-bus-air-brake-systems
+docidentifier:
+- content: SAE J3244_202208:2022
+  type: BSI
+  primary: true
+docnumber: '3244'
+date:
+- type: published
+  from: '2022-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  - code: 43.080.10
+    text: Trucks and trailers
+  - code: 43.080.20
+    text: Buses
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J3244_202208

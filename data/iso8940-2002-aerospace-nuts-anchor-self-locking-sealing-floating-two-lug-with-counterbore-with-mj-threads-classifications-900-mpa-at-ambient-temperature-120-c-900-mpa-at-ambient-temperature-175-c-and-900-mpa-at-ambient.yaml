@@ -1,0 +1,62 @@
+---
+id: ISO89402002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8940 : 2002 Aerospace- Nuts, anchor, self-locking, sealing, floating,
+    two-lug, with counterbore, with MJ threads, classifications: 900 MPa (at ambient
+    temperature)/120 °C, 900 MPa (at ambient temperature)/175°C and 900 MPa (at ambient…'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8940 : 2002 Aerospace- Nuts, anchor, self-locking, sealing, floating,
+    two-lug, with counterbore, with MJ threads, classifications: 900 MPa (at ambient
+    temperature)/120 °C, 900 MPa (at ambient temperature)/175°C and 900 MPa (at ambient…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8940-2002-aerospace-nuts-anchor-self-locking-sealing-floating-two-lug-with-counterbore-with-mj-threads-classifications-900-mpa-at-ambient-temperature-120-c-900-mpa-at-ambient-temperature-175-c-and-900-mpa-at-ambient
+docidentifier:
+- content: ISO 8940:2002
+  type: BSI
+  primary: true
+docnumber: '8940'
+date:
+- type: published
+  from: '2002-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 8940

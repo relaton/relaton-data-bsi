@@ -1,0 +1,62 @@
+---
+id: ISO1626942010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Statistical interpretation of data
+  type: title-intro
+- language: en
+  script: Latn
+  content: Detection and treatment of outliers
+  type: title-main
+- language: en
+  script: Latn
+  content: Statistical interpretation of data - Detection and treatment of outliers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/statistical-interpretation-of-data-detection-and-treatment-of-outliers-1
+docidentifier:
+- content: ISO 16269-4:2010
+  type: BSI
+  primary: true
+docnumber: '16269'
+date:
+- type: published
+  from: '2010-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 16269-4

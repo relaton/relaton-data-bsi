@@ -1,0 +1,60 @@
+---
+id: SAEAS1637E2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose Assembly, Convoluted, Polytetrafluoroethylene, Metallic Reinforced
+    Conductive, Flareless, 45° To 90°
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose Assembly, Convoluted, Polytetrafluoroethylene, Metallic Reinforced
+    Conductive, Flareless, 45° To 90°
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-assembly-convoluted-polytetrafluoroethylene-metallic-reinforced-conductive-flareless-45-to-90
+docidentifier:
+- content: SAE AS 1637E:2017
+  type: BSI
+  primary: true
+docnumber: '1637'
+date:
+- type: published
+  from: '2017-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS 1637E

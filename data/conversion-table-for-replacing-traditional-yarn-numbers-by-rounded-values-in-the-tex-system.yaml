@@ -1,0 +1,76 @@
+---
+id: BS49851973
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Conversion table for replacing traditional yarn numbers by rounded values
+    in the Tex System
+  type: title-main
+- language: en
+  script: Latn
+  content: Conversion table for replacing traditional yarn numbers by rounded values
+    in the Tex System
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/conversion-table-for-replacing-traditional-yarn-numbers-by-rounded-values-in-the-tex-system
+docidentifier:
+- content: BS 4985:1973
+  type: BSI
+  primary: true
+docnumber: '4985'
+date:
+- type: published
+  from: '1973-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1973'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.20
+    text: Yarns
+  structuredidentifier:
+  - project_number:
+      origyr: '1973'
+      content: BS 4985

@@ -1,0 +1,78 @@
+---
+id: PDISOTS224512021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recycling of rare earth elements. Methods for the measurement of rare earth
+    elements in industrial waste and end-of-life products
+  type: title-main
+- language: en
+  script: Latn
+  content: Recycling of rare earth elements. Methods for the measurement of rare earth
+    elements in industrial waste and end-of-life products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/recycling-of-rare-earth-elements-methods-for-the-measurement-of-rare-earth-elements-in-industrial-waste-and-end-of-life-products
+docidentifier:
+- content: PD ISO/TS 22451:2021
+  type: BSI
+  primary: true
+docnumber: '22451'
+date:
+- type: published
+  from: '2021-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.030.30
+    text: Special wastes
+  - code: 13.030.50
+    text: Recycling
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD ISO/TS 22451

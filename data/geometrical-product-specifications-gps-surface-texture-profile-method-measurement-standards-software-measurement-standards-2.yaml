@@ -1,0 +1,64 @@
+---
+id: ISO543622012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Surface texture. Profile method.
+    Measurement standards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Software measurement standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Surface texture. Profile method.
+    Measurement standards - Software measurement standards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geometrical-product-specifications-gps-surface-texture-profile-method-measurement-standards-software-measurement-standards-2
+docidentifier:
+- content: ISO 5436-2:2012
+  type: BSI
+  primary: true
+docnumber: '5436'
+date:
+- type: published
+  from: '2012-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 5436-2

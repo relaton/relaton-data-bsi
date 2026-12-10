@@ -1,0 +1,67 @@
+---
+id: IEC600508811983
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Advance edition of the International Electrotechnical Vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radiology and radiological physics
+  type: title-main
+- language: en
+  script: Latn
+  content: Advance edition of the International Electrotechnical Vocabulary - Radiology
+    and radiological physics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/advance-edition-of-the-international-electrotechnical-vocabulary-radiology-and-radiological-physics
+docidentifier:
+- content: IEC 60050-881:1983
+  type: BSI
+  primary: true
+docnumber: '60050'
+date:
+- type: published
+  from: '1983-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.17
+    text: Metrology and measurement. Physical phenomena (Vocabularies)
+  - code: 11.040.50
+    text: Radiographic equipment
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '1983'
+      content: IEC 60050-881

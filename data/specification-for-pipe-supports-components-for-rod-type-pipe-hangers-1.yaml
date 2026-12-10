@@ -1,0 +1,76 @@
+---
+id: BS397411966
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for pipe supports. Components for rod type pipe hangers
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for pipe supports. Components for rod type pipe hangers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-pipe-supports-components-for-rod-type-pipe-hangers-1
+docidentifier:
+- content: BS 3974-1:1966
+  type: BSI
+  primary: true
+docnumber: '3974'
+date:
+- type: published
+  from: '1966-01-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1966'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.01
+    text: Pipeline components and pipelines in general
+  - code: 23.040.99
+    text: Other pipeline components
+  structuredidentifier:
+  - project_number:
+      origyr: '1966'
+      content: BS 3974-1

@@ -1,0 +1,63 @@
+---
+id: ISO2177122025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cylindrical involute gears and gear pairs
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 2: Calculation and measurement of tooth thickness and backlash"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cylindrical involute gears and gear pairs — - Part 2: Calculation and
+    measurement of tooth thickness and backlash'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cylindrical-involute-gears-and-gear-pairs-part-2-calculation-and-measurement-of-tooth-thickness-and-backlash
+docidentifier:
+- content: ISO 21771-2:2025
+  type: BSI
+  primary: true
+docnumber: '21771'
+date:
+- type: published
+  from: '2025-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 21771-2

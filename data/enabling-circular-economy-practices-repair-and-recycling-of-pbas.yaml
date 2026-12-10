@@ -1,0 +1,62 @@
+---
+id: CWA183112025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Enabling Circular Economy Practices: Repair and Recycling of PBAs'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Enabling Circular Economy Practices: Repair and Recycling of PBAs'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/enabling-circular-economy-practices-repair-and-recycling-of-pbas
+docidentifier:
+- content: CWA 18311:2025
+  type: BSI
+  primary: true
+docnumber: '18311'
+date:
+- type: published
+  from: '2025-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.020.60
+    text: Product life-cycles
+  - code: 13.030.50
+    text: Recycling
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: CWA 18311

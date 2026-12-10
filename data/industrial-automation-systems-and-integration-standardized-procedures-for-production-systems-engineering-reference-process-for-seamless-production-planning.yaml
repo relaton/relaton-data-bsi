@@ -1,0 +1,65 @@
+---
+id: ISO1882822016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Standardized procedures
+    for production systems engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference process for seamless production planning
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Standardized procedures
+    for production systems engineering - Reference process for seamless production
+    planning
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-standardized-procedures-for-production-systems-engineering-reference-process-for-seamless-production-planning
+docidentifier:
+- content: ISO 18828-2:2016
+  type: BSI
+  primary: true
+docnumber: '18828'
+date:
+- type: published
+  from: '2016-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 18828-2

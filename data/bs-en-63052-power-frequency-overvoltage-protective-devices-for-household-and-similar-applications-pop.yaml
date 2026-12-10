@@ -1,0 +1,75 @@
+---
+id: 1630339801DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 63052. Power frequency overvoltage protective devices for household
+    and similar applications (POP)
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 63052. Power frequency overvoltage protective devices for household
+    and similar applications (POP)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-63052-power-frequency-overvoltage-protective-devices-for-household-and-similar-applications-pop
+docidentifier:
+- content: 16/30339801 DC
+  type: BSI
+  primary: true
+docnumber: '16'
+date:
+- type: published
+  from: '2016-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - project_number:
+      content: 16/30339801 DC

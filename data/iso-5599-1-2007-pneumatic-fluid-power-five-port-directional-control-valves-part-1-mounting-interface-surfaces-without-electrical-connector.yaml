@@ -1,0 +1,67 @@
+---
+id: ISO559912001COR12007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO 5599-1 : 2007 Pneumatic fluid power'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Five-port directional control valves
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 1: Mounting interface surfaces without electrical connector"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 5599-1 : 2007 Pneumatic fluid power - Five-port directional control
+    valves - - Part 1: Mounting interface surfaces without electrical connector'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-5599-1-2007-pneumatic-fluid-power-five-port-directional-control-valves-part-1-mounting-interface-surfaces-without-electrical-connector
+docidentifier:
+- content: ISO 5599-1:2001/COR 1:2007
+  type: BSI
+  primary: true
+docnumber: '5599'
+date:
+- type: published
+  from: '2007-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.50
+    text: Control components
+  structuredidentifier:
+  - project_number:
+      origyr: 2001/COR 1
+      content: ISO 5599-1

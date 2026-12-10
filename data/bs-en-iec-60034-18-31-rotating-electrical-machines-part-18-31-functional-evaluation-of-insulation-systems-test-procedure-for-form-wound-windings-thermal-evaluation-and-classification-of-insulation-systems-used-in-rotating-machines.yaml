@@ -1,0 +1,86 @@
+---
+id: 2430485869DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60034-18-31 Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 18-31: Functional evaluation of insulation systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedure for form-wound windings -- Thermal evaluation and classification
+    of insulation systems used in rotating machines
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN IEC 60034-18-31 Rotating electrical machines - Part 18-31: Functional
+    evaluation of insulation systems - Test procedure for form-wound windings - Thermal
+    evaluation and classification of insulation systems used in rotating machines'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60034-18-31-rotating-electrical-machines-part-18-31-functional-evaluation-of-insulation-systems-test-procedure-for-form-wound-windings-thermal-evaluation-and-classification-of-insulation-systems-used-in-rotating-machines
+docidentifier:
+- content: 24/30485869 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - project_number:
+      content: 24/30485869 DC

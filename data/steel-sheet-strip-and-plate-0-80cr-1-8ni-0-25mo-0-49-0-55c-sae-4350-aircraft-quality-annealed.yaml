@@ -1,0 +1,64 @@
+---
+id: SAEAMS6396H2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Sheet, Strip, And Plate, 0.80Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.8Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.25Mo (0.49 -- 0.55C) (Sae 4350), Aircraft Quality, Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel Sheet, Strip, And Plate, 0.80Cr - 1.8Ni - 0.25Mo (0.49 - 0.55C) (Sae
+    4350), Aircraft Quality, Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-sheet-strip-and-plate-0-80cr-1-8ni-0-25mo-0-49-0-55c-sae-4350-aircraft-quality-annealed
+docidentifier:
+- content: SAE AMS 6396H:2025
+  type: BSI
+  primary: true
+docnumber: '6396'
+date:
+- type: published
+  from: '2025-05-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 6396H

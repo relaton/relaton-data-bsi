@@ -1,0 +1,67 @@
+---
+id: SAEAMS4597A2011R19
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper-Nickel-Tin Alloy, Bars and Rods, 77Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 15Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 8Sn, Solution Annealed, Cold Finished and Spinodal Hardened (TX TS)
+  type: title-part
+- language: en
+  script: Latn
+  content: Copper-Nickel-Tin Alloy, Bars and Rods, 77Cu - 15Ni - 8Sn, Solution Annealed,
+    Cold Finished and Spinodal Hardened (TX TS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-nickel-tin-alloy-bars-and-rods-77cu-15ni-8sn-solution-annealed-cold-finished-and-spinodal-hardened-tx-ts
+docidentifier:
+- content: SAE AMS 4597A:2011 (R19)
+  type: BSI
+  primary: true
+docnumber: '4597'
+date:
+- type: published
+  from: '2018-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.15
+    text: Non-ferrous alloys in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2011 (R19)
+      content: SAE AMS 4597A

@@ -1,0 +1,67 @@
+---
+id: SAEAMS5607H2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion And Heat-Resistant, Sheet, Strip, And Plate 73Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 7.0Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 16.5Mo Solution Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion And Heat-Resistant, Sheet, Strip, And Plate 73Ni
+    - 7.0Cr - 16.5Mo Solution Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-alloy-corrosion-and-heat-resistant-sheet-strip-and-plate-73ni-7-0cr-16-5mo-solution-heat-treated
+docidentifier:
+- content: SAE AMS 5607H:2024
+  type: BSI
+  primary: true
+docnumber: '5607'
+date:
+- type: published
+  from: '2024-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 5607H

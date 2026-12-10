@@ -1,0 +1,57 @@
+---
+id: ASMEY14312014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Undimensioned Drawings
+  type: title-main
+- language: en
+  script: Latn
+  content: Undimensioned Drawings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/undimensioned-drawings
+docidentifier:
+- content: ASME Y14.31-2014
+  type: BSI
+  primary: true
+docnumber: '14'
+date:
+- type: published
+  from: '2014-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME Y14.31-2014

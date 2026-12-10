@@ -1,0 +1,78 @@
+---
+id: BSEN60875111998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic branching devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Blank detail specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre optic branching devices - Blank detail specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fibre-optic-branching-devices-blank-detail-specification
+docidentifier:
+- content: BS EN 60875-1-1:1998
+  type: BSI
+  primary: true
+docnumber: '60875'
+date:
+- type: published
+  from: '1998-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS EN 60875-1-1

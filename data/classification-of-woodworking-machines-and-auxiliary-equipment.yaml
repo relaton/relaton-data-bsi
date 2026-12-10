@@ -1,0 +1,76 @@
+---
+id: BS39971966
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Classification of woodworking machines and auxiliary equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of woodworking machines and auxiliary equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/classification-of-woodworking-machines-and-auxiliary-equipment
+docidentifier:
+- content: BS 3997:1966
+  type: BSI
+  primary: true
+docnumber: '3997'
+date:
+- type: published
+  from: '1966-03-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1966'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.79
+    text: Wood technology (Vocabularies)
+  - code: 79.120.10
+    text: Woodworking machines
+  structuredidentifier:
+  - project_number:
+      origyr: '1966'
+      content: BS 3997

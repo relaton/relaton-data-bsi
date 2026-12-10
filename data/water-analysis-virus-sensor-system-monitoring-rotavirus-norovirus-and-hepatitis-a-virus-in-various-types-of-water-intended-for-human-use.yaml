@@ -1,0 +1,60 @@
+---
+id: CWA171022017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water analysis. Virus sensor system. Monitoring rotavirus, norovirus and
+    hepatitis A virus in various types of water intended for human use
+  type: title-main
+- language: en
+  script: Latn
+  content: Water analysis. Virus sensor system. Monitoring rotavirus, norovirus and
+    hepatitis A virus in various types of water intended for human use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-analysis-virus-sensor-system-monitoring-rotavirus-norovirus-and-hepatitis-a-virus-in-various-types-of-water-intended-for-human-use
+docidentifier:
+- content: CWA 17102:2017
+  type: BSI
+  primary: true
+docnumber: '17102'
+date:
+- type: published
+  from: '2017-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: CWA 17102

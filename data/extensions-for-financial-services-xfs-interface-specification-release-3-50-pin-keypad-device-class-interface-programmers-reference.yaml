@@ -1,0 +1,68 @@
+---
+id: CWA1692662022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Extensions for Financial Services (XFS) interface specification Release
+    3.50
+  type: title-intro
+- language: en
+  script: Latn
+  content: PIN Keypad Device Class Interface. Programmer's Reference
+  type: title-main
+- language: en
+  script: Latn
+  content: Extensions for Financial Services (XFS) interface specification Release
+    3.50 - PIN Keypad Device Class Interface. Programmer's Reference
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/extensions-for-financial-services-xfs-interface-specification-release-3-50-pin-keypad-device-class-interface-programmers-reference
+docidentifier:
+- content: CWA 16926-6:2022
+  type: BSI
+  primary: true
+docnumber: '16926'
+date:
+- type: published
+  from: '2022-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  - code: 35.240.40
+    text: IT applications in banking
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: CWA 16926-6

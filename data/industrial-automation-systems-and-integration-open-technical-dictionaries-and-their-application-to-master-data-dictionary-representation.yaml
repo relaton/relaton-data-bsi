@@ -1,0 +1,64 @@
+---
+id: ISOTS22745102010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Open technical dictionaries
+    and their application to master data
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dictionary representation
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Open technical dictionaries
+    and their application to master data - Dictionary representation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-open-technical-dictionaries-and-their-application-to-master-data-dictionary-representation
+docidentifier:
+- content: ISO/TS 22745-10:2010
+  type: BSI
+  primary: true
+docnumber: '22745'
+date:
+- type: published
+  from: '2010-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO/TS 22745-10

@@ -1,0 +1,62 @@
+---
+id: ISO136792002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13679 : 2002 Petroleum and natural gas industries- Procedures for testing
+    casing and tubing connections'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO13679 : 2002 Petroleum and natural gas industries- Procedures for testing
+    casing and tubing connections'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13679-2002-petroleum-and-natural-gas-industries-procedures-for-testing-casing-and-tubing-connections
+docidentifier:
+- content: ISO 13679:2002
+  type: BSI
+  primary: true
+docnumber: '13679'
+date:
+- type: published
+  from: '2002-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 13679

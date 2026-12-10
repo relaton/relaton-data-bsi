@@ -1,0 +1,58 @@
+---
+id: SAEJ857_1980061980
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Roll-Over Tests Without Collision
+  type: title-main
+- language: en
+  script: Latn
+  content: Roll-Over Tests Without Collision
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/roll-over-tests-without-collision
+docidentifier:
+- content: SAE J857_198006:1980
+  type: BSI
+  primary: true
+docnumber: '857'
+date:
+- type: published
+  from: '1975-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1975'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1980'
+      content: SAE J857_198006

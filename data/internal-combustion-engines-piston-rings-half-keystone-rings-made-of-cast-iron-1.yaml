@@ -1,0 +1,81 @@
+---
+id: BSISO662422003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Internal combustion engines. Piston rings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Half keystone rings made of cast iron
+  type: title-main
+- language: en
+  script: Latn
+  content: Internal combustion engines. Piston rings - Half keystone rings made of
+    cast iron
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/internal-combustion-engines-piston-rings-half-keystone-rings-made-of-cast-iron-1
+docidentifier:
+- content: BS ISO 6624-2:2003
+  type: BSI
+  primary: true
+docnumber: '6624'
+date:
+- type: published
+  from: '2003-12-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  - code: 43.060.10
+    text: Engine block and internal components
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS ISO 6624-2

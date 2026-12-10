@@ -1,0 +1,58 @@
+---
+id: CWA155262006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: European network for administrative nomenclature
+  type: title-main
+- language: en
+  script: Latn
+  content: European network for administrative nomenclature
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/european-network-for-administrative-nomenclature
+docidentifier:
+- content: CWA 15526:2006
+  type: BSI
+  primary: true
+docnumber: '15526'
+date:
+- type: published
+  from: '2006-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '01.020'
+    text: Terminology (principles and coordination)
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: CWA 15526

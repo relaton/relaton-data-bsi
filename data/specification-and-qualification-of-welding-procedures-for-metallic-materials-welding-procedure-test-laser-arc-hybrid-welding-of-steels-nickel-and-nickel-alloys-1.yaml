@@ -1,0 +1,65 @@
+---
+id: ISO15614142013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification and qualification of welding procedures for metallic materials.
+    Welding procedure test
+  type: title-intro
+- language: en
+  script: Latn
+  content: Laser-arc hybrid welding of steels, nickel and nickel alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification and qualification of welding procedures for metallic materials.
+    Welding procedure test - Laser-arc hybrid welding of steels, nickel and nickel
+    alloys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-and-qualification-of-welding-procedures-for-metallic-materials-welding-procedure-test-laser-arc-hybrid-welding-of-steels-nickel-and-nickel-alloys-1
+docidentifier:
+- content: ISO 15614-14:2013
+  type: BSI
+  primary: true
+docnumber: '15614'
+date:
+- type: published
+  from: '2013-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 15614-14

@@ -1,0 +1,76 @@
+---
+id: BSISO147072021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface chemical analysis. Glow discharge optical emission spectrometry
+    (GD-OES). Introduction to use
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface chemical analysis. Glow discharge optical emission spectrometry
+    (GD-OES). Introduction to use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-chemical-analysis-glow-discharge-optical-emission-spectrometry-gd-oes-introduction-to-use-2
+docidentifier:
+- content: BS ISO 14707:2021
+  type: BSI
+  primary: true
+docnumber: '14707'
+date:
+- type: published
+  from: '2021-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS ISO 14707

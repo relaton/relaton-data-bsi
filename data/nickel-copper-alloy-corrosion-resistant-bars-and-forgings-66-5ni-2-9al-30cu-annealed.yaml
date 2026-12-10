@@ -1,0 +1,67 @@
+---
+id: SAEAMS4677C2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel-Copper Alloy, Corrosion Resistant, Bars And Forgings 66.5Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.9Al
+  type: title-main
+- language: en
+  script: Latn
+  content: 30Cu Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Nickel-Copper Alloy, Corrosion Resistant, Bars And Forgings 66.5Ni - 2.9Al
+    - 30Cu Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-copper-alloy-corrosion-resistant-bars-and-forgings-66-5ni-2-9al-30cu-annealed
+docidentifier:
+- content: SAE AMS 4677C:2022
+  type: BSI
+  primary: true
+docnumber: '4677'
+date:
+- type: published
+  from: '2022-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4677C

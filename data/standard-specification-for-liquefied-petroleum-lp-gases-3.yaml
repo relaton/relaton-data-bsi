@@ -1,0 +1,57 @@
+---
+id: ASTMD183516
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Liquefied Petroleum (LP) Gases
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Liquefied Petroleum (LP) Gases
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-liquefied-petroleum-lp-gases-3
+docidentifier:
+- content: ASTM D1835 - 16
+  type: BSI
+  primary: true
+docnumber: '1835'
+date:
+- type: published
+  from: '2016-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+  - project_number:
+      content: ASTM D1835 - 16

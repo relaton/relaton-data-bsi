@@ -1,0 +1,82 @@
+---
+id: 2330475967DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 13806-1. Foodstuffs. Determination of trace elements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1. Determination of mercury by cold-vapour atomic absorption spectrometry
+    (CVAAS) after pressure digestion
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 13806-1. Foodstuffs. Determination of trace elements - Part 1. Determination
+    of mercury by cold-vapour atomic absorption spectrometry (CVAAS) after pressure
+    digestion
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-13806-1-foodstuffs-determination-of-trace-elements-part-1-determination-of-mercury-by-cold-vapour-atomic-absorption-spectrometry-cvaas-after-pressure-digestion
+docidentifier:
+- content: 23/30475967 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  - code: 93.080.20
+    text: Road construction materials
+  structuredidentifier:
+  - project_number:
+      content: 23/30475967 DC

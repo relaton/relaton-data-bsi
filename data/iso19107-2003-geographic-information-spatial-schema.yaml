@@ -1,0 +1,58 @@
+---
+id: ISO191072003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO19107 : 2003 Geographic information- Spatial schema'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO19107 : 2003 Geographic information- Spatial schema'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso19107-2003-geographic-information-spatial-schema
+docidentifier:
+- content: ISO 19107:2003
+  type: BSI
+  primary: true
+docnumber: '19107'
+date:
+- type: published
+  from: '2003-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 19107

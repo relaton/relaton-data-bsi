@@ -1,0 +1,81 @@
+---
+id: BSEN1680912019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal insulation products of buildings. In-situ formed products from
+    loose-fill expanded polystyrene (EPS) beads and bonded expanded polystyrene beads
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for the bonded and loose-fill products before installation
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal insulation products of buildings. In-situ formed products from
+    loose-fill expanded polystyrene (EPS) beads and bonded expanded polystyrene beads
+    - Specification for the bonded and loose-fill products before installation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermal-insulation-products-of-buildings-in-situ-formed-products-from-loose-fill-expanded-polystyrene-eps-beads-and-bonded-expanded-polystyrene-beads-specification-for-the-bonded-and-loose-fill-products-before-installation
+docidentifier:
+- content: BS EN 16809-1:2019
+  type: BSI
+  primary: true
+docnumber: '16809'
+date:
+- type: published
+  from: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS EN 16809-1

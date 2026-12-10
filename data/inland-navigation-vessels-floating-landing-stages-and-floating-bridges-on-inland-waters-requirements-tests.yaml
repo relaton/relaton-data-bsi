@@ -1,0 +1,76 @@
+---
+id: BSEN145042019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Inland navigation vessels. Floating landing stages and floating bridges
+    on inland waters. Requirements, tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Inland navigation vessels. Floating landing stages and floating bridges
+    on inland waters. Requirements, tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/inland-navigation-vessels-floating-landing-stages-and-floating-bridges-on-inland-waters-requirements-tests
+docidentifier:
+- content: BS EN 14504:2019
+  type: BSI
+  primary: true
+docnumber: '14504'
+date:
+- type: published
+  from: '2019-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '93.140'
+    text: Construction of waterways, ports and dykes
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS EN 14504

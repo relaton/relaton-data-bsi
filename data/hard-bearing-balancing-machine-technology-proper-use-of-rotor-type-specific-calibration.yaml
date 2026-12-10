@@ -1,0 +1,65 @@
+---
+id: SAEAIR69752021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hard Bearing Balancing Machine Technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Proper Use Of Rotor Type-Specific Calibration
+  type: title-main
+- language: en
+  script: Latn
+  content: Hard Bearing Balancing Machine Technology - Proper Use Of Rotor Type-Specific
+    Calibration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hard-bearing-balancing-machine-technology-proper-use-of-rotor-type-specific-calibration
+docidentifier:
+- content: SAE AIR 6975:2021
+  type: BSI
+  primary: true
+docnumber: '6975'
+date:
+- type: published
+  from: '2021-05-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.120.40
+    text: Balancing and balancing machines
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AIR 6975

@@ -1,0 +1,68 @@
+---
+id: SAEAMS4958F2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy, Bars And Rods 3Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 8V
+  type: title-main
+- language: en
+  script: Latn
+  content: 6Cr -- 4Mo -- 4Zr Consumable Electrode Melted Solution Heat Treated And
+    Centerless Ground Or Peeled And Polished
+  type: title-part
+- language: en
+  script: Latn
+  content: Titanium Alloy, Bars And Rods 3Al - 8V - 6Cr - 4Mo - 4Zr Consumable Electrode
+    Melted Solution Heat Treated And Centerless Ground Or Peeled And Polished
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-bars-and-rods-3al-8v-6cr-4mo-4zr-consumable-electrode-melted-solution-heat-treated-and-centerless-ground-or-peeled-and-polished
+docidentifier:
+- content: SAE AMS 4958F:2022
+  type: BSI
+  primary: true
+docnumber: '4958'
+date:
+- type: published
+  from: '2022-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4958F

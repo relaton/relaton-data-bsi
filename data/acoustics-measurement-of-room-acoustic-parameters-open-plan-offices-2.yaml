@@ -1,0 +1,62 @@
+---
+id: ISO338232022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics. Measurement of room acoustic parameters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Open plan offices
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics. Measurement of room acoustic parameters - Open plan offices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acoustics-measurement-of-room-acoustic-parameters-open-plan-offices-2
+docidentifier:
+- content: ISO 3382-3:2022
+  type: BSI
+  primary: true
+docnumber: '3382'
+date:
+- type: published
+  from: '2022-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.120.20
+    text: Acoustics in building. Sound insulation
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 3382-3

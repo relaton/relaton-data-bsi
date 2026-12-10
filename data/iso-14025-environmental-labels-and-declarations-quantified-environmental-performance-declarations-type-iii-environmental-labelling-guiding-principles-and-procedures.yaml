@@ -1,0 +1,62 @@
+---
+id: ISOTR140252000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14025 Environmental Labels and Declarations-Quantified environmental
+    performance declarations (Type III Environmental Labelling)-guiding principles
+    and procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 14025 Environmental Labels and Declarations-Quantified environmental
+    performance declarations (Type III Environmental Labelling)-guiding principles
+    and procedures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14025-environmental-labels-and-declarations-quantified-environmental-performance-declarations-type-iii-environmental-labelling-guiding-principles-and-procedures
+docidentifier:
+- content: ISO/TR 14025:2000
+  type: BSI
+  primary: true
+docnumber: '14025'
+date:
+- type: published
+  from: '2000-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.50
+    text: Ecolabelling
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO/TR 14025

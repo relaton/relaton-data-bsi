@@ -1,0 +1,66 @@
+---
+id: ISO1607312019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wildland firefighting personal protective equipment. Requirements and test
+    methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: General
+  type: title-main
+- language: en
+  script: Latn
+  content: Wildland firefighting personal protective equipment. Requirements and test
+    methods - General
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wildland-firefighting-personal-protective-equipment-requirements-and-test-methods-general-1
+docidentifier:
+- content: ISO 16073-1:2019
+  type: BSI
+  primary: true
+docnumber: '16073'
+date:
+- type: published
+  from: '2019-10-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 16073-1

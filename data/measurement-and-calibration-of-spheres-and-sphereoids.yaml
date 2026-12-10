@@ -1,0 +1,55 @@
+---
+id: APISTD25521966
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement and calibration of spheres and sphereoids
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement and calibration of spheres and sphereoids
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-and-calibration-of-spheres-and-sphereoids
+docidentifier:
+- content: API STD 2552:1966
+  type: BSI
+  primary: true
+docnumber: '2552'
+date:
+- type: published
+  from: '1966-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1966'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1966'
+      content: API STD 2552

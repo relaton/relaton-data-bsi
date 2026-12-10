@@ -1,0 +1,59 @@
+---
+id: ASTMC30818
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Working, Initial Setting, and Service Strength Setting
+    Times of Chemical-Resistant Resin Mortars
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Working, Initial Setting, and Service Strength Setting
+    Times of Chemical-Resistant Resin Mortars
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-working-initial-setting-and-service-strength-setting-times-of-chemical-resistant-resin-mortars
+docidentifier:
+- content: ASTM C308 - 18
+  type: BSI
+  primary: true
+docnumber: '308'
+date:
+- type: published
+  from: '2018-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+  - project_number:
+      content: ASTM C308 - 18

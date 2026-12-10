@@ -1,0 +1,60 @@
+---
+id: SAEAS87752008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic System Components, Aircraft And Missiles, General Specification
+    For
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic System Components, Aircraft And Missiles, General Specification
+    For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-system-components-aircraft-and-missiles-general-specification-for
+docidentifier:
+- content: SAE AS 8775:2008
+  type: BSI
+  primary: true
+docnumber: '8775'
+date:
+- type: published
+  from: '2008-11-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: SAE AS 8775

@@ -1,0 +1,66 @@
+---
+id: ISOTR194802005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Polyethylene pipes and fittings for the supply of gaseous fuels or water.
+    Training and assessment of fusion operators
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyethylene pipes and fittings for the supply of gaseous fuels or water.
+    Training and assessment of fusion operators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/polyethylene-pipes-and-fittings-for-the-supply-of-gaseous-fuels-or-water-training-and-assessment-of-fusion-operators
+docidentifier:
+- content: ISO/TR 19480:2005
+  type: BSI
+  primary: true
+docnumber: '19480'
+date:
+- type: published
+  from: '2005-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  - code: 91.140.40
+    text: Gas supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/TR 19480

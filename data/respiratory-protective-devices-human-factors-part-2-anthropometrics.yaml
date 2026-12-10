@@ -1,0 +1,78 @@
+---
+id: PDISOTS1697622015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Respiratory protective devices. Human factors
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Anthropometrics'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Respiratory protective devices. Human factors - Part 2: Anthropometrics'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/respiratory-protective-devices-human-factors-part-2-anthropometrics
+docidentifier:
+- content: PD ISO/TS 16976-2:2015
+  type: BSI
+  primary: true
+docnumber: '16976'
+date:
+- type: published
+  from: '2015-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.340.30
+    text: Respiratory protective devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: PD ISO/TS 16976-2

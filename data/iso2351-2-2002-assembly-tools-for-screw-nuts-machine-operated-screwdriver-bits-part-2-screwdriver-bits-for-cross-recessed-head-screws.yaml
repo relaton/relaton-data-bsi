@@ -1,0 +1,64 @@
+---
+id: ISO235122002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO2351-2 : 2002 Assembly tools for screw nuts- Machine operated screwdriver
+    bits'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Screwdriver bits for cross-recessed head screws'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO2351-2 : 2002 Assembly tools for screw nuts- Machine operated screwdriver
+    bits - Part 2: Screwdriver bits for cross-recessed head screws'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso2351-2-2002-assembly-tools-for-screw-nuts-machine-operated-screwdriver-bits-part-2-screwdriver-bits-for-cross-recessed-head-screws
+docidentifier:
+- content: ISO 2351-2:2002
+  type: BSI
+  primary: true
+docnumber: '2351'
+date:
+- type: published
+  from: '2002-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.01
+    text: Hand-held tools in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 2351-2

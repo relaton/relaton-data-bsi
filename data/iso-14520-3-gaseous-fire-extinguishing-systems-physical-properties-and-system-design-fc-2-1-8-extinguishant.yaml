@@ -1,0 +1,67 @@
+---
+id: ISO1452032000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14520-3 Gaseous fire-extinguishing systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Physical properties and system design
+  type: title-main
+- language: en
+  script: Latn
+  content: FC-2-1-8 extinguishant
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 14520-3 Gaseous fire-extinguishing systems - Physical properties and
+    system design - FC-2-1-8 extinguishant
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14520-3-gaseous-fire-extinguishing-systems-physical-properties-and-system-design-fc-2-1-8-extinguishant
+docidentifier:
+- content: ISO 14520-3:2000
+  type: BSI
+  primary: true
+docnumber: '14520'
+date:
+- type: published
+  from: '2000-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 14520-3

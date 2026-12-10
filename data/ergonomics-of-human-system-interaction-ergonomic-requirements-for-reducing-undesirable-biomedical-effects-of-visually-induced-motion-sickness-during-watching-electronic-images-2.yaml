@@ -1,0 +1,65 @@
+---
+id: ISO92413942020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ergonomic requirements for reducing undesirable biomedical effects of visually
+    induced motion sickness during watching electronic images
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction - Ergonomic requirements for reducing
+    undesirable biomedical effects of visually induced motion sickness during watching
+    electronic images
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ergonomics-of-human-system-interaction-ergonomic-requirements-for-reducing-undesirable-biomedical-effects-of-visually-induced-motion-sickness-during-watching-electronic-images-2
+docidentifier:
+- content: ISO 9241-394:2020
+  type: BSI
+  primary: true
+docnumber: '9241'
+date:
+- type: published
+  from: '2020-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 9241-394

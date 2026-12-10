@@ -1,0 +1,81 @@
+---
+id: PDIECTR6269912014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mapping rules and exchange methods for heterogeneous electronic parts libraries
+  type: title-intro
+- language: en
+  script: Latn
+  content: Building an integrated search system
+  type: title-main
+- language: en
+  script: Latn
+  content: Mapping rules and exchange methods for heterogeneous electronic parts libraries
+    - Building an integrated search system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mapping-rules-and-exchange-methods-for-heterogeneous-electronic-parts-libraries-building-an-integrated-search-system
+docidentifier:
+- content: PD IEC TR 62699-1:2014
+  type: BSI
+  primary: true
+docnumber: '62699'
+date:
+- type: published
+  from: '2014-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: 25.040.99
+    text: Other industrial automation systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: PD IEC/TR 62699-1

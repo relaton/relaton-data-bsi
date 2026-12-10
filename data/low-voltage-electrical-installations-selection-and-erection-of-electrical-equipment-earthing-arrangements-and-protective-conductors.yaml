@@ -1,0 +1,66 @@
+---
+id: IEC603645542011A12021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Selection and erection of electrical equipment. Earthing arrangements and
+    protective conductors
+  type: title-main
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations - Selection and erection of electrical
+    equipment. Earthing arrangements and protective conductors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/low-voltage-electrical-installations-selection-and-erection-of-electrical-equipment-earthing-arrangements-and-protective-conductors
+docidentifier:
+- content: IEC 60364-5-54:2011+A1:2021
+  type: BSI
+  primary: true
+docnumber: '60364'
+date:
+- type: published
+  from: '2021-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: 2011+A1
+      content: IEC 60364-5-54

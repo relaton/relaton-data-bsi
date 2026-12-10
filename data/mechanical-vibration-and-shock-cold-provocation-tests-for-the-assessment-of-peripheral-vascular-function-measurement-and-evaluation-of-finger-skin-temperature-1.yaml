@@ -1,0 +1,80 @@
+---
+id: BSISO1483512005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical vibration and shock. Cold provocation tests for the assessment
+    of peripheral vascular function
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement and evaluation of finger skin temperature
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration and shock. Cold provocation tests for the assessment
+    of peripheral vascular function - Measurement and evaluation of finger skin temperature
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-vibration-and-shock-cold-provocation-tests-for-the-assessment-of-peripheral-vascular-function-measurement-and-evaluation-of-finger-skin-temperature-1
+docidentifier:
+- content: BS ISO 14835-1:2005
+  type: BSI
+  primary: true
+docnumber: '14835'
+date:
+- type: published
+  from: '2005-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS ISO 14835-1

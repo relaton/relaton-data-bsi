@@ -1,0 +1,58 @@
+---
+id: SAEARP1536B2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Abrasion Test Procedure For Chafe Guard
+  type: title-main
+- language: en
+  script: Latn
+  content: Abrasion Test Procedure For Chafe Guard
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/abrasion-test-procedure-for-chafe-guard
+docidentifier:
+- content: SAE ARP 1536B:2015
+  type: BSI
+  primary: true
+docnumber: '1536'
+date:
+- type: published
+  from: '2015-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE ARP 1536B

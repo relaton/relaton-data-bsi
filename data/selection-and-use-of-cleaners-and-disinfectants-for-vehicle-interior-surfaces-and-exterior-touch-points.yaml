@@ -1,0 +1,62 @@
+---
+id: SAEJ3260_2022122022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Selection And Use Of Cleaners And Disinfectants For Vehicle Interior Surfaces
+    And Exterior Touch Points
+  type: title-main
+- language: en
+  script: Latn
+  content: Selection And Use Of Cleaners And Disinfectants For Vehicle Interior Surfaces
+    And Exterior Touch Points
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/selection-and-use-of-cleaners-and-disinfectants-for-vehicle-interior-surfaces-and-exterior-touch-points
+docidentifier:
+- content: SAE J3260_202212:2022
+  type: BSI
+  primary: true
+docnumber: '3260'
+date:
+- type: published
+  from: '2022-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.35
+    text: Chemicals for industrial and domestic disinfection purposes
+  - code: 71.100.99
+    text: Other products of the chemical industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J3260_202212

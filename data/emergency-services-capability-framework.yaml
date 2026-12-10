@@ -1,0 +1,58 @@
+---
+id: CWA161072010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Emergency services capability framework
+  type: title-main
+- language: en
+  script: Latn
+  content: Emergency services capability framework
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/emergency-services-capability-framework
+docidentifier:
+- content: CWA 16107:2010
+  type: BSI
+  primary: true
+docnumber: '16107'
+date:
+- type: published
+  from: '2010-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: CWA 16107

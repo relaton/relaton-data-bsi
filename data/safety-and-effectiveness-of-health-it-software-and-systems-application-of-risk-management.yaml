@@ -1,0 +1,60 @@
+---
+id: AAMIHIT10003PS2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety and effectiveness of health IT software and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application of Risk Management
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety and effectiveness of health IT software and systems - Application
+    of Risk Management
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-and-effectiveness-of-health-it-software-and-systems-application-of-risk-management
+docidentifier:
+- content: AAMI HIT1000-3(PS):2019
+  type: BSI
+  primary: true
+docnumber: '1000'
+date:
+- type: published
+  from: '2019-11-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: AAMI HIT1000-3(PS)

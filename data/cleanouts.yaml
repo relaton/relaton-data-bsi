@@ -1,0 +1,57 @@
+---
+id: ASMEA112362M1991
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cleanouts
+  type: title-main
+- language: en
+  script: Latn
+  content: Cleanouts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cleanouts
+docidentifier:
+- content: ASME A112.36.2M-1991
+  type: BSI
+  primary: true
+docnumber: '112'
+date:
+- type: published
+  from: '1991-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME A112.36.2M-1991

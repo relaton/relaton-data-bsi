@@ -1,0 +1,81 @@
+---
+id: BSISO652132019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (Class L). Family D (compressors)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications of categories DRA, DRB, DRC, DRD, DRE, DRF and DRG (lubricants
+    for refrigerating compressors)
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (Class L). Family D (compressors)
+    - Specifications of categories DRA, DRB, DRC, DRD, DRE, DRF and DRG (lubricants
+    for refrigerating compressors)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lubricants-industrial-oils-and-related-products-class-l-family-d-compressors-specifications-of-categories-dra-drb-drc-drd-dre-drf-and-drg-lubricants-for-refrigerating-compressors
+docidentifier:
+- content: BS ISO 6521-3:2019
+  type: BSI
+  primary: true
+docnumber: '6521'
+date:
+- type: published
+  from: '2019-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS ISO 6521-3

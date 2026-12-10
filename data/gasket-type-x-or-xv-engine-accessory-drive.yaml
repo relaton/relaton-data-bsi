@@ -1,0 +1,62 @@
+---
+id: SAEAS100001D2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gasket
+  type: title-intro
+- language: en
+  script: Latn
+  content: Type X Or Xv Engine Accessory Drive
+  type: title-main
+- language: en
+  script: Latn
+  content: Gasket - Type X Or Xv Engine Accessory Drive
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gasket-type-x-or-xv-engine-accessory-drive
+docidentifier:
+- content: SAE AS 100001D:2013
+  type: BSI
+  primary: true
+docnumber: '100001'
+date:
+- type: published
+  from: '2013-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AS 100001D

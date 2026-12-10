@@ -1,0 +1,79 @@
+---
+id: BS156821973
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for magnetic tape recording equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cassette for commercial tape records and domestic use, dimensions and characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for magnetic tape recording equipment - Cassette for commercial
+    tape records and domestic use, dimensions and characteristics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-magnetic-tape-recording-equipment-cassette-for-commercial-tape-records-and-domestic-use-dimensions-and-characteristics
+docidentifier:
+- content: BS 1568-2:1973
+  type: BSI
+  primary: true
+docnumber: '1568'
+date:
+- type: published
+  from: '1973-03-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1973'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.160.30
+    text: Audio systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1973'
+      content: BS 1568-2

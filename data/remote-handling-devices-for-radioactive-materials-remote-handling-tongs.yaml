@@ -1,0 +1,62 @@
+---
+id: ISO1787452007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Remote handling devices for radioactive materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Remote handling tongs
+  type: title-main
+- language: en
+  script: Latn
+  content: Remote handling devices for radioactive materials - Remote handling tongs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/remote-handling-devices-for-radioactive-materials-remote-handling-tongs
+docidentifier:
+- content: ISO 17874-5:2007
+  type: BSI
+  primary: true
+docnumber: '17874'
+date:
+- type: published
+  from: '2007-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 17874-5

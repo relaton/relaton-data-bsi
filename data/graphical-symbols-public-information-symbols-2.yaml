@@ -1,0 +1,60 @@
+---
+id: ISO367222000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphical symbols. Public information symbols
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols. Public information symbols
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphical-symbols-public-information-symbols-2
+docidentifier:
+- content: ISO 3672-2:2000
+  type: BSI
+  primary: true
+docnumber: '3672'
+date:
+- type: published
+  from: '2014-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 3672-2

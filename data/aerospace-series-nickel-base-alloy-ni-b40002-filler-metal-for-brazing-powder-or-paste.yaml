@@ -1,0 +1,76 @@
+---
+id: BSEN41042001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Nickel base alloy NI-B40002. Filler metal for brazing.
+    Powder or paste.
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Nickel base alloy NI-B40002. Filler metal for brazing.
+    Powder or paste.
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-nickel-base-alloy-ni-b40002-filler-metal-for-brazing-powder-or-paste
+docidentifier:
+- content: BS EN 4104:2001
+  type: BSI
+  primary: true
+docnumber: '4104'
+date:
+- type: published
+  from: '2001-10-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS EN 4104

@@ -1,0 +1,80 @@
+---
+id: BS39961978
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for colour coding for one-mark and graduated pipettes (including
+    requirements for the service performance of the colour coding enamels)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for colour coding for one-mark and graduated pipettes (including
+    requirements for the service performance of the colour coding enamels)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-colour-coding-for-one-mark-and-graduated-pipettes-including-requirements-for-the-service-performance-of-the-colour-coding-enamels
+docidentifier:
+- content: BS 3996:1978
+  type: BSI
+  primary: true
+docnumber: '3996'
+date:
+- type: published
+  from: '1978-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1978'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.070'
+    text: Colour coding
+  - code: 71.040.20
+    text: Laboratory ware and related apparatus
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      origyr: '1978'
+      content: BS 3996

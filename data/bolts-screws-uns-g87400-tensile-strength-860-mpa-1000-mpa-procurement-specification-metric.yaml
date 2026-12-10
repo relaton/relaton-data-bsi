@@ -1,0 +1,62 @@
+---
+id: SAEMA3376C2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolts & Screws, Uns G87400 Tensile Strength 860 Mpa & 1000 Mpa Procurement
+    Specification, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolts & Screws, Uns G87400 Tensile Strength 860 Mpa & 1000 Mpa Procurement
+    Specification, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolts-screws-uns-g87400-tensile-strength-860-mpa-1000-mpa-procurement-specification-metric
+docidentifier:
+- content: SAE MA 3376C:2018
+  type: BSI
+  primary: true
+docnumber: '3376'
+date:
+- type: published
+  from: '1992-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 43.080.99
+    text: Other commercial vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE MA 3376C

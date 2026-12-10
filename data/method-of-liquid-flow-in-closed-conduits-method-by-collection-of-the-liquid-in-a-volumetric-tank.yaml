@@ -1,0 +1,76 @@
+---
+id: BSENISO83161997
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method of liquid flow in closed conduits. Method by collection of the liquid
+    in a volumetric tank
+  type: title-main
+- language: en
+  script: Latn
+  content: Method of liquid flow in closed conduits. Method by collection of the liquid
+    in a volumetric tank
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/method-of-liquid-flow-in-closed-conduits-method-by-collection-of-the-liquid-in-a-volumetric-tank
+docidentifier:
+- content: BS EN ISO 8316:1997
+  type: BSI
+  primary: true
+docnumber: '8316'
+date:
+- type: published
+  from: '1988-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: BS EN ISO 8316

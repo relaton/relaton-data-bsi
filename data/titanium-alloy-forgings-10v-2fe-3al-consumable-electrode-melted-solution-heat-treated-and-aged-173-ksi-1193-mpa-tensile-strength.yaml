@@ -1,0 +1,68 @@
+---
+id: SAEAMS4984G2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy Forgings 10V
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2Fe
+  type: title-main
+- language: en
+  script: Latn
+  content: 3Al Consumable Electrode Melted, Solution Heat Treated And Aged 173 Ksi
+    (1193 Mpa) Tensile Strength
+  type: title-part
+- language: en
+  script: Latn
+  content: Titanium Alloy Forgings 10V - 2Fe - 3Al Consumable Electrode Melted, Solution
+    Heat Treated And Aged 173 Ksi (1193 Mpa) Tensile Strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-forgings-10v-2fe-3al-consumable-electrode-melted-solution-heat-treated-and-aged-173-ksi-1193-mpa-tensile-strength
+docidentifier:
+- content: SAE AMS 4984G:2019
+  type: BSI
+  primary: true
+docnumber: '4984'
+date:
+- type: published
+  from: '2019-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS 4984G

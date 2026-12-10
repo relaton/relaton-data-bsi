@@ -1,0 +1,60 @@
+---
+id: ISO43812011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plain bearings. Tin casting alloys for multilayer plain bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Plain bearings. Tin casting alloys for multilayer plain bearings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plain-bearings-tin-casting-alloys-for-multilayer-plain-bearings-1
+docidentifier:
+- content: ISO 4381:2011
+  type: BSI
+  primary: true
+docnumber: '4381'
+date:
+- type: published
+  from: '2011-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 4381

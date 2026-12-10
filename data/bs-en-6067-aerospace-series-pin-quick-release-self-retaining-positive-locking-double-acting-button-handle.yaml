@@ -1,0 +1,82 @@
+---
+id: 2430502411DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 6067 Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pin, quick release, self-retaining, positive locking, double acting
+  type: title-main
+- language: en
+  script: Latn
+  content: Button handle
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN 6067 Aerospace series - Pin, quick release, self-retaining, positive
+    locking, double acting - Button handle
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-6067-aerospace-series-pin-quick-release-self-retaining-positive-locking-double-acting-button-handle
+docidentifier:
+- content: 24/30502411 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.40
+    text: Pins, nails
+  structuredidentifier:
+  - project_number:
+      content: 24/30502411 DC

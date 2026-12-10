@@ -1,0 +1,63 @@
+---
+id: ASTMF325519
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Rapid Pull Down Refrigerators (Blast Chillers),
+    Freezers (Blast Freezers), Combination Refrigerator/Freezer (Blast Chiller/Freezers),
+    and Quick Chillers for Commercial Use
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Rapid Pull Down Refrigerators (Blast Chillers),
+    Freezers (Blast Freezers), Combination Refrigerator/Freezer (Blast Chiller/Freezers),
+    and Quick Chillers for Commercial Use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-rapid-pull-down-refrigerators-blast-chillers-freezers-blast-freezers-combination-refrigerator-freezer-blast-chiller-freezers-and-quick-chillers-for-commercial-use
+docidentifier:
+- content: ASTM F3255 - 19
+  type: BSI
+  primary: true
+docnumber: '3255'
+date:
+- type: published
+  from: '2019-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.040.30
+    text: Domestic refrigerating appliances
+  - code: 97.130.20
+    text: Commercial refrigerating appliances
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3255 - 19

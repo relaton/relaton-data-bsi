@@ -1,0 +1,65 @@
+---
+id: ISO1777212017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings. Indoor environmental quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Indoor environmental input parameters for the design and assessment of
+    energy performance of buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy performance of buildings. Indoor environmental quality - Indoor
+    environmental input parameters for the design and assessment of energy performance
+    of buildings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/energy-performance-of-buildings-indoor-environmental-quality-indoor-environmental-input-parameters-for-the-design-and-assessment-of-energy-performance-of-buildings-1
+docidentifier:
+- content: ISO 17772-1:2017
+  type: BSI
+  primary: true
+docnumber: '17772'
+date:
+- type: published
+  from: '2017-06-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 17772-1

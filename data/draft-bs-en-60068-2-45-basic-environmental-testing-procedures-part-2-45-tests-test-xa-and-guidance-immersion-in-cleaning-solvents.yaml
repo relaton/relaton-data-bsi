@@ -1,0 +1,82 @@
+---
+id: 2530516956DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 60068-2-45 Basic environmental testing procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-45: Tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test XA and guidance: Immersion in cleaning solvents'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Draft BS EN 60068-2-45 Basic environmental testing procedures - Part 2-45:
+    Tests - Test XA and guidance: Immersion in cleaning solvents'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-60068-2-45-basic-environmental-testing-procedures-part-2-45-tests-test-xa-and-guidance-immersion-in-cleaning-solvents
+docidentifier:
+- content: 25/30516956 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+  - project_number:
+      content: 25/30516956 DC

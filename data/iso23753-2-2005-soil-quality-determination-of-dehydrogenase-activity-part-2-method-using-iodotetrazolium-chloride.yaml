@@ -1,0 +1,67 @@
+---
+id: ISO2375322005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO23753-2 : 2005 Soil quality'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of dehydrogenase activity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Method using iodotetrazolium chloride'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO23753-2 : 2005 Soil quality - Determination of dehydrogenase activity
+    - Part 2: Method using iodotetrazolium chloride'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso23753-2-2005-soil-quality-determination-of-dehydrogenase-activity-part-2-method-using-iodotetrazolium-chloride
+docidentifier:
+- content: ISO 23753-2:2005
+  type: BSI
+  primary: true
+docnumber: '23753'
+date:
+- type: published
+  from: '2005-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.30
+    text: Biological properties of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 23753-2

@@ -1,0 +1,76 @@
+---
+id: BSEN126321999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fruit and vegetable juices. Enzymatic determination of acetic acid (acetate)
+    content. NAD spectrometric method
+  type: title-main
+- language: en
+  script: Latn
+  content: Fruit and vegetable juices. Enzymatic determination of acetic acid (acetate)
+    content. NAD spectrometric method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fruit-and-vegetable-juices-enzymatic-determination-of-acetic-acid-acetate-content-nad-spectrometric-method
+docidentifier:
+- content: BS EN 12632:1999
+  type: BSI
+  primary: true
+docnumber: '12632'
+date:
+- type: published
+  from: '1999-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.160.20
+    text: Non-alcoholic beverages
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS EN 12632

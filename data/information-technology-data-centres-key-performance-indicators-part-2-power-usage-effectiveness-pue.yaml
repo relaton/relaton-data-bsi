@@ -1,0 +1,65 @@
+---
+id: ISOIEC3013422026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Data centres key performance indicators
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 2: Power usage effectiveness (PUE)"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Data centres key performance indicators — - Part
+    2: Power usage effectiveness (PUE)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-data-centres-key-performance-indicators-part-2-power-usage-effectiveness-pue
+docidentifier:
+- content: ISO/IEC 30134-2:2026
+  type: BSI
+  primary: true
+docnumber: '30134'
+date:
+- type: published
+  from: '2026-01-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO/IEC 30134-2

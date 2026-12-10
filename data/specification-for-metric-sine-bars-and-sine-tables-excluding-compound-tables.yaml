@@ -1,0 +1,76 @@
+---
+id: BS30641978
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for metric sine bars and sine tables (excluding compound
+    tables)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for metric sine bars and sine tables (excluding compound
+    tables)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-metric-sine-bars-and-sine-tables-excluding-compound-tables
+docidentifier:
+- content: BS 3064:1978
+  type: BSI
+  primary: true
+docnumber: '3064'
+date:
+- type: published
+  from: '1978-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1978'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '1978'
+      content: BS 3064

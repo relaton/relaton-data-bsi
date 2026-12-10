@@ -1,0 +1,63 @@
+---
+id: ISO811652008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textile machinery and accessories. Beams for winding
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sectional beams for warp knitting machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories. Beams for winding - Sectional beams
+    for warp knitting machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textile-machinery-and-accessories-beams-for-winding-sectional-beams-for-warp-knitting-machines-1
+docidentifier:
+- content: ISO 8116-5:2008
+  type: BSI
+  primary: true
+docnumber: '8116'
+date:
+- type: published
+  from: '2008-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.20
+    text: Winding machines and equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 8116-5

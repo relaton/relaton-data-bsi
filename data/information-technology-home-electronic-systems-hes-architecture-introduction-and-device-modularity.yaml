@@ -1,0 +1,65 @@
+---
+id: ISOIEC14543212006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Home electronic systems (HES) architecture
+  type: title-intro
+- language: en
+  script: Latn
+  content: Introduction and device modularity
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Home electronic systems (HES) architecture - Introduction
+    and device modularity
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-home-electronic-systems-hes-architecture-introduction-and-device-modularity
+docidentifier:
+- content: ISO/IEC 14543-2-1:2006
+  type: BSI
+  primary: true
+docnumber: '14543'
+date:
+- type: published
+  from: '2006-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/IEC 14543-2-1

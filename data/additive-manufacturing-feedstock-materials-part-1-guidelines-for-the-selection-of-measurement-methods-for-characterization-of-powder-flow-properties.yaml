@@ -1,0 +1,65 @@
+---
+id: ISOASTMTR5291312025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing. Feedstock materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: Guidelines for the selection of measurement methods for characterization of powder flow properties"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Additive manufacturing. Feedstock materials — - Part 1: Guidelines for
+    the selection of measurement methods for characterization of powder flow properties'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/additive-manufacturing-feedstock-materials-part-1-guidelines-for-the-selection-of-measurement-methods-for-characterization-of-powder-flow-properties
+docidentifier:
+- content: ISO/ASTM TR 52913-1:2025
+  type: BSI
+  primary: true
+docnumber: '52913'
+date:
+- type: published
+  from: '2025-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.020'
+    text: Manufacturing forming processes
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO/ASTM TR 52913-1

@@ -1,0 +1,80 @@
+---
+id: BSEN1392522003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing. X-ray diffraction from polycrystalline and amorphous
+    materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-destructive testing. X-ray diffraction from polycrystalline and amorphous
+    materials - Procedures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/non-destructive-testing-x-ray-diffraction-from-polycrystalline-and-amorphous-materials-procedures
+docidentifier:
+- content: BS EN 13925-2:2003
+  type: BSI
+  primary: true
+docnumber: '13925'
+date:
+- type: published
+  from: '2003-03-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN 13925-2

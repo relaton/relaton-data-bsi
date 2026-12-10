@@ -1,0 +1,58 @@
+---
+id: ISOIECGuide512014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety aspects. Guidelines for their inclusion in standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety aspects. Guidelines for their inclusion in standards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-aspects-guidelines-for-their-inclusion-in-standards-1
+docidentifier:
+- content: ISO/IEC Guide 51:2014
+  type: BSI
+  primary: true
+docnumber: '51'
+date:
+- type: published
+  from: '2014-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/IEC Guide 51

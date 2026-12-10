@@ -1,0 +1,64 @@
+---
+id: ISO1600032022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Indoor air.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Determination of formaldehyde and other carbonyl compounds in
+    indoor and test chamber air. Active sampling method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Indoor air. - Part 3: Determination of formaldehyde and other carbonyl
+    compounds in indoor and test chamber air. Active sampling method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/indoor-air-part-3-determination-of-formaldehyde-and-other-carbonyl-compounds-in-indoor-and-test-chamber-air-active-sampling-method
+docidentifier:
+- content: ISO 16000-3:2022
+  type: BSI
+  primary: true
+docnumber: '16000'
+date:
+- type: published
+  from: '2022-09-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 16000-3

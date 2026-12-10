@@ -1,0 +1,58 @@
+---
+id: SAEJ752B_1976031976
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maintenance Interval?Construction Equipment?Sae J752B
+  type: title-main
+- language: en
+  script: Latn
+  content: Maintenance Interval?Construction Equipment?Sae J752B
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/maintenance-interval-construction-equipment-sae-j752b
+docidentifier:
+- content: SAE J752B_197603:1976
+  type: BSI
+  primary: true
+docnumber: '752'
+date:
+- type: published
+  from: '1997-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: SAE J752B_197603

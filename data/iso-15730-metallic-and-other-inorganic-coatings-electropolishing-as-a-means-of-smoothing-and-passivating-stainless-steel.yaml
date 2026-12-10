@@ -1,0 +1,63 @@
+---
+id: ISO157302000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 15730 Metallic and other inorganic coatings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electropolishing as a means of smoothing and passivating stainless steel
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 15730 Metallic and other inorganic coatings - Electropolishing as a
+    means of smoothing and passivating stainless steel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-15730-metallic-and-other-inorganic-coatings-electropolishing-as-a-means-of-smoothing-and-passivating-stainless-steel
+docidentifier:
+- content: ISO 15730:2000
+  type: BSI
+  primary: true
+docnumber: '15730'
+date:
+- type: published
+  from: '2000-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 15730

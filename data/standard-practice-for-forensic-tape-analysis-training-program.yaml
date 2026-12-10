@@ -1,0 +1,59 @@
+---
+id: ASTME323320
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Forensic Tape Analysis Training Program
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Forensic Tape Analysis Training Program
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-forensic-tape-analysis-training-program
+docidentifier:
+- content: ASTM E3233 - 20
+  type: BSI
+  primary: true
+docnumber: '3233'
+date:
+- type: published
+  from: '2020-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: '07.140'
+    text: Forensic science
+  structuredidentifier:
+  - project_number:
+      content: ASTM E3233 - 20

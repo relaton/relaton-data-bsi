@@ -1,0 +1,59 @@
+---
+id: ASTME100121
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Detection and Evaluation of Discontinuities by the
+    Immersed Pulse-Echo Ultrasonic Method Using Longitudinal Waves
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Detection and Evaluation of Discontinuities by the
+    Immersed Pulse-Echo Ultrasonic Method Using Longitudinal Waves
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-detection-and-evaluation-of-discontinuities-by-the-immersed-pulse-echo-ultrasonic-method-using-longitudinal-waves-1
+docidentifier:
+- content: ASTM E1001 - 21
+  type: BSI
+  primary: true
+docnumber: '1001'
+date:
+- type: published
+  from: '2021-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      content: ASTM E1001 - 21

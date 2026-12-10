@@ -1,0 +1,60 @@
+---
+id: ISO144002021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Wheels and rims. Use, general maintenance and safety requirements
+    and out-of-service conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Wheels and rims. Use, general maintenance and safety requirements
+    and out-of-service conditions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-wheels-and-rims-use-general-maintenance-and-safety-requirements-and-out-of-service-conditions-1
+docidentifier:
+- content: ISO 14400:2021
+  type: BSI
+  primary: true
+docnumber: '14400'
+date:
+- type: published
+  from: '2021-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 14400

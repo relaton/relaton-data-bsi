@@ -1,0 +1,62 @@
+---
+id: SAEAMS6477D2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Bars, Forgings, And Tubing, 0.80Cr (0.90
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.03C), For Bearing Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel Bars, Forgings, And Tubing, 0.80Cr (0.90 - 1.03C), For Bearing Applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-forgings-and-tubing-0-80cr-0-90-1-03c-for-bearing-applications
+docidentifier:
+- content: SAE AMS 6477D:2020
+  type: BSI
+  primary: true
+docnumber: '6477'
+date:
+- type: published
+  from: '2020-09-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AMS 6477D

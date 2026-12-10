@@ -1,0 +1,67 @@
+---
+id: SAEAMS6557A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Bars, Wire, And Forgings 9V
+  type: title-intro
+- language: en
+  script: Latn
+  content: 5.25Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.3Mo (1.80 -- 1.95C) Powder Metallurgy Product Hot Isostatically Pressed
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Bars, Wire, And Forgings 9V - 5.25Cr - 1.3Mo (1.80 - 1.95C) Powder
+    Metallurgy Product Hot Isostatically Pressed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-wire-and-forgings-9v-5-25cr-1-3mo-1-80-1-95c-powder-metallurgy-product-hot-isostatically-pressed
+docidentifier:
+- content: SAE AMS 6557A:2023
+  type: BSI
+  primary: true
+docnumber: '6557'
+date:
+- type: published
+  from: '2023-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 6557A

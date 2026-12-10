@@ -1,0 +1,62 @@
+---
+id: SAEARP84632022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods For Determining The Effect Of Liquid Disinfectants On Seats In
+    Transport Aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods For Determining The Effect Of Liquid Disinfectants On Seats In
+    Transport Aircraft
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-determining-the-effect-of-liquid-disinfectants-on-seats-in-transport-aircraft
+docidentifier:
+- content: SAE ARP 8463:2022
+  type: BSI
+  primary: true
+docnumber: '8463'
+date:
+- type: published
+  from: '2022-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  - code: 71.100.35
+    text: Chemicals for industrial and domestic disinfection purposes
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE ARP 8463

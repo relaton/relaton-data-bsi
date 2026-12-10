@@ -1,0 +1,81 @@
+---
+id: BS55502921980
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cinematography. 16 mm film. Projector spools
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Specification for spools for 16 mm motion-picture projectors (from 244
+    m to 610 m capacity: 24 cm to 38 cm size)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cinematography. 16 mm film. Projector spools - Specification for spools
+    for 16 mm motion-picture projectors (from 244 m to 610 m capacity: 24 cm to 38
+    cm size)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cinematography-16-mm-film-projector-spools-specification-for-spools-for-16-mm-motion-picture-projectors-from-244-m-to-610-m-capacity-24-cm-to-38-cm-size
+docidentifier:
+- content: BS 5550-2.9.2:1980
+  type: BSI
+  primary: true
+docnumber: '5550'
+date:
+- type: published
+  from: '1960-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1960'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.060.10
+    text: Motion picture equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1980'
+      content: BS 5550-2.9.2

@@ -1,0 +1,64 @@
+---
+id: ISOTR224112008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TR22411 : 2008 Ergonomics data and guidelines for the application
+    of ISO/IEC Guide 71 to products and services to address the needs of older persons
+    and persons with disabilities'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TR22411 : 2008 Ergonomics data and guidelines for the application
+    of ISO/IEC Guide 71 to products and services to address the needs of older persons
+    and persons with disabilities'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr22411-2008-ergonomics-data-and-guidelines-for-the-application-of-iso-iec-guide-71-to-products-and-services-to-address-the-needs-of-older-persons-and-persons-with-disabilities
+docidentifier:
+- content: ISO/TR 22411:2008
+  type: BSI
+  primary: true
+docnumber: '22411'
+date:
+- type: published
+  from: '2008-08-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  - code: 11.180.01
+    text: Aids for disabled and handicapped persons in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/TR 22411

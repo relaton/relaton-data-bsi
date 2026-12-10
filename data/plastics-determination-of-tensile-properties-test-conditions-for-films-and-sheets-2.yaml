@@ -1,0 +1,63 @@
+---
+id: ISO52732018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Determination of tensile properties
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test conditions for films and sheets
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Determination of tensile properties - Test conditions for films
+    and sheets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-determination-of-tensile-properties-test-conditions-for-films-and-sheets-2
+docidentifier:
+- content: ISO 527-3:2018
+  type: BSI
+  primary: true
+docnumber: '527'
+date:
+- type: published
+  from: '2018-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 527-3

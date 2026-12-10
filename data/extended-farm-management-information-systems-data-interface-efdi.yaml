@@ -1,0 +1,60 @@
+---
+id: ISO52312022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Extended Farm Management Information Systems Data Interface (EFDI)
+  type: title-main
+- language: en
+  script: Latn
+  content: Extended Farm Management Information Systems Data Interface (EFDI)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/extended-farm-management-information-systems-data-interface-efdi
+docidentifier:
+- content: ISO 5231:2022
+  type: BSI
+  primary: true
+docnumber: '5231'
+date:
+- type: published
+  from: '2022-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.68
+    text: IT applications in agriculture
+  - code: 65.020.01
+    text: Farming and forestry in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 5231

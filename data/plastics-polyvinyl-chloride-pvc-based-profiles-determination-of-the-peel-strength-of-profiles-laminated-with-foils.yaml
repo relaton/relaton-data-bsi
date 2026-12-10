@@ -1,0 +1,78 @@
+---
+id: BSEN172712019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Poly(vinyl chloride) (PVC) based profiles. Determination of the
+    peel strength of profiles laminated with foils
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Poly(vinyl chloride) (PVC) based profiles. Determination of the
+    peel strength of profiles laminated with foils
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-polyvinyl-chloride-pvc-based-profiles-determination-of-the-peel-strength-of-profiles-laminated-with-foils
+docidentifier:
+- content: BS EN 17271:2019
+  type: BSI
+  primary: true
+docnumber: '17271'
+date:
+- type: published
+  from: '2019-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  - code: 83.140.99
+    text: Other rubber and plastics products
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS EN 17271

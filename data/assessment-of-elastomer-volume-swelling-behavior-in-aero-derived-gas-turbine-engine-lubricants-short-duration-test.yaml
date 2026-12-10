@@ -1,0 +1,64 @@
+---
+id: SAEARP73552020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assessment Of Elastomer Volume Swelling Behavior In Aero-Derived Gas Turbine
+    Engine Lubricants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Short Duration Test
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment Of Elastomer Volume Swelling Behavior In Aero-Derived Gas Turbine
+    Engine Lubricants - Short Duration Test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/assessment-of-elastomer-volume-swelling-behavior-in-aero-derived-gas-turbine-engine-lubricants-short-duration-test
+docidentifier:
+- content: SAE ARP 7355:2020
+  type: BSI
+  primary: true
+docnumber: '7355'
+date:
+- type: published
+  from: '2020-02-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE ARP 7355

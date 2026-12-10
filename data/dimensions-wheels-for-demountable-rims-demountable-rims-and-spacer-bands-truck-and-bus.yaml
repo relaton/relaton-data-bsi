@@ -1,0 +1,67 @@
+---
+id: SAEJ851_2011032011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wheels For Demountable Rims, Demountable Rims, And Spacer Bands
+  type: title-main
+- language: en
+  script: Latn
+  content: Truck And Bus
+  type: title-part
+- language: en
+  script: Latn
+  content: Dimensions - Wheels For Demountable Rims, Demountable Rims, And Spacer
+    Bands - Truck And Bus
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dimensions-wheels-for-demountable-rims-demountable-rims-and-spacer-bands-truck-and-bus
+docidentifier:
+- content: SAE J851_201103:2011
+  type: BSI
+  primary: true
+docnumber: '851'
+date:
+- type: published
+  from: '1999-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.99
+    text: Other road vehicle systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J851_201103

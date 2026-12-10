@@ -1,0 +1,61 @@
+---
+id: ASTMF320818
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Selecting Test Soils for Validation of Cleaning Methods
+    for Reusable Medical Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Selecting Test Soils for Validation of Cleaning Methods
+    for Reusable Medical Devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-selecting-test-soils-for-validation-of-cleaning-methods-for-reusable-medical-devices-2
+docidentifier:
+- content: ASTM F3208 - 18
+  type: BSI
+  primary: true
+docnumber: '3208'
+date:
+- type: published
+  from: '2018-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3208 - 18

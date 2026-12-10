@@ -1,0 +1,58 @@
+---
+id: ISO142912012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vacuum gauges. Definitions and specifications for quadrupole mass spectrometers
+  type: title-main
+- language: en
+  script: Latn
+  content: Vacuum gauges. Definitions and specifications for quadrupole mass spectrometers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vacuum-gauges-definitions-and-specifications-for-quadrupole-mass-spectrometers-1
+docidentifier:
+- content: ISO 14291:2012
+  type: BSI
+  primary: true
+docnumber: '14291'
+date:
+- type: published
+  from: '2012-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.160'
+    text: Vacuum technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 14291

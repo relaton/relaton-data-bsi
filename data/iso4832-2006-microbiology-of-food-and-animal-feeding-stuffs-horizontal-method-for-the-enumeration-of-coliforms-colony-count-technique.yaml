@@ -1,0 +1,67 @@
+---
+id: ISO48322006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4832 : 2006 Microbiology of food and animal feeding stuffs'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Horizontal method for the enumeration of coliforms
+  type: title-main
+- language: en
+  script: Latn
+  content: Colony count technique
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO4832 : 2006 Microbiology of food and animal feeding stuffs - Horizontal
+    method for the enumeration of coliforms - Colony count technique'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4832-2006-microbiology-of-food-and-animal-feeding-stuffs-horizontal-method-for-the-enumeration-of-coliforms-colony-count-technique
+docidentifier:
+- content: ISO 4832:2006
+  type: BSI
+  primary: true
+docnumber: '4832'
+date:
+- type: published
+  from: '2006-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 4832

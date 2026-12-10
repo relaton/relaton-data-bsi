@@ -1,0 +1,58 @@
+---
+id: SAEAS53823A2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable, Fiber Optic, Single-Mode, 6/125/250 µm, Hermetic Coated, Tight Buffer
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable, Fiber Optic, Single-Mode, 6/125/250 µm, Hermetic Coated, Tight Buffer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cable-fiber-optic-single-mode-6-125-250-µm-hermetic-coated-tight-buffer
+docidentifier:
+- content: SAE AS 5382/3A:2021
+  type: BSI
+  primary: true
+docnumber: '5382'
+date:
+- type: published
+  from: '2021-09-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 5382/3A

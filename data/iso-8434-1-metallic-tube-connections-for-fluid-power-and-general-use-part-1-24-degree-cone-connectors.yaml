@@ -1,0 +1,63 @@
+---
+id: ISO843412007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8434-1 Metallic tube connections for fluid power and general use
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: 24 degree cone connectors"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO 8434-1 Metallic tube connections for fluid power and general use -
+    - Part 1: 24 degree cone connectors'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8434-1-metallic-tube-connections-for-fluid-power-and-general-use-part-1-24-degree-cone-connectors
+docidentifier:
+- content: ISO 8434-1:2007
+  type: BSI
+  primary: true
+docnumber: '8434'
+date:
+- type: published
+  from: '2007-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 8434-1

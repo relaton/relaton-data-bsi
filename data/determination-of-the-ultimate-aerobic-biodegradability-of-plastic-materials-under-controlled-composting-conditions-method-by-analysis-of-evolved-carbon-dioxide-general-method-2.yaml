@@ -1,0 +1,65 @@
+---
+id: ISO1485512012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of the ultimate aerobic biodegradability of plastic materials
+    under controlled composting conditions. Method by analysis of evolved carbon dioxide
+  type: title-intro
+- language: en
+  script: Latn
+  content: General method
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the ultimate aerobic biodegradability of plastic materials
+    under controlled composting conditions. Method by analysis of evolved carbon dioxide
+    - General method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-the-ultimate-aerobic-biodegradability-of-plastic-materials-under-controlled-composting-conditions-method-by-analysis-of-evolved-carbon-dioxide-general-method-2
+docidentifier:
+- content: ISO 14855-1:2012
+  type: BSI
+  primary: true
+docnumber: '14855'
+date:
+- type: published
+  from: '2012-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 14855-1

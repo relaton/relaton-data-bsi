@@ -1,0 +1,76 @@
+---
+id: BS5191933
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tractive armature direct-current nuetral-polar line relays
+  type: title-main
+- language: en
+  script: Latn
+  content: Tractive armature direct-current nuetral-polar line relays
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tractive-armature-direct-current-nuetral-polar-line-relays
+docidentifier:
+- content: BS 519:1933
+  type: BSI
+  primary: true
+docnumber: '519'
+date:
+- type: published
+  from: '1938-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1938'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.70
+    text: Relays
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - project_number:
+      origyr: '1933'
+      content: BS 519

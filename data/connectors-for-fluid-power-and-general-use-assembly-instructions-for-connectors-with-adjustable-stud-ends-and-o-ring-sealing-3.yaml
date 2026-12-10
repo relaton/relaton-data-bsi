@@ -1,0 +1,60 @@
+---
+id: ISOTS116862017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for fluid power and general use. Assembly instructions for connectors
+    with adjustable stud ends and O-ring sealing
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors for fluid power and general use. Assembly instructions for connectors
+    with adjustable stud ends and O-ring sealing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connectors-for-fluid-power-and-general-use-assembly-instructions-for-connectors-with-adjustable-stud-ends-and-o-ring-sealing-3
+docidentifier:
+- content: ISO/TS 11686:2017
+  type: BSI
+  primary: true
+docnumber: '11686'
+date:
+- type: published
+  from: '2017-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO/TS 11686

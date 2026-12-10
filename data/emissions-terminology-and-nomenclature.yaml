@@ -1,0 +1,62 @@
+---
+id: SAEJ1145_2011092011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Emissions Terminology And Nomenclature
+  type: title-main
+- language: en
+  script: Latn
+  content: Emissions Terminology And Nomenclature
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/emissions-terminology-and-nomenclature
+docidentifier:
+- content: SAE J1145_201109:2011
+  type: BSI
+  primary: true
+docnumber: '1145'
+date:
+- type: published
+  from: '2011-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  - code: 43.060.20
+    text: Pressure charging and air/exhaust gas ducting systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J1145_201109

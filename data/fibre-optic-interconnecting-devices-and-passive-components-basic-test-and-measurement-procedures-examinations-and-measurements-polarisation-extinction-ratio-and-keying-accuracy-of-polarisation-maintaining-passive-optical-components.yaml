@@ -1,0 +1,82 @@
+---
+id: BSENIEC613003552020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components. Basic test
+    and measurement procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Examinations and measurements. Polarisation extinction ratio and keying
+    accuracy of polarisation maintaining, passive, optical components
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components. Basic test
+    and measurement procedures - Examinations and measurements. Polarisation extinction
+    ratio and keying accuracy of polarisation maintaining, passive, optical components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-examinations-and-measurements-polarisation-extinction-ratio-and-keying-accuracy-of-polarisation-maintaining-passive-optical-components
+docidentifier:
+- content: BS EN IEC 61300-3-55:2020
+  type: BSI
+  primary: true
+docnumber: '61300'
+date:
+- type: published
+  from: '2020-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: BS EN IEC 61300-3-55

@@ -1,0 +1,63 @@
+---
+id: ISO1241822012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Post-consumer poly(ethylene terephthalate) (PET) bottle recyclates
+  type: title-intro
+- language: en
+  script: Latn
+  content: Preparation of test specimens and determination of properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Post-consumer poly(ethylene terephthalate) (PET) bottle recyclates
+    - Preparation of test specimens and determination of properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-post-consumer-polyethylene-terephthalate-pet-bottle-recyclates-preparation-of-test-specimens-and-determination-of-properties-1
+docidentifier:
+- content: ISO 12418-2:2012
+  type: BSI
+  primary: true
+docnumber: '12418'
+date:
+- type: published
+  from: '2012-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 12418-2

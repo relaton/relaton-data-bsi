@@ -1,0 +1,68 @@
+---
+id: ISO344232007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3442-3 : 2007 Machine tools'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dimensions and geometric tests for self-centring chucks with two-piece
+    jaws
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Power-operated chucks with serrated jaws'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO3442-3 : 2007 Machine tools - Dimensions and geometric tests for self-centring
+    chucks with two-piece jaws - Part 3: Power-operated chucks with serrated jaws'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3442-3-2007-machine-tools-dimensions-and-geometric-tests-for-self-centring-chucks-with-two-piece-jaws-part-3-power-operated-chucks-with-serrated-jaws
+docidentifier:
+- content: ISO 3442-3:2007
+  type: BSI
+  primary: true
+docnumber: '3442'
+date:
+- type: published
+  from: '2007-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.060.20
+    text: Dividing and tool-workpiece holding devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 3442-3

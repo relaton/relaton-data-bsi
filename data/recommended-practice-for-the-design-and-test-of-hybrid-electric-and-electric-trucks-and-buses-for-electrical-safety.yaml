@@ -1,0 +1,64 @@
+---
+id: SAEJ2910_2014042014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recommended Practice For The Design And Test Of Hybrid Electric And Electric
+    Trucks And Buses For Electrical Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Recommended Practice For The Design And Test Of Hybrid Electric And Electric
+    Trucks And Buses For Electrical Safety
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/recommended-practice-for-the-design-and-test-of-hybrid-electric-and-electric-trucks-and-buses-for-electrical-safety
+docidentifier:
+- content: SAE J2910_201404:2014
+  type: BSI
+  primary: true
+docnumber: '2910'
+date:
+- type: published
+  from: '2014-04-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  - code: 43.080.20
+    text: Buses
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE J2910_201404

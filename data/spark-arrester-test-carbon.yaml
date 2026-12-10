@@ -1,0 +1,58 @@
+---
+id: SAEJ997_2020102020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Spark Arrester Test Carbon
+  type: title-main
+- language: en
+  script: Latn
+  content: Spark Arrester Test Carbon
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/spark-arrester-test-carbon
+docidentifier:
+- content: SAE J997_202010:2020
+  type: BSI
+  primary: true
+docnumber: '997'
+date:
+- type: published
+  from: '2020-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.65
+    text: Glazing and wiper systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J997_202010

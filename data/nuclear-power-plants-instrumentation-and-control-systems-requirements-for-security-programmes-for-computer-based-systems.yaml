@@ -1,0 +1,60 @@
+---
+id: IEC626452014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants. Instrumentation and control systems. Requirements
+    for security programmes for computer-based systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear power plants. Instrumentation and control systems. Requirements
+    for security programmes for computer-based systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-power-plants-instrumentation-and-control-systems-requirements-for-security-programmes-for-computer-based-systems
+docidentifier:
+- content: IEC 62645:2014
+  type: BSI
+  primary: true
+docnumber: '62645'
+date:
+- type: published
+  from: '2014-08-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: IEC 62645

@@ -1,0 +1,57 @@
+---
+id: ASTMC82213
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Terminology Relating to Concrete Pipe and Related Products
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Terminology Relating to Concrete Pipe and Related Products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-terminology-relating-to-concrete-pipe-and-related-products-2
+docidentifier:
+- content: ASTM C822 - 13
+  type: BSI
+  primary: true
+docnumber: '822'
+date:
+- type: published
+  from: '2013-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.23
+    text: Fluid systems and components for general use (Vocabularies)
+  structuredidentifier:
+  - project_number:
+      content: ASTM C822 - 13

@@ -1,0 +1,58 @@
+---
+id: SAEAS34801A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tool, Connector Assembly, For Mil-C-5015 Connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Tool, Connector Assembly, For Mil-C-5015 Connectors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tool-connector-assembly-for-mil-c-5015-connectors
+docidentifier:
+- content: SAE AS 34801A:2018
+  type: BSI
+  primary: true
+docnumber: '34801'
+date:
+- type: published
+  from: '2018-01-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 34801A

@@ -1,0 +1,66 @@
+---
+id: ISOIECTR180532000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information Technology. Telecommunications and Information Exchange Between
+    Systems. Glossary of Definitions and Terminology for Computer Supported Telecommunications
+    Applications (CSTA) Phase 111
+  type: title-main
+- language: en
+  script: Latn
+  content: Information Technology. Telecommunications and Information Exchange Between
+    Systems. Glossary of Definitions and Terminology for Computer Supported Telecommunications
+    Applications (CSTA) Phase 111
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-telecommunications-and-information-exchange-between-systems-glossary-of-definitions-and-terminology-for-computer-supported-telecommunications-applications-csta-phase-111
+docidentifier:
+- content: ISO/IEC TR 18053:2000
+  type: BSI
+  primary: true
+docnumber: '18053'
+date:
+- type: published
+  from: '2000-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: 35.100.30
+    text: Network layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO/IEC TR 18053

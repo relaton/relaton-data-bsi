@@ -1,0 +1,82 @@
+---
+id: BSISOIECTR1180241994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchange between
+    systems. Local and metropolitan area networks.Technical reports and guidelines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Token ring access method and physical layer specifications. Fibre optic
+    station…
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchange between
+    systems. Local and metropolitan area networks.Technical reports and guidelines
+    - Token ring access method and physical layer specifications. Fibre optic station…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-telecommunications-and-information-exchange-between-systems-local-and-metropolitan-area-networks-technical-reports-and-guidelines-token-ring-access-method-and-physical-layer-specifications-fibre-optic-station
+docidentifier:
+- content: BS ISO/IEC TR 11802-4:1994
+  type: BSI
+  primary: true
+docnumber: '11802'
+date:
+- type: published
+  from: '1995-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: BS ISO/IEC TR 11802-4

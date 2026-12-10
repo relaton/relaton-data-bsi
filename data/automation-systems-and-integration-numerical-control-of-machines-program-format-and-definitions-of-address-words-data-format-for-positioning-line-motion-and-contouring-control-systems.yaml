@@ -1,0 +1,81 @@
+---
+id: BSISO698312009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automation systems and integration. Numerical control of machines. Program
+    format and definitions of address words
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data format for positioning, line motion and contouring control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Automation systems and integration. Numerical control of machines. Program
+    format and definitions of address words - Data format for positioning, line motion
+    and contouring control systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automation-systems-and-integration-numerical-control-of-machines-program-format-and-definitions-of-address-words-data-format-for-positioning-line-motion-and-contouring-control-systems
+docidentifier:
+- content: BS ISO 6983-1:2009
+  type: BSI
+  primary: true
+docnumber: '6983'
+date:
+- type: published
+  from: '2023-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: BS ISO 6983-1

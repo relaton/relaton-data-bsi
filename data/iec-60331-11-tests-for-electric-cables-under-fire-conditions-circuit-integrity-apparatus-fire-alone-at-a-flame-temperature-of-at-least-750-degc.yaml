@@ -1,0 +1,71 @@
+---
+id: IEC60331111999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 60331-11 Tests for electric cables under fire conditions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Circuit integrity
+  type: title-main
+- language: en
+  script: Latn
+  content: Apparatus -- Fire alone at a flame temperature of at least 750 degC
+  type: title-part
+- language: en
+  script: Latn
+  content: IEC 60331-11 Tests for electric cables under fire conditions - Circuit
+    integrity - Apparatus - Fire alone at a flame temperature of at least 750 degC
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-60331-11-tests-for-electric-cables-under-fire-conditions-circuit-integrity-apparatus-fire-alone-at-a-flame-temperature-of-at-least-750-degc
+docidentifier:
+- content: IEC 60331-11:1999
+  type: BSI
+  primary: true
+docnumber: '60331'
+date:
+- type: published
+  from: '1999-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: IEC 60331-11

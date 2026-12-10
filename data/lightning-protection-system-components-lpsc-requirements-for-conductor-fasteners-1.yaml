@@ -1,0 +1,81 @@
+---
+id: BSEN6256142011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lightning protection system components (LPSC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for conductor fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Lightning protection system components (LPSC) - Requirements for conductor
+    fasteners
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lightning-protection-system-components-lpsc-requirements-for-conductor-fasteners-1
+docidentifier:
+- content: BS EN 62561-4:2011
+  type: BSI
+  primary: true
+docnumber: '62561'
+date:
+- type: published
+  from: '2011-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: BS EN 62561-4

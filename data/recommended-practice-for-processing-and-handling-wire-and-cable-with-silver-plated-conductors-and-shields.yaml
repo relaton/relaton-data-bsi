@@ -1,0 +1,60 @@
+---
+id: SAEARP64002021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recommended Practice For Processing And Handling Wire And Cable With Silver
+    Plated Conductors And Shields
+  type: title-main
+- language: en
+  script: Latn
+  content: Recommended Practice For Processing And Handling Wire And Cable With Silver
+    Plated Conductors And Shields
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/recommended-practice-for-processing-and-handling-wire-and-cable-with-silver-plated-conductors-and-shields
+docidentifier:
+- content: SAE ARP 6400:2021
+  type: BSI
+  primary: true
+docnumber: '6400'
+date:
+- type: published
+  from: '2021-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE ARP 6400

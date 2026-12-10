@@ -1,0 +1,64 @@
+---
+id: ISOTS217492005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TS21749 : 2005 Measurement and uncertainty for metrological applications
+    from experimental data and analysis'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical specification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TS21749 : 2005 Measurement and uncertainty for metrological applications
+    from experimental data and analysis - Technical specification'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-ts21749-2005-measurement-and-uncertainty-for-metrological-applications-from-experimental-data-and-analysis-technical-specification
+docidentifier:
+- content: ISO/TS 21749:2005
+  type: BSI
+  primary: true
+docnumber: '21749'
+date:
+- type: published
+  from: '2005-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/TS 21749

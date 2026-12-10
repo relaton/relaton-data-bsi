@@ -1,0 +1,55 @@
+---
+id: APIRP11922025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transportation of Carbon Dioxide by Pipeline
+  type: title-main
+- language: en
+  script: Latn
+  content: Transportation of Carbon Dioxide by Pipeline
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/transportation-of-carbon-dioxide-by-pipeline
+docidentifier:
+- content: API RP 1192:2025
+  type: BSI
+  primary: true
+docnumber: '1192'
+date:
+- type: published
+  from: '2025-12-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: API RP 1192

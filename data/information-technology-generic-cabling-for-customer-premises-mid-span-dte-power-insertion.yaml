@@ -1,0 +1,60 @@
+---
+id: ISOIECTR247462005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Generic cabling for customer premises Mid-Span
+    DTE Power insertion.
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Generic cabling for customer premises Mid-Span
+    DTE Power insertion.
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-generic-cabling-for-customer-premises-mid-span-dte-power-insertion
+docidentifier:
+- content: ISO/IEC TR 24746:2005
+  type: BSI
+  primary: true
+docnumber: '24746'
+date:
+- type: published
+  from: '2005-08-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/IEC TR 24746

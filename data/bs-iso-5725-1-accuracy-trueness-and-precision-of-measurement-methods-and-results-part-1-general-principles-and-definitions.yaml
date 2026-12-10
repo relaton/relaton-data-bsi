@@ -1,0 +1,87 @@
+---
+id: 2230329297DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 5725-1. Accuracy (trueness and precision) of measurement methods
+    and results
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1. General principles and definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 5725-1. Accuracy (trueness and precision) of measurement methods
+    and results - Part 1. General principles and definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-5725-1-accuracy-trueness-and-precision-of-measurement-methods-and-results-part-1-general-principles-and-definitions
+docidentifier:
+- content: 22/30329297 DC
+  type: BSI
+  primary: true
+docnumber: '22'
+date:
+- type: published
+  from: '2022-04-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.17
+    text: Metrology and measurement. Physical phenomena (Vocabularies)
+  - code: 01.040.19
+    text: Testing (Vocabularies)
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '17.020'
+    text: Metrology and measurement in general
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  structuredidentifier:
+  - project_number:
+      content: 22/30329297 DC

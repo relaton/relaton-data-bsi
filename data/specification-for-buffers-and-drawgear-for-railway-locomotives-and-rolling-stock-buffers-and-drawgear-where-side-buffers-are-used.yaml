@@ -1,0 +1,80 @@
+---
+id: BS389111965
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for buffers and drawgear for railway locomotives and rolling
+    stock
+  type: title-intro
+- language: en
+  script: Latn
+  content: Buffers and drawgear where side buffers are used
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for buffers and drawgear for railway locomotives and rolling
+    stock - Buffers and drawgear where side buffers are used
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-buffers-and-drawgear-for-railway-locomotives-and-rolling-stock-buffers-and-drawgear-where-side-buffers-are-used
+docidentifier:
+- content: BS 3891-1:1965
+  type: BSI
+  primary: true
+docnumber: '3891'
+date:
+- type: published
+  from: '1965-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1965'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '45.040'
+    text: Materials and components for railway engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '1965'
+      content: BS 3891-1

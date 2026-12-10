@@ -1,0 +1,57 @@
+---
+id: ASTMD386412
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for On-Line Monitoring Systems for Water Analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for On-Line Monitoring Systems for Water Analysis
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-on-line-monitoring-systems-for-water-analysis-1
+docidentifier:
+- content: ASTM D3864 - 12
+  type: BSI
+  primary: true
+docnumber: '3864'
+date:
+- type: published
+  from: '2012-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      content: ASTM D3864 - 12

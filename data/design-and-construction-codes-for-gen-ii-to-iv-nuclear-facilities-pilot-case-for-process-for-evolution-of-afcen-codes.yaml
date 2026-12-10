@@ -1,0 +1,60 @@
+---
+id: CWA173772019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design and Construction Codes for Gen II to IV nuclear facilities (pilot
+    case for process for evolution of AFCEN codes)
+  type: title-main
+- language: en
+  script: Latn
+  content: Design and Construction Codes for Gen II to IV nuclear facilities (pilot
+    case for process for evolution of AFCEN codes)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/design-and-construction-codes-for-gen-ii-to-iv-nuclear-facilities-pilot-case-for-process-for-evolution-of-afcen-codes
+docidentifier:
+- content: CWA 17377:2019
+  type: BSI
+  primary: true
+docnumber: '17377'
+date:
+- type: published
+  from: '2019-02-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 27.120.01
+    text: Nuclear energy in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: CWA 17377

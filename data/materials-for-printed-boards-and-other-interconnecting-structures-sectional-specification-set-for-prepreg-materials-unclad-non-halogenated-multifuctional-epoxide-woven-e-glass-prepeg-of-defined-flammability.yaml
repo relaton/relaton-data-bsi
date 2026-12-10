@@ -1,0 +1,81 @@
+---
+id: BSEN612494122005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Materials for printed boards and other interconnecting structures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sectional specification set for prepreg materials, unclad. Non-halogenated
+    multifuctional epoxide woven E-glass prepeg of defined flammability
+  type: title-main
+- language: en
+  script: Latn
+  content: Materials for printed boards and other interconnecting structures - Sectional
+    specification set for prepreg materials, unclad. Non-halogenated multifuctional
+    epoxide woven E-glass prepeg of defined flammability
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/materials-for-printed-boards-and-other-interconnecting-structures-sectional-specification-set-for-prepreg-materials-unclad-non-halogenated-multifuctional-epoxide-woven-e-glass-prepeg-of-defined-flammability
+docidentifier:
+- content: BS EN 61249-4-12:2005
+  type: BSI
+  primary: true
+docnumber: '61249'
+date:
+- type: published
+  from: '2006-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS EN 61249-4-12

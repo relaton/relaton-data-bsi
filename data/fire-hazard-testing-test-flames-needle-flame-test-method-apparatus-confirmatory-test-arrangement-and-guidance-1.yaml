@@ -1,0 +1,86 @@
+---
+id: BSEN606951152005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire hazard testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test flames
+  type: title-main
+- language: en
+  script: Latn
+  content: Needle-flame test method. Apparatus, confirmatory test arrangement and
+    guidance
+  type: title-part
+- language: en
+  script: Latn
+  content: Fire hazard testing - Test flames - Needle-flame test method. Apparatus,
+    confirmatory test arrangement and guidance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-hazard-testing-test-flames-needle-flame-test-method-apparatus-confirmatory-test-arrangement-and-guidance-1
+docidentifier:
+- content: BS EN 60695-11-5:2005
+  type: BSI
+  primary: true
+docnumber: '60695'
+date:
+- type: published
+  from: '2005-04-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS EN 60695-11-5

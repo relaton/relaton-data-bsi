@@ -1,0 +1,60 @@
+---
+id: SAEAIR4253B2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Description Of Actuation Systems For Aircraft With Fly-By-Wire Flight Control
+    Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Description Of Actuation Systems For Aircraft With Fly-By-Wire Flight Control
+    Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/description-of-actuation-systems-for-aircraft-with-fly-by-wire-flight-control-systems
+docidentifier:
+- content: SAE AIR 4253B:2018
+  type: BSI
+  primary: true
+docnumber: '4253'
+date:
+- type: published
+  from: '2018-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AIR 4253B

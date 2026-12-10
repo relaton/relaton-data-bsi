@@ -1,0 +1,81 @@
+---
+id: PDCENTS1910032021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design of glass structures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design of in-plane loaded glass components and their mechanical joints
+  type: title-main
+- language: en
+  script: Latn
+  content: Design of glass structures - Design of in-plane loaded glass components
+    and their mechanical joints
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/design-of-glass-structures-design-of-in-plane-loaded-glass-components-and-their-mechanical-joints-1
+docidentifier:
+- content: PD CEN/TS 19100-3:2021
+  type: BSI
+  primary: true
+docnumber: '19100'
+date:
+- type: published
+  from: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 81.040.20
+    text: Glass in building
+  - code: 91.080.99
+    text: Other structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD CEN/TS 19100-3

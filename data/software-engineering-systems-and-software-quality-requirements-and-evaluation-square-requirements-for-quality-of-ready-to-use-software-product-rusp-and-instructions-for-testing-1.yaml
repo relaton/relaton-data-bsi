@@ -1,0 +1,62 @@
+---
+id: ISOIEC250512014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Software engineering. Systems and software Quality Requirements and Evaluation
+    (SQuaRE). Requirements for quality of Ready to Use Software Product (RUSP) and
+    instructions for testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Software engineering. Systems and software Quality Requirements and Evaluation
+    (SQuaRE). Requirements for quality of Ready to Use Software Product (RUSP) and
+    instructions for testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/software-engineering-systems-and-software-quality-requirements-and-evaluation-square-requirements-for-quality-of-ready-to-use-software-product-rusp-and-instructions-for-testing-1
+docidentifier:
+- content: ISO/IEC 25051:2014
+  type: BSI
+  primary: true
+docnumber: '25051'
+date:
+- type: published
+  from: '2014-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/IEC 25051

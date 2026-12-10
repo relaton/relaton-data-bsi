@@ -1,0 +1,58 @@
+---
+id: ISO263242025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation. Digital object identifier system
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation. Digital object identifier system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-documentation-digital-object-identifier-system-5
+docidentifier:
+- content: ISO 26324:2025
+  type: BSI
+  primary: true
+docnumber: '26324'
+date:
+- type: published
+  from: '2025-03-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 26324

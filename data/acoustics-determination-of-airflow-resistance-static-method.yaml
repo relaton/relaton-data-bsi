@@ -1,0 +1,64 @@
+---
+id: ISO905312026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics. Determination of airflow resistance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Static method
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics. Determination of airflow resistance - Static method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acoustics-determination-of-airflow-resistance-static-method
+docidentifier:
+- content: ISO 9053-1:2026
+  type: BSI
+  primary: true
+docnumber: '9053'
+date:
+- type: published
+  from: '2026-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 9053-1

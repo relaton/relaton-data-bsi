@@ -1,0 +1,59 @@
+---
+id: SAEJ2576_2002042002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Blade Fuses
+  type: title-intro
+- language: en
+  script: Latn
+  content: 42 V System
+  type: title-main
+- language: en
+  script: Latn
+  content: Blade Fuses - 42 V System
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/blade-fuses-42-v-system
+docidentifier:
+- content: SAE J2576_200204:2002
+  type: BSI
+  primary: true
+docnumber: '2576'
+date:
+- type: published
+  from: '2002-04-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: SAE J2576_200204

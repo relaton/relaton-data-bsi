@@ -1,0 +1,60 @@
+---
+id: ISO113522025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Estimation of measurement uncertainty based on validation
+    and quality control data
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Estimation of measurement uncertainty based on validation
+    and quality control data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-estimation-of-measurement-uncertainty-based-on-validation-and-quality-control-data-3
+docidentifier:
+- content: ISO 11352:2025
+  type: BSI
+  primary: true
+docnumber: '11352'
+date:
+- type: published
+  from: '2025-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.45
+    text: Examination of water in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 11352

@@ -1,0 +1,60 @@
+---
+id: ISO239522020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automation systems and integration. Quality information framework (QIF).
+    An integrated model for manufacturing quality information
+  type: title-main
+- language: en
+  script: Latn
+  content: Automation systems and integration. Quality information framework (QIF).
+    An integrated model for manufacturing quality information
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automation-systems-and-integration-quality-information-framework-qif-an-integrated-model-for-manufacturing-quality-information-1
+docidentifier:
+- content: ISO 23952:2020
+  type: BSI
+  primary: true
+docnumber: '23952'
+date:
+- type: published
+  from: '2020-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 23952

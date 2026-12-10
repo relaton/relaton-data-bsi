@@ -1,0 +1,76 @@
+---
+id: BSEN12562006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas welding equipment. Specification for hose assemblies for equipment
+    for welding, cutting and allied processes
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas welding equipment. Specification for hose assemblies for equipment
+    for welding, cutting and allied processes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-welding-equipment-specification-for-hose-assemblies-for-equipment-for-welding-cutting-and-allied-processes-1
+docidentifier:
+- content: BS EN 1256:2006
+  type: BSI
+  primary: true
+docnumber: '1256'
+date:
+- type: published
+  from: '2006-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: BS EN 1256

@@ -1,0 +1,76 @@
+---
+id: BS60042012A12020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric cables. PVC insulated and PVC sheathed cables for voltages up
+    to and including 300/500 V, for electric power and lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric cables. PVC insulated and PVC sheathed cables for voltages up
+    to and including 300/500 V, for electric power and lighting
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electric-cables-pvc-insulated-and-pvc-sheathed-cables-for-voltages-up-to-and-including-300-500-v-for-electric-power-and-lighting
+docidentifier:
+- content: BS 6004:2012+A1:2020
+  type: BSI
+  primary: true
+docnumber: '6004'
+date:
+- type: published
+  from: '2020-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: 2012+A1
+      content: BS 6004

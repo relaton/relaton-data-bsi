@@ -1,0 +1,84 @@
+---
+id: 2330471423DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 13016-3 Liquid petroleum products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vapour pressure
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Determination of vapour pressure and calculated dry vapour pressure
+    equivalent (DVPE) (Triple expansion method)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 13016-3 Liquid petroleum products - Vapour pressure - Part 3: Determination
+    of vapour pressure and calculated dry vapour pressure equivalent (DVPE) (Triple
+    expansion method)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-13016-3-liquid-petroleum-products-vapour-pressure-part-3-determination-of-vapour-pressure-and-calculated-dry-vapour-pressure-equivalent-dvpe-triple-expansion-method
+docidentifier:
+- content: 23/30471423 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      content: 23/30471423 DC

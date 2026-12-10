@@ -1,0 +1,76 @@
+---
+id: BSEN170352021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface active agents. Bio-based surfactants. Requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface active agents. Bio-based surfactants. Requirements and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-active-agents-bio-based-surfactants-requirements-and-test-methods-1
+docidentifier:
+- content: BS EN 17035:2021
+  type: BSI
+  primary: true
+docnumber: '17035'
+date:
+- type: published
+  from: '2021-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.55
+    text: Biobased products
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS EN 17035

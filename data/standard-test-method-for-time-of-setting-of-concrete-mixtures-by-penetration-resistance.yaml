@@ -1,0 +1,59 @@
+---
+id: ASTMC403C403M16
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Time of Setting of Concrete Mixtures by Penetration
+    Resistance
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Time of Setting of Concrete Mixtures by Penetration
+    Resistance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-time-of-setting-of-concrete-mixtures-by-penetration-resistance
+docidentifier:
+- content: ASTM C403/C403M - 16
+  type: BSI
+  primary: true
+docnumber: '403'
+date:
+- type: published
+  from: '2016-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      content: ASTM C403/C403M - 16

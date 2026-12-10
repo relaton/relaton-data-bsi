@@ -1,0 +1,66 @@
+---
+id: ISO103521980
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hot-rolled steel bars
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dimensions of square bars
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot-rolled steel bars - Dimensions of square bars
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hot-rolled-steel-bars-dimensions-of-square-bars
+docidentifier:
+- content: ISO 1035-2:1980
+  type: BSI
+  primary: true
+docnumber: '1035'
+date:
+- type: published
+  from: '1980-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1980'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.120.30
+    text: Keys and keyways, splines
+  - code: 77.140.60
+    text: Steel bars and rods
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1980'
+      content: ISO 1035-2

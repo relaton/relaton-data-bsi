@@ -1,0 +1,66 @@
+---
+id: ISO698312009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automation systems and integration. Numerical control of machines. Program
+    format and definitions of address words
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Data format for positioning, line motion and contouring control
+    systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automation systems and integration. Numerical control of machines. Program
+    format and definitions of address words - Part 1: Data format for positioning,
+    line motion and contouring control systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automation-systems-and-integration-numerical-control-of-machines-program-format-and-definitions-of-address-words-part-1-data-format-for-positioning-line-motion-and-contouring-control-systems
+docidentifier:
+- content: ISO 6983-1:2009
+  type: BSI
+  primary: true
+docnumber: '6983'
+date:
+- type: published
+  from: '2009-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 6983-1

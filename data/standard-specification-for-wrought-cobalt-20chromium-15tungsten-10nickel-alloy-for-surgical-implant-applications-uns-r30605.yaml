@@ -1,0 +1,59 @@
+---
+id: ASTMF9014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Wrought Cobalt-20Chromium-15Tungsten-10Nickel
+    Alloy for Surgical Implant Applications (UNS R30605)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Wrought Cobalt-20Chromium-15Tungsten-10Nickel
+    Alloy for Surgical Implant Applications (UNS R30605)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-wrought-cobalt-20chromium-15tungsten-10nickel-alloy-for-surgical-implant-applications-uns-r30605
+docidentifier:
+- content: ASTM F90 - 14
+  type: BSI
+  primary: true
+docnumber: '90'
+date:
+- type: published
+  from: '2014-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      content: ASTM F90 - 14

@@ -1,0 +1,64 @@
+---
+id: IEC61241111999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 61241-1-1 Electrical apparatus for use in the presence of combustible
+    dust
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical apparatus protected by enclosures
+  type: title-main
+- language: en
+  script: Latn
+  content: IEC 61241-1-1 Electrical apparatus for use in the presence of combustible
+    dust - Electrical apparatus protected by enclosures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-61241-1-1-electrical-apparatus-for-use-in-the-presence-of-combustible-dust-electrical-apparatus-protected-by-enclosures
+docidentifier:
+- content: IEC 61241-1-1:1999
+  type: BSI
+  primary: true
+docnumber: '61241'
+date:
+- type: published
+  from: '1999-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: IEC 61241-1-1

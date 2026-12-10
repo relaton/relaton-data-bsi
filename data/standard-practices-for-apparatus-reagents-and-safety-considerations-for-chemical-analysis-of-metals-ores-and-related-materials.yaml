@@ -1,0 +1,59 @@
+---
+id: ASTME5017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practices for Apparatus, Reagents, and Safety Considerations for
+    Chemical Analysis of Metals, Ores, and Related Materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practices for Apparatus, Reagents, and Safety Considerations for
+    Chemical Analysis of Metals, Ores, and Related Materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practices-for-apparatus-reagents-and-safety-considerations-for-chemical-analysis-of-metals-ores-and-related-materials
+docidentifier:
+- content: ASTM E50 - 17
+  type: BSI
+  primary: true
+docnumber: '50'
+date:
+- type: published
+  from: '2017-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+  - project_number:
+      content: ASTM E50 - 17

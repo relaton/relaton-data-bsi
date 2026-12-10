@@ -1,0 +1,58 @@
+---
+id: SAEAIR4362A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nbc Protection Considerations For Ecs Design
+  type: title-main
+- language: en
+  script: Latn
+  content: Nbc Protection Considerations For Ecs Design
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nbc-protection-considerations-for-ecs-design
+docidentifier:
+- content: SAE AIR 4362A:2014
+  type: BSI
+  primary: true
+docnumber: '4362'
+date:
+- type: published
+  from: '2014-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AIR 4362A

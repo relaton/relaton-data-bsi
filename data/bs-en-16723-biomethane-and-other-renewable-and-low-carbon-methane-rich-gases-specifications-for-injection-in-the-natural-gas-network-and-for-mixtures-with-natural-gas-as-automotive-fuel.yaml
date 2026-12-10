@@ -1,0 +1,83 @@
+---
+id: 2630561720DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 16723 Biomethane and other renewable and low-carbon methane rich
+    gases
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications for injection in the natural gas network and for mixtures
+    with natural gas as automotive fuel
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 16723 Biomethane and other renewable and low-carbon methane rich
+    gases - Specifications for injection in the natural gas network and for mixtures
+    with natural gas as automotive fuel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-16723-biomethane-and-other-renewable-and-low-carbon-methane-rich-gases-specifications-for-injection-in-the-natural-gas-network-and-for-mixtures-with-natural-gas-as-automotive-fuel
+docidentifier:
+- content: 26/30561720 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-07-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.190'
+    text: Biological sources and alternative sources of energy
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+  - project_number:
+      content: 26/30561720 DC

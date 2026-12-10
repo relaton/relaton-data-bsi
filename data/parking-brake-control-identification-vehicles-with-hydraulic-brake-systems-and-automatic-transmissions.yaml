@@ -1,0 +1,63 @@
+---
+id: SAEJ2688_2020072020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Parking Brake Control Identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicles With Hydraulic Brake Systems And Automatic Transmissions
+  type: title-main
+- language: en
+  script: Latn
+  content: Parking Brake Control Identification - Vehicles With Hydraulic Brake Systems
+    And Automatic Transmissions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/parking-brake-control-identification-vehicles-with-hydraulic-brake-systems-and-automatic-transmissions
+docidentifier:
+- content: SAE J2688_202007:2020
+  type: BSI
+  primary: true
+docnumber: '2688'
+date:
+- type: published
+  from: '2012-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J2688_202007

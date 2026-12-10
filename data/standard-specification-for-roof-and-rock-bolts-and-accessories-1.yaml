@@ -1,0 +1,59 @@
+---
+id: ASTMF43213
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Roof and Rock Bolts and Accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Roof and Rock Bolts and Accessories
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-roof-and-rock-bolts-and-accessories-1
+docidentifier:
+- content: ASTM F432 - 13
+  type: BSI
+  primary: true
+docnumber: '432'
+date:
+- type: published
+  from: '2013-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - project_number:
+      content: ASTM F432 - 13

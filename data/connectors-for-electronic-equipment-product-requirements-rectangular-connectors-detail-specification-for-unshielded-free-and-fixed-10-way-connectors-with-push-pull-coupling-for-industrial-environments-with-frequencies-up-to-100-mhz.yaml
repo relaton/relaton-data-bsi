@@ -1,0 +1,67 @@
+---
+id: IECPAS6107631192013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment. Product requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rectangular connectors. Detail specification for unshielded, free and fixed
+    10-way connectors with push-pull coupling for industrial environments with frequencies
+    up to 100 MHz
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment. Product requirements - Rectangular
+    connectors. Detail specification for unshielded, free and fixed 10-way connectors
+    with push-pull coupling for industrial environments with frequencies up to 100
+    MHz
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connectors-for-electronic-equipment-product-requirements-rectangular-connectors-detail-specification-for-unshielded-free-and-fixed-10-way-connectors-with-push-pull-coupling-for-industrial-environments-with-frequencies-up-to-100-mhz
+docidentifier:
+- content: IEC PAS 61076-3-119:2013
+  type: BSI
+  primary: true
+docnumber: '61076'
+date:
+- type: published
+  from: '2013-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: IEC PAS 61076-3-119

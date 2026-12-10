@@ -1,0 +1,60 @@
+---
+id: SAEAS843812022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terminus, Fiber Optic, Expanded Beam, Single-Mode, Ball Lens, Removable,
+    Rear Release Pin, Size 16, Harsh Environment, General Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminus, Fiber Optic, Expanded Beam, Single-Mode, Ball Lens, Removable,
+    Rear Release Pin, Size 16, Harsh Environment, General Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/terminus-fiber-optic-expanded-beam-single-mode-ball-lens-removable-rear-release-pin-size-16-harsh-environment-general-specification
+docidentifier:
+- content: SAE AS 8438/1:2022
+  type: BSI
+  primary: true
+docnumber: '8438'
+date:
+- type: published
+  from: '2022-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 8438/1

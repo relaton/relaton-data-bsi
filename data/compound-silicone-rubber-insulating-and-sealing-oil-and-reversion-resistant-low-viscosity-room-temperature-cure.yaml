@@ -1,0 +1,60 @@
+---
+id: SAEAMS33731B2012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Compound, Silicone Rubber, Insulating And Sealing Oil And Reversion Resistant,
+    Low Viscosity, Room Temperature Cure
+  type: title-main
+- language: en
+  script: Latn
+  content: Compound, Silicone Rubber, Insulating And Sealing Oil And Reversion Resistant,
+    Low Viscosity, Room Temperature Cure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/compound-silicone-rubber-insulating-and-sealing-oil-and-reversion-resistant-low-viscosity-room-temperature-cure
+docidentifier:
+- content: SAE AMS 3373/1B:2012
+  type: BSI
+  primary: true
+docnumber: '3373'
+date:
+- type: published
+  from: '2012-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE AMS 3373/1B

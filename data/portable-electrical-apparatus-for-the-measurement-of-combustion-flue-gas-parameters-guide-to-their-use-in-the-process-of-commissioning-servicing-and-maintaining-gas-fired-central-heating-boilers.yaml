@@ -1,0 +1,80 @@
+---
+id: PDCLCTS506122013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Portable electrical apparatus for the measurement of combustion flue gas
+    parameters. Guide to their use in the process of commissioning, servicing and
+    maintaining gas fired central heating boilers
+  type: title-main
+- language: en
+  script: Latn
+  content: Portable electrical apparatus for the measurement of combustion flue gas
+    parameters. Guide to their use in the process of commissioning, servicing and
+    maintaining gas fired central heating boilers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/portable-electrical-apparatus-for-the-measurement-of-combustion-flue-gas-parameters-guide-to-their-use-in-the-process-of-commissioning-servicing-and-maintaining-gas-fired-central-heating-boilers
+docidentifier:
+- content: PD CLC/TS 50612:2013
+  type: BSI
+  primary: true
+docnumber: '50612'
+date:
+- type: published
+  from: '2014-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  - code: 91.140.10
+    text: Central heating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: PD CLC/TS 50612

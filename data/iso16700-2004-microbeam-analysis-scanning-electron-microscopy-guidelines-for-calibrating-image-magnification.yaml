@@ -1,0 +1,67 @@
+---
+id: ISO167002004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16700 : 2004 Microbeam analysis'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Scanning electron microscopy
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for calibrating image magnification
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO16700 : 2004 Microbeam analysis - Scanning electron microscopy - Guidelines
+    for calibrating image magnification'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16700-2004-microbeam-analysis-scanning-electron-microscopy-guidelines-for-calibrating-image-magnification
+docidentifier:
+- content: ISO 16700:2004
+  type: BSI
+  primary: true
+docnumber: '16700'
+date:
+- type: published
+  from: '2004-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 16700

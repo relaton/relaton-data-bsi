@@ -1,0 +1,58 @@
+---
+id: SAEAS2305310B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insulation Sleeving, Electrical, Heat Shrinkable, Silicone Rubber, Flexible
+  type: title-main
+- language: en
+  script: Latn
+  content: Insulation Sleeving, Electrical, Heat Shrinkable, Silicone Rubber, Flexible
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/insulation-sleeving-electrical-heat-shrinkable-silicone-rubber-flexible
+docidentifier:
+- content: SAE AS 23053/10B:2023
+  type: BSI
+  primary: true
+docnumber: '23053'
+date:
+- type: published
+  from: '2023-02-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.035.20
+    text: Plastics and rubber insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 23053/10B

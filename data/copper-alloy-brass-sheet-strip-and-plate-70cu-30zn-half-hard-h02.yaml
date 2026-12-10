@@ -1,0 +1,62 @@
+---
+id: SAEAMS4507J2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper Alloy (Brass), Sheet, Strip, And Plate 70Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 30Zn Half Hard (H02)
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper Alloy (Brass), Sheet, Strip, And Plate 70Cu - 30Zn Half Hard (H02)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-alloy-brass-sheet-strip-and-plate-70cu-30zn-half-hard-h02
+docidentifier:
+- content: SAE AMS 4507J:2021
+  type: BSI
+  primary: true
+docnumber: '4507'
+date:
+- type: published
+  from: '2021-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 4507J

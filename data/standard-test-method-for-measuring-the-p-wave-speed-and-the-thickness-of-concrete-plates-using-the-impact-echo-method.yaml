@@ -1,0 +1,59 @@
+---
+id: ASTMC138315
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Measuring the P-Wave Speed and the Thickness of
+    Concrete Plates Using the Impact-Echo Method
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Measuring the P-Wave Speed and the Thickness of
+    Concrete Plates Using the Impact-Echo Method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-measuring-the-p-wave-speed-and-the-thickness-of-concrete-plates-using-the-impact-echo-method
+docidentifier:
+- content: ASTM C1383 - 15
+  type: BSI
+  primary: true
+docnumber: '1383'
+date:
+- type: published
+  from: '2015-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1383 - 15

@@ -1,0 +1,66 @@
+---
+id: ISO1909212006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Financial services. Biometrics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security framework
+  type: title-main
+- language: en
+  script: Latn
+  content: Financial services. Biometrics - Security framework
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/financial-services-biometrics-security-framework-1
+docidentifier:
+- content: ISO 19092-1:2006
+  type: BSI
+  primary: true
+docnumber: '19092'
+date:
+- type: published
+  from: '2006-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  - code: 35.240.40
+    text: IT applications in banking
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 19092-1

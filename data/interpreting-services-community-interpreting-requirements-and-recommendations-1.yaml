@@ -1,0 +1,60 @@
+---
+id: ISO136112024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interpreting services. Community interpreting. Requirements and recommendations
+  type: title-main
+- language: en
+  script: Latn
+  content: Interpreting services. Community interpreting. Requirements and recommendations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/interpreting-services-community-interpreting-requirements-and-recommendations-1
+docidentifier:
+- content: ISO 13611:2024
+  type: BSI
+  primary: true
+docnumber: '13611'
+date:
+- type: published
+  from: '2024-02-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.020'
+    text: Terminology (principles and coordination)
+  - code: 03.080.99
+    text: Other services
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 13611

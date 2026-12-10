@@ -1,0 +1,59 @@
+---
+id: ASTMF68314
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Selection and Application of Thermal Insulation for
+    Piping and Machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Selection and Application of Thermal Insulation for
+    Piping and Machinery
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-selection-and-application-of-thermal-insulation-for-piping-and-machinery
+docidentifier:
+- content: ASTM F683 - 14
+  type: BSI
+  primary: true
+docnumber: '683'
+date:
+- type: published
+  from: '2014-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.220'
+    text: Heat recovery. Thermal insulation
+  structuredidentifier:
+  - project_number:
+      content: ASTM F683 - 14

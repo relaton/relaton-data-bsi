@@ -1,0 +1,64 @@
+---
+id: ISOTS1753632014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Aerosol separator performance test for internal combustion
+    engines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method to perform engine gravimetric test
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Aerosol separator performance test for internal combustion
+    engines - Method to perform engine gravimetric test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-aerosol-separator-performance-test-for-internal-combustion-engines-method-to-perform-engine-gravimetric-test-1
+docidentifier:
+- content: ISO/TS 17536-3:2014
+  type: BSI
+  primary: true
+docnumber: '17536'
+date:
+- type: published
+  from: '2014-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.20
+    text: Pressure charging and air/exhaust gas ducting systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/TS 17536-3

@@ -1,0 +1,63 @@
+---
+id: ISOIEC3013712024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Use of biometrics in video surveillance systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: System design and specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Use of biometrics in video surveillance systems
+    - System design and specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-use-of-biometrics-in-video-surveillance-systems-system-design-and-specification-2
+docidentifier:
+- content: ISO/IEC 30137-1:2024
+  type: BSI
+  primary: true
+docnumber: '30137'
+date:
+- type: published
+  from: '2024-03-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/IEC 30137-1

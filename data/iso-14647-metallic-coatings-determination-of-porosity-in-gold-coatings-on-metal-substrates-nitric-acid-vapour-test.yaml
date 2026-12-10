@@ -1,0 +1,67 @@
+---
+id: ISO146472000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14647 Metallic coatings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of porosity in gold coatings on metal substrates
+  type: title-main
+- language: en
+  script: Latn
+  content: Nitric acid vapour test
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 14647 Metallic coatings - Determination of porosity in gold coatings
+    on metal substrates - Nitric acid vapour test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14647-metallic-coatings-determination-of-porosity-in-gold-coatings-on-metal-substrates-nitric-acid-vapour-test
+docidentifier:
+- content: ISO 14647:2000
+  type: BSI
+  primary: true
+docnumber: '14647'
+date:
+- type: published
+  from: '2000-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.40
+    text: Metallic coatings
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 14647

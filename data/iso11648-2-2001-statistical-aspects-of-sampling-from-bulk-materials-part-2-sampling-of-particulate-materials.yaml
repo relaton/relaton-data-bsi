@@ -1,0 +1,63 @@
+---
+id: ISO1164822001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11648-2 : 2001 Statistical aspects of sampling from bulk materials'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Sampling of particulate materials'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO11648-2 : 2001 Statistical aspects of sampling from bulk materials
+    - Part 2: Sampling of particulate materials'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11648-2-2001-statistical-aspects-of-sampling-from-bulk-materials-part-2-sampling-of-particulate-materials
+docidentifier:
+- content: ISO 11648-2:2001
+  type: BSI
+  primary: true
+docnumber: '11648'
+date:
+- type: published
+  from: '2001-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 11648-2

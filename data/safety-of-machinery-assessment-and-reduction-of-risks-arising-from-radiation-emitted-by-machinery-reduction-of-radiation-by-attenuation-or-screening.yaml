@@ -1,0 +1,82 @@
+---
+id: BSEN1219832002A12008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery. Assessment and reduction of risks arising from radiation
+    emitted by machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reduction of radiation by attenuation or screening
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery. Assessment and reduction of risks arising from radiation
+    emitted by machinery - Reduction of radiation by attenuation or screening
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-of-machinery-assessment-and-reduction-of-risks-arising-from-radiation-emitted-by-machinery-reduction-of-radiation-by-attenuation-or-screening
+docidentifier:
+- content: BS EN 12198-3:2002+A1:2008
+  type: BSI
+  primary: true
+docnumber: '12198'
+date:
+- type: published
+  from: '2002-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: 2002+A1
+      content: BS EN 12198-3

@@ -1,0 +1,86 @@
+---
+id: BS548021982
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for glass fibre reinforced plastics (GRP) pipes and fittings
+    for use for water supply or sewerage
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design and performance requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for glass fibre reinforced plastics (GRP) pipes and fittings
+    for use for water supply or sewerage - Design and performance requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-glass-fibre-reinforced-plastics-grp-pipes-and-fittings-for-use-for-water-supply-or-sewerage-design-and-performance-requirements
+docidentifier:
+- content: BS 5480-2:1982
+  type: BSI
+  primary: true
+docnumber: '5480'
+date:
+- type: published
+  from: '1982-10-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1982'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  - code: 91.140.60
+    text: Water supply systems
+  - code: 91.140.80
+    text: Drainage systems
+  - code: '93.030'
+    text: External sewage systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1982'
+      content: BS 5480-2

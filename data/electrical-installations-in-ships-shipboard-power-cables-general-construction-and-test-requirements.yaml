@@ -1,0 +1,65 @@
+---
+id: IEC600923502001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations in ships
+  type: title-intro
+- language: en
+  script: Latn
+  content: Shipboard power cables. General construction and test requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations in ships - Shipboard power cables. General construction
+    and test requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-installations-in-ships-shipboard-power-cables-general-construction-and-test-requirements
+docidentifier:
+- content: IEC 60092-350:2001
+  type: BSI
+  primary: true
+docnumber: '60092'
+date:
+- type: published
+  from: '2001-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC 60092-350

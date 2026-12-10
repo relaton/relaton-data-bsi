@@ -1,0 +1,69 @@
+---
+id: ISO111612007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 11161:2007 Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Integrated manufacturing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 11161:2007 Safety of machinery - Integrated manufacturing systems -
+    Basic requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-11161-2007-safety-of-machinery-integrated-manufacturing-systems-basic-requirements
+docidentifier:
+- content: ISO 11161:2007
+  type: BSI
+  primary: true
+docnumber: '11161'
+date:
+- type: published
+  from: '2007-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 11161

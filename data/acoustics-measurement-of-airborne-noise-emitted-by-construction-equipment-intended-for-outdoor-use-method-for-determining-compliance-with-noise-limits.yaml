@@ -1,0 +1,62 @@
+---
+id: SAEJ2101_1991061991
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics?Measurement Of Airborne Noise Emitted By Construction Equipment
+    Intended For Outdoor Use?Method For Determining Compliance With Noise Limits
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics?Measurement Of Airborne Noise Emitted By Construction Equipment
+    Intended For Outdoor Use?Method For Determining Compliance With Noise Limits
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acoustics-measurement-of-airborne-noise-emitted-by-construction-equipment-intended-for-outdoor-use-method-for-determining-compliance-with-noise-limits
+docidentifier:
+- content: SAE J2101_199106:1991
+  type: BSI
+  primary: true
+docnumber: '2101'
+date:
+- type: published
+  from: '1991-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: SAE J2101_199106

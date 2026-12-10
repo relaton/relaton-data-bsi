@@ -1,0 +1,65 @@
+---
+id: SAEAMS4956H2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy Welding Wire 6Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 4V, Extra Low Interstitial Environment Controlled Packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Titanium Alloy Welding Wire 6Al - 4V, Extra Low Interstitial Environment
+    Controlled Packaging
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-welding-wire-6al-4v-extra-low-interstitial-environment-controlled-packaging
+docidentifier:
+- content: SAE AMS 4956H:2020
+  type: BSI
+  primary: true
+docnumber: '4956'
+date:
+- type: published
+  from: '2020-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AMS 4956H

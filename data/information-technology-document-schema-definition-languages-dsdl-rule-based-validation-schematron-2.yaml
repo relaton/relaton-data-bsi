@@ -1,0 +1,63 @@
+---
+id: ISOIEC1975732016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Document Schema Definition Languages (DSDL)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rule-based validation. Schematron
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Document Schema Definition Languages (DSDL) - Rule-based
+    validation. Schematron
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-document-schema-definition-languages-dsdl-rule-based-validation-schematron-2
+docidentifier:
+- content: ISO/IEC 19757-3:2016
+  type: BSI
+  primary: true
+docnumber: '19757'
+date:
+- type: published
+  from: '2016-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO/IEC 19757-3

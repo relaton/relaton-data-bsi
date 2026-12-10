@@ -1,0 +1,67 @@
+---
+id: ISO1160812022Amd12026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Needle-based injection systems for medical use. Requirements and test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: Needle-based injection systems. AMENDMENT 1"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Needle-based injection systems for medical use. Requirements and test
+    methods — - Part 1: Needle-based injection systems. AMENDMENT 1'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/needle-based-injection-systems-for-medical-use-requirements-and-test-methods-part-1-needle-based-injection-systems-amendment-1
+docidentifier:
+- content: ISO 11608-1:2022/Amd 1:2026
+  type: BSI
+  primary: true
+docnumber: '11608'
+date:
+- type: published
+  from: '2026-04-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '11.040'
+    text: Medical equipment
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: 11.040.25
+    text: Syringes, needles and catheters
+  structuredidentifier:
+  - project_number:
+      origyr: 2022/Amd 1
+      content: ISO 11608-1

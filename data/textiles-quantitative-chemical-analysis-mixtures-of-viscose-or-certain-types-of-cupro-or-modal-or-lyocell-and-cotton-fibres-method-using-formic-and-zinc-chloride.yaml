@@ -1,0 +1,65 @@
+---
+id: ISO183362007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles. Quantitative chemical analysis
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mixtures of viscose or certain types of cupro or modal or lyocell and cotton
+    fibres [method using formic and zinc chloride]
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles. Quantitative chemical analysis - Mixtures of viscose or certain
+    types of cupro or modal or lyocell and cotton fibres [method using formic and
+    zinc chloride]
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-quantitative-chemical-analysis-mixtures-of-viscose-or-certain-types-of-cupro-or-modal-or-lyocell-and-cotton-fibres-method-using-formic-and-zinc-chloride
+docidentifier:
+- content: ISO 1833-6:2007
+  type: BSI
+  primary: true
+docnumber: '1833'
+date:
+- type: published
+  from: '2007-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.060.01
+    text: Textile fibres in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 1833-6

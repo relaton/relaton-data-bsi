@@ -1,0 +1,62 @@
+---
+id: IEC6349412026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lighting System Electro-Mechanical Interfaces
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Lighting System Electro-Mechanical Interfaces - Safety
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lighting-system-electro-mechanical-interfaces-safety
+docidentifier:
+- content: IEC 63494-1:2026
+  type: BSI
+  primary: true
+docnumber: '63494'
+date:
+- type: published
+  from: '2026-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.160.01
+    text: Lighting in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: IEC 63494-1

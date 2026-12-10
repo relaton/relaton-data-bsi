@@ -1,0 +1,62 @@
+---
+id: ISO425452018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Agricultural machinery. Safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Power-driven soil-working machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural machinery. Safety - Power-driven soil-working machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/agricultural-machinery-safety-power-driven-soil-working-machines-2
+docidentifier:
+- content: ISO 4254-5:2018
+  type: BSI
+  primary: true
+docnumber: '4254'
+date:
+- type: published
+  from: '2018-02-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.20
+    text: Soil-working equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 4254-5

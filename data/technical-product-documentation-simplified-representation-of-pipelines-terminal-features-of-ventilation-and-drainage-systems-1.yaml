@@ -1,0 +1,65 @@
+---
+id: ISO641232017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical product documentation. Simplified representation of pipelines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminal features of ventilation and drainage systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical product documentation. Simplified representation of pipelines
+    - Terminal features of ventilation and drainage systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/technical-product-documentation-simplified-representation-of-pipelines-terminal-features-of-ventilation-and-drainage-systems-1
+docidentifier:
+- content: ISO 6412-3:2017
+  type: BSI
+  primary: true
+docnumber: '6412'
+date:
+- type: published
+  from: '2017-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.99
+    text: Other standards related to technical drawings
+  - code: 23.040.01
+    text: Pipeline components and pipelines in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 6412-3

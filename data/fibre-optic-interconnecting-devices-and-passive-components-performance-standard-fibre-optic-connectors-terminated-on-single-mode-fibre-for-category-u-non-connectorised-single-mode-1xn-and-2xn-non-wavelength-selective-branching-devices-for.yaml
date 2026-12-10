@@ -1,0 +1,86 @@
+---
+id: BSEN61753232001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components performance
+    standard. Fibre optic connectors terminated on single-mode fibre for category
+    U
+  type: title-intro
+- language: en
+  script: Latn
+  content: Non connectorised single mode 1xN and 2xN non-wavelength-selective branching
+    devices for…
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components performance
+    standard. Fibre optic connectors terminated on single-mode fibre for category
+    U - Non connectorised single mode 1xN and 2xN non-wavelength-selective branching
+    devices for…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fibre-optic-interconnecting-devices-and-passive-components-performance-standard-fibre-optic-connectors-terminated-on-single-mode-fibre-for-category-u-non-connectorised-single-mode-1xn-and-2xn-non-wavelength-selective-branching-devices-for
+docidentifier:
+- content: BS EN 61753-2-3:2001
+  type: BSI
+  primary: true
+docnumber: '61753'
+date:
+- type: published
+  from: '2001-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  - code: 33.180.99
+    text: Other fibre optic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS EN 61753-2-3

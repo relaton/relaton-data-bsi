@@ -1,0 +1,67 @@
+---
+id: SAEAMS4140K2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy Die Forgings 4.0Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.0Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.68Mg (2018-T61) Solution And Precipitation Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy Die Forgings 4.0Cu - 2.0Ni - 0.68Mg (2018-T61) Solution
+    And Precipitation Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-die-forgings-4-0cu-2-0ni-0-68mg-2018-t61-solution-and-precipitation-heat-treated
+docidentifier:
+- content: SAE AMS 4140K:2014
+  type: BSI
+  primary: true
+docnumber: '4140'
+date:
+- type: published
+  from: '2014-12-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AMS 4140K

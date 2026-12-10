@@ -1,0 +1,67 @@
+---
+id: ISO134652009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear energy
+  type: title-intro
+- language: en
+  script: Latn
+  content: Nuclear fuel technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of neptunium in nitric acid solutions by spectrophotometry
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear energy - Nuclear fuel technology - Determination of neptunium in
+    nitric acid solutions by spectrophotometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-energy-nuclear-fuel-technology-determination-of-neptunium-in-nitric-acid-solutions-by-spectrophotometry
+docidentifier:
+- content: ISO 13465:2009
+  type: BSI
+  primary: true
+docnumber: '13465'
+date:
+- type: published
+  from: '2009-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 13465

@@ -1,0 +1,67 @@
+---
+id: ISO2236912006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 22369 Crop protection equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Drift classification of spraying equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 1: Classes"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 22369 Crop protection equipment - Drift classification of spraying
+    equipment - - Part 1: Classes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-22369-crop-protection-equipment-drift-classification-of-spraying-equipment-part-1-classes
+docidentifier:
+- content: ISO 22369-1:2006
+  type: BSI
+  primary: true
+docnumber: '22369'
+date:
+- type: published
+  from: '2006-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.40
+    text: Plant care equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 22369-1

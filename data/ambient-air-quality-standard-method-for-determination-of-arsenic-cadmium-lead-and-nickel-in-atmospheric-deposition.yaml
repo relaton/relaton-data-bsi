@@ -1,0 +1,76 @@
+---
+id: BSEN158412009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ambient air quality. Standard method for determination of arsenic, cadmium,
+    lead and nickel in atmospheric deposition
+  type: title-main
+- language: en
+  script: Latn
+  content: Ambient air quality. Standard method for determination of arsenic, cadmium,
+    lead and nickel in atmospheric deposition
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ambient-air-quality-standard-method-for-determination-of-arsenic-cadmium-lead-and-nickel-in-atmospheric-deposition
+docidentifier:
+- content: BS EN 15841:2009
+  type: BSI
+  primary: true
+docnumber: '15841'
+date:
+- type: published
+  from: '2009-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: BS EN 15841

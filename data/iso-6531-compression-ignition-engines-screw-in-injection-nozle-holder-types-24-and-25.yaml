@@ -1,0 +1,65 @@
+---
+id: ISO65311999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 6531 Compression ignition engines
+  type: title-intro
+- language: en
+  script: Latn
+  content: screw in injection nozle holder, types 24 and 25
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 6531 Compression ignition engines - screw in injection nozle holder,
+    types 24 and 25
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-6531-compression-ignition-engines-screw-in-injection-nozle-holder-types-24-and-25
+docidentifier:
+- content: ISO 6531:1999
+  type: BSI
+  primary: true
+docnumber: '6531'
+date:
+- type: published
+  from: '1999-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.65
+    text: Agriculture (Vocabularies)
+  - code: 65.060.80
+    text: Forestry equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 6531

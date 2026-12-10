@@ -1,0 +1,80 @@
+---
+id: PDISOTS373622022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital fitting. Service process
+  type: title-intro
+- language: en
+  script: Latn
+  content: Customized clothing online and offline
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital fitting. Service process - Customized clothing online and offline
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/digital-fitting-service-process-customized-clothing-online-and-offline
+docidentifier:
+- content: PD ISO/TS 3736-2:2022
+  type: BSI
+  primary: true
+docnumber: '3736'
+date:
+- type: published
+  from: '2022-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: PD ISO/TS 3736-2

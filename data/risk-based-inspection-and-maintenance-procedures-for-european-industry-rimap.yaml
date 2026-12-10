@@ -1,0 +1,60 @@
+---
+id: CWA157402008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Risk-based inspection and maintenance procedures for European industry
+    (RIMAP)
+  type: title-main
+- language: en
+  script: Latn
+  content: Risk-based inspection and maintenance procedures for European industry
+    (RIMAP)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/risk-based-inspection-and-maintenance-procedures-for-european-industry-rimap
+docidentifier:
+- content: CWA 15740:2008
+  type: BSI
+  primary: true
+docnumber: '15740'
+date:
+- type: published
+  from: '2008-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: CWA 15740

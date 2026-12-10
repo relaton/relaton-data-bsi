@@ -1,0 +1,62 @@
+---
+id: ISO245522020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics. Accessible design. Accessibility of information presented on
+    visual displays of small consumer products
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomics. Accessible design. Accessibility of information presented on
+    visual displays of small consumer products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ergonomics-accessible-design-accessibility-of-information-presented-on-visual-displays-of-small-consumer-products-1
+docidentifier:
+- content: ISO 24552:2020
+  type: BSI
+  primary: true
+docnumber: '24552'
+date:
+- type: published
+  from: '2020-03-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 24552

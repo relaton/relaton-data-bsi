@@ -1,0 +1,60 @@
+---
+id: SAEAS5782C2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Retainers (Backup Rings), Hydraulic And Pneumatic, Polytetrafluoroethylene
+    Resin, Solid, Un-Cut, For Use In As4716 Glands
+  type: title-main
+- language: en
+  script: Latn
+  content: Retainers (Backup Rings), Hydraulic And Pneumatic, Polytetrafluoroethylene
+    Resin, Solid, Un-Cut, For Use In As4716 Glands
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/retainers-backup-rings-hydraulic-and-pneumatic-polytetrafluoroethylene-resin-solid-un-cut-for-use-in-as4716-glands
+docidentifier:
+- content: SAE AS 5782C:2023
+  type: BSI
+  primary: true
+docnumber: '5782'
+date:
+- type: published
+  from: '2023-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 5782C

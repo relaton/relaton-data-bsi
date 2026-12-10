@@ -1,0 +1,58 @@
+---
+id: SAEEIA267C2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Axis And Motion Nomenclature For Numerically Controlled Machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Axis And Motion Nomenclature For Numerically Controlled Machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/axis-and-motion-nomenclature-for-numerically-controlled-machines
+docidentifier:
+- content: SAE EIA267C:2016
+  type: BSI
+  primary: true
+docnumber: '267'
+date:
+- type: published
+  from: '2016-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE EIA267C

@@ -1,0 +1,67 @@
+---
+id: ISOTS15926112015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Integration of life-cycle
+    data for process plants including oil and gas production facilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methodology for simplified industrial usage of reference data
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Integration of life-cycle
+    data for process plants including oil and gas production facilities - Methodology
+    for simplified industrial usage of reference data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-integration-of-life-cycle-data-for-process-plants-including-oil-and-gas-production-facilities-methodology-for-simplified-industrial-usage-of-reference-data-1
+docidentifier:
+- content: ISO/TS 15926-11:2015
+  type: BSI
+  primary: true
+docnumber: '15926'
+date:
+- type: published
+  from: '2015-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '75.020'
+    text: Extraction and processing of petroleum and natural gas
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO/TS 15926-11

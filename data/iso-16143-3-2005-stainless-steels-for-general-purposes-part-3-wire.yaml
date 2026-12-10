@@ -1,0 +1,64 @@
+---
+id: ISO1614332005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO 16143-3 : 2005 Stainless steels for general purposes'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Wire'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO 16143-3 : 2005 Stainless steels for general purposes - Part 3: Wire'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-16143-3-2005-stainless-steels-for-general-purposes-part-3-wire
+docidentifier:
+- content: ISO 16143-3:2005
+  type: BSI
+  primary: true
+docnumber: '16143'
+date:
+- type: published
+  from: '2005-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.20
+    text: Stainless steels
+  - code: 77.140.65
+    text: Steel wire, wire ropes and link chains
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 16143-3

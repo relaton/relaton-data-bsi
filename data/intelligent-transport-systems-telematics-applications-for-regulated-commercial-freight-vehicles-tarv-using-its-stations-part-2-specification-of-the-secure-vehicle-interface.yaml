@@ -1,0 +1,67 @@
+---
+id: ISOTS781522025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Telematics applications for regulated commercial
+    freight vehicles (TARV) using ITS stations
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 2: Specification of the secure vehicle interface"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems. Telematics applications for regulated commercial
+    freight vehicles (TARV) using ITS stations — - Part 2: Specification of the secure
+    vehicle interface'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-telematics-applications-for-regulated-commercial-freight-vehicles-tarv-using-its-stations-part-2-specification-of-the-secure-vehicle-interface
+docidentifier:
+- content: ISO/TS 7815-2:2025
+  type: BSI
+  primary: true
+docnumber: '7815'
+date:
+- type: published
+  from: '2025-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO/TS 7815-2

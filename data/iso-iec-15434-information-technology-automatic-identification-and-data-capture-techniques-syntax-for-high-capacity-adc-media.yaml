@@ -1,0 +1,69 @@
+---
+id: ISOIEC154342006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 15434 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic identification and data capture techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Syntax for high-capacity ADC media
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/IEC 15434 Information technology - Automatic identification and data
+    capture techniques - Syntax for high-capacity ADC media
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-15434-information-technology-automatic-identification-and-data-capture-techniques-syntax-for-high-capacity-adc-media
+docidentifier:
+- content: ISO/IEC 15434:2006
+  type: BSI
+  primary: true
+docnumber: '15434'
+date:
+- type: published
+  from: '2006-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/IEC 15434

@@ -1,0 +1,68 @@
+---
+id: SAEAMS6327M2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Bars And Forgings 0.50Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.55Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.25Mo (0.38 -- 0.43C) (Sae 8740) Heat Treated, 125 Ksi (862 Mpa) Tensile
+    Strength
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel Bars And Forgings 0.50Cr - 0.55Ni - 0.25Mo (0.38 - 0.43C) (Sae 8740)
+    Heat Treated, 125 Ksi (862 Mpa) Tensile Strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-and-forgings-0-50cr-0-55ni-0-25mo-0-38-0-43c-sae-8740-heat-treated-125-ksi-862-mpa-tensile-strength
+docidentifier:
+- content: SAE AMS 6327M:2024
+  type: BSI
+  primary: true
+docnumber: '6327'
+date:
+- type: published
+  from: '2024-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 6327M

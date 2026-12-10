@@ -1,0 +1,55 @@
+---
+id: SAEJ2286_2015072015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vendor Component Program Data File Interface For Oem Assembly Operations
+  type: title-main
+- language: en
+  script: Latn
+  content: Vendor Component Program Data File Interface For Oem Assembly Operations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vendor-component-program-data-file-interface-for-oem-assembly-operations
+docidentifier:
+- content: SAE J2286_201507:2015
+  type: BSI
+  primary: true
+docnumber: '2286'
+date:
+- type: published
+  from: '2015-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE J2286_201507

@@ -1,0 +1,66 @@
+---
+id: SAEJ944_2022092022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steering Control System
+  type: title-intro
+- language: en
+  script: Latn
+  content: Passenger Car
+  type: title-main
+- language: en
+  script: Latn
+  content: Laboratory Test Procedure
+  type: title-part
+- language: en
+  script: Latn
+  content: Steering Control System - Passenger Car - Laboratory Test Procedure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steering-control-system-passenger-car-laboratory-test-procedure
+docidentifier:
+- content: SAE J944_202209:2022
+  type: BSI
+  primary: true
+docnumber: '944'
+date:
+- type: published
+  from: '1989-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J944_202209

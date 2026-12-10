@@ -1,0 +1,60 @@
+---
+id: AAMITIR762021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Sterilization of health care products. Radiation. Substantiation of a
+    selected sterilization dose at a specified sterility assurance level: Method VD<sub>max</sub><sup>SD-S</sup>'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Sterilization of health care products. Radiation. Substantiation of a
+    selected sterilization dose at a specified sterility assurance level: Method VD<sub>max</sub><sup>SD-S</sup>'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sterilization-of-health-care-products-radiation-substantiation-of-a-selected-sterilization-dose-at-a-specified-sterility-assurance-level-method-vd-sub-max-sub-sup-sd-s-sup
+docidentifier:
+- content: AAMI TIR76:2021
+  type: BSI
+  primary: true
+docnumber: '76'
+date:
+- type: published
+  from: '2021-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: AAMI TIR76

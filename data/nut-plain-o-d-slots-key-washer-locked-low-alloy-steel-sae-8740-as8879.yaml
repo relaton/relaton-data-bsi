@@ -1,0 +1,63 @@
+---
+id: SAEAS3163A2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut, Plain
+  type: title-intro
+- language: en
+  script: Latn
+  content: O.D. Slots, Key Washer Locked, Low Alloy Steel (Sae 8740), As8879
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut, Plain - O.D. Slots, Key Washer Locked, Low Alloy Steel (Sae 8740),
+    As8879
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-plain-o-d-slots-key-washer-locked-low-alloy-steel-sae-8740-as8879
+docidentifier:
+- content: SAE AS 3163A:2020
+  type: BSI
+  primary: true
+docnumber: '3163'
+date:
+- type: published
+  from: '2020-11-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 3163A

@@ -1,0 +1,62 @@
+---
+id: SAEAS125851C2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plug
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pipe, Cadmium Plated, Steel Uns G87400, Countersunk Hex
+  type: title-main
+- language: en
+  script: Latn
+  content: Plug - Pipe, Cadmium Plated, Steel Uns G87400, Countersunk Hex
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plug-pipe-cadmium-plated-steel-uns-g87400-countersunk-hex
+docidentifier:
+- content: SAE AS 125851C:2014
+  type: BSI
+  primary: true
+docnumber: '125851'
+date:
+- type: published
+  from: '2014-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 125851C

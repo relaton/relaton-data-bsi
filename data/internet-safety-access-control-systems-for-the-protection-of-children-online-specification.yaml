@@ -1,0 +1,78 @@
+---
+id: PAS742008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Internet safety. Access control systems for the protection of children
+    online. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Internet safety. Access control systems for the protection of children
+    online. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/internet-safety-access-control-systems-for-the-protection-of-children-online-specification
+docidentifier:
+- content: PAS 74:2008
+  type: BSI
+  primary: true
+docnumber: '74'
+date:
+- type: published
+  from: '2008-04-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: PAS 74

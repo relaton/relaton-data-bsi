@@ -1,0 +1,76 @@
+---
+id: BSISO161322004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ductile iron pipes and fittings. Seal coats for cement mortar linings
+  type: title-main
+- language: en
+  script: Latn
+  content: Ductile iron pipes and fittings. Seal coats for cement mortar linings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ductile-iron-pipes-and-fittings-seal-coats-for-cement-mortar-linings-1
+docidentifier:
+- content: BS ISO 16132:2004
+  type: BSI
+  primary: true
+docnumber: '16132'
+date:
+- type: published
+  from: '2004-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS ISO 16132

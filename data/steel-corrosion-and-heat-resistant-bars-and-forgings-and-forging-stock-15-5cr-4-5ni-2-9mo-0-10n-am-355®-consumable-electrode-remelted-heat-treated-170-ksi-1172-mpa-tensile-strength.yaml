@@ -1,0 +1,70 @@
+---
+id: SAEAMS5744G2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion And Heat-Resistant, Bars And Forgings And Forging Stock,
+    15.5Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 4.5Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 2.9Mo -- 0.10N (Am 355®), Consumable Electrode Remelted, Heat Treated,
+    170 Ksi (1172 Mpa) Tensile Strength
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Corrosion And Heat-Resistant, Bars And Forgings And Forging Stock,
+    15.5Cr - 4.5Ni - 2.9Mo - 0.10N (Am 355®), Consumable Electrode Remelted, Heat
+    Treated, 170 Ksi (1172 Mpa) Tensile Strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-and-heat-resistant-bars-and-forgings-and-forging-stock-15-5cr-4-5ni-2-9mo-0-10n-am-355®-consumable-electrode-remelted-heat-treated-170-ksi-1172-mpa-tensile-strength
+docidentifier:
+- content: SAE AMS 5744G:2024
+  type: BSI
+  primary: true
+docnumber: '5744'
+date:
+- type: published
+  from: '2024-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 5744G

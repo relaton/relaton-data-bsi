@@ -1,0 +1,61 @@
+---
+id: ASTME2079072013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for Limiting Oxygen (Oxidant) Concentration in Gases
+    and Vapors
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for Limiting Oxygen (Oxidant) Concentration in Gases
+    and Vapors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-methods-for-limiting-oxygen-oxidant-concentration-in-gases-and-vapors-1
+docidentifier:
+- content: ASTM E2079 - 07(2013)
+  type: BSI
+  primary: true
+docnumber: '2079'
+date:
+- type: published
+  from: '2013-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2079 - 07(2013)

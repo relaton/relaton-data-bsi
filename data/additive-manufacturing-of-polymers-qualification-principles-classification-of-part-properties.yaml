@@ -1,0 +1,67 @@
+---
+id: ISOASTM529252022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing of polymers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Qualification principles
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of part properties
+  type: title-part
+- language: en
+  script: Latn
+  content: Additive manufacturing of polymers - Qualification principles - Classification
+    of part properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/additive-manufacturing-of-polymers-qualification-principles-classification-of-part-properties
+docidentifier:
+- content: ISO/ASTM 52925:2022
+  type: BSI
+  primary: true
+docnumber: '52925'
+date:
+- type: published
+  from: '2022-04-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO/ASTM 52925

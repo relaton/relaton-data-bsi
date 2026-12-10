@@ -1,0 +1,82 @@
+---
+id: 2630531947DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 21910-1 Fine bubble technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Characterization of microbubbles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Off-line evaluation of size/size index'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 21910-1 Fine bubble technology - Characterization of microbubbles
+    - Part 1: Off-line evaluation of size/size index'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-21910-1-fine-bubble-technology-characterization-of-microbubbles-part-1-off-line-evaluation-of-size-size-index
+docidentifier:
+- content: 26/30531947 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-04-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.030'
+    text: Physics. Chemistry
+  structuredidentifier:
+  - project_number:
+      content: 26/30531947 DC

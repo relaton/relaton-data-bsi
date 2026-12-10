@@ -1,0 +1,60 @@
+---
+id: SAEAS80491B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Performance Standards For Side-Facing Seats In Civil Rotorcraft, Transport
+    Aircraft, And General Aviation Aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance Standards For Side-Facing Seats In Civil Rotorcraft, Transport
+    Aircraft, And General Aviation Aircraft
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/performance-standards-for-side-facing-seats-in-civil-rotorcraft-transport-aircraft-and-general-aviation-aircraft
+docidentifier:
+- content: SAE AS 8049/1B:2023
+  type: BSI
+  primary: true
+docnumber: '8049'
+date:
+- type: published
+  from: '2016-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.120'
+    text: Cargo equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 8049/1B

@@ -1,0 +1,58 @@
+---
+id: IECPAS623362002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Accelerated Moisture Resistance. Unbiased HAST
+  type: title-main
+- language: en
+  script: Latn
+  content: Accelerated Moisture Resistance. Unbiased HAST
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/accelerated-moisture-resistance-unbiased-hast
+docidentifier:
+- content: IEC PAS 62336:2002
+  type: BSI
+  primary: true
+docnumber: '62336'
+date:
+- type: published
+  from: '2002-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: IEC PAS 62336

@@ -1,0 +1,62 @@
+---
+id: SAEMA3294A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clip
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spring, Tension, Outer 5.5 mm Bolt Hole, AMS 5525, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Clip - Spring, Tension, Outer 5.5 mm Bolt Hole, AMS 5525, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/clip-spring-tension-outer-5-5-mm-bolt-hole-ams-5525-metric
+docidentifier:
+- content: SAE MA 3294A:2023
+  type: BSI
+  primary: true
+docnumber: '3294'
+date:
+- type: published
+  from: '2023-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE MA 3294A

@@ -1,0 +1,62 @@
+---
+id: ISO19481987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photography. Front lens barrels up to 127 mm. Dimensions important to the
+    connection of auxiliaries
+  type: title-main
+- language: en
+  script: Latn
+  content: Photography. Front lens barrels up to 127 mm. Dimensions important to the
+    connection of auxiliaries
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/photography-front-lens-barrels-up-to-127-mm-dimensions-important-to-the-connection-of-auxiliaries
+docidentifier:
+- content: ISO 1948:1987
+  type: BSI
+  primary: true
+docnumber: '1948'
+date:
+- type: published
+  from: '1987-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 1948

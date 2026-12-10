@@ -1,0 +1,81 @@
+---
+id: BSEN125222001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cryogenic vessels. Materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Toughness requirements for temperatures between -80°C and -20°C
+  type: title-main
+- language: en
+  script: Latn
+  content: Cryogenic vessels. Materials - Toughness requirements for temperatures
+    between -80°C and -20°C
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cryogenic-vessels-materials-toughness-requirements-for-temperatures-between-80-c-and-20-c
+docidentifier:
+- content: BS EN 1252-2:2001
+  type: BSI
+  primary: true
+docnumber: '1252'
+date:
+- type: published
+  from: '2001-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.40
+    text: Cryogenic vessels
+  - code: '27.200'
+    text: Refrigerating technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS EN 1252-2

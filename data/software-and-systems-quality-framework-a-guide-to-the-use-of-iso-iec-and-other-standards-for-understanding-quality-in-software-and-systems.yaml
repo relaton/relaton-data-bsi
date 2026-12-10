@@ -1,0 +1,78 @@
+---
+id: PD00262003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Software and systems quality framework. A guide to the use of ISO/IEC and
+    other standards for understanding quality in software and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Software and systems quality framework. A guide to the use of ISO/IEC and
+    other standards for understanding quality in software and systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/software-and-systems-quality-framework-a-guide-to-the-use-of-iso-iec-and-other-standards-for-understanding-quality-in-software-and-systems
+docidentifier:
+- content: PD 0026:2003
+  type: BSI
+  primary: true
+docnumber: '0026'
+date:
+- type: published
+  from: '2003-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: PD 0026

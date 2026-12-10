@@ -1,0 +1,58 @@
+---
+id: SAEARP489A1992
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Leads, Shielded, High Tension, Detachable Spark Plug
+  type: title-main
+- language: en
+  script: Latn
+  content: Leads, Shielded, High Tension, Detachable Spark Plug
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/leads-shielded-high-tension-detachable-spark-plug
+docidentifier:
+- content: SAE ARP 489A:1992
+  type: BSI
+  primary: true
+docnumber: '489'
+date:
+- type: published
+  from: '1992-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: SAE ARP 489A

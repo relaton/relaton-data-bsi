@@ -1,0 +1,55 @@
+---
+id: SAEAMSR83412A2011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber, Ethylene-Propylene, Hydrazine Resistant
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber, Ethylene-Propylene, Hydrazine Resistant
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-ethylene-propylene-hydrazine-resistant
+docidentifier:
+- content: SAE AMS R83412A:2011
+  type: BSI
+  primary: true
+docnumber: '83412'
+date:
+- type: published
+  from: '2011-09-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE AMS R83412A

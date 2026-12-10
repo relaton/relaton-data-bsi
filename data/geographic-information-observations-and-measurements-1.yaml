@@ -1,0 +1,58 @@
+---
+id: ISO191562011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information. Observations and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information. Observations and measurements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geographic-information-observations-and-measurements-1
+docidentifier:
+- content: ISO 19156:2011
+  type: BSI
+  primary: true
+docnumber: '19156'
+date:
+- type: published
+  from: '2011-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 19156

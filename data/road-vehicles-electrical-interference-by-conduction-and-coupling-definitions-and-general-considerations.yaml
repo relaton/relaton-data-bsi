@@ -1,0 +1,65 @@
+---
+id: ISO763712002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Electrical interference by conduction and coupling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Definitions and general considerations
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Electrical interference by conduction and coupling - Definitions
+    and general considerations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-electrical-interference-by-conduction-and-coupling-definitions-and-general-considerations
+docidentifier:
+- content: ISO 7637-1:2002
+  type: BSI
+  primary: true
+docnumber: '7637'
+date:
+- type: published
+  from: '2002-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 7637-1

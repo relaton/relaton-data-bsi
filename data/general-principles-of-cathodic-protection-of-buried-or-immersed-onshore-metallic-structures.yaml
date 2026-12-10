@@ -1,0 +1,78 @@
+---
+id: BSEN129542019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General principles of cathodic protection of buried or immersed onshore
+    metallic structures
+  type: title-main
+- language: en
+  script: Latn
+  content: General principles of cathodic protection of buried or immersed onshore
+    metallic structures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/general-principles-of-cathodic-protection-of-buried-or-immersed-onshore-metallic-structures
+docidentifier:
+- content: BS EN 12954:2019
+  type: BSI
+  primary: true
+docnumber: '12954'
+date:
+- type: published
+  from: '2019-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.99
+    text: Other pipeline components
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS EN 12954

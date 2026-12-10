@@ -1,0 +1,81 @@
+---
+id: BSG25721998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design of electromagnetic hazard protection of civil aircraft
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide to protection
+  type: title-main
+- language: en
+  script: Latn
+  content: Design of electromagnetic hazard protection of civil aircraft - Guide to
+    protection
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/design-of-electromagnetic-hazard-protection-of-civil-aircraft-guide-to-protection
+docidentifier:
+- content: BS G 257-2:1998
+  type: BSI
+  primary: true
+docnumber: '257'
+date:
+- type: published
+  from: '1998-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS G 257-2

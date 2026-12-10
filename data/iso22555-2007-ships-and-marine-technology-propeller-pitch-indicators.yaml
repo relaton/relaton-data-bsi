@@ -1,0 +1,58 @@
+---
+id: ISO225552007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO22555 : 2007 Ships and marine technology. Propeller pitch indicators'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO22555 : 2007 Ships and marine technology. Propeller pitch indicators'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso22555-2007-ships-and-marine-technology-propeller-pitch-indicators
+docidentifier:
+- content: ISO 22555:2007
+  type: BSI
+  primary: true
+docnumber: '22555'
+date:
+- type: published
+  from: '2007-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 22555

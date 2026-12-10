@@ -1,0 +1,67 @@
+---
+id: SAEAS3580A2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Machine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Double Hex Extended Washer Head, Pd Shank, Uns N07718
+  type: title-main
+- language: en
+  script: Latn
+  content: 185 Ksi
+  type: title-part
+- language: en
+  script: Latn
+  content: Bolt, Machine - Double Hex Extended Washer Head, Pd Shank, Uns N07718 -
+    185 Ksi
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-machine-double-hex-extended-washer-head-pd-shank-uns-n07718-185-ksi
+docidentifier:
+- content: SAE AS 3580A:2019
+  type: BSI
+  primary: true
+docnumber: '3580'
+date:
+- type: published
+  from: '2019-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 3580A

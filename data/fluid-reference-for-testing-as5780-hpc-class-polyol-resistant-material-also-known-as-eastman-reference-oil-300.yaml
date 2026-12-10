@@ -1,0 +1,60 @@
+---
+id: SAEAMS3085B2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fluid, Reference for Testing AS5780 HPC Class (Polyol) Resistant Material
+    (Also known as Eastman Reference Oil 300)
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid, Reference for Testing AS5780 HPC Class (Polyol) Resistant Material
+    (Also known as Eastman Reference Oil 300)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fluid-reference-for-testing-as5780-hpc-class-polyol-resistant-material-also-known-as-eastman-reference-oil-300
+docidentifier:
+- content: SAE AMS 3085B:2018
+  type: BSI
+  primary: true
+docnumber: '3085'
+date:
+- type: published
+  from: '2018-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 3085B

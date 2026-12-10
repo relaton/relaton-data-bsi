@@ -1,0 +1,60 @@
+---
+id: ASMEA1121892011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protectors/Insulators for Exposed Waste and Supplies on Accessible Fixtu
+    res
+  type: title-main
+- language: en
+  script: Latn
+  content: Protectors/Insulators for Exposed Waste and Supplies on Accessible Fixtu
+    res
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/protectors-insulators-for-exposed-waste-and-supplies-on-accessible-fixtu-res
+docidentifier:
+- content: ASME A112.18.9:2011
+  type: BSI
+  primary: true
+docnumber: '112'
+date:
+- type: published
+  from: '2011-09-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ASME A112.18.9

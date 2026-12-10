@@ -1,0 +1,60 @@
+---
+id: ISO81572015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fertilizers and soil conditioners. Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Fertilizers and soil conditioners. Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fertilizers-and-soil-conditioners-vocabulary-1
+docidentifier:
+- content: ISO 8157:2015
+  type: BSI
+  primary: true
+docnumber: '8157'
+date:
+- type: published
+  from: '2015-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.65
+    text: Agriculture (Vocabularies)
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 8157

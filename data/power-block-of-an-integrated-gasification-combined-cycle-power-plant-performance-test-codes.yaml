@@ -1,0 +1,62 @@
+---
+id: ASMEPTC4742015R2026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power Block of an Integrated Gasification Combined Cycle Power Plant
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance Test Codes
+  type: title-main
+- language: en
+  script: Latn
+  content: Power Block of an Integrated Gasification Combined Cycle Power Plant -
+    Performance Test Codes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/power-block-of-an-integrated-gasification-combined-cycle-power-plant-performance-test-codes
+docidentifier:
+- content: ASME PTC 47.4-2015 (R2026)
+  type: BSI
+  primary: true
+docnumber: '47'
+date:
+- type: published
+  from: '2015-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME PTC 47.4-2015 (R2026)

@@ -1,0 +1,62 @@
+---
+id: ISO1099051999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Animal (mammal) traps
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods for testing restraining traps
+  type: title-main
+- language: en
+  script: Latn
+  content: Animal (mammal) traps - Methods for testing restraining traps
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/animal-mammal-traps-methods-for-testing-restraining-traps
+docidentifier:
+- content: ISO 10990-5:1999
+  type: BSI
+  primary: true
+docnumber: '10990'
+date:
+- type: published
+  from: '1999-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.145'
+    text: Hunting
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 10990-5

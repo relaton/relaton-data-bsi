@@ -1,0 +1,78 @@
+---
+id: BSEN102691999A12006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steels and nickel alloys for fasteners with specified elevated and/or low
+    temperature properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Steels and nickel alloys for fasteners with specified elevated and/or low
+    temperature properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steels-and-nickel-alloys-for-fasteners-with-specified-elevated-and-or-low-temperature-properties-1
+docidentifier:
+- content: BS EN 10269:1999+A1:2006
+  type: BSI
+  primary: true
+docnumber: '10269'
+date:
+- type: published
+  from: '1999-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.40
+    text: Nickel, chromium and their alloys
+  - code: 77.140.30
+    text: Steels for pressure purposes
+  structuredidentifier:
+  - project_number:
+      origyr: 1999+A1
+      content: BS EN 10269

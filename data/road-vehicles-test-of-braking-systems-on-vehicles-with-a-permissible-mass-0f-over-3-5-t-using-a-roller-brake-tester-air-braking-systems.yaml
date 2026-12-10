@@ -1,0 +1,64 @@
+---
+id: ISO2106912004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Test of braking systems on vehicles with a permissible mass
+    0f over 3,5 t using a roller brake tester
+  type: title-intro
+- language: en
+  script: Latn
+  content: Air braking systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Test of braking systems on vehicles with a permissible mass
+    0f over 3,5 t using a roller brake tester - Air braking systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-test-of-braking-systems-on-vehicles-with-a-permissible-mass-0f-over-3-5-t-using-a-roller-brake-tester-air-braking-systems
+docidentifier:
+- content: ISO 21069-1:2004
+  type: BSI
+  primary: true
+docnumber: '21069'
+date:
+- type: published
+  from: '2004-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 21069-1

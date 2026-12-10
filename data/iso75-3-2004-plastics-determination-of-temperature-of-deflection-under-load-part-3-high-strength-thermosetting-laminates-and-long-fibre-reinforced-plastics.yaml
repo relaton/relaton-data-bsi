@@ -1,0 +1,71 @@
+---
+id: ISO7532004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO75-3 : 2004 Plastics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of temperature of deflection under load
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: High-strength thermosetting laminates and long-fibre- reinforced
+    plastics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO75-3 : 2004 Plastics - Determination of temperature of deflection under
+    load - Part 3: High-strength thermosetting laminates and long-fibre- reinforced
+    plastics'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso75-3-2004-plastics-determination-of-temperature-of-deflection-under-load-part-3-high-strength-thermosetting-laminates-and-long-fibre-reinforced-plastics
+docidentifier:
+- content: ISO 75-3:2004
+  type: BSI
+  primary: true
+docnumber: '75'
+date:
+- type: published
+  from: '2004-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.10
+    text: Thermosetting materials
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 75-3

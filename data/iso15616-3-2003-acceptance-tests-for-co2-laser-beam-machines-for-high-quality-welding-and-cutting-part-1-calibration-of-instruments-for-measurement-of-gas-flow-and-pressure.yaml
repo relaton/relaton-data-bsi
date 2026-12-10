@@ -1,0 +1,65 @@
+---
+id: ISO1561632003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15616-3 : 2003 Acceptance tests for CO2-laser beam machines for high
+    quality welding and cutting'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Calibration of instruments for measurement of gas flow and pressure'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15616-3 : 2003 Acceptance tests for CO2-laser beam machines for high
+    quality welding and cutting - Part 1: Calibration of instruments for measurement
+    of gas flow and pressure'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15616-3-2003-acceptance-tests-for-co2-laser-beam-machines-for-high-quality-welding-and-cutting-part-1-calibration-of-instruments-for-measurement-of-gas-flow-and-pressure
+docidentifier:
+- content: ISO 15616-3:2003
+  type: BSI
+  primary: true
+docnumber: '15616'
+date:
+- type: published
+  from: '2003-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 15616-3

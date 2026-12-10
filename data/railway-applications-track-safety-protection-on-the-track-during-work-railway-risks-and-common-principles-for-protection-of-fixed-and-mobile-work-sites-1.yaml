@@ -1,0 +1,81 @@
+---
+id: BSEN1670412016A12021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications. Track. Safety protection on the track during work
+  type: title-intro
+- language: en
+  script: Latn
+  content: Railway risks and common principles for protection of fixed and mobile
+    work sites
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications. Track. Safety protection on the track during work
+    - Railway risks and common principles for protection of fixed and mobile work
+    sites
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/railway-applications-track-safety-protection-on-the-track-during-work-railway-risks-and-common-principles-for-protection-of-fixed-and-mobile-work-sites-1
+docidentifier:
+- content: BS EN 16704-1:2016+A1:2021
+  type: BSI
+  primary: true
+docnumber: '16704'
+date:
+- type: published
+  from: '2021-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '93.100'
+    text: Construction of railways
+  structuredidentifier:
+  - project_number:
+      origyr: 2016+A1
+      content: BS EN 16704-1

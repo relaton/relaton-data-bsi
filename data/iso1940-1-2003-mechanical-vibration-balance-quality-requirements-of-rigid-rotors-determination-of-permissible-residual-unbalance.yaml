@@ -1,0 +1,67 @@
+---
+id: ISO194012003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO1940-1 :2003 Mechanical vibration
+  type: title-intro
+- language: en
+  script: Latn
+  content: Balance quality requirements of rigid rotors.
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of permissible residual unbalance
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO1940-1 :2003 Mechanical vibration - Balance quality requirements of
+    rigid rotors. - Determination of permissible residual unbalance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso1940-1-2003-mechanical-vibration-balance-quality-requirements-of-rigid-rotors-determination-of-permissible-residual-unbalance
+docidentifier:
+- content: ISO 1940-1:2003
+  type: BSI
+  primary: true
+docnumber: '1940'
+date:
+- type: published
+  from: '2003-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.120.40
+    text: Balancing and balancing machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 1940-1

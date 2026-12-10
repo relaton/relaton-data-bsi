@@ -1,0 +1,70 @@
+---
+id: ISO31932008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 3193 Aerospace
+  type: title-intro
+- language: en
+  script: Latn
+  content: Bolts, normal hexagonal head, normal shank, short or medium length MJ threads,
+    metallic material, coated or uncoated, strength classes less than or equal to
+    1100 MPa
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 3193 Aerospace - Bolts, normal hexagonal head, normal shank, short
+    or medium length MJ threads, metallic material, coated or uncoated, strength classes
+    less than or equal to 1100 MPa - Dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-3193-aerospace-bolts-normal-hexagonal-head-normal-shank-short-or-medium-length-mj-threads-metallic-material-coated-or-uncoated-strength-classes-less-than-or-equal-to-1100-mpa-dimensions
+docidentifier:
+- content: ISO 3193:2008
+  type: BSI
+  primary: true
+docnumber: '3193'
+date:
+- type: published
+  from: '2008-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 3193

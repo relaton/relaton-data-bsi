@@ -1,0 +1,66 @@
+---
+id: ISOTR1724322017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Machine tool spindles. Evaluation of spindle vibrations by measurements
+    on non-rotating parts
+  type: title-intro
+- language: en
+  script: Latn
+  content: Direct-driven spindles and belt-driven spindles with rolling element bearings
+    operating at speeds between 600 r/min and 30 000 r/min
+  type: title-main
+- language: en
+  script: Latn
+  content: Machine tool spindles. Evaluation of spindle vibrations by measurements
+    on non-rotating parts - Direct-driven spindles and belt-driven spindles with rolling
+    element bearings operating at speeds between 600 r/min and 30 000 r/min
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/machine-tool-spindles-evaluation-of-spindle-vibrations-by-measurements-on-non-rotating-parts-direct-driven-spindles-and-belt-driven-spindles-with-rolling-element-bearings-operating-at-speeds-between-600-r-min-and-30-000-r-min-1
+docidentifier:
+- content: ISO/TR 17243-2:2017
+  type: BSI
+  primary: true
+docnumber: '17243'
+date:
+- type: published
+  from: '2017-08-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.080.01
+    text: Machine tools in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO/TR 17243-2

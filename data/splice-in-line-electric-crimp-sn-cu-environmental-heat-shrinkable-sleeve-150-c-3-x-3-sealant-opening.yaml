@@ -1,0 +1,60 @@
+---
+id: SAEAS8182492022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Splice, In-Line, Electric, Crimp, Sn/Cu, Environmental, Heat-Shrinkable
+    Sleeve (150 °C), 3 X 3 Sealant Opening
+  type: title-main
+- language: en
+  script: Latn
+  content: Splice, In-Line, Electric, Crimp, Sn/Cu, Environmental, Heat-Shrinkable
+    Sleeve (150 °C), 3 X 3 Sealant Opening
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/splice-in-line-electric-crimp-sn-cu-environmental-heat-shrinkable-sleeve-150-c-3-x-3-sealant-opening
+docidentifier:
+- content: SAE AS 81824/9:2022
+  type: BSI
+  primary: true
+docnumber: '81824'
+date:
+- type: published
+  from: '2012-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 81824/9

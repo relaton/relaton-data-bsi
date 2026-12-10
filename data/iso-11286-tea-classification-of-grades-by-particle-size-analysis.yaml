@@ -1,0 +1,62 @@
+---
+id: ISO112862004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 11286 Tea
+  type: title-intro
+- language: en
+  script: Latn
+  content: Classification of grades by particle size analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 11286 Tea - Classification of grades by particle size analysis
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-11286-tea-classification-of-grades-by-particle-size-analysis
+docidentifier:
+- content: ISO 11286:2004
+  type: BSI
+  primary: true
+docnumber: '11286'
+date:
+- type: published
+  from: '2004-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.140.10
+    text: Tea
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 11286

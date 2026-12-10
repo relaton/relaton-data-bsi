@@ -1,0 +1,65 @@
+---
+id: ISOIECTS3850122026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Governance of IT implementation guidance
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 2: Assessment scheme and examples"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Governance of IT implementation guidance — - Part
+    2: Assessment scheme and examples'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-governance-of-it-implementation-guidance-part-2-assessment-scheme-and-examples
+docidentifier:
+- content: ISO/IEC TS 38501-2:2026
+  type: BSI
+  primary: true
+docnumber: '38501'
+date:
+- type: published
+  from: '2026-08-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.02
+    text: Governance and ethics
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO/IEC TS 38501-2

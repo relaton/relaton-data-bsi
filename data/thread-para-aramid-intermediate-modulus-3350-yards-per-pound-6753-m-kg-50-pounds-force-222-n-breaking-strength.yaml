@@ -1,0 +1,60 @@
+---
+id: SAEAMS37874B2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thread, Para-Aramid Intermediate Modulus 3350 Yards Per Pound (6753 M/Kg),
+    50 Pounds Force (222 N) Breaking Strength
+  type: title-main
+- language: en
+  script: Latn
+  content: Thread, Para-Aramid Intermediate Modulus 3350 Yards Per Pound (6753 M/Kg),
+    50 Pounds Force (222 N) Breaking Strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thread-para-aramid-intermediate-modulus-3350-yards-per-pound-6753-m-kg-50-pounds-force-222-n-breaking-strength
+docidentifier:
+- content: SAE AMS 3787/4B:2016
+  type: BSI
+  primary: true
+docnumber: '3787'
+date:
+- type: published
+  from: '2016-06-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3787/4B

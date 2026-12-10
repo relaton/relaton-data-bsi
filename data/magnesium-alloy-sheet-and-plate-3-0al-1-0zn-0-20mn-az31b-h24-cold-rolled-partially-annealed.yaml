@@ -1,0 +1,64 @@
+---
+id: SAEAMS4377K2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnesium Alloy, Sheet And Plate, 3.0Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.0Zn
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.20Mn (Az31B-H24), Cold Rolled, Partially Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Magnesium Alloy, Sheet And Plate, 3.0Al - 1.0Zn - 0.20Mn (Az31B-H24), Cold
+    Rolled, Partially Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/magnesium-alloy-sheet-and-plate-3-0al-1-0zn-0-20mn-az31b-h24-cold-rolled-partially-annealed
+docidentifier:
+- content: SAE AMS 4377K:2025
+  type: BSI
+  primary: true
+docnumber: '4377'
+date:
+- type: published
+  from: '2025-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 4377K

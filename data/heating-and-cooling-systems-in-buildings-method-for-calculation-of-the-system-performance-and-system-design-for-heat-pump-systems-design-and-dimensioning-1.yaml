@@ -1,0 +1,66 @@
+---
+id: ISO1361212014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heating and cooling systems in buildings. Method for calculation of the
+    system performance and system design for heat pump systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design and dimensioning
+  type: title-main
+- language: en
+  script: Latn
+  content: Heating and cooling systems in buildings. Method for calculation of the
+    system performance and system design for heat pump systems - Design and dimensioning
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/heating-and-cooling-systems-in-buildings-method-for-calculation-of-the-system-performance-and-system-design-for-heat-pump-systems-design-and-dimensioning-1
+docidentifier:
+- content: ISO 13612-1:2014
+  type: BSI
+  primary: true
+docnumber: '13612'
+date:
+- type: published
+  from: '2014-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.080'
+    text: Heat pumps
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 13612-1

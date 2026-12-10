@@ -1,0 +1,65 @@
+---
+id: ISO92412212023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 221: Human-centred design process assessment model'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ergonomics of human-system interaction. - Part 221: Human-centred design
+    process assessment model'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ergonomics-of-human-system-interaction-part-221-human-centred-design-process-assessment-model
+docidentifier:
+- content: ISO 9241-221:2023
+  type: BSI
+  primary: true
+docnumber: '9241'
+date:
+- type: published
+  from: '2023-08-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 9241-221

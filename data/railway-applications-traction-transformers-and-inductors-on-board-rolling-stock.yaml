@@ -1,0 +1,82 @@
+---
+id: BSENIEC603102016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications. Traction transformers and inductors on board rolling
+    stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications. Traction transformers and inductors on board rolling
+    stock
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/railway-applications-traction-transformers-and-inductors-on-board-rolling-stock
+docidentifier:
+- content: BS EN IEC 60310:2016
+  type: BSI
+  primary: true
+docnumber: '60310'
+date:
+- type: published
+  from: '2018-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: BS EN 60310

@@ -1,0 +1,59 @@
+---
+id: ASTMD505710
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Screening Apparent Specific Gravity and Bulk Density
+    of Waste
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Screening Apparent Specific Gravity and Bulk Density
+    of Waste
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-screening-apparent-specific-gravity-and-bulk-density-of-waste-1
+docidentifier:
+- content: ASTM D5057 - 10
+  type: BSI
+  primary: true
+docnumber: '5057'
+date:
+- type: published
+  from: '2010-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.40
+    text: Installations and equipment for waste disposal and treatment
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5057 - 10

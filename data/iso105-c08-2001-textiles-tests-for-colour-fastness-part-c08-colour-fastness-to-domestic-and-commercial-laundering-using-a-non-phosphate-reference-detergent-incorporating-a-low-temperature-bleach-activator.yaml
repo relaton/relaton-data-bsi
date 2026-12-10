@@ -1,0 +1,69 @@
+---
+id: ISO105C082001Amd12006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO105-C08 : 2001 Textiles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests for colour fastness
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part C08: Colour fastness to domestic and commercial laundering using
+    a non-phosphate reference detergent incorporating a low temperature bleach activator'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO105-C08 : 2001 Textiles - Tests for colour fastness - Part C08: Colour
+    fastness to domestic and commercial laundering using a non-phosphate reference
+    detergent incorporating a low temperature bleach activator'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso105-c08-2001-textiles-tests-for-colour-fastness-part-c08-colour-fastness-to-domestic-and-commercial-laundering-using-a-non-phosphate-reference-detergent-incorporating-a-low-temperature-bleach-activator
+docidentifier:
+- content: ISO 105-C08:2001/Amd 1:2006
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '2006-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2001/Amd 1
+      content: ISO 105-C08

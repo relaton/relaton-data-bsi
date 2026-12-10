@@ -1,0 +1,80 @@
+---
+id: BSEN93322020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tests for geometrical properties of aggregates
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of particle size distribution. Test sieves, nominal size
+    of apertures
+  type: title-main
+- language: en
+  script: Latn
+  content: Tests for geometrical properties of aggregates - Determination of particle
+    size distribution. Test sieves, nominal size of apertures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tests-for-geometrical-properties-of-aggregates-determination-of-particle-size-distribution-test-sieves-nominal-size-of-apertures-1
+docidentifier:
+- content: BS EN 933-2:2020
+  type: BSI
+  primary: true
+docnumber: '933'
+date:
+- type: published
+  from: '2020-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.15
+    text: Mineral materials and products
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: BS EN 933-2

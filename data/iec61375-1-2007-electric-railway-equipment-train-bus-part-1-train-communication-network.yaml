@@ -1,0 +1,63 @@
+---
+id: IEC6137512007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC61375-1 : 2007 Electric railway equipment. Train bus'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Train Communication network'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC61375-1 : 2007 Electric railway equipment. Train bus - Part 1: Train
+    Communication network'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec61375-1-2007-electric-railway-equipment-train-bus-part-1-train-communication-network
+docidentifier:
+- content: IEC 61375-1:2007
+  type: BSI
+  primary: true
+docnumber: '61375'
+date:
+- type: published
+  from: '2007-04-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC 61375-1

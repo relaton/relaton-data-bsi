@@ -1,0 +1,67 @@
+---
+id: ISO160702005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16070 : 2005 Petroleum and natural gas industries'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Downhole equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Lock mandrels and landing nipples
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO16070 : 2005 Petroleum and natural gas industries - Downhole equipment
+    - Lock mandrels and landing nipples'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16070-2005-petroleum-and-natural-gas-industries-downhole-equipment-lock-mandrels-and-landing-nipples
+docidentifier:
+- content: ISO 16070:2005
+  type: BSI
+  primary: true
+docnumber: '16070'
+date:
+- type: published
+  from: '2005-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 16070

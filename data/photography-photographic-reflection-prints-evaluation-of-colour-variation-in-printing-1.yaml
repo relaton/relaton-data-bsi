@@ -1,0 +1,63 @@
+---
+id: ISOTS2079122021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photography. Photographic reflection prints
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation of colour variation in printing
+  type: title-main
+- language: en
+  script: Latn
+  content: Photography. Photographic reflection prints - Evaluation of colour variation
+    in printing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/photography-photographic-reflection-prints-evaluation-of-colour-variation-in-printing-1
+docidentifier:
+- content: ISO/TS 20791-2:2021
+  type: BSI
+  primary: true
+docnumber: '20791'
+date:
+- type: published
+  from: '2021-10-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/TS 20791-2

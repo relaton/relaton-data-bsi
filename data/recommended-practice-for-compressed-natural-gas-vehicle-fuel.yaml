@@ -1,0 +1,58 @@
+---
+id: SAEJ1616_2017032017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recommended Practice For Compressed Natural Gas Vehicle Fuel
+  type: title-main
+- language: en
+  script: Latn
+  content: Recommended Practice For Compressed Natural Gas Vehicle Fuel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/recommended-practice-for-compressed-natural-gas-vehicle-fuel
+docidentifier:
+- content: SAE J1616_201703:2017
+  type: BSI
+  primary: true
+docnumber: '1616'
+date:
+- type: published
+  from: '2017-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE J1616_201703

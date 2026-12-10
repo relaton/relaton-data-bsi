@@ -1,0 +1,57 @@
+---
+id: ASTMUOP51600
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sampling and Handling of Gasolines, Distillate Fuels and C3-C4 Fractions
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling and Handling of Gasolines, Distillate Fuels and C3-C4 Fractions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sampling-and-handling-of-gasolines-distillate-fuels-and-c3-c4-fractions
+docidentifier:
+- content: ASTM UOP516 - 00
+  type: BSI
+  primary: true
+docnumber: '516'
+date:
+- type: published
+  from: '2002-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.35
+    text: Gas cylinders
+  structuredidentifier:
+  - project_number:
+      content: ASTM UOP516 - 00

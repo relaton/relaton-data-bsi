@@ -1,0 +1,81 @@
+---
+id: BSISO2230812021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cork bark selected as bottling product
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sensory evaluation. Methodology for sensory evaluation by soaking
+  type: title-main
+- language: en
+  script: Latn
+  content: Cork bark selected as bottling product - Sensory evaluation. Methodology
+    for sensory evaluation by soaking
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cork-bark-selected-as-bottling-product-sensory-evaluation-methodology-for-sensory-evaluation-by-soaking
+docidentifier:
+- content: BS ISO 22308-1:2021
+  type: BSI
+  primary: true
+docnumber: '22308'
+date:
+- type: published
+  from: '2021-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.240'
+    text: Sensory analysis
+  - code: '79.100'
+    text: Cork and cork products
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS ISO 22308-1

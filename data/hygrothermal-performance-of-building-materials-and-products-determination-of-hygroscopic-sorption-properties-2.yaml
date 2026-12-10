@@ -1,0 +1,60 @@
+---
+id: ISO125712013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building materials and products. Determination
+    of hygroscopic sorption properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building materials and products. Determination
+    of hygroscopic sorption properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hygrothermal-performance-of-building-materials-and-products-determination-of-hygroscopic-sorption-properties-2
+docidentifier:
+- content: ISO 12571:2013
+  type: BSI
+  primary: true
+docnumber: '12571'
+date:
+- type: published
+  from: '2013-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.01
+    text: Construction materials in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 12571

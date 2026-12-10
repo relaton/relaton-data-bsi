@@ -1,0 +1,79 @@
+---
+id: BSEN224362005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Non-metallic materials. Structural adhesives. Test method
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of shear stress and shear strain
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Non-metallic materials. Structural adhesives. Test method
+    - Determination of shear stress and shear strain
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-non-metallic-materials-structural-adhesives-test-method-determination-of-shear-stress-and-shear-strain
+docidentifier:
+- content: BS EN 2243-6:2005
+  type: BSI
+  primary: true
+docnumber: '2243'
+date:
+- type: published
+  from: '2005-11-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.50
+    text: Adhesives
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS EN 2243-6

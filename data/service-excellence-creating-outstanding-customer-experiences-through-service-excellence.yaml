@@ -1,0 +1,80 @@
+---
+id: PDCENTS168802015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Service excellence. Creating outstanding customer experiences through service
+    excellence
+  type: title-main
+- language: en
+  script: Latn
+  content: Service excellence. Creating outstanding customer experiences through service
+    excellence
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/service-excellence-creating-outstanding-customer-experiences-through-service-excellence
+docidentifier:
+- content: PD CEN/TS 16880:2015
+  type: BSI
+  primary: true
+docnumber: '16880'
+date:
+- type: published
+  from: '2015-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.080.01
+    text: Services in general
+  - code: 03.100.99
+    text: Other standards related to company organization and management
+  - code: 03.120.99
+    text: Other standards related to quality
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: PD CEN/TS 16880

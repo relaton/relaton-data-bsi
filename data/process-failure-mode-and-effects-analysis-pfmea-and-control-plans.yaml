@@ -1,0 +1,62 @@
+---
+id: SAEAS13004A2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Process Failure Mode And Effects Analysis (Pfmea) And Control Plans
+  type: title-main
+- language: en
+  script: Latn
+  content: Process Failure Mode And Effects Analysis (Pfmea) And Control Plans
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/process-failure-mode-and-effects-analysis-pfmea-and-control-plans
+docidentifier:
+- content: SAE AS 13004A:2024
+  type: BSI
+  primary: true
+docnumber: '13004'
+date:
+- type: published
+  from: '2024-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.50
+    text: Production. Production management
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 13004A

@@ -1,0 +1,67 @@
+---
+id: IEC615021999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 61502 Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pressurized water reactors
+  type: title-main
+- language: en
+  script: Latn
+  content: Vibration monitoring of internal structures
+  type: title-part
+- language: en
+  script: Latn
+  content: IEC 61502 Nuclear power plants - Pressurized water reactors - Vibration
+    monitoring of internal structures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-61502-nuclear-power-plants-pressurized-water-reactors-vibration-monitoring-of-internal-structures
+docidentifier:
+- content: IEC 61502:1999
+  type: BSI
+  primary: true
+docnumber: '61502'
+date:
+- type: published
+  from: '1999-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: IEC 61502

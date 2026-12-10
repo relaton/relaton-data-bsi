@@ -1,0 +1,65 @@
+---
+id: ISO688722017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbiology of the food chain. Preparation of test samples, initial suspension
+    and decimal dilutions for microbiological examination
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specific rules for the preparation of meat and meat products
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbiology of the food chain. Preparation of test samples, initial suspension
+    and decimal dilutions for microbiological examination - Specific rules for the
+    preparation of meat and meat products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microbiology-of-the-food-chain-preparation-of-test-samples-initial-suspension-and-decimal-dilutions-for-microbiological-examination-specific-rules-for-the-preparation-of-meat-and-meat-products-1
+docidentifier:
+- content: ISO 6887-2:2017
+  type: BSI
+  primary: true
+docnumber: '6887'
+date:
+- type: published
+  from: '2017-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 6887-2

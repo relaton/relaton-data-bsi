@@ -1,0 +1,58 @@
+---
+id: SAEAMS2745B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Induction Hardening Of Steel Parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Induction Hardening Of Steel Parts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/induction-hardening-of-steel-parts
+docidentifier:
+- content: SAE AMS 2745B:2024
+  type: BSI
+  primary: true
+docnumber: '2745'
+date:
+- type: published
+  from: '2024-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 2745B

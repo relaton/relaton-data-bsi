@@ -1,0 +1,76 @@
+---
+id: BSENISO203612015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Liquid pumps and pump units. Noise test code. Grades 2 and 3 of accuracy
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquid pumps and pump units. Noise test code. Grades 2 and 3 of accuracy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/liquid-pumps-and-pump-units-noise-test-code-grades-2-and-3-of-accuracy-1
+docidentifier:
+- content: BS EN ISO 20361:2015
+  type: BSI
+  primary: true
+docnumber: '20361'
+date:
+- type: published
+  from: '2017-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: '23.080'
+    text: Pumps
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: BS EN ISO 20361

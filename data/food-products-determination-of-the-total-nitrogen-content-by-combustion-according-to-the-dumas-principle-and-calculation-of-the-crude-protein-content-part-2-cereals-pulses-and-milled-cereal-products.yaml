@@ -1,0 +1,67 @@
+---
+id: ISOTS1663422009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Food products. Determination of the total nitrogen content by combustion
+    according to the Dumas principle and calculation of the crude protein content
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Cereals, pulses and milled cereal products'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Food products. Determination of the total nitrogen content by combustion
+    according to the Dumas principle and calculation of the crude protein content
+    - Part 2: Cereals, pulses and milled cereal products'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/food-products-determination-of-the-total-nitrogen-content-by-combustion-according-to-the-dumas-principle-and-calculation-of-the-crude-protein-content-part-2-cereals-pulses-and-milled-cereal-products
+docidentifier:
+- content: ISO/TS 16634-2:2009
+  type: BSI
+  primary: true
+docnumber: '16634'
+date:
+- type: published
+  from: '2009-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO/TS 16634-2

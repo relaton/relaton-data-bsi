@@ -1,0 +1,64 @@
+---
+id: ISO132262005COR12007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13226 Rubber
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standard reference elastomers (SREs) for characterizing the effect of liquids
+    on vulcanized rubbers
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 13226 Rubber - Standard reference elastomers (SREs) for characterizing
+    the effect of liquids on vulcanized rubbers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13226-rubber-standard-reference-elastomers-sres-for-characterizing-the-effect-of-liquids-on-vulcanized-rubbers
+docidentifier:
+- content: ISO 13226:2005/COR 1:2007
+  type: BSI
+  primary: true
+docnumber: '13226'
+date:
+- type: published
+  from: '2007-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: 2005/COR 1
+      content: ISO 13226

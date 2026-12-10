@@ -1,0 +1,63 @@
+---
+id: ISO1052442008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10524-4 : 2008 Pressure regulators for use with medical gases'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 4. Low-pressure regulators
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO10524-4 : 2008 Pressure regulators for use with medical gases - Part
+    4. Low-pressure regulators'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10524-4-2008-pressure-regulators-for-use-with-medical-gases-part-4-low-pressure-regulators
+docidentifier:
+- content: ISO 10524-4:2008
+  type: BSI
+  primary: true
+docnumber: '10524'
+date:
+- type: published
+  from: '2008-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 10524-4

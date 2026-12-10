@@ -1,0 +1,58 @@
+---
+id: ISO90582008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9058 : 2008 Glass containers. Standard tolerances for bottles'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9058 : 2008 Glass containers. Standard tolerances for bottles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9058-2008-glass-containers-standard-tolerances-for-bottles
+docidentifier:
+- content: ISO 9058:2008
+  type: BSI
+  primary: true
+docnumber: '9058'
+date:
+- type: published
+  from: '2008-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.100'
+    text: Bottles. Pots. Jars
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 9058

@@ -1,0 +1,85 @@
+---
+id: 2530507446DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60761-1 Radiation protection instrumentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for continuous monitoring of radioactivity in gaseous effluents
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN IEC 60761-1 Radiation protection instrumentation - Equipment for
+    continuous monitoring of radioactivity in gaseous effluents - Part 1: General
+    requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60761-1-radiation-protection-instrumentation-equipment-for-continuous-monitoring-of-radioactivity-in-gaseous-effluents-part-1-general-requirements-1
+docidentifier:
+- content: 25/30507446 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2024-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      content: 25/30507446 DC

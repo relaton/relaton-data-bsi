@@ -1,0 +1,63 @@
+---
+id: ISO1318012026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre-reinforced cementitious composites (FRCCs). Direct tensile test method
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: Strain hardening FRCCs"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fibre-reinforced cementitious composites (FRCCs). Direct tensile test
+    method — - Part 1: Strain hardening FRCCs'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fibre-reinforced-cementitious-composites-frccs-direct-tensile-test-method-part-1-strain-hardening-frccs
+docidentifier:
+- content: ISO 13180-1:2026
+  type: BSI
+  primary: true
+docnumber: '13180'
+date:
+- type: published
+  from: '2026-05-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.40
+    text: Products in fibre-reinforced cement
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 13180-1

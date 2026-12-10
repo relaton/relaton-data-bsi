@@ -1,0 +1,81 @@
+---
+id: BSEN13126152008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building hardware. Requirements and test methods for windows and doors
+    height windows
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rollers for horizontal sliding and sliding folding windows and doors
+  type: title-main
+- language: en
+  script: Latn
+  content: Building hardware. Requirements and test methods for windows and doors
+    height windows - Rollers for horizontal sliding and sliding folding windows and
+    doors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-hardware-requirements-and-test-methods-for-windows-and-doors-height-windows-rollers-for-horizontal-sliding-and-sliding-folding-windows-and-doors
+docidentifier:
+- content: BS EN 13126-15:2008
+  type: BSI
+  primary: true
+docnumber: '13126'
+date:
+- type: published
+  from: '2008-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '91.190'
+    text: Building accessories
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: BS EN 13126-15

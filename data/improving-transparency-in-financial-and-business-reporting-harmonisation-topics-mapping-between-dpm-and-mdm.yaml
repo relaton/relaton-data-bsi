@@ -1,0 +1,66 @@
+---
+id: CWA1674452014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Improving transparency in financial and business reporting. Harmonisation
+    topics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mapping between DPM and MDM
+  type: title-main
+- language: en
+  script: Latn
+  content: Improving transparency in financial and business reporting. Harmonisation
+    topics - Mapping between DPM and MDM
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/improving-transparency-in-financial-and-business-reporting-harmonisation-topics-mapping-between-dpm-and-mdm
+docidentifier:
+- content: CWA 16744-5:2014
+  type: BSI
+  primary: true
+docnumber: '16744'
+date:
+- type: published
+  from: '2014-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.40
+    text: IT applications in banking
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: CWA 16744-5

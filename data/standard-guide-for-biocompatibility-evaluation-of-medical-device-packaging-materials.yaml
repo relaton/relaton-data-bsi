@@ -1,0 +1,61 @@
+---
+id: ASTMF247520
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Biocompatibility Evaluation of Medical Device Packaging
+    Materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Biocompatibility Evaluation of Medical Device Packaging
+    Materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-biocompatibility-evaluation-of-medical-device-packaging-materials
+docidentifier:
+- content: ASTM F2475 - 20
+  type: BSI
+  primary: true
+docnumber: '2475'
+date:
+- type: published
+  from: '2020-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.120.99
+    text: Other standards related to pharmaceutics
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2475 - 20

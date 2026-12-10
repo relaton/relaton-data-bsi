@@ -1,0 +1,60 @@
+---
+id: SAEJ3052_2017052017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Brake Hydraulic Component Flow Rate Measurement For High Differential Pressure
+    (>5 Bar)
+  type: title-main
+- language: en
+  script: Latn
+  content: Brake Hydraulic Component Flow Rate Measurement For High Differential Pressure
+    (>5 Bar)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/brake-hydraulic-component-flow-rate-measurement-for-high-differential-pressure-5-bar
+docidentifier:
+- content: SAE J3052_201705:2017
+  type: BSI
+  primary: true
+docnumber: '3052'
+date:
+- type: published
+  from: '2017-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE J3052_201705

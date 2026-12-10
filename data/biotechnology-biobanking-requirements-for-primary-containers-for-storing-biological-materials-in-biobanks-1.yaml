@@ -1,0 +1,60 @@
+---
+id: ISO200702025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Biotechnology. Biobanking. Requirements for primary containers for storing
+    biological materials in biobanks
+  type: title-main
+- language: en
+  script: Latn
+  content: Biotechnology. Biobanking. Requirements for primary containers for storing
+    biological materials in biobanks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/biotechnology-biobanking-requirements-for-primary-containers-for-storing-biological-materials-in-biobanks-1
+docidentifier:
+- content: ISO 20070:2025
+  type: BSI
+  primary: true
+docnumber: '20070'
+date:
+- type: published
+  from: '2025-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.080'
+    text: Biology. Botany. Zoology
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 20070

@@ -1,0 +1,65 @@
+---
+id: ISOIECTR1454342002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Home Electronic System (HES) Architecture
+  type: title-intro
+- language: en
+  script: Latn
+  content: Home and building automation in a mixed-use building
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Home Electronic System (HES) Architecture - Home
+    and building automation in a mixed-use building
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-home-electronic-system-hes-architecture-home-and-building-automation-in-a-mixed-use-building
+docidentifier:
+- content: ISO/IEC TR 14543-4:2002
+  type: BSI
+  primary: true
+docnumber: '14543'
+date:
+- type: published
+  from: '2002-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO/IEC TR 14543-4

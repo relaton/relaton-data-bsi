@@ -1,0 +1,74 @@
+---
+id: BS35051962
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for unplasticized PVC pipe (type 1420) for cold water supply
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for unplasticized PVC pipe (type 1420) for cold water supply
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-unplasticized-pvc-pipe-type-1420-for-cold-water-supply
+docidentifier:
+- content: BS 3505:1962
+  type: BSI
+  primary: true
+docnumber: '3505'
+date:
+- type: published
+  from: '1962-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1962'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+  - project_number:
+      origyr: '1962'
+      content: BS 3505

@@ -1,0 +1,64 @@
+---
+id: ISO16000422023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Indoor air.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 42: Measurement of the particle number concentration by condensation
+    particle counters'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Indoor air. - Part 42: Measurement of the particle number concentration
+    by condensation particle counters'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/indoor-air-part-42-measurement-of-the-particle-number-concentration-by-condensation-particle-counters
+docidentifier:
+- content: ISO 16000-42:2023
+  type: BSI
+  primary: true
+docnumber: '16000'
+date:
+- type: published
+  from: '2023-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 16000-42

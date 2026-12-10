@@ -1,0 +1,60 @@
+---
+id: ISOTR158012017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Document management. Electronically stored information. Recommendations
+    for trustworthiness and reliability
+  type: title-main
+- language: en
+  script: Latn
+  content: Document management. Electronically stored information. Recommendations
+    for trustworthiness and reliability
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/document-management-electronically-stored-information-recommendations-for-trustworthiness-and-reliability-1
+docidentifier:
+- content: ISO/TR 15801:2017
+  type: BSI
+  primary: true
+docnumber: '15801'
+date:
+- type: published
+  from: '2017-05-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO/TR 15801

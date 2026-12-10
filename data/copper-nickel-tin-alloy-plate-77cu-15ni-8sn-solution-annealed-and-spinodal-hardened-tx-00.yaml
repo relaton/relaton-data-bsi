@@ -1,0 +1,60 @@
+---
+id: SAEAMS45952018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper Nickel Tin Alloy Plate 77Cu ? 15Ni ? 8Sn Solution Annealed And Spinodal
+    Hardened (Tx 00)
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper Nickel Tin Alloy Plate 77Cu ? 15Ni ? 8Sn Solution Annealed And Spinodal
+    Hardened (Tx 00)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-nickel-tin-alloy-plate-77cu-15ni-8sn-solution-annealed-and-spinodal-hardened-tx-00
+docidentifier:
+- content: SAE AMS 4595:2018
+  type: BSI
+  primary: true
+docnumber: '4595'
+date:
+- type: published
+  from: '2018-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.15
+    text: Non-ferrous alloys in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 4595

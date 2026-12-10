@@ -1,0 +1,66 @@
+---
+id: SAEAMS4916M2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy Sheet, Strip, And Plate 8Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1Mo
+  type: title-main
+- language: en
+  script: Latn
+  content: 1V Duplex Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Titanium Alloy Sheet, Strip, And Plate 8Al - 1Mo - 1V Duplex Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-sheet-strip-and-plate-8al-1mo-1v-duplex-annealed
+docidentifier:
+- content: SAE AMS 4916M:2022
+  type: BSI
+  primary: true
+docnumber: '4916'
+date:
+- type: published
+  from: '2022-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4916M

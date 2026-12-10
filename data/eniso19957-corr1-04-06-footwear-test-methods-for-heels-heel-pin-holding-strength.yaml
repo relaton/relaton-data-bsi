@@ -1,0 +1,67 @@
+---
+id: ENISO199572004AC2006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ENISO19957 / CORR1 (04/06) Footwear
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for heels
+  type: title-main
+- language: en
+  script: Latn
+  content: Heel pin holding strength
+  type: title-part
+- language: en
+  script: Latn
+  content: ENISO19957 / CORR1 (04/06) Footwear - Test methods for heels - Heel pin
+    holding strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/eniso19957-corr1-04-06-footwear-test-methods-for-heels-heel-pin-holding-strength
+docidentifier:
+- content: EN ISO 19957:2004/AC:2006
+  type: BSI
+  primary: true
+docnumber: '19957'
+date:
+- type: published
+  from: '2006-04-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '61.060'
+    text: Footwear
+  structuredidentifier:
+  - project_number:
+      origyr: 2004/AC
+      content: EN ISO 19957

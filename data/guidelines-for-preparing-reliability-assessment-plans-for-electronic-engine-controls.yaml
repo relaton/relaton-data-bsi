@@ -1,0 +1,60 @@
+---
+id: SAEARP5890B2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines For Preparing Reliability Assessment Plans For Electronic Engine
+    Controls
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines For Preparing Reliability Assessment Plans For Electronic Engine
+    Controls
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-for-preparing-reliability-assessment-plans-for-electronic-engine-controls
+docidentifier:
+- content: SAE ARP 5890B:2018
+  type: BSI
+  primary: true
+docnumber: '5890'
+date:
+- type: published
+  from: '2018-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE ARP 5890B

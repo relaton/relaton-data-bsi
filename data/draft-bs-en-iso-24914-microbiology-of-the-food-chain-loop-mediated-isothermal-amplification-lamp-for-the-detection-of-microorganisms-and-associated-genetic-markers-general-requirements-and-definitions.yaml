@@ -1,0 +1,84 @@
+---
+id: 2530488047DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN ISO 24914 Microbiology of the food chain
+  type: title-intro
+- language: en
+  script: Latn
+  content: Loop-mediated isothermal amplification (LAMP) for the detection of microorganisms
+    and associated genetic markers
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements and definitions
+  type: title-part
+- language: en
+  script: Latn
+  content: Draft BS EN ISO 24914 Microbiology of the food chain - Loop-mediated isothermal
+    amplification (LAMP) for the detection of microorganisms and associated genetic
+    markers - General requirements and definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-iso-24914-microbiology-of-the-food-chain-loop-mediated-isothermal-amplification-lamp-for-the-detection-of-microorganisms-and-associated-genetic-markers-general-requirements-and-definitions
+docidentifier:
+- content: 25/30488047 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-04-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - project_number:
+      content: 25/30488047 DC

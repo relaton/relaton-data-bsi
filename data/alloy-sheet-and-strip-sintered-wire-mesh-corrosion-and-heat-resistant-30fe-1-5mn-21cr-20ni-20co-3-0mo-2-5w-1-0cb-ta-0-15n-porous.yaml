@@ -1,0 +1,68 @@
+---
+id: SAEAMS7724D2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alloy Sheet And Strip, Sintered Wire Mesh, Corrosion And Heat Resistant
+    30Fe
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.5Mn
+  type: title-main
+- language: en
+  script: Latn
+  content: 21Cr -- 20Ni -- 20Co -- 3.0Mo -- 2.5W -- 1.0(Cb +Ta) -- 0.15N Porous
+  type: title-part
+- language: en
+  script: Latn
+  content: Alloy Sheet And Strip, Sintered Wire Mesh, Corrosion And Heat Resistant
+    30Fe - 1.5Mn - 21Cr - 20Ni - 20Co - 3.0Mo - 2.5W - 1.0(Cb +Ta) - 0.15N Porous
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alloy-sheet-and-strip-sintered-wire-mesh-corrosion-and-heat-resistant-30fe-1-5mn-21cr-20ni-20co-3-0mo-2-5w-1-0cb-ta-0-15n-porous
+docidentifier:
+- content: SAE AMS 7724D:2017
+  type: BSI
+  primary: true
+docnumber: '7724'
+date:
+- type: published
+  from: '2017-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 7724D

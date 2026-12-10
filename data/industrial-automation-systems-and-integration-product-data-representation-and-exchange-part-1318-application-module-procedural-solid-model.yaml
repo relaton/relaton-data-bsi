@@ -1,0 +1,64 @@
+---
+id: ISOTS1030313182008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Product data representation
+    and exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1318: Application module: Procedural solid model'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial automation systems and integration. Product data representation
+    and exchange - Part 1318: Application module: Procedural solid model'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-product-data-representation-and-exchange-part-1318-application-module-procedural-solid-model
+docidentifier:
+- content: ISO/TS 10303-1318:2008
+  type: BSI
+  primary: true
+docnumber: '10303'
+date:
+- type: published
+  from: '2008-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/TS 10303-1318

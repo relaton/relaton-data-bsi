@@ -1,0 +1,82 @@
+---
+id: 2530509508DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 20954-1 Digital cameras
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement method for image stabilization performance
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Optical systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 20954-1 Digital cameras — Measurement method for image stabilization
+    performance - Part 1: Optical systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-20954-1-digital-cameras-measurement-method-for-image-stabilization-performance-part-1-optical-systems
+docidentifier:
+- content: 25/30509508 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-09-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+  - project_number:
+      content: 25/30509508 DC

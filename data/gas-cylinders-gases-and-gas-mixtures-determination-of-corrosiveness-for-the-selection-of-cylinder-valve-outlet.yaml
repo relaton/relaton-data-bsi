@@ -1,0 +1,62 @@
+---
+id: ISO133382022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas cylinders. Gases and gas mixtures. Determination of corrosiveness for
+    the selection of cylinder valve outlet
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas cylinders. Gases and gas mixtures. Determination of corrosiveness for
+    the selection of cylinder valve outlet
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-cylinders-gases-and-gas-mixtures-determination-of-corrosiveness-for-the-selection-of-cylinder-valve-outlet
+docidentifier:
+- content: ISO 13338:2022
+  type: BSI
+  primary: true
+docnumber: '13338'
+date:
+- type: published
+  from: '2022-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.35
+    text: Gas cylinders
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 13338

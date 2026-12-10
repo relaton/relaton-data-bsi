@@ -1,0 +1,58 @@
+---
+id: SAEJ1380_2020112020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Measurement Of Highway Truck And Bus Tire Rolling Resistance
+  type: title-main
+- language: en
+  script: Latn
+  content: The Measurement Of Highway Truck And Bus Tire Rolling Resistance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/the-measurement-of-highway-truck-and-bus-tire-rolling-resistance
+docidentifier:
+- content: SAE J1380_202011:2020
+  type: BSI
+  primary: true
+docnumber: '1380'
+date:
+- type: published
+  from: '2020-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J1380_202011

@@ -1,0 +1,67 @@
+---
+id: ISO232062005COR12007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 23206 CORR1 Agricultural wheeled tractors and attachments
+  type: title-intro
+- language: en
+  script: Latn
+  content: Front loaders
+  type: title-main
+- language: en
+  script: Latn
+  content: Carriages for attachments
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 23206 CORR1 Agricultural wheeled tractors and attachments - Front loaders
+    - Carriages for attachments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-23206-corr1-agricultural-wheeled-tractors-and-attachments-front-loaders-carriages-for-attachments
+docidentifier:
+- content: ISO 23206:2005/COR 1:2007
+  type: BSI
+  primary: true
+docnumber: '23206'
+date:
+- type: published
+  from: '2007-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: 2005/COR 1
+      content: ISO 23206

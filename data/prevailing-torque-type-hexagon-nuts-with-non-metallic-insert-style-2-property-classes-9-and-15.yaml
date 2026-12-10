@@ -1,0 +1,60 @@
+---
+id: ISO70412012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Prevailing torque type hexagon nuts (with non-metallic insert), style 2.
+    Property classes 9 and 12
+  type: title-main
+- language: en
+  script: Latn
+  content: Prevailing torque type hexagon nuts (with non-metallic insert), style 2.
+    Property classes 9 and 12
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/prevailing-torque-type-hexagon-nuts-with-non-metallic-insert-style-2-property-classes-9-and-15
+docidentifier:
+- content: ISO 7041:2012
+  type: BSI
+  primary: true
+docnumber: '7041'
+date:
+- type: published
+  from: '2012-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 7041

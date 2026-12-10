@@ -1,0 +1,62 @@
+---
+id: ISO230182022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Group-averaged neutron and gamma-ray cross sections for radiation protection
+    and shielding calculations for nuclear reactors
+  type: title-main
+- language: en
+  script: Latn
+  content: Group-averaged neutron and gamma-ray cross sections for radiation protection
+    and shielding calculations for nuclear reactors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/group-averaged-neutron-and-gamma-ray-cross-sections-for-radiation-protection-and-shielding-calculations-for-nuclear-reactors
+docidentifier:
+- content: ISO 23018:2022
+  type: BSI
+  primary: true
+docnumber: '23018'
+date:
+- type: published
+  from: '2022-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: 27.120.10
+    text: Reactor engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 23018

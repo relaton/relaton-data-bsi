@@ -1,0 +1,71 @@
+---
+id: ISO1501222008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15012 : 2008 Health and safety in welding and allied processes'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements, testing and marking of equipment for air filtration
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 2:Determination of the minimum air volume flow rate of captor hoods
+    and nozzles
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15012 : 2008 Health and safety in welding and allied processes - Requirements,
+    testing and marking of equipment for air filtration - Part 2:Determination of
+    the minimum air volume flow rate of captor hoods and nozzles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15012-2008-health-and-safety-in-welding-and-allied-processes-requirements-testing-and-marking-of-equipment-for-air-filtration-part-2-determination-of-the-minimum-air-volume-flow-rate-of-captor-hoods-and-nozzles
+docidentifier:
+- content: ISO 15012-2:2008
+  type: BSI
+  primary: true
+docnumber: '15012'
+date:
+- type: published
+  from: '2008-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 15012-2

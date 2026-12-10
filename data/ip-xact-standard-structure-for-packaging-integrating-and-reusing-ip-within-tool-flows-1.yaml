@@ -1,0 +1,78 @@
+---
+id: BSIEC6201442025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IP-XACT, Standard Structure for Packaging, Integrating, and Reusing IP
+    within Tool Flows
+  type: title-main
+- language: en
+  script: Latn
+  content: IP-XACT, Standard Structure for Packaging, Integrating, and Reusing IP
+    within Tool Flows
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ip-xact-standard-structure-for-packaging-integrating-and-reusing-ip-within-tool-flows-1
+docidentifier:
+- content: BS IEC 62014-4:2025
+  type: BSI
+  primary: true
+docnumber: '62014'
+date:
+- type: published
+  from: '2026-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: BS IEC 62014-4

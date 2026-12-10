@@ -1,0 +1,82 @@
+---
+id: PDIECPAS631512018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement procedure for the assessment of specific absorption rate of
+    human exposure to radio frequency fields from hand-held and body-mounted wireless
+    communication devices. Vector measurement-based systems (Frequency range of 30
+    MHz to 6…
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement procedure for the assessment of specific absorption rate of
+    human exposure to radio frequency fields from hand-held and body-mounted wireless
+    communication devices. Vector measurement-based systems (Frequency range of 30
+    MHz to 6…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-procedure-for-the-assessment-of-specific-absorption-rate-of-human-exposure-to-radio-frequency-fields-from-hand-held-and-body-mounted-wireless-communication-devices-vector-measurement-based-systems-frequency-range-of-30-mhz-to-6
+docidentifier:
+- content: PD IEC PAS 63151:2018
+  type: BSI
+  primary: true
+docnumber: '63151'
+date:
+- type: published
+  from: '2018-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: PD IEC/PAS 63151

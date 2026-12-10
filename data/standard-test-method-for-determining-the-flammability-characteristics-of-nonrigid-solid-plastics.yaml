@@ -1,0 +1,61 @@
+---
+id: ASTMD480420
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Determining the Flammability Characteristics of
+    Nonrigid Solid Plastics
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Determining the Flammability Characteristics of
+    Nonrigid Solid Plastics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-determining-the-flammability-characteristics-of-nonrigid-solid-plastics
+docidentifier:
+- content: ASTM D4804 - 20
+  type: BSI
+  primary: true
+docnumber: '4804'
+date:
+- type: published
+  from: '2020-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM D4804 - 20

@@ -1,0 +1,60 @@
+---
+id: ISO24182002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO2418 : 2002 Leather- Chemical, physical and mechanical and fastness
+    tests- Sampling location'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO2418 : 2002 Leather- Chemical, physical and mechanical and fastness
+    tests- Sampling location'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso2418-2002-leather-chemical-physical-and-mechanical-and-fastness-tests-sampling-location
+docidentifier:
+- content: ISO 2418:2002
+  type: BSI
+  primary: true
+docnumber: '2418'
+date:
+- type: published
+  from: '2002-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.140.30
+    text: Leather and furs
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 2418

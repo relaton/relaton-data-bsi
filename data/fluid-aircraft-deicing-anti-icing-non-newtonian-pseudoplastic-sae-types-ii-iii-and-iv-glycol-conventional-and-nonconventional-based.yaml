@@ -1,0 +1,60 @@
+---
+id: SAEAMS14281A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fluid, Aircraft Deicing/Anti-Icing, Non-Newtonian (Pseudoplastic), Sae
+    Types Ii, Iii, And Iv Glycol (Conventional And Nonconventional) Based
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid, Aircraft Deicing/Anti-Icing, Non-Newtonian (Pseudoplastic), Sae
+    Types Ii, Iii, And Iv Glycol (Conventional And Nonconventional) Based
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fluid-aircraft-deicing-anti-icing-non-newtonian-pseudoplastic-sae-types-ii-iii-and-iv-glycol-conventional-and-nonconventional-based
+docidentifier:
+- content: SAE AMS 1428/1A:2023
+  type: BSI
+  primary: true
+docnumber: '1428'
+date:
+- type: published
+  from: '2023-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 1428/1A

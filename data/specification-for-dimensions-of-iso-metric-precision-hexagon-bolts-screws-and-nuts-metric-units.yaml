@@ -1,0 +1,76 @@
+---
+id: BS36921963
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for dimensions of ISO metric precision hexagon bolts, screws
+    and nuts. Metric units
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for dimensions of ISO metric precision hexagon bolts, screws
+    and nuts. Metric units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-dimensions-of-iso-metric-precision-hexagon-bolts-screws-and-nuts-metric-units
+docidentifier:
+- content: BS 3692:1963
+  type: BSI
+  primary: true
+docnumber: '3692'
+date:
+- type: published
+  from: '1963-12-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1963'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '1963'
+      content: BS 3692

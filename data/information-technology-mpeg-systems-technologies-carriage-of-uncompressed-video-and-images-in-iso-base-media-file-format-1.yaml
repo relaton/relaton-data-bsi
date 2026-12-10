@@ -1,0 +1,63 @@
+---
+id: ISOIEC23001172024A12025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. MPEG systems technologies
+  type: title-intro
+- language: en
+  script: Latn
+  content: Carriage of uncompressed video and images in ISO base media file format
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. MPEG systems technologies - Carriage of uncompressed
+    video and images in ISO base media file format
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-mpeg-systems-technologies-carriage-of-uncompressed-video-and-images-in-iso-base-media-file-format-1
+docidentifier:
+- content: ISO/IEC 23001-17:2024+A1:2025
+  type: BSI
+  primary: true
+docnumber: '23001'
+date:
+- type: published
+  from: '2025-07-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  structuredidentifier:
+  - project_number:
+      origyr: 2024+A1
+      content: ISO/IEC 23001-17

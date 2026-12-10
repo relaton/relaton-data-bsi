@@ -1,0 +1,60 @@
+---
+id: SAEMA2536A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gasket, Metal C-Ring, Face Seal, Internal Pressure, Uns N07750, Silver
+    Plated, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Gasket, Metal C-Ring, Face Seal, Internal Pressure, Uns N07750, Silver
+    Plated, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gasket-metal-c-ring-face-seal-internal-pressure-uns-n07750-silver-plated-metric
+docidentifier:
+- content: SAE MA 2536A:2018
+  type: BSI
+  primary: true
+docnumber: '2536'
+date:
+- type: published
+  from: '1991-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE MA 2536A

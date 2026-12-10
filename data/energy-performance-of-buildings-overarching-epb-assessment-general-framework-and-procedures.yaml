@@ -1,0 +1,63 @@
+---
+id: ISO5200012017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings.Overarching EPB assessment
+  type: title-intro
+- language: en
+  script: Latn
+  content: General framework and procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy performance of buildings.Overarching EPB assessment - General framework
+    and procedures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/energy-performance-of-buildings-overarching-epb-assessment-general-framework-and-procedures
+docidentifier:
+- content: ISO 52000-1:2017
+  type: BSI
+  primary: true
+docnumber: '52000'
+date:
+- type: published
+  from: '2017-06-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 52000-1

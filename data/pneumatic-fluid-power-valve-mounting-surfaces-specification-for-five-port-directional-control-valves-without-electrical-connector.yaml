@@ -1,0 +1,80 @@
+---
+id: BS738911990
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pneumatic fluid power valve mounting surfaces
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for five-port directional control valves (without electrical
+    connector)
+  type: title-main
+- language: en
+  script: Latn
+  content: Pneumatic fluid power valve mounting surfaces - Specification for five-port
+    directional control valves (without electrical connector)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pneumatic-fluid-power-valve-mounting-surfaces-specification-for-five-port-directional-control-valves-without-electrical-connector
+docidentifier:
+- content: BS 7389-1:1990
+  type: BSI
+  primary: true
+docnumber: '7389'
+date:
+- type: published
+  from: '1990-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.50
+    text: Control components
+  structuredidentifier:
+  - project_number:
+      origyr: '1990'
+      content: BS 7389-1

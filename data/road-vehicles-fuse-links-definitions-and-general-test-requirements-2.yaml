@@ -1,0 +1,62 @@
+---
+id: ISO882012014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Fuse-links
+  type: title-intro
+- language: en
+  script: Latn
+  content: Definitions and general test requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Fuse-links - Definitions and general test requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-fuse-links-definitions-and-general-test-requirements-2
+docidentifier:
+- content: ISO 8820-1:2014
+  type: BSI
+  primary: true
+docnumber: '8820'
+date:
+- type: published
+  from: '2014-11-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 8820-1

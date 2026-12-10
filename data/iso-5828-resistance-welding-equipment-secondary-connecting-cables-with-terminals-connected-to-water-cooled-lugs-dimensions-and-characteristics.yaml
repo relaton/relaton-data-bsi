@@ -1,0 +1,67 @@
+---
+id: ISO58282001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 5828 Resistance welding equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Secondary connecting cables with terminals connected to water-cooled lugs
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions and characteristics
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 5828 Resistance welding equipment - Secondary connecting cables with
+    terminals connected to water-cooled lugs - Dimensions and characteristics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-5828-resistance-welding-equipment-secondary-connecting-cables-with-terminals-connected-to-water-cooled-lugs-dimensions-and-characteristics
+docidentifier:
+- content: ISO 5828:2001
+  type: BSI
+  primary: true
+docnumber: '5828'
+date:
+- type: published
+  from: '2001-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 5828

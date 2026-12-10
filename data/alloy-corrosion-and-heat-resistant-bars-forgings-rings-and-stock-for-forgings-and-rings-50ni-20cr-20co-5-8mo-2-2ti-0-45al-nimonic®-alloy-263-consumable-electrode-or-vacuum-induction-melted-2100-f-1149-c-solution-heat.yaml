@@ -1,0 +1,71 @@
+---
+id: SAEAMS5886E2026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alloy, Corrosion- and Heat-Resistant, Bars, Forgings, Rings and Stock for
+    Forgings and Rings, 50Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 20Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 20Co -- 5.8Mo -- 2.2Ti -- 0.45Al (Nimonic® Alloy 263), Consumable Electrode
+    or Vacuum Induction Melted, 2100 °F (1149 °C) Solution Heat…
+  type: title-part
+- language: en
+  script: Latn
+  content: Alloy, Corrosion- and Heat-Resistant, Bars, Forgings, Rings and Stock for
+    Forgings and Rings, 50Ni - 20Cr - 20Co - 5.8Mo - 2.2Ti - 0.45Al (Nimonic® Alloy
+    263), Consumable Electrode or Vacuum Induction Melted, 2100 °F (1149 °C) Solution
+    Heat…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alloy-corrosion-and-heat-resistant-bars-forgings-rings-and-stock-for-forgings-and-rings-50ni-20cr-20co-5-8mo-2-2ti-0-45al-nimonic®-alloy-263-consumable-electrode-or-vacuum-induction-melted-2100-f-1149-c-solution-heat
+docidentifier:
+- content: SAE AMS5886E:2026
+  type: BSI
+  primary: true
+docnumber: '5886'
+date:
+- type: published
+  from: '2026-03-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: SAE AMS5886E

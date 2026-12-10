@@ -1,0 +1,60 @@
+---
+id: SAEAMS37841995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tape, Nylon, Loop
+  type: title-main
+- language: en
+  script: Latn
+  content: Tape, Nylon, Loop
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tape-nylon-loop
+docidentifier:
+- content: SAE AMS 3784:1995
+  type: BSI
+  primary: true
+docnumber: '3784'
+date:
+- type: published
+  from: '1995-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.01
+    text: Materials for aerospace construction in general
+  - code: 59.080.50
+    text: Ropes
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: SAE AMS 3784

@@ -1,0 +1,60 @@
+---
+id: SAEJ78_2021072021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Self-Drilling Tapping Screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel Self-Drilling Tapping Screws
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-self-drilling-tapping-screws
+docidentifier:
+- content: SAE J78_202107:2021
+  type: BSI
+  primary: true
+docnumber: '78'
+date:
+- type: published
+  from: '1983-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  - code: 43.060.10
+    text: Engine block and internal components
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J78_202107

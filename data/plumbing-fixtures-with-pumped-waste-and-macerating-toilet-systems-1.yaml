@@ -1,0 +1,58 @@
+---
+id: ASMEA112342013CSAB4592013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plumbing Fixtures with Pumped Waste and Macerating Toilet Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Plumbing Fixtures with Pumped Waste and Macerating Toilet Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plumbing-fixtures-with-pumped-waste-and-macerating-toilet-systems-1
+docidentifier:
+- content: ASME A112.3.4:2013/CSA B45.9:2013
+  type: BSI
+  primary: true
+docnumber: '112'
+date:
+- type: published
+  from: '2013-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 2013/CSA B45.9
+      content: ASME A112.3.4

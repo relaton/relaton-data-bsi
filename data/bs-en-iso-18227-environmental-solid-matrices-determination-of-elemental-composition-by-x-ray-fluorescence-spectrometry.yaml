@@ -1,0 +1,78 @@
+---
+id: 2430463762DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 18227 Environmental solid matrices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of elemental composition by X-ray fluorescence spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 18227 Environmental solid matrices - Determination of elemental
+    composition by X-ray fluorescence spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-18227-environmental-solid-matrices-determination-of-elemental-composition-by-x-ray-fluorescence-spectrometry
+docidentifier:
+- content: 24/30463762 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-09-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      content: 24/30463762 DC

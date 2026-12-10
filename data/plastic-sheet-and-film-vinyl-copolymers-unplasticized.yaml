@@ -1,0 +1,58 @@
+---
+id: SAEAMS3529B2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastic Sheet And Film, Vinyl Copolymers Unplasticized
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastic Sheet And Film, Vinyl Copolymers Unplasticized
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastic-sheet-and-film-vinyl-copolymers-unplasticized
+docidentifier:
+- content: SAE AMS 3529B:2015
+  type: BSI
+  primary: true
+docnumber: '3529'
+date:
+- type: published
+  from: '2015-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AMS 3529B

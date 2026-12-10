@@ -1,0 +1,64 @@
+---
+id: ISO2406812021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building and civil engineering sealants. Determination of the degree of
+    cure
+  type: title-intro
+- language: en
+  script: Latn
+  content: Build-up of tensile properties in dumbbell-shaped specimens
+  type: title-main
+- language: en
+  script: Latn
+  content: Building and civil engineering sealants. Determination of the degree of
+    cure - Build-up of tensile properties in dumbbell-shaped specimens
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-and-civil-engineering-sealants-determination-of-the-degree-of-cure-build-up-of-tensile-properties-in-dumbbell-shaped-specimens-1
+docidentifier:
+- content: ISO 24068-1:2021
+  type: BSI
+  primary: true
+docnumber: '24068'
+date:
+- type: published
+  from: '2021-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.50
+    text: Binders. Sealing materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 24068-1

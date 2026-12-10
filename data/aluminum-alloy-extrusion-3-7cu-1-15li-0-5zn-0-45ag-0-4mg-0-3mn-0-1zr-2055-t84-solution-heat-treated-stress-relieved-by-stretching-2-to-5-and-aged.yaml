@@ -1,0 +1,66 @@
+---
+id: SAEAMS4257A2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extrusion, 3.7Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.15Li
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.5Zn -- 0.45Ag -- 0.4Mg -- 0.3Mn -- 0.1Zr (2055-T84), Solution Heat Treated,
+    Stress Relieved By Stretching 2% To 5% And Aged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extrusion, 3.7Cu - 1.15Li - 0.5Zn - 0.45Ag - 0.4Mg - 0.3Mn
+    - 0.1Zr (2055-T84), Solution Heat Treated, Stress Relieved By Stretching 2% To
+    5% And Aged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-extrusion-3-7cu-1-15li-0-5zn-0-45ag-0-4mg-0-3mn-0-1zr-2055-t84-solution-heat-treated-stress-relieved-by-stretching-2-to-5-and-aged
+docidentifier:
+- content: SAE AMS 4257A:2025
+  type: BSI
+  primary: true
+docnumber: '4257'
+date:
+- type: published
+  from: '2025-01-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 4257A

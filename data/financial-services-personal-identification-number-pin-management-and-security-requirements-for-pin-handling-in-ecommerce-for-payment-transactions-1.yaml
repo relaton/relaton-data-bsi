@@ -1,0 +1,64 @@
+---
+id: ISO956442016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Financial services. Personal Identification Number (PIN) management and
+    security
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for PIN handling in eCommerce for Payment Transactions
+  type: title-main
+- language: en
+  script: Latn
+  content: Financial services. Personal Identification Number (PIN) management and
+    security - Requirements for PIN handling in eCommerce for Payment Transactions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/financial-services-personal-identification-number-pin-management-and-security-requirements-for-pin-handling-in-ecommerce-for-payment-transactions-1
+docidentifier:
+- content: ISO 9564-4:2016
+  type: BSI
+  primary: true
+docnumber: '9564'
+date:
+- type: published
+  from: '2016-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.40
+    text: IT applications in banking
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 9564-4

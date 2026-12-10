@@ -1,0 +1,76 @@
+---
+id: PDCENTR145602003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for selection, use, care and maintenance of protective clothing
+    against heat and flame
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for selection, use, care and maintenance of protective clothing
+    against heat and flame
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-for-selection-use-care-and-maintenance-of-protective-clothing-against-heat-and-flame
+docidentifier:
+- content: PD CEN/TR 14560:2003
+  type: BSI
+  primary: true
+docnumber: '14560'
+date:
+- type: published
+  from: '2003-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: PD CEN/TR 14560

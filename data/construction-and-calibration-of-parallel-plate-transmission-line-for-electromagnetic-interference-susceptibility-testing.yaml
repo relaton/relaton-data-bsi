@@ -1,0 +1,62 @@
+---
+id: SAEAIR12092024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Construction And Calibration Of Parallel Plate Transmission Line For Electromagnetic
+    Interference Susceptibility Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Construction And Calibration Of Parallel Plate Transmission Line For Electromagnetic
+    Interference Susceptibility Testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/construction-and-calibration-of-parallel-plate-transmission-line-for-electromagnetic-interference-susceptibility-testing
+docidentifier:
+- content: SAE AIR 1209:2024
+  type: BSI
+  primary: true
+docnumber: '1209'
+date:
+- type: published
+  from: '2024-05-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AIR 1209

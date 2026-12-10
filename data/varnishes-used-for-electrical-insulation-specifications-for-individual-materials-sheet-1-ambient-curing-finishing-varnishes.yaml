@@ -1,0 +1,83 @@
+---
+id: BSEN60464312002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Varnishes used for electrical insulation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications for individual materials
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Sheet 1: Ambient curing finishing varnishes'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Varnishes used for electrical insulation - Specifications for individual
+    materials - Sheet 1: Ambient curing finishing varnishes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/varnishes-used-for-electrical-insulation-specifications-for-individual-materials-sheet-1-ambient-curing-finishing-varnishes
+docidentifier:
+- content: BS EN 60464-3-1:2002
+  type: BSI
+  primary: true
+docnumber: '60464'
+date:
+- type: published
+  from: '2002-01-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 60464-3-1

@@ -1,0 +1,81 @@
+---
+id: PDIECTR62059212002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment. Dependability
+  type: title-intro
+- language: en
+  script: Latn
+  content: Collection of meter dependability data from the field
+  type: title-main
+- language: en
+  script: Latn
+  content: Electricity metering equipment. Dependability - Collection of meter dependability
+    data from the field
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electricity-metering-equipment-dependability-collection-of-meter-dependability-data-from-the-field
+docidentifier:
+- content: PD IEC TR 62059-21:2002
+  type: BSI
+  primary: true
+docnumber: '62059'
+date:
+- type: published
+  from: '2002-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: PD IEC TR 62059-21

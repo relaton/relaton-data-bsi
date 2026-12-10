@@ -1,0 +1,59 @@
+---
+id: ASTMD619918
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Quality of Wood Members of Containers and Pallets
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Quality of Wood Members of Containers and Pallets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-quality-of-wood-members-of-containers-and-pallets-3
+docidentifier:
+- content: ASTM D6199 - 18
+  type: BSI
+  primary: true
+docnumber: '6199'
+date:
+- type: published
+  from: '2018-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.160'
+    text: Cases. Boxes. Crates
+  - code: 55.180.20
+    text: General purpose pallets
+  structuredidentifier:
+  - project_number:
+      content: ASTM D6199 - 18

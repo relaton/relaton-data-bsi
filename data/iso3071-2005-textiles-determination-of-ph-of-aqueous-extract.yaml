@@ -1,0 +1,62 @@
+---
+id: ISO30712005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3071 : 2005 Textiles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of pH of aqueous extract
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO3071 : 2005 Textiles - Determination of pH of aqueous extract'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3071-2005-textiles-determination-of-ph-of-aqueous-extract
+docidentifier:
+- content: ISO 3071:2005
+  type: BSI
+  primary: true
+docnumber: '3071'
+date:
+- type: published
+  from: '2005-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 3071

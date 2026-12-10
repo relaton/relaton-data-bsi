@@ -1,0 +1,62 @@
+---
+id: ISOIEC152861999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Information technology. 130 mm optical disk cartridges for information
+    i nterchange. Capacity: 5,2 Gbytes per cartridge'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. 130 mm optical disk cartridges for information
+    i nterchange. Capacity: 5,2 Gbytes per cartridge'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-130-mm-optical-disk-cartridges-for-information-i-nterchange-capacity-5-2-gbytes-per-cartridge
+docidentifier:
+- content: ISO/IEC 15286:1999
+  type: BSI
+  primary: true
+docnumber: '15286'
+date:
+- type: published
+  from: '1999-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.220.01
+    text: Data storage devices in general
+  - code: 35.220.30
+    text: Optical storage devices
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/IEC 15286

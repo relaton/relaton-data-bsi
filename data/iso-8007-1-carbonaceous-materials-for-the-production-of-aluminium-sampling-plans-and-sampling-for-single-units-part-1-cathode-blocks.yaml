@@ -1,0 +1,67 @@
+---
+id: ISO800711999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8007-1 Carbonaceous materials for the production of aluminium
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sampling plans and sampling for single units
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Cathode blocks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 8007-1 Carbonaceous materials for the production of aluminium - Sampling
+    plans and sampling for single units - Part 1: Cathode blocks'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8007-1-carbonaceous-materials-for-the-production-of-aluminium-sampling-plans-and-sampling-for-single-units-part-1-cathode-blocks
+docidentifier:
+- content: ISO 8007-1:1999
+  type: BSI
+  primary: true
+docnumber: '8007'
+date:
+- type: published
+  from: '1999-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.10
+    text: Materials for aluminium production
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 8007-1

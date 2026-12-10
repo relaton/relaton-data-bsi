@@ -1,0 +1,62 @@
+---
+id: ISO133012002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sensory analysis. Methodology. General guidance for defining and calculating
+    individual and group sensory thresholds from three alternative forced-choice data
+    sets
+  type: title-main
+- language: en
+  script: Latn
+  content: Sensory analysis. Methodology. General guidance for defining and calculating
+    individual and group sensory thresholds from three alternative forced-choice data
+    sets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sensory-analysis-methodology-general-guidance-for-defining-and-calculating-individual-and-group-sensory-thresholds-from-three-alternative-forced-choice-data-sets
+docidentifier:
+- content: ISO 13301:2002
+  type: BSI
+  primary: true
+docnumber: '13301'
+date:
+- type: published
+  from: '2002-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.240'
+    text: Sensory analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 13301

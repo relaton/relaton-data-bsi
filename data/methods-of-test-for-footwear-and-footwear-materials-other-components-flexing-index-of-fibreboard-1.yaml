@@ -1,0 +1,81 @@
+---
+id: BS51314421975
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of test for footwear and footwear materials. Other components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Flexing index of fibreboard
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of test for footwear and footwear materials. Other components -
+    Flexing index of fibreboard
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-test-for-footwear-and-footwear-materials-other-components-flexing-index-of-fibreboard-1
+docidentifier:
+- content: BS 5131-4-4.2:1975
+  type: BSI
+  primary: true
+docnumber: '5131'
+date:
+- type: published
+  from: '1975-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1975'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '61.060'
+    text: Footwear
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '1975'
+      content: BS 5131-4-4.2

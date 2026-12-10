@@ -1,0 +1,63 @@
+---
+id: ISOIEC30118112021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Open Connectivity Foundation (OCF) Specification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device to cloud services specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Open Connectivity Foundation (OCF) Specification
+    - Device to cloud services specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-open-connectivity-foundation-ocf-specification-device-to-cloud-services-specification-1
+docidentifier:
+- content: ISO/IEC 30118-11:2021
+  type: BSI
+  primary: true
+docnumber: '30118'
+date:
+- type: published
+  from: '2021-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/IEC 30118-11

@@ -1,0 +1,66 @@
+---
+id: ISO522222025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heat recovery ventilators and energy recovery ventilators. Testing and
+    calculating methods for seasonal performance factor
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sensible cooling recovery seasonal performance factors of heat recovery
+    ventilators (HRV)
+  type: title-main
+- language: en
+  script: Latn
+  content: Heat recovery ventilators and energy recovery ventilators. Testing and
+    calculating methods for seasonal performance factor - Sensible cooling recovery
+    seasonal performance factors of heat recovery ventilators (HRV)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/heat-recovery-ventilators-and-energy-recovery-ventilators-testing-and-calculating-methods-for-seasonal-performance-factor-sensible-cooling-recovery-seasonal-performance-factors-of-heat-recovery-ventilators-hrv-1
+docidentifier:
+- content: ISO 5222-2:2025
+  type: BSI
+  primary: true
+docnumber: '5222'
+date:
+- type: published
+  from: '2025-02-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 5222-2

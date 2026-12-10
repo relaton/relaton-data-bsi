@@ -1,0 +1,66 @@
+---
+id: ISO938612000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power-operated lifting platforms for persons with impaired mobility. Rules
+    for safety, dimensions and functional operation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vertical lifting platforms
+  type: title-main
+- language: en
+  script: Latn
+  content: Power-operated lifting platforms for persons with impaired mobility. Rules
+    for safety, dimensions and functional operation - Vertical lifting platforms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/power-operated-lifting-platforms-for-persons-with-impaired-mobility-rules-for-safety-dimensions-and-functional-operation-vertical-lifting-platforms
+docidentifier:
+- content: ISO 9386-1:2000
+  type: BSI
+  primary: true
+docnumber: '9386'
+date:
+- type: published
+  from: '2000-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.180.10
+    text: Aids and adaptation for moving
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 9386-1

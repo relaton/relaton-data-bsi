@@ -1,0 +1,76 @@
+---
+id: BSEN4221996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber and plastics. Machines. Safety. Blow moulding machines intended
+    for the production of hollow articles. Requirements for the design and construction
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber and plastics. Machines. Safety. Blow moulding machines intended
+    for the production of hollow articles. Requirements for the design and construction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-and-plastics-machines-safety-blow-moulding-machines-intended-for-the-production-of-hollow-articles-requirements-for-the-design-and-construction
+docidentifier:
+- content: BS EN 422:1996
+  type: BSI
+  primary: true
+docnumber: '422'
+date:
+- type: published
+  from: '1996-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.200'
+    text: Equipment for the rubber and plastics industries
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: BS EN 422

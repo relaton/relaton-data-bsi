@@ -1,0 +1,87 @@
+---
+id: BSENIEC6220932019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement procedure for the assessment of specific absorption rate of
+    human exposure to radio frequency fields from hand-held and body-mounted wireless
+    communication devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vector measurement-based systems (Frequency range of 600 MHz to 6…
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement procedure for the assessment of specific absorption rate of
+    human exposure to radio frequency fields from hand-held and body-mounted wireless
+    communication devices - Vector measurement-based systems (Frequency range of 600
+    MHz to 6…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-procedure-for-the-assessment-of-specific-absorption-rate-of-human-exposure-to-radio-frequency-fields-from-hand-held-and-body-mounted-wireless-communication-devices-vector-measurement-based-systems-frequency-range-of-600-mhz-to-6
+docidentifier:
+- content: BS EN IEC 62209-3:2019
+  type: BSI
+  primary: true
+docnumber: '62209'
+date:
+- type: published
+  from: '2019-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 33.050.10
+    text: Telephone equipment
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS EN IEC 62209-3

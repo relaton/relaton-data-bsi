@@ -1,0 +1,62 @@
+---
+id: ISO77602001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO7760 : 2001 Photography- Processing wastes- Determination of hydroquinone
+    concentration by spectrometric method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO7760 : 2001 Photography- Processing wastes- Determination of hydroquinone
+    concentration by spectrometric method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7760-2001-photography-processing-wastes-determination-of-hydroquinone-concentration-by-spectrometric-method
+docidentifier:
+- content: ISO 7760:2001
+  type: BSI
+  primary: true
+docnumber: '7760'
+date:
+- type: published
+  from: '2001-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.30
+    text: Special wastes
+  - code: 37.040.30
+    text: Photographic chemicals
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 7760

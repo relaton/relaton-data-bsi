@@ -1,0 +1,61 @@
+---
+id: ASTMD739413
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Rheological Characterization of Architectural Coatings
+    using Three Rotational Bench Viscometers
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Rheological Characterization of Architectural Coatings
+    using Three Rotational Bench Viscometers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-rheological-characterization-of-architectural-coatings-using-three-rotational-bench-viscometers-2
+docidentifier:
+- content: ASTM D7394 - 13
+  type: BSI
+  primary: true
+docnumber: '7394'
+date:
+- type: published
+  from: '2013-01-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.060'
+    text: Measurement of volume, mass, density, viscosity
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      content: ASTM D7394 - 13

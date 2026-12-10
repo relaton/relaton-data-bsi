@@ -1,0 +1,82 @@
+---
+id: 2630502310DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 10156:2017/Amd 1 Gas cylinders
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gases and gas mixtures Determination of fire potential and oxidizing ability
+    for the selection of cylinder valve outlets. AMENDMENT 1
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 10156:2017/Amd 1 Gas cylinders — Gases and gas mixtures Determination
+    of fire potential and oxidizing ability for the selection of cylinder valve outlets.
+    AMENDMENT 1
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-10156-2017-amd-1-gas-cylinders-gases-and-gas-mixtures-determination-of-fire-potential-and-oxidizing-ability-for-the-selection-of-cylinder-valve-outlets-amendment-1
+docidentifier:
+- content: 26/30502310 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-02-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.35
+    text: Gas cylinders
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+  - project_number:
+      content: 26/30502310 DC

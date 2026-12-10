@@ -1,0 +1,60 @@
+---
+id: ISO30772001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Short link chains for lifting purposes. Grade T, (types T, DAT and DT)
+    fine tolerance hoist chain
+  type: title-main
+- language: en
+  script: Latn
+  content: Short link chains for lifting purposes. Grade T, (types T, DAT and DT)
+    fine tolerance hoist chain
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/short-link-chains-for-lifting-purposes-grade-t-types-t-dat-and-dt-fine-tolerance-hoist-chain
+docidentifier:
+- content: ISO 3077:2001
+  type: BSI
+  primary: true
+docnumber: '3077'
+date:
+- type: published
+  from: '2001-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.30
+    text: Accessories for lifting equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 3077

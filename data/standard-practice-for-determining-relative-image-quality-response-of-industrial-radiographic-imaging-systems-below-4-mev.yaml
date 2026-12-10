@@ -1,0 +1,59 @@
+---
+id: ASTME74623
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Determining Relative Image Quality Response of Industrial
+    Radiographic Imaging Systems below 4 MeV
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Determining Relative Image Quality Response of Industrial
+    Radiographic Imaging Systems below 4 MeV
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-determining-relative-image-quality-response-of-industrial-radiographic-imaging-systems-below-4-mev
+docidentifier:
+- content: ASTM E746 - 23
+  type: BSI
+  primary: true
+docnumber: '746'
+date:
+- type: published
+  from: '2023-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.25
+    text: Radiographic films
+  structuredidentifier:
+  - project_number:
+      content: ASTM E746 - 23

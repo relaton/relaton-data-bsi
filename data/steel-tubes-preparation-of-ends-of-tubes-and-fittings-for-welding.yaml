@@ -1,0 +1,62 @@
+---
+id: ISO67611981
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel tubes. Preparation of ends of tubes and fittings for welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel tubes. Preparation of ends of tubes and fittings for welding
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-tubes-preparation-of-ends-of-tubes-and-fittings-for-welding
+docidentifier:
+- content: ISO 6761:1981
+  type: BSI
+  primary: true
+docnumber: '6761'
+date:
+- type: published
+  from: '1981-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  - code: 23.040.40
+    text: Metal fittings
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1981'
+      content: ISO 6761

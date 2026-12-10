@@ -1,0 +1,62 @@
+---
+id: ISO63881989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface active agents. Determination of flow properties using a rotational
+    viscometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface active agents. Determination of flow properties using a rotational
+    viscometer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-active-agents-determination-of-flow-properties-using-a-rotational-viscometer
+docidentifier:
+- content: ISO 6388:1989
+  type: BSI
+  primary: true
+docnumber: '6388'
+date:
+- type: published
+  from: '1989-11-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 6388

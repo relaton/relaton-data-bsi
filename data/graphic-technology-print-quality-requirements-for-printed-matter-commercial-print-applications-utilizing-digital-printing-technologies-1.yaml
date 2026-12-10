@@ -1,0 +1,63 @@
+---
+id: ISOTS1531122018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphic technology. Print quality requirements for printed matter
+  type: title-intro
+- language: en
+  script: Latn
+  content: Commercial print applications utilizing digital printing technologies
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphic technology. Print quality requirements for printed matter - Commercial
+    print applications utilizing digital printing technologies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphic-technology-print-quality-requirements-for-printed-matter-commercial-print-applications-utilizing-digital-printing-technologies-1
+docidentifier:
+- content: ISO/TS 15311-2:2018
+  type: BSI
+  primary: true
+docnumber: '15311'
+date:
+- type: published
+  from: '2018-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.100.01
+    text: Graphic technology in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO/TS 15311-2

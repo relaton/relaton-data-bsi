@@ -1,0 +1,69 @@
+---
+id: SAEAMS6560A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Bars, Wire, And Forgings 10Co
+  type: title-intro
+- language: en
+  script: Latn
+  content: 7Mo
+  type: title-main
+- language: en
+  script: Latn
+  content: 6V -- 6W -- 4Cr (2.2 -- 2.4C) Premium Aircraft-Quality For Bearing Applications
+    Inert Gas Atomized And Hot Isostatically Pressed Consolidated
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel Bars, Wire, And Forgings 10Co - 7Mo - 6V - 6W - 4Cr (2.2 - 2.4C)
+    Premium Aircraft-Quality For Bearing Applications Inert Gas Atomized And Hot Isostatically
+    Pressed Consolidated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-wire-and-forgings-10co-7mo-6v-6w-4cr-2-2-2-4c-premium-aircraft-quality-for-bearing-applications-inert-gas-atomized-and-hot-isostatically-pressed-consolidated
+docidentifier:
+- content: SAE AMS 6560A:2023
+  type: BSI
+  primary: true
+docnumber: '6560'
+date:
+- type: published
+  from: '2023-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 6560A

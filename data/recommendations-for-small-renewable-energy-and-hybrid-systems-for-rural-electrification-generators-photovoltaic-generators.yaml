@@ -1,0 +1,64 @@
+---
+id: IECTS62257712010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recommendations for small renewable energy and hybrid systems for rural
+    electrification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Generators. Photovoltaic generators
+  type: title-main
+- language: en
+  script: Latn
+  content: Recommendations for small renewable energy and hybrid systems for rural
+    electrification - Generators. Photovoltaic generators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/recommendations-for-small-renewable-energy-and-hybrid-systems-for-rural-electrification-generators-photovoltaic-generators
+docidentifier:
+- content: IEC TS 62257-7-1:2010
+  type: BSI
+  primary: true
+docnumber: '62257'
+date:
+- type: published
+  from: '2010-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: IEC TS 62257-7-1

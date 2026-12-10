@@ -1,0 +1,85 @@
+---
+id: BSENIEC6002722019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Letter symbols to be used in electrical technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Telecommunications and electronics
+  type: title-main
+- language: en
+  script: Latn
+  content: Letter symbols to be used in electrical technology - Telecommunications
+    and electronics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/letter-symbols-to-be-used-in-electrical-technology-telecommunications-and-electronics
+docidentifier:
+- content: BS EN IEC 60027-2:2019
+  type: BSI
+  primary: true
+docnumber: '60027'
+date:
+- type: published
+  from: '2019-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.060'
+    text: Quantities and units
+  - code: '01.075'
+    text: Character symbols
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS EN IEC 60027-2

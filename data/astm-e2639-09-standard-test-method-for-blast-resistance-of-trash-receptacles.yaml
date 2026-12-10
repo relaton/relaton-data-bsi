@@ -1,0 +1,59 @@
+---
+id: ASTME263909
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ASTM E2639 : 09 Standard Test Method for Blast Resistance of Trash Receptacles'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ASTM E2639 : 09 Standard Test Method for Blast Resistance of Trash Receptacles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/astm-e2639-09-standard-test-method-for-blast-resistance-of-trash-receptacles
+docidentifier:
+- content: ASTM E2639 - 09
+  type: BSI
+  primary: true
+docnumber: '2639'
+date:
+- type: published
+  from: '2009-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.230'
+    text: Explosion protection
+  - code: '91.200'
+    text: Construction technology
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2639 - 09

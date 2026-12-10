@@ -1,0 +1,62 @@
+---
+id: SAEJ268_2016082016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rear View Mirrors
+  type: title-intro
+- language: en
+  script: Latn
+  content: Motorcycles
+  type: title-main
+- language: en
+  script: Latn
+  content: Rear View Mirrors - Motorcycles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rear-view-mirrors-motorcycles
+docidentifier:
+- content: SAE J268_201608:2016
+  type: BSI
+  primary: true
+docnumber: '268'
+date:
+- type: published
+  from: '1971-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1971'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE J268_201608

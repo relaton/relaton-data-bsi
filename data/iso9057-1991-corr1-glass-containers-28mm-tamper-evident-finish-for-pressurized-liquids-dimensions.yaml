@@ -1,0 +1,67 @@
+---
+id: ISO90571991Cor12006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9057 : 1991 /CORR1 Glass containers'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 28mm tamper-evident finish for pressurized liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO9057 : 1991 /CORR1 Glass containers - 28mm tamper-evident finish for
+    pressurized liquids - Dimensions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9057-1991-corr1-glass-containers-28mm-tamper-evident-finish-for-pressurized-liquids-dimensions
+docidentifier:
+- content: ISO 9057:1991/Cor 1:2006
+  type: BSI
+  primary: true
+docnumber: '9057'
+date:
+- type: published
+  from: '2006-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.100'
+    text: Bottles. Pots. Jars
+  structuredidentifier:
+  - project_number:
+      origyr: 1991/Cor 1
+      content: ISO 9057

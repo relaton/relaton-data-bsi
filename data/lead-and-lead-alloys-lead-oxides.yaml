@@ -1,0 +1,76 @@
+---
+id: BSEN130862000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lead and lead alloys. Lead oxides
+  type: title-main
+- language: en
+  script: Latn
+  content: Lead and lead alloys. Lead oxides
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lead-and-lead-alloys-lead-oxides
+docidentifier:
+- content: BS EN 13086:2000
+  type: BSI
+  primary: true
+docnumber: '13086'
+date:
+- type: published
+  from: '2000-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.060.20
+    text: Oxides
+  - code: 77.150.60
+    text: Lead, zinc and tin products
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS EN 13086

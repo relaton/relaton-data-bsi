@@ -1,0 +1,58 @@
+---
+id: ISO6662012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Machine tools. Mounting of grinding wheels by means of hub flanges
+  type: title-main
+- language: en
+  script: Latn
+  content: Machine tools. Mounting of grinding wheels by means of hub flanges
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/machine-tools-mounting-of-grinding-wheels-by-means-of-hub-flanges-1
+docidentifier:
+- content: ISO 666:2012
+  type: BSI
+  primary: true
+docnumber: '666'
+date:
+- type: published
+  from: '2012-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 666

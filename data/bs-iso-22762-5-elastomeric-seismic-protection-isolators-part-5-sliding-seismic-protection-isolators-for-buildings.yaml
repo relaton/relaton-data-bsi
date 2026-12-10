@@ -1,0 +1,80 @@
+---
+id: 2030387238DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 22762-5. Elastomeric seismic-protection isolators
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 5. Sliding seismic-protection isolators for buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 22762-5. Elastomeric seismic-protection isolators - Part 5. Sliding
+    seismic-protection isolators for buildings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-22762-5-elastomeric-seismic-protection-isolators-part-5-sliding-seismic-protection-isolators-for-buildings
+docidentifier:
+- content: 20/30387238 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-05-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.99
+    text: Other rubber and plastics products
+  - code: 91.120.25
+    text: Seismic and vibration protection
+  structuredidentifier:
+  - project_number:
+      content: 20/30387238 DC

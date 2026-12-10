@@ -1,0 +1,67 @@
+---
+id: IEC600923542020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations in ships
+  type: title-intro
+- language: en
+  script: Latn
+  content: Single- and three-core power cables with extruded solid insulation for
+    rated voltages 6 kV (U<sub>m</sub> = 7,2 kV) up to 30 kV (U<sub>m</sub> = 36 kV)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations in ships - Single- and three-core power cables
+    with extruded solid insulation for rated voltages 6 kV (U<sub>m</sub> = 7,2 kV)
+    up to 30 kV (U<sub>m</sub> = 36 kV)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-installations-in-ships-single-and-three-core-power-cables-with-extruded-solid-insulation-for-rated-voltages-6-kv-i-u-i-sub-m-sub-7-2-kv-up-to-30-kv-i-u-i-sub-m-sub-36-kv
+docidentifier:
+- content: IEC 60092-354:2020
+  type: BSI
+  primary: true
+docnumber: '60092'
+date:
+- type: published
+  from: '2020-02-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  - code: 47.020.60
+    text: Electrical equipment of ships and of marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: IEC 60092-354

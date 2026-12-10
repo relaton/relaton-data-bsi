@@ -1,0 +1,60 @@
+---
+id: SAEAIR5271A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A Guideline For Application Of High-Density Fiber Optic Interconnects To
+    Aerospace Platforms
+  type: title-main
+- language: en
+  script: Latn
+  content: A Guideline For Application Of High-Density Fiber Optic Interconnects To
+    Aerospace Platforms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/a-guideline-for-application-of-high-density-fiber-optic-interconnects-to-aerospace-platforms-1
+docidentifier:
+- content: SAE AIR 5271A:2022
+  type: BSI
+  primary: true
+docnumber: '5271'
+date:
+- type: published
+  from: '2022-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AIR 5271A

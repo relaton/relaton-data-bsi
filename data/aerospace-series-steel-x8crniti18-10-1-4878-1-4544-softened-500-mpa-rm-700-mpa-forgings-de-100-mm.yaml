@@ -1,0 +1,76 @@
+---
+id: BSEN34682019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Steel X8CrNiTi18-10 (1.4878/1.4544). Softened. 500 MPa
+    ≤ Rm ≤ 700 MPa. Forgings. De ≤ 100 mm
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Steel X8CrNiTi18-10 (1.4878/1.4544). Softened. 500 MPa
+    ≤ Rm ≤ 700 MPa. Forgings. De ≤ 100 mm
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-steel-x8crniti18-10-1-4878-1-4544-softened-500-mpa-rm-700-mpa-forgings-de-100-mm
+docidentifier:
+- content: BS EN 3468:2019
+  type: BSI
+  primary: true
+docnumber: '3468'
+date:
+- type: published
+  from: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS EN 3468

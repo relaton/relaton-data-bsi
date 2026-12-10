@@ -1,0 +1,59 @@
+---
+id: ASTME31015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Reference Radiographs for Tin Bronze Castings
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Reference Radiographs for Tin Bronze Castings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-reference-radiographs-for-tin-bronze-castings-2
+docidentifier:
+- content: ASTM E310 - 15
+  type: BSI
+  primary: true
+docnumber: '310'
+date:
+- type: published
+  from: '2015-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.040.20
+    text: Non-destructive testing of metals
+  - code: 77.150.60
+    text: Lead, zinc and tin products
+  structuredidentifier:
+  - project_number:
+      content: ASTM E310 - 15

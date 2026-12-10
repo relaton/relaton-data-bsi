@@ -1,0 +1,82 @@
+---
+id: BSISOIEC29110422021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Systems and software engineering. Lifecycle profiles for Very Small Entities
+    (VSEs)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Software engineering: Profile specifications: Organizational management
+    profile group'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Systems and software engineering. Lifecycle profiles for Very Small Entities
+    (VSEs) - Software engineering: Profile specifications: Organizational management
+    profile group'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/systems-and-software-engineering-lifecycle-profiles-for-very-small-entities-vses-software-engineering-profile-specifications-organizational-management-profile-group
+docidentifier:
+- content: BS ISO/IEC 29110-4-2:2021
+  type: BSI
+  primary: true
+docnumber: '29110'
+date:
+- type: published
+  from: '2021-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS ISO/IEC 29110-4-2

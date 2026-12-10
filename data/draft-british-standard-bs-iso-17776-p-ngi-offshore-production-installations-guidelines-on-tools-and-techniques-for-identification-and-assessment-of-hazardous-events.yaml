@@ -1,0 +1,62 @@
+---
+id: ISO177762000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft British Standard BS ISO 17776 P&NGI Offshore production installations
+    Guidelines on tools and techniques for identification and assessment of hazardous
+    events
+  type: title-main
+- language: en
+  script: Latn
+  content: Draft British Standard BS ISO 17776 P&NGI Offshore production installations
+    Guidelines on tools and techniques for identification and assessment of hazardous
+    events
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-british-standard-bs-iso-17776-p-ngi-offshore-production-installations-guidelines-on-tools-and-techniques-for-identification-and-assessment-of-hazardous-events
+docidentifier:
+- content: ISO 17776:2000
+  type: BSI
+  primary: true
+docnumber: '17776'
+date:
+- type: published
+  from: '2000-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 17776

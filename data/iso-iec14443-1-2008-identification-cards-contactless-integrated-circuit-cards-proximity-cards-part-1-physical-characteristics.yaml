@@ -1,0 +1,64 @@
+---
+id: ISOIEC1444312008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC14443-1 2008 Identification cards Contactless integrated circuit
+    cards Proximity cards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1:Physical characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO/IEC14443-1 2008 Identification cards Contactless integrated circuit
+    cards Proximity cards - Part 1:Physical characteristics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec14443-1-2008-identification-cards-contactless-integrated-circuit-cards-proximity-cards-part-1-physical-characteristics
+docidentifier:
+- content: ISO/IEC 14443-1:2008
+  type: BSI
+  primary: true
+docnumber: '14443'
+date:
+- type: published
+  from: '2008-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/IEC 14443-1

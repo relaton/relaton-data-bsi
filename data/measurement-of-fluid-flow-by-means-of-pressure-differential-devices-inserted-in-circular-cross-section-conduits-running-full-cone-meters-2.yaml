@@ -1,0 +1,64 @@
+---
+id: ISO516752016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of fluid flow by means of pressure differential devices inserted
+    in circular cross-section conduits running full
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cone meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of fluid flow by means of pressure differential devices inserted
+    in circular cross-section conduits running full - Cone meters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-fluid-flow-by-means-of-pressure-differential-devices-inserted-in-circular-cross-section-conduits-running-full-cone-meters-2
+docidentifier:
+- content: ISO 5167-5:2016
+  type: BSI
+  primary: true
+docnumber: '5167'
+date:
+- type: published
+  from: '2016-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 5167-5

@@ -1,0 +1,65 @@
+---
+id: ISO128942001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO12894 : 2001 Ergonomics of the thermal environment'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Medical supervision of individuals exposed to extreme hot or cold environments
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO12894 : 2001 Ergonomics of the thermal environment - Medical supervision
+    of individuals exposed to extreme hot or cold environments'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso12894-2001-ergonomics-of-the-thermal-environment-medical-supervision-of-individuals-exposed-to-extreme-hot-or-cold-environments
+docidentifier:
+- content: ISO 12894:2001
+  type: BSI
+  primary: true
+docnumber: '12894'
+date:
+- type: published
+  from: '2001-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 12894

@@ -1,0 +1,61 @@
+---
+id: ASTME2151022010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Terminology of Guides for Specifying and Evaluating Performance
+    of Single Family Attached and Detached Dwellings
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Terminology of Guides for Specifying and Evaluating Performance
+    of Single Family Attached and Detached Dwellings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-terminology-of-guides-for-specifying-and-evaluating-performance-of-single-family-attached-and-detached-dwellings
+docidentifier:
+- content: ASTM E2151 - 02(2010)
+  type: BSI
+  primary: true
+docnumber: '2151'
+date:
+- type: published
+  from: '2010-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.91
+    text: Construction materials and building (Vocabularies)
+  - code: '91.020'
+    text: Physical planning. Town planning
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2151 - 02(2010)

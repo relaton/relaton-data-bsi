@@ -1,0 +1,67 @@
+---
+id: ISO147971999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14797 Animal feeding stuffs
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of furazolidone content
+  type: title-main
+- language: en
+  script: Latn
+  content: Method using high-performance liquid chromatography
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 14797 Animal feeding stuffs - Determination of furazolidone content
+    - Method using high-performance liquid chromatography
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14797-animal-feeding-stuffs-determination-of-furazolidone-content-method-using-high-performance-liquid-chromatography
+docidentifier:
+- content: ISO 14797:1999
+  type: BSI
+  primary: true
+docnumber: '14797'
+date:
+- type: published
+  from: '1999-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 14797

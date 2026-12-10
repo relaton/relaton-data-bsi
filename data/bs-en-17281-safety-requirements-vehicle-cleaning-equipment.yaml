@@ -1,0 +1,75 @@
+---
+id: 1830375510DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 17281. Safety requirements. Vehicle cleaning equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 17281. Safety requirements. Vehicle cleaning equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-17281-safety-requirements-vehicle-cleaning-equipment
+docidentifier:
+- content: 18/30375510 DC
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2018-09-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  - code: '45.120'
+    text: Equipment for railway/cableway construction and maintenance
+  structuredidentifier:
+  - project_number:
+      content: 18/30375510 DC

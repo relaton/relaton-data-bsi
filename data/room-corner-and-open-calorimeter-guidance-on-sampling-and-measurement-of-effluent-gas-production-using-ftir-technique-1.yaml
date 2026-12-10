@@ -1,0 +1,60 @@
+---
+id: ISO164052015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Room corner and open calorimeter. Guidance on sampling and measurement
+    of effluent gas production using FTIR technique
+  type: title-main
+- language: en
+  script: Latn
+  content: Room corner and open calorimeter. Guidance on sampling and measurement
+    of effluent gas production using FTIR technique
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/room-corner-and-open-calorimeter-guidance-on-sampling-and-measurement-of-effluent-gas-production-using-ftir-technique-1
+docidentifier:
+- content: ISO 16405:2015
+  type: BSI
+  primary: true
+docnumber: '16405'
+date:
+- type: published
+  from: '2015-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 16405

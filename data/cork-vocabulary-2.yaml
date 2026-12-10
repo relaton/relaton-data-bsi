@@ -1,0 +1,60 @@
+---
+id: ISO6332019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cork. Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Cork. Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cork-vocabulary-2
+docidentifier:
+- content: ISO 633:2019
+  type: BSI
+  primary: true
+docnumber: '633'
+date:
+- type: published
+  from: '2019-01-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.79
+    text: Wood technology (Vocabularies)
+  - code: '79.100'
+    text: Cork and cork products
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 633

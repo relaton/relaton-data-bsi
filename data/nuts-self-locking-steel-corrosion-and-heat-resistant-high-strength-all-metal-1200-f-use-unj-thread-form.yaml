@@ -1,0 +1,60 @@
+---
+id: SAEAS7251C2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuts, Self-Locking, Steel, Corrosion And Heat Resistant High Strength,
+    All Metal 1200 °F Use, Unj Thread Form
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuts, Self-Locking, Steel, Corrosion And Heat Resistant High Strength,
+    All Metal 1200 °F Use, Unj Thread Form
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuts-self-locking-steel-corrosion-and-heat-resistant-high-strength-all-metal-1200-f-use-unj-thread-form
+docidentifier:
+- content: SAE AS 7251C:2020
+  type: BSI
+  primary: true
+docnumber: '7251'
+date:
+- type: published
+  from: '2020-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 7251C

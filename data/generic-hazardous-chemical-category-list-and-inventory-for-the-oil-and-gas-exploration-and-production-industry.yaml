@@ -1,0 +1,57 @@
+---
+id: APIBullE11990
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Generic Hazardous Chemical Category List and Inventory for the Oil and
+    Gas Exploration and Production Industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic Hazardous Chemical Category List and Inventory for the Oil and
+    Gas Exploration and Production Industry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/generic-hazardous-chemical-category-list-and-inventory-for-the-oil-and-gas-exploration-and-production-industry
+docidentifier:
+- content: API Bull E1:1990
+  type: BSI
+  primary: true
+docnumber: '1'
+date:
+- type: published
+  from: '2026-03-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1990'
+      content: API Bull E1

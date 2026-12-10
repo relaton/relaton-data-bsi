@@ -1,0 +1,67 @@
+---
+id: SAEAMS5786J2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion- And Heat-Resistant, Welding Wire 62.5Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 5.0Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 24.5Mo -- 5.5Fe
+  type: title-part
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion- And Heat-Resistant, Welding Wire 62.5Ni - 5.0Cr
+    - 24.5Mo - 5.5Fe
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-alloy-corrosion-and-heat-resistant-welding-wire-62-5ni-5-0cr-24-5mo-5-5fe
+docidentifier:
+- content: SAE AMS 5786J:2022
+  type: BSI
+  primary: true
+docnumber: '5786'
+date:
+- type: published
+  from: '2022-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 5786J

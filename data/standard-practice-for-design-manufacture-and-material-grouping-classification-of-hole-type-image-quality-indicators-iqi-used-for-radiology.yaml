@@ -1,0 +1,59 @@
+---
+id: ASTME102511
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Design, Manufacture, and Material Grouping Classification
+    of Hole-Type Image Quality Indicators (IQI) Used for Radiology
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Design, Manufacture, and Material Grouping Classification
+    of Hole-Type Image Quality Indicators (IQI) Used for Radiology
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-design-manufacture-and-material-grouping-classification-of-hole-type-image-quality-indicators-iqi-used-for-radiology
+docidentifier:
+- content: ASTM E1025 - 11
+  type: BSI
+  primary: true
+docnumber: '1025'
+date:
+- type: published
+  from: '2011-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      content: ASTM E1025 - 11

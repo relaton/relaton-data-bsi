@@ -1,0 +1,78 @@
+---
+id: 2530505803DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 12350-13 Testing fresh concrete
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 13: Bleeding test. Static and pressure'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS EN 12350-13 Testing fresh concrete - Part 13: Bleeding test. Static
+    and pressure'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-12350-13-testing-fresh-concrete-part-13-bleeding-test-static-and-pressure
+docidentifier:
+- content: 25/30505803 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-02-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      content: 25/30505803 DC

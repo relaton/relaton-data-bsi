@@ -1,0 +1,63 @@
+---
+id: ISO857372003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8573-7 : 2003 Compressed air-'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7: Test method for Viable microbiological contaminant contents'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8573-7 : 2003 Compressed air- - Part 7: Test method for Viable microbiological
+    contaminant contents'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8573-7-2003-compressed-air-part-7-test-method-for-viable-microbiological-contaminant-contents
+docidentifier:
+- content: ISO 8573-7:2003
+  type: BSI
+  primary: true
+docnumber: '8573'
+date:
+- type: published
+  from: '2003-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 8573-7

@@ -1,0 +1,65 @@
+---
+id: ISO148521999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ENISO14852 : 2004 Determination of the ultimate aerobic biodegradability
+    of plastic materials in an aqueous medium'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method by analysis of evolved carbon dioxide
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ENISO14852 : 2004 Determination of the ultimate aerobic biodegradability
+    of plastic materials in an aqueous medium - Method by analysis of evolved carbon
+    dioxide'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/eniso14852-2004-determination-of-the-ultimate-aerobic-biodegradability-of-plastic-materials-in-an-aqueous-medium-method-by-analysis-of-evolved-carbon-dioxide
+docidentifier:
+- content: ISO 14852:1999
+  type: BSI
+  primary: true
+docnumber: '14852'
+date:
+- type: published
+  from: '1999-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 14852

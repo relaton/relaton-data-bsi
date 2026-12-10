@@ -1,0 +1,57 @@
+---
+id: SAEAMS3359C2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Silicone Potting Compound, Elastomeric Two-Part, General Purpose 200 To
+    400 Poises (20 To 40 Pa·S) Viscosity
+  type: title-main
+- language: en
+  script: Latn
+  content: Silicone Potting Compound, Elastomeric Two-Part, General Purpose 200 To
+    400 Poises (20 To 40 Pa·S) Viscosity
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/silicone-potting-compound-elastomeric-two-part-general-purpose-200-to-400-poises-20-to-40-pa-s-viscosity
+docidentifier:
+- content: SAE AMS 3359C:2016
+  type: BSI
+  primary: true
+docnumber: '3359'
+date:
+- type: published
+  from: '2016-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3359C

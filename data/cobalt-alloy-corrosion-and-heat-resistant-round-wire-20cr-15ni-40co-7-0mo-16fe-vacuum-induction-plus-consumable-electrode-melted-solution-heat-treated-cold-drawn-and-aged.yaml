@@ -1,0 +1,69 @@
+---
+id: SAEAMS5834F2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cobalt Alloy, Corrosion and Heat-Resistant, Round Wire 20Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 15Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 40Co -- 7.0Mo -- 16Fe Vacuum Induction Plus Consumable Electrode Melted
+    Solution Heat Treated, Cold Drawn, and Aged
+  type: title-part
+- language: en
+  script: Latn
+  content: Cobalt Alloy, Corrosion and Heat-Resistant, Round Wire 20Cr - 15Ni - 40Co
+    - 7.0Mo - 16Fe Vacuum Induction Plus Consumable Electrode Melted Solution Heat
+    Treated, Cold Drawn, and Aged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cobalt-alloy-corrosion-and-heat-resistant-round-wire-20cr-15ni-40co-7-0mo-16fe-vacuum-induction-plus-consumable-electrode-melted-solution-heat-treated-cold-drawn-and-aged
+docidentifier:
+- content: SAE AMS5834F:2025
+  type: BSI
+  primary: true
+docnumber: '5834'
+date:
+- type: published
+  from: '2025-04-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS5834F

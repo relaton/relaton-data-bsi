@@ -1,0 +1,84 @@
+---
+id: 2630501791DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 19593-1 Graphic technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Use of PDF to associate processing steps and content data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Processing steps for packaging and labels'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 19593-1 Graphic technology — Use of PDF to associate processing
+    steps and content data - Part 1: Processing steps for packaging and labels'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-19593-1-graphic-technology-use-of-pdf-to-associate-processing-steps-and-content-data-part-1-processing-steps-for-packaging-and-labels
+docidentifier:
+- content: 26/30501791 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: 37.100.99
+    text: Other standards related to graphic technology
+  structuredidentifier:
+  - project_number:
+      content: 26/30501791 DC

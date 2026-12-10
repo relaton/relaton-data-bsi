@@ -1,0 +1,80 @@
+---
+id: PAS18922023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connected and automated plant (CAP). Defining and specifying the use of
+    CAP in construction and maintenance works for the purposes of procurement and
+    deployment. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Connected and automated plant (CAP). Defining and specifying the use of
+    CAP in construction and maintenance works for the purposes of procurement and
+    deployment. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connected-and-automated-plant-cap-defining-and-specifying-the-use-of-cap-in-construction-and-maintenance-works-for-the-purposes-of-procurement-and-deployment-specification
+docidentifier:
+- content: PAS 1892:2023
+  type: BSI
+  primary: true
+docnumber: '1892'
+date:
+- type: published
+  from: '2023-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: PAS 1892

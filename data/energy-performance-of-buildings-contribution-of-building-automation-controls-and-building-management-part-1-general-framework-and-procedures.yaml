@@ -1,0 +1,67 @@
+---
+id: ISO5212012021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Contribution of building automation, controls and building management
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 1: General framework and procedures"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy performance of buildings - Contribution of building automation,
+    controls and building management - - Part 1: General framework and procedures'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/energy-performance-of-buildings-contribution-of-building-automation-controls-and-building-management-part-1-general-framework-and-procedures
+docidentifier:
+- content: ISO 52120-1:2021
+  type: BSI
+  primary: true
+docnumber: '52120'
+date:
+- type: published
+  from: '2021-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 52120-1

@@ -1,0 +1,60 @@
+---
+id: SAEAS8196919B2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Installing And Removal Tools, Connector Electrical Contact, Type Ii, Class
+    1, Composition C
+  type: title-main
+- language: en
+  script: Latn
+  content: Installing And Removal Tools, Connector Electrical Contact, Type Ii, Class
+    1, Composition C
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/installing-and-removal-tools-connector-electrical-contact-type-ii-class-1-composition-c
+docidentifier:
+- content: SAE AS 81969/19B:2025
+  type: BSI
+  primary: true
+docnumber: '81969'
+date:
+- type: published
+  from: '2013-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AS 81969/19B

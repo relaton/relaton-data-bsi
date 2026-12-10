@@ -1,0 +1,78 @@
+---
+id: BSISO38692001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Composition cork. Expansion joint fillers. Specifications, packaging and
+    marking
+  type: title-main
+- language: en
+  script: Latn
+  content: Composition cork. Expansion joint fillers. Specifications, packaging and
+    marking
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/composition-cork-expansion-joint-fillers-specifications-packaging-and-marking
+docidentifier:
+- content: BS ISO 3869:2001
+  type: BSI
+  primary: true
+docnumber: '3869'
+date:
+- type: published
+  from: '2001-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '79.100'
+    text: Cork and cork products
+  - code: 91.100.50
+    text: Binders. Sealing materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS ISO 3869

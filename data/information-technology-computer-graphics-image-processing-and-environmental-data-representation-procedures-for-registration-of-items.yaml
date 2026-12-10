@@ -1,0 +1,76 @@
+---
+id: BSISOIEC99732006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Computer graphics, image processing and environmental
+    data representation. Procedures for registration of items
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Computer graphics, image processing and environmental
+    data representation. Procedures for registration of items
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-computer-graphics-image-processing-and-environmental-data-representation-procedures-for-registration-of-items
+docidentifier:
+- content: BS ISO/IEC 9973:2006
+  type: BSI
+  primary: true
+docnumber: '9973'
+date:
+- type: published
+  from: '2006-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.140'
+    text: Computer graphics
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: BS ISO/IEC 9973

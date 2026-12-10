@@ -1,0 +1,60 @@
+---
+id: SAEAS6254A2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Minimum Performance Standard For Low Frequency Underwater Locating Devices
+    (Acoustic) (Self-Powered)
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum Performance Standard For Low Frequency Underwater Locating Devices
+    (Acoustic) (Self-Powered)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/minimum-performance-standard-for-low-frequency-underwater-locating-devices-acoustic-self-powered
+docidentifier:
+- content: SAE AS 6254A:2015
+  type: BSI
+  primary: true
+docnumber: '6254'
+date:
+- type: published
+  from: '2015-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AS 6254A

@@ -1,0 +1,64 @@
+---
+id: IEC6036477182011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for special installations or locations. Communal facilities
+    and workplaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations - Requirements for special installations
+    or locations. Communal facilities and workplaces
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/low-voltage-electrical-installations-requirements-for-special-installations-or-locations-communal-facilities-and-workplaces
+docidentifier:
+- content: IEC 60364-7-718:2011
+  type: BSI
+  primary: true
+docnumber: '60364'
+date:
+- type: published
+  from: '2011-03-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: IEC 60364-7-718

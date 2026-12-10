@@ -1,0 +1,60 @@
+---
+id: SAEAS81824112016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Splice, Electric, Permanent, Crimp Style, Ni/Cu, Insulated, Environment
+    Resistant, Class 1, 200 °C Max, 1X1 Sealant Opening
+  type: title-main
+- language: en
+  script: Latn
+  content: Splice, Electric, Permanent, Crimp Style, Ni/Cu, Insulated, Environment
+    Resistant, Class 1, 200 °C Max, 1X1 Sealant Opening
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/splice-electric-permanent-crimp-style-ni-cu-insulated-environment-resistant-class-1-200-c-max-1x1-sealant-opening
+docidentifier:
+- content: SAE AS 81824/11:2016
+  type: BSI
+  primary: true
+docnumber: '81824'
+date:
+- type: published
+  from: '2011-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AS 81824/11

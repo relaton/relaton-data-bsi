@@ -1,0 +1,60 @@
+---
+id: ISOTR259012007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welding and related processes. Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Welding and related processes. Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/welding-and-related-processes-vocabulary
+docidentifier:
+- content: ISO/TR 25901:2007
+  type: BSI
+  primary: true
+docnumber: '25901'
+date:
+- type: published
+  from: '2007-07-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/TR 25901

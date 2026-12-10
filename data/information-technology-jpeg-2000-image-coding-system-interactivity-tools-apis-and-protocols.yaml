@@ -1,0 +1,63 @@
+---
+id: ISOIEC1544492023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. JPEG 2000 image coding system
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interactivity tools, APIs and protocols
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. JPEG 2000 image coding system - Interactivity tools,
+    APIs and protocols
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-jpeg-2000-image-coding-system-interactivity-tools-apis-and-protocols
+docidentifier:
+- content: ISO/IEC 15444-9:2023
+  type: BSI
+  primary: true
+docnumber: '15444'
+date:
+- type: published
+  from: '2023-05-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.30
+    text: Coding of graphical and photographical information
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/IEC 15444-9

@@ -1,0 +1,83 @@
+---
+id: BSEN156512000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics piping systems for soil and waste discharge (low and high temperature)
+    within the building structure. Styrene copolymer blends (SAN + PVC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications for pipes, fittings and the system
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics piping systems for soil and waste discharge (low and high temperature)
+    within the building structure. Styrene copolymer blends (SAN + PVC) - Specifications
+    for pipes, fittings and the system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-piping-systems-for-soil-and-waste-discharge-low-and-high-temperature-within-the-building-structure-styrene-copolymer-blends-san-pvc-specifications-for-pipes-fittings-and-the-system
+docidentifier:
+- content: BS EN 1565-1:2000
+  type: BSI
+  primary: true
+docnumber: '1565'
+date:
+- type: published
+  from: '2000-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.01
+    text: Pipeline components and pipelines in general
+  - code: 91.140.80
+    text: Drainage systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS EN 1565-1

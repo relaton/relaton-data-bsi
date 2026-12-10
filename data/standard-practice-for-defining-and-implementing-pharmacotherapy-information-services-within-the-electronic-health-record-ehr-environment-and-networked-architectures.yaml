@@ -1,0 +1,59 @@
+---
+id: ASTME2538062011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Defining and Implementing Pharmacotherapy Information
+    Services within the Electronic Health Record (EHR) Environment and Networked Architectures
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Defining and Implementing Pharmacotherapy Information
+    Services within the Electronic Health Record (EHR) Environment and Networked Architectures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-defining-and-implementing-pharmacotherapy-information-services-within-the-electronic-health-record-ehr-environment-and-networked-architectures
+docidentifier:
+- content: ASTM E2538 - 06(2011)
+  type: BSI
+  primary: true
+docnumber: '2538'
+date:
+- type: published
+  from: '2011-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2538 - 06(2011)

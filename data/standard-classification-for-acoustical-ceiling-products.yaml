@@ -1,0 +1,57 @@
+---
+id: ASTME126419
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Classification for Acoustical Ceiling Products
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Classification for Acoustical Ceiling Products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-classification-for-acoustical-ceiling-products
+docidentifier:
+- content: ASTM E1264 - 19
+  type: BSI
+  primary: true
+docnumber: '1264'
+date:
+- type: published
+  from: '2019-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.060.30
+    text: Ceilings. Floors. Stairs
+  structuredidentifier:
+  - project_number:
+      content: ASTM E1264 - 19

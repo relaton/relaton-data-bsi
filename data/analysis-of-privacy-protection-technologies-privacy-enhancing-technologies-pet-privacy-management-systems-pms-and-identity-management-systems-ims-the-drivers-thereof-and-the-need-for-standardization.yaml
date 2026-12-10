@@ -1,0 +1,64 @@
+---
+id: CWA152632005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Analysis of privacy protection technologies, privacy-enhancing technologies
+    (PET), privacy management systems (PMS) and identity management systems (IMS),
+    the drivers thereof and the need for standardization
+  type: title-main
+- language: en
+  script: Latn
+  content: Analysis of privacy protection technologies, privacy-enhancing technologies
+    (PET), privacy management systems (PMS) and identity management systems (IMS),
+    the drivers thereof and the need for standardization
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/analysis-of-privacy-protection-technologies-privacy-enhancing-technologies-pet-privacy-management-systems-pms-and-identity-management-systems-ims-the-drivers-thereof-and-the-need-for-standardization
+docidentifier:
+- content: CWA 15263:2005
+  type: BSI
+  primary: true
+docnumber: '15263'
+date:
+- type: published
+  from: '2005-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: CWA 15263

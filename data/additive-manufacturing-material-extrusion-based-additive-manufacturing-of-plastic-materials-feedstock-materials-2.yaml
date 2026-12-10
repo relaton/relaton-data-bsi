@@ -1,0 +1,66 @@
+---
+id: ISOASTM5290312020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing. Material extrusion-based additive manufacturing
+    of plastic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Feedstock materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Additive manufacturing. Material extrusion-based additive manufacturing
+    of plastic materials - Feedstock materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/additive-manufacturing-material-extrusion-based-additive-manufacturing-of-plastic-materials-feedstock-materials-2
+docidentifier:
+- content: ISO/ASTM 52903-1:2020
+  type: BSI
+  primary: true
+docnumber: '52903'
+date:
+- type: published
+  from: '2020-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO/ASTM 52903-1

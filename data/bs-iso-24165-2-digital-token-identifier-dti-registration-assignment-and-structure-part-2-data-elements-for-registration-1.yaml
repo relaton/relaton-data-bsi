@@ -1,0 +1,82 @@
+---
+id: 2430461746DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 24165-2 Digital token identifier (DTI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Registration, assignment and structure
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Data elements for registration'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 24165-2 Digital token identifier (DTI) - Registration, assignment
+    and structure - Part 2: Data elements for registration'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-24165-2-digital-token-identifier-dti-registration-assignment-and-structure-part-2-data-elements-for-registration-1
+docidentifier:
+- content: 24/30461746 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+  - project_number:
+      content: 24/30461746 DC

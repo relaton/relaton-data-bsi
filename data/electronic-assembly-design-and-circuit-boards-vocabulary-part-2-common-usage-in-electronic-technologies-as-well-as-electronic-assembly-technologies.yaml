@@ -1,0 +1,66 @@
+---
+id: IEC6019422025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic assembly, design and circuit boards. Vocabulary.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Common usage in electronic technologies as well as electronic
+    assembly technologies'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic assembly, design and circuit boards. Vocabulary. - Part 2:
+    Common usage in electronic technologies as well as electronic assembly technologies'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electronic-assembly-design-and-circuit-boards-vocabulary-part-2-common-usage-in-electronic-technologies-as-well-as-electronic-assembly-technologies
+docidentifier:
+- content: IEC 60194-2:2025
+  type: BSI
+  primary: true
+docnumber: '60194'
+date:
+- type: published
+  from: '2025-02-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: IEC 60194-2

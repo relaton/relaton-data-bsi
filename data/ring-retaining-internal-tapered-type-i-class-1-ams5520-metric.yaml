@@ -1,0 +1,62 @@
+---
+id: SAEMA4021A2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ring, Retaining
+  type: title-intro
+- language: en
+  script: Latn
+  content: Internal, Tapered, Type I, Class 1 Ams5520, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Ring, Retaining - Internal, Tapered, Type I, Class 1 Ams5520, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ring-retaining-internal-tapered-type-i-class-1-ams5520-metric
+docidentifier:
+- content: SAE MA 4021A:2019
+  type: BSI
+  primary: true
+docnumber: '4021'
+date:
+- type: published
+  from: '1995-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE MA 4021A

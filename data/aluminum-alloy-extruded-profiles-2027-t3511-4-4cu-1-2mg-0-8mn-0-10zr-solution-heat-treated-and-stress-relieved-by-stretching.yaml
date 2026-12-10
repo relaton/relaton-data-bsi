@@ -1,0 +1,64 @@
+---
+id: SAEAMS4183B2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extruded Profiles (2027-T3511) 4.4Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.2Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.8Mn -- 0.10Zr Solution Heat Treated And Stress Relieved By Stretching
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extruded Profiles (2027-T3511) 4.4Cu - 1.2Mg - 0.8Mn -
+    0.10Zr Solution Heat Treated And Stress Relieved By Stretching
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-extruded-profiles-2027-t3511-4-4cu-1-2mg-0-8mn-0-10zr-solution-heat-treated-and-stress-relieved-by-stretching
+docidentifier:
+- content: SAE AMS 4183B:2025
+  type: BSI
+  primary: true
+docnumber: '4183'
+date:
+- type: published
+  from: '2025-04-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 4183B

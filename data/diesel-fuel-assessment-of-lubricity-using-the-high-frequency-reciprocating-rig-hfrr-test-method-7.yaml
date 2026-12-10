@@ -1,0 +1,64 @@
+---
+id: ISO1215612018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Diesel fuel. Assessment of lubricity using the high-frequency reciprocating
+    rig (HFRR)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test method
+  type: title-main
+- language: en
+  script: Latn
+  content: Diesel fuel. Assessment of lubricity using the high-frequency reciprocating
+    rig (HFRR) - Test method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/diesel-fuel-assessment-of-lubricity-using-the-high-frequency-reciprocating-rig-hfrr-test-method-7
+docidentifier:
+- content: ISO 12156-1:2018
+  type: BSI
+  primary: true
+docnumber: '12156'
+date:
+- type: published
+  from: '2018-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 12156-1

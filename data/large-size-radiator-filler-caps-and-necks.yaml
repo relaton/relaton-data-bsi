@@ -1,0 +1,58 @@
+---
+id: SAEJ868_1986021986
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Large Size Radiator Filler Caps And Necks
+  type: title-main
+- language: en
+  script: Latn
+  content: Large Size Radiator Filler Caps And Necks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/large-size-radiator-filler-caps-and-necks
+docidentifier:
+- content: SAE J868_198602:1986
+  type: BSI
+  primary: true
+docnumber: '868'
+date:
+- type: published
+  from: '1997-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: SAE J868_198602

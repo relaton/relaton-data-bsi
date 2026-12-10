@@ -1,0 +1,61 @@
+---
+id: ASTMF1207M122018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Electrical Insulation Monitors for Monitoring
+    Ground Resistance in Active Electrical Systems [Metric]
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Electrical Insulation Monitors for Monitoring
+    Ground Resistance in Active Electrical Systems [Metric]
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-electrical-insulation-monitors-for-monitoring-ground-resistance-in-active-electrical-systems-metric
+docidentifier:
+- content: ASTM F1207M - 12(2018)
+  type: BSI
+  primary: true
+docnumber: '1207'
+date:
+- type: published
+  from: '2018-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+  - project_number:
+      content: ASTM F1207M - 12(2018)

@@ -1,0 +1,64 @@
+---
+id: IEC6022712024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Polyvinyl chloride insulated cables of rated voltages up to and including
+    450/750 V
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyvinyl chloride insulated cables of rated voltages up to and including
+    450/750 V - General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/polyvinyl-chloride-insulated-cables-of-rated-voltages-up-to-and-including-450-750-v-general-requirements
+docidentifier:
+- content: IEC 60227-1:2024
+  type: BSI
+  primary: true
+docnumber: '60227'
+date:
+- type: published
+  from: '2024-02-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: IEC 60227-1

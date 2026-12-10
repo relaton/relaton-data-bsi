@@ -1,0 +1,58 @@
+---
+id: ASMEA1121871999R04
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Deck-mounted bath/shower transfer valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Deck-mounted bath/shower transfer valves
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/deck-mounted-bath-shower-transfer-valves
+docidentifier:
+- content: ASME A112.18.7:1999 (R04)
+  type: BSI
+  primary: true
+docnumber: '112'
+date:
+- type: published
+  from: '1999-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 1999 (R04)
+      content: ASME A112.18.7

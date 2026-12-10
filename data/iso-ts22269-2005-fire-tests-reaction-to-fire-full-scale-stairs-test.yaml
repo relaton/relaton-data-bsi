@@ -1,0 +1,68 @@
+---
+id: ISOTS222692005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TS22269 : 2005 Fire tests'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reaction to fire
+  type: title-main
+- language: en
+  script: Latn
+  content: Full-scale stairs test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/TS22269 : 2005 Fire tests - Reaction to fire - Full-scale stairs test'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-ts22269-2005-fire-tests-reaction-to-fire-full-scale-stairs-test
+docidentifier:
+- content: ISO/TS 22269:2005
+  type: BSI
+  primary: true
+docnumber: '22269'
+date:
+- type: published
+  from: '2005-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  - code: 91.060.30
+    text: Ceilings. Floors. Stairs
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/TS 22269

@@ -1,0 +1,86 @@
+---
+id: 2530502612DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 81-28 Safety rules for the construction and installation of
+    lifts
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lifts for the transport of persons and goods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 28: Two-way communication system'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Draft BS EN 81-28 Safety rules for the construction and installation of
+    lifts - Lifts for the transport of persons and goods - Part 28: Two-way communication
+    system'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-81-28-safety-rules-for-the-construction-and-installation-of-lifts-lifts-for-the-transport-of-persons-and-goods-part-28-two-way-communication-system
+docidentifier:
+- content: 25/30502612 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-09-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+  - project_number:
+      content: 25/30502612 DC

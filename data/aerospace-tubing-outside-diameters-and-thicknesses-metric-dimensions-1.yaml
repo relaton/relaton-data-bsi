@@ -1,0 +1,58 @@
+---
+id: ISO29642025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Tubing outside diameters and thicknesses. Metric dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Tubing outside diameters and thicknesses. Metric dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-tubing-outside-diameters-and-thicknesses-metric-dimensions-1
+docidentifier:
+- content: ISO 2964:2025
+  type: BSI
+  primary: true
+docnumber: '2964'
+date:
+- type: published
+  from: '2025-04-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 2964

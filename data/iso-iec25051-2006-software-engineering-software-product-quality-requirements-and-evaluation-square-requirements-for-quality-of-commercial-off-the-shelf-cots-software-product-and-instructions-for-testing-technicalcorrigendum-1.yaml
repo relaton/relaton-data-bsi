@@ -1,0 +1,62 @@
+---
+id: ISOIEC250512006Cor12007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC25051 : 2006 Software engineering. Software product Quality. Requirements
+    and Evaluation (SQuaRE). Requirements for quality of Commercial Off-The-Shelf
+    (COTS) software product and instructions for testing TECHNICALCORRIGENDUM 1'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC25051 : 2006 Software engineering. Software product Quality. Requirements
+    and Evaluation (SQuaRE). Requirements for quality of Commercial Off-The-Shelf
+    (COTS) software product and instructions for testing TECHNICALCORRIGENDUM 1'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec25051-2006-software-engineering-software-product-quality-requirements-and-evaluation-square-requirements-for-quality-of-commercial-off-the-shelf-cots-software-product-and-instructions-for-testing-technicalcorrigendum-1
+docidentifier:
+- content: ISO/IEC 25051:2006/Cor 1:2007
+  type: BSI
+  primary: true
+docnumber: '25051'
+date:
+- type: published
+  from: '2007-07-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: 2006/Cor 1
+      content: ISO/IEC 25051

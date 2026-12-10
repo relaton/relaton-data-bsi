@@ -1,0 +1,58 @@
+---
+id: SAEJ2675_2024052024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Combined Cornering And Braking Test For Truck And Bus Tires
+  type: title-main
+- language: en
+  script: Latn
+  content: Combined Cornering And Braking Test For Truck And Bus Tires
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/combined-cornering-and-braking-test-for-truck-and-bus-tires
+docidentifier:
+- content: SAE J2675_202405:2024
+  type: BSI
+  primary: true
+docnumber: '2675'
+date:
+- type: published
+  from: '2017-11-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J2675_202405

@@ -1,0 +1,61 @@
+---
+id: ASTMC1350M962013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Measurement of Viscosity of Glass Between Softening
+    Point and Annealing Range (Approximately Pa·s to Approximately 1013 Pa·s) by Beam
+    Bending (Metric)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Measurement of Viscosity of Glass Between Softening
+    Point and Annealing Range (Approximately Pa·s to Approximately 1013 Pa·s) by Beam
+    Bending (Metric)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-measurement-of-viscosity-of-glass-between-softening-point-and-annealing-range-approximately-pa-s-to-approximately-1013-pa-s-by-beam-bending-metric
+docidentifier:
+- content: ASTM C1350M - 96(2013)
+  type: BSI
+  primary: true
+docnumber: '1350'
+date:
+- type: published
+  from: '2013-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.040.01
+    text: Glass in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1350M - 96(2013)

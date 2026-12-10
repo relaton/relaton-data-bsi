@@ -1,0 +1,65 @@
+---
+id: ISOIEEE11073107002024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. Device interoperability
+  type: title-intro
+- language: en
+  script: Latn
+  content: Point‐of‐care medical device communication. Standard for base requirements
+    for participants in a Service‐oriented Device Connectivity (SDC) system
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. Device interoperability - Point‐of‐care medical device
+    communication. Standard for base requirements for participants in a Service‐oriented
+    Device Connectivity (SDC) system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-device-interoperability-point-of-care-medical-device-communication-standard-for-base-requirements-for-participants-in-a-service-oriented-device-connectivity-sdc-system
+docidentifier:
+- content: ISO/IEEE 11073-10700:2024
+  type: BSI
+  primary: true
+docnumber: '11073'
+date:
+- type: published
+  from: '2024-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/IEEE 11073-10700

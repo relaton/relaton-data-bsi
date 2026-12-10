@@ -1,0 +1,80 @@
+---
+id: 2330469474DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 62868-2-2 AMD 1. Organic light emitting diode (OLED) light sources
+    for general lighting. Safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2-2. Particular requirements. Integrated OLED modules
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 62868-2-2 AMD 1. Organic light emitting diode (OLED) light sources
+    for general lighting. Safety - Part 2-2. Particular requirements. Integrated OLED
+    modules
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-62868-2-2-amd-1-organic-light-emitting-diode-oled-light-sources-for-general-lighting-safety-part-2-2-particular-requirements-integrated-oled-modules
+docidentifier:
+- content: 23/30469474 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-02-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - project_number:
+      content: 23/30469474 DC

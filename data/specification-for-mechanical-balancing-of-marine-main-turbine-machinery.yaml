@@ -1,0 +1,76 @@
+---
+id: BS38531966
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for mechanical balancing of marine main turbine machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for mechanical balancing of marine main turbine machinery
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-mechanical-balancing-of-marine-main-turbine-machinery
+docidentifier:
+- content: BS 3853:1966
+  type: BSI
+  primary: true
+docnumber: '3853'
+date:
+- type: published
+  from: '1966-03-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1966'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.120.40
+    text: Balancing and balancing machines
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1966'
+      content: BS 3853

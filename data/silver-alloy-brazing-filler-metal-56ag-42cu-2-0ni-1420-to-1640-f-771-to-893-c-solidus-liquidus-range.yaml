@@ -1,0 +1,60 @@
+---
+id: SAEAMS4765G2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Silver Alloy, Brazing Filler Metal 56Ag ? 42Cu ? 2.0Ni 1420 To 1640 °F
+    (771 To 893 °C) Solidus-Liquidus Range
+  type: title-main
+- language: en
+  script: Latn
+  content: Silver Alloy, Brazing Filler Metal 56Ag ? 42Cu ? 2.0Ni 1420 To 1640 °F
+    (771 To 893 °C) Solidus-Liquidus Range
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/silver-alloy-brazing-filler-metal-56ag-42cu-2-0ni-1420-to-1640-f-771-to-893-c-solidus-liquidus-range
+docidentifier:
+- content: SAE AMS 4765G:2021
+  type: BSI
+  primary: true
+docnumber: '4765'
+date:
+- type: published
+  from: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 4765G

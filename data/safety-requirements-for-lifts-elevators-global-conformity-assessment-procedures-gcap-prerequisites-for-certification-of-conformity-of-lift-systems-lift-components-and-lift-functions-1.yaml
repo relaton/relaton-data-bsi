@@ -1,0 +1,65 @@
+---
+id: ISOTS2255932011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for lifts (elevators)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Global conformity assessment procedures (GCAP). Prerequisites for certification
+    of conformity of lift systems, lift components and lift functions
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for lifts (elevators) - Global conformity assessment
+    procedures (GCAP). Prerequisites for certification of conformity of lift systems,
+    lift components and lift functions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-requirements-for-lifts-elevators-global-conformity-assessment-procedures-gcap-prerequisites-for-certification-of-conformity-of-lift-systems-lift-components-and-lift-functions-1
+docidentifier:
+- content: ISO/TS 22559-3:2011
+  type: BSI
+  primary: true
+docnumber: '22559'
+date:
+- type: published
+  from: '2011-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO/TS 22559-3

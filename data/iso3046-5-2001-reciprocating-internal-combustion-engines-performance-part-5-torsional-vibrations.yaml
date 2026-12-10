@@ -1,0 +1,65 @@
+---
+id: ISO304652001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3046-5 : 2001 Reciprocating internal combustion engines- Performance'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5: Torsional vibrations'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO3046-5 : 2001 Reciprocating internal combustion engines- Performance
+    - Part 5: Torsional vibrations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3046-5-2001-reciprocating-internal-combustion-engines-performance-part-5-torsional-vibrations
+docidentifier:
+- content: ISO 3046-5:2001
+  type: BSI
+  primary: true
+docnumber: '3046'
+date:
+- type: published
+  from: '2001-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 3046-5

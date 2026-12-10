@@ -1,0 +1,71 @@
+---
+id: ISO71061984
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphical symbols for use on detailed maps, plans and geological cross-
+    sections
+  type: title-intro
+- language: en
+  script: Latn
+  content: Representation of contact rocks and rocks which have undergone metasomatic,
+    pneumatolytic or hydrothermal transformation or transformation by weathering
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for use on detailed maps, plans and geological cross-
+    sections - Representation of contact rocks and rocks which have undergone metasomatic,
+    pneumatolytic or hydrothermal transformation or transformation by weathering
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphical-symbols-for-use-on-detailed-maps-plans-and-geological-cross-sections-representation-of-contact-rocks-and-rocks-which-have-undergone-metasomatic-pneumatolytic-or-hydrothermal-transformation-or-transformation-by-weathering
+docidentifier:
+- content: ISO 710-6:1984
+  type: BSI
+  primary: true
+docnumber: '710'
+date:
+- type: published
+  from: '1984-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.30
+    text: Graphical symbols for use on mechanical engineering and construction drawings,
+      diagrams, plans, maps and in relevant technical product documentation
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1984'
+      content: ISO 710-6

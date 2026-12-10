@@ -1,0 +1,60 @@
+---
+id: SAEAMS3826C2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cloth, Type ?E? Glass ?B? Stage Polyester Resin Impregnated 1581 And 7781
+    Type Fabric
+  type: title-main
+- language: en
+  script: Latn
+  content: Cloth, Type ?E? Glass ?B? Stage Polyester Resin Impregnated 1581 And 7781
+    Type Fabric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cloth-type-e-glass-b-stage-polyester-resin-impregnated-1581-and-7781-type-fabric
+docidentifier:
+- content: SAE AMS 3826C:2016
+  type: BSI
+  primary: true
+docnumber: '3826'
+date:
+- type: published
+  from: '2016-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3826C

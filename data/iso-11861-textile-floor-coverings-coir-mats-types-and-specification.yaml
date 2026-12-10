@@ -1,0 +1,68 @@
+---
+id: ISO118611999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 11861 Textile floor coverings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coir mats
+  type: title-main
+- language: en
+  script: Latn
+  content: Types and specification
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 11861 Textile floor coverings - Coir mats - Types and specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-11861-textile-floor-coverings-coir-mats-types-and-specification
+docidentifier:
+- content: ISO 11861:1999
+  type: BSI
+  primary: true
+docnumber: '11861'
+date:
+- type: published
+  from: '1999-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  - code: '97.150'
+    text: Floor coverings
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 11861

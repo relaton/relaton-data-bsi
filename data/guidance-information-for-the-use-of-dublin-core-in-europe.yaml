@@ -1,0 +1,58 @@
+---
+id: CWA139882000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidance information for the use of Dublin Core in Europe
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance information for the use of Dublin Core in Europe
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidance-information-for-the-use-of-dublin-core-in-europe
+docidentifier:
+- content: CWA 13988:2000
+  type: BSI
+  primary: true
+docnumber: '13988'
+date:
+- type: published
+  from: '2000-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.95
+    text: Internet applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: CWA 13988

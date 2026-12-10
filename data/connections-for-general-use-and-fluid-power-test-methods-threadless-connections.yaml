@@ -1,0 +1,62 @@
+---
+id: SAEJ2682_2016082016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connections For General Use And Fluid Power
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test Methods-Threadless Connections
+  type: title-main
+- language: en
+  script: Latn
+  content: Connections For General Use And Fluid Power - Test Methods-Threadless Connections
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connections-for-general-use-and-fluid-power-test-methods-threadless-connections
+docidentifier:
+- content: SAE J2682_201608:2016
+  type: BSI
+  primary: true
+docnumber: '2682'
+date:
+- type: published
+  from: '2016-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.01
+    text: Fluid power systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE J2682_201608

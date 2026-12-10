@@ -1,0 +1,79 @@
+---
+id: DD10011985
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Token bus local area networks.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical specification (ISO DP 8802/4; IEEE 802.4 Draft F)
+  type: title-main
+- language: en
+  script: Latn
+  content: Token bus local area networks. - Technical specification (ISO DP 8802/4;
+    IEEE 802.4 Draft F)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/token-bus-local-area-networks-technical-specification-iso-dp-8802-4-ieee-802-4-draft-f
+docidentifier:
+- content: DD 100-1:1985
+  type: BSI
+  primary: true
+docnumber: '100'
+date:
+- type: published
+  from: '1985-06-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '1985'
+      content: DD 100-1

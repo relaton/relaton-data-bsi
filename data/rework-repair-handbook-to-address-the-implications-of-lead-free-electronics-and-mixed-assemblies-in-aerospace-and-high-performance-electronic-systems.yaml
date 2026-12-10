@@ -1,0 +1,64 @@
+---
+id: SAEGEIAHB0005_32015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rework/Repair Handbook To Address The Implications Of Lead-Free Electronics
+    And Mixed Assemblies In Aerospace And High Performance Electronic Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Rework/Repair Handbook To Address The Implications Of Lead-Free Electronics
+    And Mixed Assemblies In Aerospace And High Performance Electronic Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rework-repair-handbook-to-address-the-implications-of-lead-free-electronics-and-mixed-assemblies-in-aerospace-and-high-performance-electronic-systems
+docidentifier:
+- content: SAE GEIAHB0005_3:2015
+  type: BSI
+  primary: true
+docnumber: '0005'
+date:
+- type: published
+  from: '1903-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1903'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  - code: '31.020'
+    text: Electronic components in general
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE GEIAHB0005_3

@@ -1,0 +1,64 @@
+---
+id: ISO614562003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO6145-6 : 2003 Gas analysis- Preparation of calibration gas mixtures
+    using dynamic volumetric methods'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6: Critical orifices'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO6145-6 : 2003 Gas analysis- Preparation of calibration gas mixtures
+    using dynamic volumetric methods - Part 6: Critical orifices'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso6145-6-2003-gas-analysis-preparation-of-calibration-gas-mixtures-using-dynamic-volumetric-methods-part-6-critical-orifices
+docidentifier:
+- content: ISO 6145-6:2003
+  type: BSI
+  primary: true
+docnumber: '6145'
+date:
+- type: published
+  from: '2003-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 6145-6

@@ -1,0 +1,82 @@
+---
+id: 2530511533DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 63378-6-1 Thermal standardization on semiconductor packages
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 6-1. Thermal resistance and capacitance model for transient temperature
+    prediction at junction and measurement points. Model creation method using a datasheet
+    of…
+  type: title-main
+- language: en
+  script: Latn
+  content: Draft BS EN 63378-6-1 Thermal standardization on semiconductor packages
+    - Part 6-1. Thermal resistance and capacitance model for transient temperature
+    prediction at junction and measurement points. Model creation method using a datasheet
+    of…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-63378-6-1-thermal-standardization-on-semiconductor-packages-part-6-1-thermal-resistance-and-capacitance-model-for-transient-temperature-prediction-at-junction-and-measurement-points-model-creation-method-using-a-datasheet-of
+docidentifier:
+- content: 25/30511533 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - project_number:
+      content: 25/30511533 DC

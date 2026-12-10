@@ -1,0 +1,55 @@
+---
+id: SAEJ2548_2001042001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Method To Obtain Lug-Up Torque Data For Heavy-Duty Truck And Bus Engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Method To Obtain Lug-Up Torque Data For Heavy-Duty Truck And Bus Engines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-method-to-obtain-lug-up-torque-data-for-heavy-duty-truck-and-bus-engines
+docidentifier:
+- content: SAE J2548_200104:2001
+  type: BSI
+  primary: true
+docnumber: '2548'
+date:
+- type: published
+  from: '2001-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: SAE J2548_200104

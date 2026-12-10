@@ -1,0 +1,64 @@
+---
+id: ISOTS1030310082001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Product data representation
+    and exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Application module: Layer assignment'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial automation systems and integration. Product data representation
+    and exchange - Application module: Layer assignment'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-product-data-representation-and-exchange-application-module-layer-assignment
+docidentifier:
+- content: ISO/TS 10303-1008:2001
+  type: BSI
+  primary: true
+docnumber: '10303'
+date:
+- type: published
+  from: '2001-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO/TS 10303-1008

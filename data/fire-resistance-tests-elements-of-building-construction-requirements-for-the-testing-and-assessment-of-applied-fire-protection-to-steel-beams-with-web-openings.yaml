@@ -1,0 +1,65 @@
+---
+id: ISO834132019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire-resistance tests. Elements of building construction
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for the testing and assessment of applied fire protection
+    to steel beams with web openings
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire-resistance tests. Elements of building construction - Requirements
+    for the testing and assessment of applied fire protection to steel beams with
+    web openings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-resistance-tests-elements-of-building-construction-requirements-for-the-testing-and-assessment-of-applied-fire-protection-to-steel-beams-with-web-openings
+docidentifier:
+- content: ISO 834-13:2019
+  type: BSI
+  primary: true
+docnumber: '834'
+date:
+- type: published
+  from: '2019-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 834-13

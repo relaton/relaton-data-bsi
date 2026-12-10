@@ -1,0 +1,60 @@
+---
+id: ISO82102021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Equipment for harvesting. Combine harvesters. Test procedure and performance
+    assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment for harvesting. Combine harvesters. Test procedure and performance
+    assessment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/equipment-for-harvesting-combine-harvesters-test-procedure-and-performance-assessment-1
+docidentifier:
+- content: ISO 8210:2021
+  type: BSI
+  primary: true
+docnumber: '8210'
+date:
+- type: published
+  from: '2021-07-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.50
+    text: Harvesting equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 8210

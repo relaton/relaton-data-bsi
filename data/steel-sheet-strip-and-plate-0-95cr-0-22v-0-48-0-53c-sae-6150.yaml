@@ -1,0 +1,66 @@
+---
+id: SAEAMS6455M2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Sheet, Strip, And Plate 0.95Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.22V (0.48
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.53C) (Sae 6150)
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Sheet, Strip, And Plate 0.95Cr - 0.22V (0.48 - 0.53C) (Sae 6150)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-sheet-strip-and-plate-0-95cr-0-22v-0-48-0-53c-sae-6150
+docidentifier:
+- content: SAE AMS 6455M:2021
+  type: BSI
+  primary: true
+docnumber: '6455'
+date:
+- type: published
+  from: '2021-11-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 6455M

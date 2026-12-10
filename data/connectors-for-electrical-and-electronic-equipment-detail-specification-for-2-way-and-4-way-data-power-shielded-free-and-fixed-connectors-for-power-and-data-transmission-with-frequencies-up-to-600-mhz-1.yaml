@@ -1,0 +1,65 @@
+---
+id: IEC6317162021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Detail specification for 2-way and 4-way (data/power), shielded, free and
+    fixed connectors for power and data transmission with frequencies up to 600 MHz
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment - Detail specification
+    for 2-way and 4-way (data/power), shielded, free and fixed connectors for power
+    and data transmission with frequencies up to 600 MHz
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connectors-for-electrical-and-electronic-equipment-detail-specification-for-2-way-and-4-way-data-power-shielded-free-and-fixed-connectors-for-power-and-data-transmission-with-frequencies-up-to-600-mhz-1
+docidentifier:
+- content: IEC 63171-6:2021
+  type: BSI
+  primary: true
+docnumber: '63171'
+date:
+- type: published
+  from: '2021-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: IEC 63171-6

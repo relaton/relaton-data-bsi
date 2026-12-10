@@ -1,0 +1,64 @@
+---
+id: ISOIEC1950032012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Object Management Group. Common Object Request
+    Broker Architecture (CORBA)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Components
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Object Management Group. Common Object Request
+    Broker Architecture (CORBA) - Components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-object-management-group-common-object-request-broker-architecture-corba-components-1
+docidentifier:
+- content: ISO/IEC 19500-3:2012
+  type: BSI
+  primary: true
+docnumber: '19500'
+date:
+- type: published
+  from: '2012-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO/IEC 19500-3

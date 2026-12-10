@@ -1,0 +1,62 @@
+---
+id: ISO82321988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Closed-circuit dry-cleaning machines. Defining and checking of machine
+    characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Closed-circuit dry-cleaning machines. Defining and checking of machine
+    characteristics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/closed-circuit-dry-cleaning-machines-defining-and-checking-of-machine-characteristics
+docidentifier:
+- content: ISO 8232:1988
+  type: BSI
+  primary: true
+docnumber: '8232'
+date:
+- type: published
+  from: '1988-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: '97.060'
+    text: Laundry appliances
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: ISO 8232

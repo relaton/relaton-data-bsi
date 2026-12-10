@@ -1,0 +1,55 @@
+---
+id: APIRP1FSC2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Facilities Systems Completion Planning and Execution
+  type: title-main
+- language: en
+  script: Latn
+  content: Facilities Systems Completion Planning and Execution
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/facilities-systems-completion-planning-and-execution
+docidentifier:
+- content: API RP 1FSC:2013
+  type: BSI
+  primary: true
+docnumber: '1'
+date:
+- type: published
+  from: '2026-01-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: API RP 1FSC

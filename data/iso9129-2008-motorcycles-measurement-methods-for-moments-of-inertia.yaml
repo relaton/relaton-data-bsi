@@ -1,0 +1,62 @@
+---
+id: ISO91292008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9129 : 2008 Motorcycles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement methods for moments of inertia
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9129 : 2008 Motorcycles - Measurement methods for moments of inertia'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9129-2008-motorcycles-measurement-methods-for-moments-of-inertia
+docidentifier:
+- content: ISO 9129:2008
+  type: BSI
+  primary: true
+docnumber: '9129'
+date:
+- type: published
+  from: '2008-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 9129

@@ -1,0 +1,78 @@
+---
+id: PAS7002009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Provision of ICT facilities and services in workplaces. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Provision of ICT facilities and services in workplaces. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/provision-of-ict-facilities-and-services-in-workplaces-specification
+docidentifier:
+- content: PAS 700:2009
+  type: BSI
+  primary: true
+docnumber: '700'
+date:
+- type: published
+  from: '2009-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: PAS 700

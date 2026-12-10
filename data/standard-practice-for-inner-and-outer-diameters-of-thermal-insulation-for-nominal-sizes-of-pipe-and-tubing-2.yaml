@@ -1,0 +1,59 @@
+---
+id: ASTMC58522
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Inner and Outer Diameters of Thermal Insulation for
+    Nominal Sizes of Pipe and Tubing
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Inner and Outer Diameters of Thermal Insulation for
+    Nominal Sizes of Pipe and Tubing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-inner-and-outer-diameters-of-thermal-insulation-for-nominal-sizes-of-pipe-and-tubing-2
+docidentifier:
+- content: ASTM C585 - 22
+  type: BSI
+  primary: true
+docnumber: '585'
+date:
+- type: published
+  from: '2022-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.220'
+    text: Heat recovery. Thermal insulation
+  structuredidentifier:
+  - project_number:
+      content: ASTM C585 - 22

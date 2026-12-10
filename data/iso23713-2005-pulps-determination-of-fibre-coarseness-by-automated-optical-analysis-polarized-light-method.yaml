@@ -1,0 +1,67 @@
+---
+id: ISO237132005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO23713 : 2005 Pulps'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of fibre coarseness by automated optical analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Polarized light method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO23713 : 2005 Pulps - Determination of fibre coarseness by automated
+    optical analysis - Polarized light method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso23713-2005-pulps-determination-of-fibre-coarseness-by-automated-optical-analysis-polarized-light-method
+docidentifier:
+- content: ISO 23713:2005
+  type: BSI
+  primary: true
+docnumber: '23713'
+date:
+- type: published
+  from: '2005-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 23713

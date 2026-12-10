@@ -1,0 +1,60 @@
+---
+id: ASMEB182911993ErrataR07
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Helical Coil Screw Threaded Inserts- Free Running and Screw Locking (Inch
+    Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Helical Coil Screw Threaded Inserts- Free Running and Screw Locking (Inch
+    Series)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/helical-coil-screw-threaded-inserts-free-running-and-screw-locking-inch-series
+docidentifier:
+- content: ASME B18.29.1:1993 (+ Errata) (R07)
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '1993-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 1993 (+ Errata) (R07)
+      content: ASME B18.29.1

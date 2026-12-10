@@ -1,0 +1,64 @@
+---
+id: ISO990322003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9903-2 : 2003 Textile machinery and accessories- Wires for metallic
+    card clothing'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: With interchaining foot- Main dimensions'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9903-2 : 2003 Textile machinery and accessories- Wires for metallic
+    card clothing - Part 2: With interchaining foot- Main dimensions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9903-2-2003-textile-machinery-and-accessories-wires-for-metallic-card-clothing-part-2-with-interchaining-foot-main-dimensions
+docidentifier:
+- content: ISO 9903-2:2003
+  type: BSI
+  primary: true
+docnumber: '9903'
+date:
+- type: published
+  from: '2003-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 9903-2

@@ -1,0 +1,60 @@
+---
+id: SAEAS85049143B2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connector Accessories, Backshell, Strain Relief, Category 4C (For As81714,
+    Size 22, 20, And 16 Terminal Junction Blocks)
+  type: title-main
+- language: en
+  script: Latn
+  content: Connector Accessories, Backshell, Strain Relief, Category 4C (For As81714,
+    Size 22, 20, And 16 Terminal Junction Blocks)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connector-accessories-backshell-strain-relief-category-4c-for-as81714-size-22-20-and-16-terminal-junction-blocks
+docidentifier:
+- content: SAE AS 85049/143B:2020
+  type: BSI
+  primary: true
+docnumber: '85049'
+date:
+- type: published
+  from: '2020-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 85049/143B

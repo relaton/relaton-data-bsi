@@ -1,0 +1,60 @@
+---
+id: ISO42302016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hand- and machine-operated circular screwing dies for taper pipe threads.
+    R series
+  type: title-main
+- language: en
+  script: Latn
+  content: Hand- and machine-operated circular screwing dies for taper pipe threads.
+    R series
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hand-and-machine-operated-circular-screwing-dies-for-taper-pipe-threads-r-series-1
+docidentifier:
+- content: ISO 4230:2016
+  type: BSI
+  primary: true
+docnumber: '4230'
+date:
+- type: published
+  from: '2016-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.100.50
+    text: Taps and threading dies
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 4230

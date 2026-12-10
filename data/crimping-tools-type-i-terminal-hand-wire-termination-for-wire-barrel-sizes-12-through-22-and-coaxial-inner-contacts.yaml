@@ -1,0 +1,62 @@
+---
+id: SAEAS225201C2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Crimping Tools, Type I, Terminal, Hand, Wire Termination For Wire Barrel
+    Sizes 12 Through 22 And Coaxial Inner Contacts
+  type: title-main
+- language: en
+  script: Latn
+  content: Crimping Tools, Type I, Terminal, Hand, Wire Termination For Wire Barrel
+    Sizes 12 Through 22 And Coaxial Inner Contacts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/crimping-tools-type-i-terminal-hand-wire-termination-for-wire-barrel-sizes-12-through-22-and-coaxial-inner-contacts
+docidentifier:
+- content: SAE AS 22520/1C:2024
+  type: BSI
+  primary: true
+docnumber: '22520'
+date:
+- type: published
+  from: '2024-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 22520/1C

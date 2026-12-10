@@ -1,0 +1,60 @@
+---
+id: ISO238612022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Workplace air. Chemical agent present as a mixture of airborne particles
+    and vapours. Requirements for evaluation of measuring procedures using samplers
+  type: title-main
+- language: en
+  script: Latn
+  content: Workplace air. Chemical agent present as a mixture of airborne particles
+    and vapours. Requirements for evaluation of measuring procedures using samplers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/workplace-air-chemical-agent-present-as-a-mixture-of-airborne-particles-and-vapours-requirements-for-evaluation-of-measuring-procedures-using-samplers
+docidentifier:
+- content: ISO 23861:2022
+  type: BSI
+  primary: true
+docnumber: '23861'
+date:
+- type: published
+  from: '2022-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 23861

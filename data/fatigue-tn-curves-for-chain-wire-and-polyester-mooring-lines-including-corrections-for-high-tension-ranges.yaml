@@ -1,0 +1,57 @@
+---
+id: APITR2FC22020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fatigue TN Curves for Chain, Wire, and Polyester Mooring Lines (Including
+    Corrections for High-Tension Ranges)
+  type: title-main
+- language: en
+  script: Latn
+  content: Fatigue TN Curves for Chain, Wire, and Polyester Mooring Lines (Including
+    Corrections for High-Tension Ranges)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fatigue-tn-curves-for-chain-wire-and-polyester-mooring-lines-including-corrections-for-high-tension-ranges
+docidentifier:
+- content: API TR 2FC-2:2020
+  type: BSI
+  primary: true
+docnumber: '2'
+date:
+- type: published
+  from: '2026-01-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: API TR 2FC-2

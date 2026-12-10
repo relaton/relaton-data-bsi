@@ -1,0 +1,59 @@
+---
+id: ASTMF2261062018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Pressure Rating Poly(Vinyl Chloride) (PVC) Plastic
+    Pipe Fittings, Schedule 40 and 80 Socket-Type
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Pressure Rating Poly(Vinyl Chloride) (PVC) Plastic
+    Pipe Fittings, Schedule 40 and 80 Socket-Type
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-pressure-rating-polyvinyl-chloride-pvc-plastic-pipe-fittings-schedule-40-and-80-socket-type
+docidentifier:
+- content: ASTM F2261 - 06(2018)
+  type: BSI
+  primary: true
+docnumber: '2261'
+date:
+- type: published
+  from: '2018-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.45
+    text: Plastics fittings
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2261 - 06(2018)

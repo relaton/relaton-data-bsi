@@ -1,0 +1,63 @@
+---
+id: ISOTS2461752014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Language resource management. Semantic annotation framework (SemAF)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Discourse structure (SemAF-DS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Language resource management. Semantic annotation framework (SemAF) - Discourse
+    structure (SemAF-DS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/language-resource-management-semantic-annotation-framework-semaf-discourse-structure-semaf-ds-1
+docidentifier:
+- content: ISO/TS 24617-5:2014
+  type: BSI
+  primary: true
+docnumber: '24617'
+date:
+- type: published
+  from: '2014-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.020'
+    text: Terminology (principles and coordination)
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/TS 24617-5

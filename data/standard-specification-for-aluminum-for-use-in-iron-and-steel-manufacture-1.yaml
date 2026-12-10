@@ -1,0 +1,59 @@
+---
+id: ASTMB37082013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Aluminum for Use in Iron and Steel Manufacture
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Aluminum for Use in Iron and Steel Manufacture
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-aluminum-for-use-in-iron-and-steel-manufacture-1
+docidentifier:
+- content: ASTM B37 - 08(2013)
+  type: BSI
+  primary: true
+docnumber: '37'
+date:
+- type: published
+  from: '2013-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  - code: 77.150.10
+    text: Aluminium products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B37 - 08(2013)

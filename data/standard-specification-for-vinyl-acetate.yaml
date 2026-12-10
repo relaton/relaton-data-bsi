@@ -1,0 +1,59 @@
+---
+id: ASTMD2190072013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Vinyl Acetate
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Vinyl Acetate
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-vinyl-acetate
+docidentifier:
+- content: ASTM D2190 - 07(2013)
+  type: BSI
+  primary: true
+docnumber: '2190'
+date:
+- type: published
+  from: '2013-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.080.99
+    text: Other organic chemicals
+  - code: 87.060.30
+    text: Solvents
+  structuredidentifier:
+  - project_number:
+      content: ASTM D2190 - 07(2013)

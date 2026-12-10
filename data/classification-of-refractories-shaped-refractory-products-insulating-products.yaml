@@ -1,0 +1,79 @@
+---
+id: BS72251111989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Classification of refractories. Shaped refractory products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Insulating products
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of refractories. Shaped refractory products - Insulating
+    products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/classification-of-refractories-shaped-refractory-products-insulating-products
+docidentifier:
+- content: BS 7225-1-1.1:1989
+  type: BSI
+  primary: true
+docnumber: '7225'
+date:
+- type: published
+  from: '1990-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '81.080'
+    text: Refractories
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: BS 7225-1-1.1

@@ -1,0 +1,67 @@
+---
+id: SAEAMS4676F2017R2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel-Copper Alloy, Corrosion-Resistant, Bars and Forgings 66.5Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 3.0Al
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.62Ti -- 28Cu Hot-Finished, Precipitation Hardenable
+  type: title-part
+- language: en
+  script: Latn
+  content: Nickel-Copper Alloy, Corrosion-Resistant, Bars and Forgings 66.5Ni - 3.0Al
+    - 0.62Ti - 28Cu Hot-Finished, Precipitation Hardenable
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-copper-alloy-corrosion-resistant-bars-and-forgings-66-5ni-3-0al-0-62ti-28cu-hot-finished-precipitation-hardenable
+docidentifier:
+- content: SAE AMS 4676F:2017 (R2022)
+  type: BSI
+  primary: true
+docnumber: '4676'
+date:
+- type: published
+  from: '2017-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: 2017 (R2022)
+      content: SAE AMS 4676F

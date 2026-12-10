@@ -1,0 +1,64 @@
+---
+id: ISOTS2387722024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum and related products from natural or synthetic sources. Determination
+    of pour point
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automated linear cooling method
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and related products from natural or synthetic sources. Determination
+    of pour point - Automated linear cooling method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-and-related-products-from-natural-or-synthetic-sources-determination-of-pour-point-automated-linear-cooling-method-1
+docidentifier:
+- content: ISO/TS 23877-2:2024
+  type: BSI
+  primary: true
+docnumber: '23877'
+date:
+- type: published
+  from: '2024-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/TS 23877-2

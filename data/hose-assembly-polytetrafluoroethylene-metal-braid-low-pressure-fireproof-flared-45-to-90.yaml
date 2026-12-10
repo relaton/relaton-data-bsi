@@ -1,0 +1,60 @@
+---
+id: SAEAS70552024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose Assembly, Polytetrafluoroethylene, Metal Braid, Low Pressure, Fireproof,
+    Flared, 45° To 90°
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose Assembly, Polytetrafluoroethylene, Metal Braid, Low Pressure, Fireproof,
+    Flared, 45° To 90°
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-assembly-polytetrafluoroethylene-metal-braid-low-pressure-fireproof-flared-45-to-90
+docidentifier:
+- content: SAE AS 7055:2024
+  type: BSI
+  primary: true
+docnumber: '7055'
+date:
+- type: published
+  from: '2024-09-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.70
+    text: Hoses and hose assemblies
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 7055

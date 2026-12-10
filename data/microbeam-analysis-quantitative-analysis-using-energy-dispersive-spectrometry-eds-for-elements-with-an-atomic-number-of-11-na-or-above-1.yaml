@@ -1,0 +1,60 @@
+---
+id: ISO223092011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbeam analysis. Quantitative analysis using energy-dispersive spectrometry
+    (EDS) for elements with an atomic number of 11 (Na) or above
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbeam analysis. Quantitative analysis using energy-dispersive spectrometry
+    (EDS) for elements with an atomic number of 11 (Na) or above
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microbeam-analysis-quantitative-analysis-using-energy-dispersive-spectrometry-eds-for-elements-with-an-atomic-number-of-11-na-or-above-1
+docidentifier:
+- content: ISO 22309:2011
+  type: BSI
+  primary: true
+docnumber: '22309'
+date:
+- type: published
+  from: '2011-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.99
+    text: Other standards related to analytical chemistry
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 22309

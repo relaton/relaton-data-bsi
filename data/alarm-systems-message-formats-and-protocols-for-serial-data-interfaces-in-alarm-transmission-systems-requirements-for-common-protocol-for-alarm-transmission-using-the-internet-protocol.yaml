@@ -1,0 +1,66 @@
+---
+id: IECTS60839782019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Message formats and protocols for serial data interfaces in alarm transmission
+    systems. Requirements for common protocol for alarm transmission using the Internet
+    protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Alarm systems - Message formats and protocols for serial data interfaces
+    in alarm transmission systems. Requirements for common protocol for alarm transmission
+    using the Internet protocol
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alarm-systems-message-formats-and-protocols-for-serial-data-interfaces-in-alarm-transmission-systems-requirements-for-common-protocol-for-alarm-transmission-using-the-internet-protocol
+docidentifier:
+- content: IEC TS 60839-7-8:2019
+  type: BSI
+  primary: true
+docnumber: '60839'
+date:
+- type: published
+  from: '2019-05-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: IEC TS 60839-7-8

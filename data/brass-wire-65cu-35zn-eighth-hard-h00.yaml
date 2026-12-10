@@ -1,0 +1,62 @@
+---
+id: SAEAMS4713H2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Brass, Wire, 65Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 35Zn, Eighth-Hard (H00)
+  type: title-main
+- language: en
+  script: Latn
+  content: Brass, Wire, 65Cu - 35Zn, Eighth-Hard (H00)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/brass-wire-65cu-35zn-eighth-hard-h00
+docidentifier:
+- content: SAE AMS 4713H:2024
+  type: BSI
+  primary: true
+docnumber: '4713'
+date:
+- type: published
+  from: '2024-09-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4713H

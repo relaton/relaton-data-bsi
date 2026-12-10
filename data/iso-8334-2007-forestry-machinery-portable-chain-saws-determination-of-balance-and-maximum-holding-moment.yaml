@@ -1,0 +1,67 @@
+---
+id: ISO83342007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8334:2007 Forestry machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Portable chain-saws
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of balance and maximum holding moment
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 8334:2007 Forestry machinery - Portable chain-saws - Determination
+    of balance and maximum holding moment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8334-2007-forestry-machinery-portable-chain-saws-determination-of-balance-and-maximum-holding-moment
+docidentifier:
+- content: ISO 8334:2007
+  type: BSI
+  primary: true
+docnumber: '8334'
+date:
+- type: published
+  from: '2007-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.80
+    text: Forestry equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 8334

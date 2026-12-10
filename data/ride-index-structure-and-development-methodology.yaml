@@ -1,0 +1,60 @@
+---
+id: SAEJ2834_2025042025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ride Index Structure And Development Methodology
+  type: title-main
+- language: en
+  script: Latn
+  content: Ride Index Structure And Development Methodology
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ride-index-structure-and-development-methodology
+docidentifier:
+- content: SAE J2834_202504:2025
+  type: BSI
+  primary: true
+docnumber: '2834'
+date:
+- type: published
+  from: '2013-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE J2834_202504

@@ -1,0 +1,68 @@
+---
+id: ISO614912006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO6149-1 : 2006 Connections for fluid power and general use'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ports and stud ends with ISO 261 threads and O-ring sealing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Ports with truncated housing for O-ring seal'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO6149-1 : 2006 Connections for fluid power and general use - Ports and
+    stud ends with ISO 261 threads and O-ring sealing - Part 1: Ports with truncated
+    housing for O-ring seal'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso6149-1-2006-connections-for-fluid-power-and-general-use-ports-and-stud-ends-with-iso-261-threads-and-o-ring-sealing-part-1-ports-with-truncated-housing-for-o-ring-seal
+docidentifier:
+- content: ISO 6149-1:2006
+  type: BSI
+  primary: true
+docnumber: '6149'
+date:
+- type: published
+  from: '2006-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 6149-1

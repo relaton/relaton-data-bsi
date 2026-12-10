@@ -1,0 +1,60 @@
+---
+id: ISO38652020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber, vulcanized or thermoplastic. Methods of test for staining in contact
+    with organic material
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber, vulcanized or thermoplastic. Methods of test for staining in contact
+    with organic material
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-vulcanized-or-thermoplastic-methods-of-test-for-staining-in-contact-with-organic-material-3
+docidentifier:
+- content: ISO 3865:2020
+  type: BSI
+  primary: true
+docnumber: '3865'
+date:
+- type: published
+  from: '2020-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 3865

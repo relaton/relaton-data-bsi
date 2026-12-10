@@ -1,0 +1,62 @@
+---
+id: ISO94262003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9426 : 2003 Wood-based panels'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of dimensions of panels
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9426 : 2003 Wood-based panels - Determination of dimensions of panels'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9426-2003-wood-based-panels-determination-of-dimensions-of-panels
+docidentifier:
+- content: ISO 9426:2003
+  type: BSI
+  primary: true
+docnumber: '9426'
+date:
+- type: published
+  from: '2003-06-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 79.060.01
+    text: Wood-based panels in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 9426

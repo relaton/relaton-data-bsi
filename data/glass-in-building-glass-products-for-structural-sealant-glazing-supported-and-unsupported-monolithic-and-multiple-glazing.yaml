@@ -1,0 +1,63 @@
+---
+id: ISO2827812011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glass in building. Glass products for structural sealant glazing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Supported and unsupported monolithic and multiple glazing
+  type: title-main
+- language: en
+  script: Latn
+  content: Glass in building. Glass products for structural sealant glazing - Supported
+    and unsupported monolithic and multiple glazing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glass-in-building-glass-products-for-structural-sealant-glazing-supported-and-unsupported-monolithic-and-multiple-glazing
+docidentifier:
+- content: ISO 28278-1:2011
+  type: BSI
+  primary: true
+docnumber: '28278'
+date:
+- type: published
+  from: '2011-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.040.20
+    text: Glass in building
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 28278-1

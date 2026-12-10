@@ -1,0 +1,74 @@
+---
+id: BSENIEC624032006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High density recording format on CD-R/RW disc system. HD-BURN format
+  type: title-main
+- language: en
+  script: Latn
+  content: High density recording format on CD-R/RW disc system. HD-BURN format
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/high-density-recording-format-on-cd-r-rw-disc-system-hd-burn-format
+docidentifier:
+- content: BS EN IEC 62403:2006
+  type: BSI
+  primary: true
+docnumber: '62403'
+date:
+- type: published
+  from: '2006-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.220.30
+    text: Optical storage devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: BS EN 62403

@@ -1,0 +1,67 @@
+---
+id: ISO115641998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stationary source emissions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the mass concentration of nitrogen oxides
+  type: title-main
+- language: en
+  script: Latn
+  content: Naphthylethylenediamine photometric method
+  type: title-part
+- language: en
+  script: Latn
+  content: Stationary source emissions — Determination of the mass concentration of
+    nitrogen oxides - Naphthylethylenediamine photometric method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stationary-source-emissions-determination-of-the-mass-concentration-of-nitrogen-oxides-naphthylethylenediamine-photometric-method-1
+docidentifier:
+- content: ISO 11564:1998
+  type: BSI
+  primary: true
+docnumber: '11564'
+date:
+- type: published
+  from: '1998-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 11564

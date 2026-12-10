@@ -1,0 +1,58 @@
+---
+id: ISO145732002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Snowboard strap bindings for soft boots. Requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Snowboard strap bindings for soft boots. Requirements and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/snowboard-strap-bindings-for-soft-boots-requirements-and-test-methods
+docidentifier:
+- content: ISO 14573:2002
+  type: BSI
+  primary: true
+docnumber: '14573'
+date:
+- type: published
+  from: '2002-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.220.20
+    text: Winter sports equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 14573

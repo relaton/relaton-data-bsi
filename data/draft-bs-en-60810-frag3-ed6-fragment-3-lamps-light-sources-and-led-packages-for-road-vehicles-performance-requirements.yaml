@@ -1,0 +1,82 @@
+---
+id: 2630555289DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 60810/FRAG3 ED6 Fragment 3
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lamps, light sources and LED packages for road vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Draft BS EN 60810/FRAG3 ED6 Fragment 3 - Lamps, light sources and LED packages
+    for road vehicles - Performance requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-60810-frag3-ed6-fragment-3-lamps-light-sources-and-led-packages-for-road-vehicles-performance-requirements
+docidentifier:
+- content: 26/30555289 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-02-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+  - project_number:
+      content: 26/30555289 DC

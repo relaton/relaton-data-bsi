@@ -1,0 +1,67 @@
+---
+id: ISO1485012004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14850-1 : 2004 Nuclear energy'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Waste packages activity measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 1: High-resolution gamma spectrometry in integral mode with open geometry"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO14850-1 : 2004 Nuclear energy - Waste packages activity measurement
+    - - Part 1: High-resolution gamma spectrometry in integral mode with open geometry'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14850-1-2004-nuclear-energy-waste-packages-activity-measurement-part-1-high-resolution-gamma-spectrometry-in-integral-mode-with-open-geometry
+docidentifier:
+- content: ISO 14850-1:2004
+  type: BSI
+  primary: true
+docnumber: '14850'
+date:
+- type: published
+  from: '2004-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.30
+    text: Special wastes
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 14850-1

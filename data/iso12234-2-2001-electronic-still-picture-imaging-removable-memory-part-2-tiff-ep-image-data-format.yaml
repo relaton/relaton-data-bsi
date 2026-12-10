@@ -1,0 +1,63 @@
+---
+id: ISO1223422001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO12234-2 : 2001 Electronic still picture imaging Removable memory'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: TIFF/EP Image data format'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO12234-2 : 2001 Electronic still picture imaging Removable memory -
+    Part 2: TIFF/EP Image data format'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso12234-2-2001-electronic-still-picture-imaging-removable-memory-part-2-tiff-ep-image-data-format
+docidentifier:
+- content: ISO 12234-2:2001
+  type: BSI
+  primary: true
+docnumber: '12234'
+date:
+- type: published
+  from: '2001-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.99
+    text: Other standards related to photography
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 12234-2

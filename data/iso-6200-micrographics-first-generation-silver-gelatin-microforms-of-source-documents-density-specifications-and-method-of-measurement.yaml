@@ -1,0 +1,67 @@
+---
+id: ISO62001999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 6200 Micrographics
+  type: title-intro
+- language: en
+  script: Latn
+  content: First generation silver-gelatin microforms of source documents
+  type: title-main
+- language: en
+  script: Latn
+  content: Density specifications and method of measurement
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 6200 Micrographics - First generation silver-gelatin microforms of
+    source documents - Density specifications and method of measurement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-6200-micrographics-first-generation-silver-gelatin-microforms-of-source-documents-density-specifications-and-method-of-measurement
+docidentifier:
+- content: ISO 6200:1999
+  type: BSI
+  primary: true
+docnumber: '6200'
+date:
+- type: published
+  from: '1999-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 6200

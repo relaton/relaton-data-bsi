@@ -1,0 +1,64 @@
+---
+id: ISO1241712024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cardiovascular implants and extracorporeal systems. Vascular device-drug
+    combination products
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Cardiovascular implants and extracorporeal systems. Vascular device-drug
+    combination products - General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cardiovascular-implants-and-extracorporeal-systems-vascular-device-drug-combination-products-general-requirements-1
+docidentifier:
+- content: ISO 12417-1:2024
+  type: BSI
+  primary: true
+docnumber: '12417'
+date:
+- type: published
+  from: '2024-02-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 12417-1

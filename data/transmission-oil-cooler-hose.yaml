@@ -1,0 +1,60 @@
+---
+id: SAEJ1532_2021062021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transmission Oil Cooler Hose
+  type: title-main
+- language: en
+  script: Latn
+  content: Transmission Oil Cooler Hose
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/transmission-oil-cooler-hose
+docidentifier:
+- content: SAE J1532_202106:2021
+  type: BSI
+  primary: true
+docnumber: '1532'
+date:
+- type: published
+  from: '2021-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  - code: 43.060.30
+    text: Cooling systems. Lubricating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J1532_202106

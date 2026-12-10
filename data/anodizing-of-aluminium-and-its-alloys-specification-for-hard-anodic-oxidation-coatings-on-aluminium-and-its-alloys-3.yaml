@@ -1,0 +1,60 @@
+---
+id: ISO100742021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Anodizing of aluminium and its alloys. Specification for hard anodic oxidation
+    coatings on aluminium and its alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Anodizing of aluminium and its alloys. Specification for hard anodic oxidation
+    coatings on aluminium and its alloys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/anodizing-of-aluminium-and-its-alloys-specification-for-hard-anodic-oxidation-coatings-on-aluminium-and-its-alloys-3
+docidentifier:
+- content: ISO 10074:2021
+  type: BSI
+  primary: true
+docnumber: '10074'
+date:
+- type: published
+  from: '2021-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 10074

@@ -1,0 +1,59 @@
+---
+id: ASTMD830220
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Determination of Cycloparaffin Content in Saturated
+    ATJ-SPK Jet Fuel Gas Chromatography
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Determination of Cycloparaffin Content in Saturated
+    ATJ-SPK Jet Fuel Gas Chromatography
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-determination-of-cycloparaffin-content-in-saturated-atj-spk-jet-fuel-gas-chromatography
+docidentifier:
+- content: ASTM D8302 - 20
+  type: BSI
+  primary: true
+docnumber: '8302'
+date:
+- type: published
+  from: '2020-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      content: ASTM D8302 - 20

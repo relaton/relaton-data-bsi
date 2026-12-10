@@ -1,0 +1,65 @@
+---
+id: IEC600923522025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations in ships
+  type: title-intro
+- language: en
+  script: Latn
+  content: Choice and installation of electrical cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations in ships - Choice and installation of electrical
+    cables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-installations-in-ships-choice-and-installation-of-electrical-cables
+docidentifier:
+- content: IEC 60092-352:2025
+  type: BSI
+  primary: true
+docnumber: '60092'
+date:
+- type: published
+  from: '2025-10-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  - code: 47.020.60
+    text: Electrical equipment of ships and of marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: IEC 60092-352

@@ -1,0 +1,62 @@
+---
+id: IWA352020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quality of learning environments for students in healthcare professions.
+    Requirements for healthcare education providers in care settings
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality of learning environments for students in healthcare professions.
+    Requirements for healthcare education providers in care settings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/quality-of-learning-environments-for-students-in-healthcare-professions-requirements-for-healthcare-education-providers-in-care-settings
+docidentifier:
+- content: IWA 35:2020
+  type: BSI
+  primary: true
+docnumber: '35'
+date:
+- type: published
+  from: '2020-11-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '03.180'
+    text: Education
+  - code: 11.020.10
+    text: Health care services in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: IWA 35

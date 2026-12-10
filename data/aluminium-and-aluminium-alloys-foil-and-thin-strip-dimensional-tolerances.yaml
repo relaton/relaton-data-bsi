@@ -1,0 +1,58 @@
+---
+id: ISO72712011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminium and aluminium alloys. Foil and thin strip. Dimensional tolerances
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminium and aluminium alloys. Foil and thin strip. Dimensional tolerances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminium-and-aluminium-alloys-foil-and-thin-strip-dimensional-tolerances
+docidentifier:
+- content: ISO 7271:2011
+  type: BSI
+  primary: true
+docnumber: '7271'
+date:
+- type: published
+  from: '2011-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.10
+    text: Aluminium products
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 7271

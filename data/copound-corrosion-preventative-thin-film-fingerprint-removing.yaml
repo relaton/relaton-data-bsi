@@ -1,0 +1,58 @@
+---
+id: SAEAMS3065H2002R07
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copound corrosion preventative thin film fingerprint removing
+  type: title-main
+- language: en
+  script: Latn
+  content: Copound corrosion preventative thin film fingerprint removing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copound-corrosion-preventative-thin-film-fingerprint-removing
+docidentifier:
+- content: SAE AMS 3065H:2002 (R07)
+  type: BSI
+  primary: true
+docnumber: '3065'
+date:
+- type: published
+  from: '2002-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: 2002 (R07)
+      content: SAE AMS 3065H

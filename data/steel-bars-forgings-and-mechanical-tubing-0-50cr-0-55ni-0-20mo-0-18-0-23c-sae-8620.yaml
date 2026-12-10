@@ -1,0 +1,67 @@
+---
+id: SAEAMS6274S2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Bars, Forgings, And Mechanical Tubing 0.50Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.55Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.20Mo (0.18 -- 0.23C) (Sae 8620)
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Bars, Forgings, And Mechanical Tubing 0.50Cr - 0.55Ni - 0.20Mo (0.18
+    - 0.23C) (Sae 8620)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-forgings-and-mechanical-tubing-0-50cr-0-55ni-0-20mo-0-18-0-23c-sae-8620
+docidentifier:
+- content: SAE AMS 6274S:2021
+  type: BSI
+  primary: true
+docnumber: '6274'
+date:
+- type: published
+  from: '2021-07-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 6274S

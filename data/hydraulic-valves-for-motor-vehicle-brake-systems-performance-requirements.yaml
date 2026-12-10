@@ -1,0 +1,64 @@
+---
+id: SAEJ1137_2012122012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic Valves For Motor Vehicle Brake Systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic Valves For Motor Vehicle Brake Systems - Performance Requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-valves-for-motor-vehicle-brake-systems-performance-requirements
+docidentifier:
+- content: SAE J1137_201212:2012
+  type: BSI
+  primary: true
+docnumber: '1137'
+date:
+- type: published
+  from: '2012-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.50
+    text: Control components
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE J1137_201212

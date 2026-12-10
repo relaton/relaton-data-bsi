@@ -1,0 +1,64 @@
+---
+id: ISOIEC2918272015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Information technology. Sensor networks: Sensor Network Reference Architecture
+    (SNRA)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperability guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Sensor networks: Sensor Network Reference Architecture
+    (SNRA) - Interoperability guidelines'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-sensor-networks-sensor-network-reference-architecture-snra-interoperability-guidelines-1
+docidentifier:
+- content: ISO/IEC 29182-7:2015
+  type: BSI
+  primary: true
+docnumber: '29182'
+date:
+- type: published
+  from: '2015-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO/IEC 29182-7

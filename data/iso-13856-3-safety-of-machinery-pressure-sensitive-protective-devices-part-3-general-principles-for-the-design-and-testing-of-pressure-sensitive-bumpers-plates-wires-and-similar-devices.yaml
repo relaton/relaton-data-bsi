@@ -1,0 +1,68 @@
+---
+id: ISO1385632006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13856-3 Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pressure-sensitive protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 3: General principles for the design and testing of pressure-sensitive bumpers, plates, wires and similar devices"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 13856-3 Safety of machinery - Pressure-sensitive protective devices
+    - - Part 3: General principles for the design and testing of pressure-sensitive
+    bumpers, plates, wires and similar devices'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13856-3-safety-of-machinery-pressure-sensitive-protective-devices-part-3-general-principles-for-the-design-and-testing-of-pressure-sensitive-bumpers-plates-wires-and-similar-devices
+docidentifier:
+- content: ISO 13856-3:2006
+  type: BSI
+  primary: true
+docnumber: '13856'
+date:
+- type: published
+  from: '2006-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 13856-3

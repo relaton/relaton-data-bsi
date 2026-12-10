@@ -1,0 +1,65 @@
+---
+id: ISOIEC1594442007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC15944-4 : 2007 Information technology. Business Operational View'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 4. Business transaction scenarios. Accounting and economic ontology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC15944-4 : 2007 Information technology. Business Operational View
+    - Part 4. Business transaction scenarios. Accounting and economic ontology'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec15944-4-2007-information-technology-business-operational-view-part-4-business-transaction-scenarios-accounting-and-economic-ontology
+docidentifier:
+- content: ISO/IEC 15944-4:2007
+  type: BSI
+  primary: true
+docnumber: '15944'
+date:
+- type: published
+  from: '2007-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/IEC 15944-4

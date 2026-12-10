@@ -1,0 +1,70 @@
+---
+id: ISO850262006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8502-6 Preparation of steel substrates before application of paints
+    and related products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests for the assessment of surface cleanliness
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Extraction of soluble contaminants for analysis -- The Bresle
+    method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 8502-6 Preparation of steel substrates before application of paints
+    and related products - Tests for the assessment of surface cleanliness - Part
+    6: Extraction of soluble contaminants for analysis - The Bresle method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8502-6-preparation-of-steel-substrates-before-application-of-paints-and-related-products-tests-for-the-assessment-of-surface-cleanliness-part-6-extraction-of-soluble-contaminants-for-analysis-the-bresle-method
+docidentifier:
+- content: ISO 8502-6:2006
+  type: BSI
+  primary: true
+docnumber: '8502'
+date:
+- type: published
+  from: '2006-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.10
+    text: Surface preparation
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 8502-6

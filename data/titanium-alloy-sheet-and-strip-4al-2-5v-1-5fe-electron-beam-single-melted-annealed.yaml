@@ -1,0 +1,67 @@
+---
+id: SAEAMS6949B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy, Sheet And Strip, 4Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.5V
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.5Fe, Electron Beam Single Melted. Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Titanium Alloy, Sheet And Strip, 4Al - 2.5V - 1.5Fe, Electron Beam Single
+    Melted. Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-sheet-and-strip-4al-2-5v-1-5fe-electron-beam-single-melted-annealed
+docidentifier:
+- content: SAE AMS 6949B:2024
+  type: BSI
+  primary: true
+docnumber: '6949'
+date:
+- type: published
+  from: '2024-11-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 6949B

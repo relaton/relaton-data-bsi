@@ -1,0 +1,58 @@
+---
+id: SAEJ22602004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nonmetallic Fuel System Tubing With One Or More Layers
+  type: title-main
+- language: en
+  script: Latn
+  content: Nonmetallic Fuel System Tubing With One Or More Layers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nonmetallic-fuel-system-tubing-with-one-or-more-layers
+docidentifier:
+- content: SAE J2260:2004
+  type: BSI
+  primary: true
+docnumber: '2260'
+date:
+- type: published
+  from: '2004-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: SAE J2260

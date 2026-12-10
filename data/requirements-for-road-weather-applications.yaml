@@ -1,0 +1,58 @@
+---
+id: SAEJ29453_2022012022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements For Road Weather Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements For Road Weather Applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/requirements-for-road-weather-applications
+docidentifier:
+- content: SAE J2945/3_202201:2022
+  type: BSI
+  primary: true
+docnumber: '2945'
+date:
+- type: published
+  from: '2020-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J2945/3_202201

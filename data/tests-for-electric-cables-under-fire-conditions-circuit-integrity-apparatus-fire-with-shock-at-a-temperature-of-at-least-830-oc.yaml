@@ -1,0 +1,67 @@
+---
+id: IEC60331122002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tests for electric cables under fire conditions. Circuit integrity
+  type: title-intro
+- language: en
+  script: Latn
+  content: Apparatus. Fire with shock at a temperature of at least 830 oC
+  type: title-main
+- language: en
+  script: Latn
+  content: Tests for electric cables under fire conditions. Circuit integrity - Apparatus.
+    Fire with shock at a temperature of at least 830 oC
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tests-for-electric-cables-under-fire-conditions-circuit-integrity-apparatus-fire-with-shock-at-a-temperature-of-at-least-830-oc
+docidentifier:
+- content: IEC 60331-12:2002
+  type: BSI
+  primary: true
+docnumber: '60331'
+date:
+- type: published
+  from: '2002-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: IEC 60331-12

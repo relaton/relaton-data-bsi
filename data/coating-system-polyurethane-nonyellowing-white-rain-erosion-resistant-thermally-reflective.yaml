@@ -1,0 +1,57 @@
+---
+id: SAEAMSC83445A2001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coating System, Polyurethane, Nonyellowing, White, Rain Erosion Resistant,
+    Thermally Reflective
+  type: title-main
+- language: en
+  script: Latn
+  content: Coating System, Polyurethane, Nonyellowing, White, Rain Erosion Resistant,
+    Thermally Reflective
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/coating-system-polyurethane-nonyellowing-white-rain-erosion-resistant-thermally-reflective
+docidentifier:
+- content: SAE AMS C83445A:2001
+  type: BSI
+  primary: true
+docnumber: '83445'
+date:
+- type: published
+  from: '2001-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: SAE AMS C83445A

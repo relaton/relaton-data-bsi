@@ -1,0 +1,81 @@
+---
+id: 2430498513DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 62477-2 Safety requirements for power electronic converter systems
+    and equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2. Power electronic converters from 1 000 V AC or 1 500 V DC up to
+    36 kV AC or 54 kV DC
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 62477-2 Safety requirements for power electronic converter systems
+    and equipment - Part 2. Power electronic converters from 1 000 V AC or 1 500 V
+    DC up to 36 kV AC or 54 kV DC
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-62477-2-safety-requirements-for-power-electronic-converter-systems-and-equipment-part-2-power-electronic-converters-from-1-000-v-ac-or-1-500-v-dc-up-to-36-kv-ac-or-54-kv-dc
+docidentifier:
+- content: 24/30498513 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-08-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - project_number:
+      content: 24/30498513 DC

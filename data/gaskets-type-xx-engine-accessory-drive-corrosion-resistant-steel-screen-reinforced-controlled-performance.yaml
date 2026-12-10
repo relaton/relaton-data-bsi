@@ -1,0 +1,60 @@
+---
+id: SAEAS7283C2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gaskets, Type Xx Engine Accessory Drive Corrosion Resistant Steel Screen
+    Reinforced Controlled Performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Gaskets, Type Xx Engine Accessory Drive Corrosion Resistant Steel Screen
+    Reinforced Controlled Performance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gaskets-type-xx-engine-accessory-drive-corrosion-resistant-steel-screen-reinforced-controlled-performance
+docidentifier:
+- content: SAE AS 7283C:2018
+  type: BSI
+  primary: true
+docnumber: '7283'
+date:
+- type: published
+  from: '2018-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 7283C

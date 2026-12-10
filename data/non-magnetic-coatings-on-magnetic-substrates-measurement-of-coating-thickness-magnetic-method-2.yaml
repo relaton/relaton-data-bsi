@@ -1,0 +1,62 @@
+---
+id: ISO21782016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-magnetic coatings on magnetic substrates. Measurement of coating thickness.
+    Magnetic method
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-magnetic coatings on magnetic substrates. Measurement of coating thickness.
+    Magnetic method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/non-magnetic-coatings-on-magnetic-substrates-measurement-of-coating-thickness-magnetic-method-2
+docidentifier:
+- content: ISO 2178:2016
+  type: BSI
+  primary: true
+docnumber: '2178'
+date:
+- type: published
+  from: '2016-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.40
+    text: Metallic coatings
+  - code: 25.220.50
+    text: Enamels
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 2178

@@ -1,0 +1,64 @@
+---
+id: ISO541422002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO5414-2 : 2002 Tools chucks (end mill holders) with clamp screws for
+    flatted cylindrical shank tools'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Connecting dimensions fo chucks'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO5414-2 : 2002 Tools chucks (end mill holders) with clamp screws for
+    flatted cylindrical shank tools - Part 2: Connecting dimensions fo chucks'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso5414-2-2002-tools-chucks-end-mill-holders-with-clamp-screws-for-flatted-cylindrical-shank-tools-part-2-connecting-dimensions-fo-chucks
+docidentifier:
+- content: ISO 5414-2:2002
+  type: BSI
+  primary: true
+docnumber: '5414'
+date:
+- type: published
+  from: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.060.20
+    text: Dividing and tool-workpiece holding devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 5414-2

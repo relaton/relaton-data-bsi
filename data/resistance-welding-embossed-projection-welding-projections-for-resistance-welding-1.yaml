@@ -1,0 +1,60 @@
+---
+id: ISO81672021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Resistance welding. Embossed projection welding. Projections for resistance
+    welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Resistance welding. Embossed projection welding. Projections for resistance
+    welding
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/resistance-welding-embossed-projection-welding-projections-for-resistance-welding-1
+docidentifier:
+- content: ISO 8167:2021
+  type: BSI
+  primary: true
+docnumber: '8167'
+date:
+- type: published
+  from: '2021-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 8167

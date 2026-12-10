@@ -1,0 +1,81 @@
+---
+id: BS62003711987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sampling and analysis of iron, steel and other ferrous metals. Methods
+    of analysis. Determination of calcium
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Steel: flame atomic absorption spectrometric method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Sampling and analysis of iron, steel and other ferrous metals. Methods
+    of analysis. Determination of calcium - Steel: flame atomic absorption spectrometric
+    method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sampling-and-analysis-of-iron-steel-and-other-ferrous-metals-methods-of-analysis-determination-of-calcium-steel-flame-atomic-absorption-spectrometric-method
+docidentifier:
+- content: BS 6200-3.7.1:1987
+  type: BSI
+  primary: true
+docnumber: '6200'
+date:
+- type: published
+  from: '1987-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.080.20
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: BS 6200-3.7.1

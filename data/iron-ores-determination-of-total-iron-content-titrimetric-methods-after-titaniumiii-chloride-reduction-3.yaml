@@ -1,0 +1,63 @@
+---
+id: ISO259722015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Iron ores. Determination of total iron content
+  type: title-intro
+- language: en
+  script: Latn
+  content: Titrimetric methods after titanium(III) chloride reduction
+  type: title-main
+- language: en
+  script: Latn
+  content: Iron ores. Determination of total iron content - Titrimetric methods after
+    titanium(III) chloride reduction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iron-ores-determination-of-total-iron-content-titrimetric-methods-after-titaniumiii-chloride-reduction-3
+docidentifier:
+- content: ISO 2597-2:2015
+  type: BSI
+  primary: true
+docnumber: '2597'
+date:
+- type: published
+  from: '2015-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.060.10
+    text: Iron ores
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 2597-2

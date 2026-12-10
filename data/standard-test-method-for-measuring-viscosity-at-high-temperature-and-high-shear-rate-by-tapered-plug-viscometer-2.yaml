@@ -1,0 +1,61 @@
+---
+id: ASTMD474113
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Measuring Viscosity at High Temperature and High
+    Shear Rate by Tapered-Plug Viscometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Measuring Viscosity at High Temperature and High
+    Shear Rate by Tapered-Plug Viscometer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-measuring-viscosity-at-high-temperature-and-high-shear-rate-by-tapered-plug-viscometer-2
+docidentifier:
+- content: ASTM D4741 - 13
+  type: BSI
+  primary: true
+docnumber: '4741'
+date:
+- type: published
+  from: '2013-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      content: ASTM D4741 - 13

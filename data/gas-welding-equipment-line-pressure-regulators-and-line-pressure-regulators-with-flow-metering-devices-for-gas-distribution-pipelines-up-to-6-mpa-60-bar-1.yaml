@@ -1,0 +1,64 @@
+---
+id: ISO2207312024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas welding equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Line pressure regulators and line pressure regulators with flow-metering
+    devices for gas distribution pipelines up to 6 MPa (60 bar)
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas welding equipment - Line pressure regulators and line pressure regulators
+    with flow-metering devices for gas distribution pipelines up to 6 MPa (60 bar)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-welding-equipment-line-pressure-regulators-and-line-pressure-regulators-with-flow-metering-devices-for-gas-distribution-pipelines-up-to-6-mpa-60-bar-1
+docidentifier:
+- content: ISO 22073-1:2024
+  type: BSI
+  primary: true
+docnumber: '22073'
+date:
+- type: published
+  from: '2024-11-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 22073-1

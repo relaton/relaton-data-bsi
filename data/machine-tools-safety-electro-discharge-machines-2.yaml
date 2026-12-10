@@ -1,0 +1,58 @@
+---
+id: ISO288812013Cor12013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Machine tools. Safety. Electro-discharge machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Machine tools. Safety. Electro-discharge machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/machine-tools-safety-electro-discharge-machines-2
+docidentifier:
+- content: ISO 28881:2013/Cor 1:2013
+  type: BSI
+  primary: true
+docnumber: '28881'
+date:
+- type: published
+  from: '2013-09-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.080.01
+    text: Machine tools in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2013/Cor 1
+      content: ISO 28881

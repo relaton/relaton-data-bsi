@@ -1,0 +1,67 @@
+---
+id: ISO11073910642009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standard communication protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 91064: Computer-assisted electrocardiography'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Standard communication protocol - Part 91064: Computer-assisted
+    electrocardiography'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-standard-communication-protocol-part-91064-computer-assisted-electrocardiography
+docidentifier:
+- content: ISO 11073-91064:2009
+  type: BSI
+  primary: true
+docnumber: '11073'
+date:
+- type: published
+  from: '2009-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 11073-91064

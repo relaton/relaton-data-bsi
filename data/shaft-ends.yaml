@@ -1,0 +1,58 @@
+---
+id: SAEJ501_2014062014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shaft Ends
+  type: title-main
+- language: en
+  script: Latn
+  content: Shaft Ends
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/shaft-ends
+docidentifier:
+- content: SAE J501_201406:2014
+  type: BSI
+  primary: true
+docnumber: '501'
+date:
+- type: published
+  from: '2014-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.120.10
+    text: Shafts
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE J501_201406

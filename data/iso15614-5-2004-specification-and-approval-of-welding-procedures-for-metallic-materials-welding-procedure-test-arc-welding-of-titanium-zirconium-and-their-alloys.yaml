@@ -1,0 +1,69 @@
+---
+id: ISO1561452004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15614-5 : 2004 Specification and approval of welding procedures for
+    metallic materials'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Welding procedure test
+  type: title-main
+- language: en
+  script: Latn
+  content: Arc welding of titanium, zirconium and their alloys
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15614-5 : 2004 Specification and approval of welding procedures for
+    metallic materials - Welding procedure test - Arc welding of titanium, zirconium
+    and their alloys'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15614-5-2004-specification-and-approval-of-welding-procedures-for-metallic-materials-welding-procedure-test-arc-welding-of-titanium-zirconium-and-their-alloys
+docidentifier:
+- content: ISO 15614-5:2004
+  type: BSI
+  primary: true
+docnumber: '15614'
+date:
+- type: published
+  from: '2004-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 15614-5

@@ -1,0 +1,60 @@
+---
+id: SAEAS59158A2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tools, Inserting And Extracting Helical Coil Wire Screw Thread Inserts
+    Inch And Spark Plug Sizes
+  type: title-main
+- language: en
+  script: Latn
+  content: Tools, Inserting And Extracting Helical Coil Wire Screw Thread Inserts
+    Inch And Spark Plug Sizes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tools-inserting-and-extracting-helical-coil-wire-screw-thread-inserts-inch-and-spark-plug-sizes
+docidentifier:
+- content: SAE AS 59158A:2020
+  type: BSI
+  primary: true
+docnumber: '59158'
+date:
+- type: published
+  from: '2020-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.01
+    text: Hand-held tools in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 59158A

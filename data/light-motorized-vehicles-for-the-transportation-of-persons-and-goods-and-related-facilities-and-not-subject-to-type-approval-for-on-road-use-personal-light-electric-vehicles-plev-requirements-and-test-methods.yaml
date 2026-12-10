@@ -1,0 +1,78 @@
+---
+id: BSEN171282020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Light motorized vehicles for the transportation of persons and goods and
+    related facilities and not subject to type-approval for on-road use. Personal
+    light electric vehicles (PLEV). Requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Light motorized vehicles for the transportation of persons and goods and
+    related facilities and not subject to type-approval for on-road use. Personal
+    light electric vehicles (PLEV). Requirements and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/light-motorized-vehicles-for-the-transportation-of-persons-and-goods-and-related-facilities-and-not-subject-to-type-approval-for-on-road-use-personal-light-electric-vehicles-plev-requirements-and-test-methods
+docidentifier:
+- content: BS EN 17128:2020
+  type: BSI
+  primary: true
+docnumber: '17128'
+date:
+- type: published
+  from: '2020-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: BS EN 17128

@@ -1,0 +1,61 @@
+---
+id: ASTMG22221
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Estimation of UV Irradiance Received by Field-Exposed
+    Products as a Function of Location
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Estimation of UV Irradiance Received by Field-Exposed
+    Products as a Function of Location
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-estimation-of-uv-irradiance-received-by-field-exposed-products-as-a-function-of-location
+docidentifier:
+- content: ASTM G222 - 21
+  type: BSI
+  primary: true
+docnumber: '222'
+date:
+- type: published
+  from: '2021-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.27
+    text: Energy and heat transfer engineering (Vocabularies)
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - project_number:
+      content: ASTM G222 - 21

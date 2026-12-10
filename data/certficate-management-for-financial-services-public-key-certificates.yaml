@@ -1,0 +1,62 @@
+---
+id: ISO1578212003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Certficate Management for Financial services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Public Key Certificates
+  type: title-main
+- language: en
+  script: Latn
+  content: Certficate Management for Financial services - Public Key Certificates
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/certficate-management-for-financial-services-public-key-certificates
+docidentifier:
+- content: ISO 15782-1:2003
+  type: BSI
+  primary: true
+docnumber: '15782'
+date:
+- type: published
+  from: '2003-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.40
+    text: IT applications in banking
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 15782-1

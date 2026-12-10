@@ -1,0 +1,76 @@
+---
+id: BS50771974
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for grease guns (hand-operated lever type) for use with cartridges
+    complying with BS 4507
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for grease guns (hand-operated lever type) for use with cartridges
+    complying with BS 4507
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-grease-guns-hand-operated-lever-type-for-use-with-cartridges-complying-with-bs-4507
+docidentifier:
+- content: BS 5077:1974
+  type: BSI
+  primary: true
+docnumber: '5077'
+date:
+- type: published
+  from: '1974-05-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1974'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.260'
+    text: Lubrication systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1974'
+      content: BS 5077

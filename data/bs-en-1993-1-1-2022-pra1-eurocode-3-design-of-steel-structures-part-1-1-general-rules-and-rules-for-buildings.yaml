@@ -1,0 +1,78 @@
+---
+id: 2630543938DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 1993-1-1:2022/prA1 Eurocode 3. Design of steel structures.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-1: General rules and rules for buildings'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS EN 1993-1-1:2022/prA1 Eurocode 3. Design of steel structures. - Part
+    1-1: General rules and rules for buildings'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-1993-1-1-2022-pra1-eurocode-3-design-of-steel-structures-part-1-1-general-rules-and-rules-for-buildings
+docidentifier:
+- content: 26/30543938 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-03-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      content: 26/30543938 DC

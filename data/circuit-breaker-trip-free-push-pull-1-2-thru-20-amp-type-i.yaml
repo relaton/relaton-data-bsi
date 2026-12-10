@@ -1,0 +1,58 @@
+---
+id: SAEAS22073B2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Circuit Breaker, Trip-Free, Push-Pull, 1/2 Thru 20 Amp, Type I
+  type: title-main
+- language: en
+  script: Latn
+  content: Circuit Breaker, Trip-Free, Push-Pull, 1/2 Thru 20 Amp, Type I
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/circuit-breaker-trip-free-push-pull-1-2-thru-20-amp-type-i
+docidentifier:
+- content: SAE AS 22073B:2015
+  type: BSI
+  primary: true
+docnumber: '22073'
+date:
+- type: published
+  from: '2015-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AS 22073B

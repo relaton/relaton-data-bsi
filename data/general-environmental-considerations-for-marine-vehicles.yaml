@@ -1,0 +1,60 @@
+---
+id: SAEJ1777_1990121990
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General Environmental Considerations For Marine Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: General Environmental Considerations For Marine Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/general-environmental-considerations-for-marine-vehicles
+docidentifier:
+- content: SAE J1777_199012:1990
+  type: BSI
+  primary: true
+docnumber: '1777'
+date:
+- type: published
+  from: '1990-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.01
+    text: Environment and environmental protection in general
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '1990'
+      content: SAE J1777_199012

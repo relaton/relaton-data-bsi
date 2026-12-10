@@ -1,0 +1,58 @@
+---
+id: ISO274712012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft ground equipment. Upper deck loader. Functional requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft ground equipment. Upper deck loader. Functional requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-ground-equipment-upper-deck-loader-functional-requirements-1
+docidentifier:
+- content: ISO 27471:2012
+  type: BSI
+  primary: true
+docnumber: '27471'
+date:
+- type: published
+  from: '2012-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 27471

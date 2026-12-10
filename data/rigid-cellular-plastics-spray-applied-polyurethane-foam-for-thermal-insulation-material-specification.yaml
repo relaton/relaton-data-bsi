@@ -1,0 +1,81 @@
+---
+id: BSISO887312026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rigid cellular plastics. Spray-applied polyurethane foam for thermal insulation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Material specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Rigid cellular plastics. Spray-applied polyurethane foam for thermal insulation
+    - Material specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rigid-cellular-plastics-spray-applied-polyurethane-foam-for-thermal-insulation-material-specification
+docidentifier:
+- content: BS ISO 8873-1:2026
+  type: BSI
+  primary: true
+docnumber: '8873'
+date:
+- type: published
+  from: '2026-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.100'
+    text: Cellular materials
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: BS ISO 8873-1

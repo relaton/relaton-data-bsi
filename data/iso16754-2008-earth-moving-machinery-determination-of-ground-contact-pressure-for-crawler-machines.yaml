@@ -1,0 +1,60 @@
+---
+id: ISO167542008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16754 : 2008 Earth-moving machinery. Determination of ground contact
+    pressure for crawler machines'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO16754 : 2008 Earth-moving machinery. Determination of ground contact
+    pressure for crawler machines'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16754-2008-earth-moving-machinery-determination-of-ground-contact-pressure-for-crawler-machines
+docidentifier:
+- content: ISO 16754:2008
+  type: BSI
+  primary: true
+docnumber: '16754'
+date:
+- type: published
+  from: '2008-06-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 16754

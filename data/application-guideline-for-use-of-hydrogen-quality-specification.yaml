@@ -1,0 +1,62 @@
+---
+id: SAEJ27191_2022112022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Guideline For Use Of Hydrogen Quality Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Application Guideline For Use Of Hydrogen Quality Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/application-guideline-for-use-of-hydrogen-quality-specification
+docidentifier:
+- content: SAE J2719/1_202211:2022
+  type: BSI
+  primary: true
+docnumber: '2719'
+date:
+- type: published
+  from: '2022-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  - code: '27.075'
+    text: Hydrogen technologies
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J2719/1_202211

@@ -1,0 +1,63 @@
+---
+id: ISO369122016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial trucks. Safety requirements and verification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Self-propelled variable-reach trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial trucks. Safety requirements and verification - Self-propelled
+    variable-reach trucks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-trucks-safety-requirements-and-verification-self-propelled-variable-reach-trucks-3
+docidentifier:
+- content: ISO 3691-2:2016
+  type: BSI
+  primary: true
+docnumber: '3691'
+date:
+- type: published
+  from: '2016-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 3691-2

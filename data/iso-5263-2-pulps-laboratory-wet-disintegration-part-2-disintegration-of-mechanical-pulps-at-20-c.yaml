@@ -1,0 +1,67 @@
+---
+id: ISO526322004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 5263-2 Pulps
+  type: title-intro
+- language: en
+  script: Latn
+  content: Laboratory wet disintegration
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 2: Disintegration of mechanical pulps at 20 °C"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 5263-2 Pulps - Laboratory wet disintegration - - Part 2: Disintegration
+    of mechanical pulps at 20 °C'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-5263-2-pulps-laboratory-wet-disintegration-part-2-disintegration-of-mechanical-pulps-at-20-c
+docidentifier:
+- content: ISO 5263-2:2004
+  type: BSI
+  primary: true
+docnumber: '5263'
+date:
+- type: published
+  from: '2004-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 5263-2

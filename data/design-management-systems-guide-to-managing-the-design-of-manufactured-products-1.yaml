@@ -1,0 +1,81 @@
+---
+id: BS700021997
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design management systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide to managing the design of manufactured products
+  type: title-main
+- language: en
+  script: Latn
+  content: Design management systems - Guide to managing the design of manufactured
+    products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/design-management-systems-guide-to-managing-the-design-of-manufactured-products-1
+docidentifier:
+- content: BS 7000-2:1997
+  type: BSI
+  primary: true
+docnumber: '7000'
+date:
+- type: published
+  from: '1997-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.100.99
+    text: Other standards related to company organization and management
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: BS 7000-2

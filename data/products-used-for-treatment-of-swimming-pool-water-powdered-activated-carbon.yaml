@@ -1,0 +1,78 @@
+---
+id: BSEN157992010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Products used for treatment of swimming pool water. Powdered activated
+    carbon
+  type: title-main
+- language: en
+  script: Latn
+  content: Products used for treatment of swimming pool water. Powdered activated
+    carbon
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/products-used-for-treatment-of-swimming-pool-water-powdered-activated-carbon
+docidentifier:
+- content: BS EN 15799:2010
+  type: BSI
+  primary: true
+docnumber: '15799'
+date:
+- type: published
+  from: '2010-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.25
+    text: Water for industrial use
+  - code: 71.100.80
+    text: Chemicals for purification of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN 15799

@@ -1,0 +1,60 @@
+---
+id: ISO120442014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rolling bearings. Single-row angular contact ball bearings. Chamfer dimensions
+    for outer ring non-thrust side
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings. Single-row angular contact ball bearings. Chamfer dimensions
+    for outer ring non-thrust side
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rolling-bearings-single-row-angular-contact-ball-bearings-chamfer-dimensions-for-outer-ring-non-thrust-side-2
+docidentifier:
+- content: ISO 12044:2014
+  type: BSI
+  primary: true
+docnumber: '12044'
+date:
+- type: published
+  from: '2014-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 12044

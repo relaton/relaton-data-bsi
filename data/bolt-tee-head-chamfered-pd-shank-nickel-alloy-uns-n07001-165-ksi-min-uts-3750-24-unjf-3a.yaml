@@ -1,0 +1,60 @@
+---
+id: SAEAS3235D2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Tee Head ? Chamfered, Pd Shank Nickel Alloy (Uns N07001),165 Ksi
+    Min Uts .3750-24 Unjf-3A
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Tee Head ? Chamfered, Pd Shank Nickel Alloy (Uns N07001),165 Ksi
+    Min Uts .3750-24 Unjf-3A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-tee-head-chamfered-pd-shank-nickel-alloy-uns-n07001-165-ksi-min-uts-3750-24-unjf-3a
+docidentifier:
+- content: SAE AS 3235D:2020
+  type: BSI
+  primary: true
+docnumber: '3235'
+date:
+- type: published
+  from: '2020-02-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 3235D

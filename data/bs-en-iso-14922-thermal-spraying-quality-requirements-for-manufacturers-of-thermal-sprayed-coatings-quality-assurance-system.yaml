@@ -1,0 +1,75 @@
+---
+id: 2030394330DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 14922. Thermal spraying. Quality requirements for manufacturers
+    of thermal sprayed coatings. Quality assurance system
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 14922. Thermal spraying. Quality requirements for manufacturers
+    of thermal sprayed coatings. Quality assurance system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-14922-thermal-spraying-quality-requirements-for-manufacturers-of-thermal-sprayed-coatings-quality-assurance-system
+docidentifier:
+- content: 20/30394330 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  structuredidentifier:
+  - project_number:
+      content: 20/30394330 DC

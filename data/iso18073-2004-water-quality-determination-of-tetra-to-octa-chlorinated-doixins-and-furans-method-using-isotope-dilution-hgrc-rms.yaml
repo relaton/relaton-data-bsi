@@ -1,0 +1,67 @@
+---
+id: ISO180732004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO18073 : 2004 Water quality'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of tetra -to octa
+  type: title-main
+- language: en
+  script: Latn
+  content: chlorinated doixins and furans -- Method using isotope dilution HGRC/RMS
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO18073 : 2004 Water quality - Determination of tetra -to octa - chlorinated
+    doixins and furans - Method using isotope dilution HGRC/RMS'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso18073-2004-water-quality-determination-of-tetra-to-octa-chlorinated-doixins-and-furans-method-using-isotope-dilution-hgrc-rms
+docidentifier:
+- content: ISO 18073:2004
+  type: BSI
+  primary: true
+docnumber: '18073'
+date:
+- type: published
+  from: '2004-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 18073

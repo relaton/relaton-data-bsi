@@ -1,0 +1,86 @@
+---
+id: 2530512402DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 18213-2 District heating and district cooling pipes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Bonded single and twin pipe systems for directly buried hot and cold water
+    networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Qualification testing of PE-Welder'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Draft BS EN 18213-2 District heating and district cooling pipes - Bonded
+    single and twin pipe systems for directly buried hot and cold water networks -
+    Part 2: Qualification testing of PE-Welder'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-18213-2-district-heating-and-district-cooling-pipes-bonded-single-and-twin-pipe-systems-for-directly-buried-hot-and-cold-water-networks-part-2-qualification-testing-of-pe-welder
+docidentifier:
+- content: 25/30512402 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.07
+    text: Pipelines and its parts for district heat
+  - code: 23.040.99
+    text: Other pipeline components
+  structuredidentifier:
+  - project_number:
+      content: 25/30512402 DC

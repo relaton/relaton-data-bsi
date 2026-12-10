@@ -1,0 +1,58 @@
+---
+id: SAEAIR62022017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Cell Mass Fuel Flow Measurement Using Coriolis Flow Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Cell Mass Fuel Flow Measurement Using Coriolis Flow Meters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-cell-mass-fuel-flow-measurement-using-coriolis-flow-meters
+docidentifier:
+- content: SAE AIR 6202:2017
+  type: BSI
+  primary: true
+docnumber: '6202'
+date:
+- type: published
+  from: '2017-06-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AIR 6202

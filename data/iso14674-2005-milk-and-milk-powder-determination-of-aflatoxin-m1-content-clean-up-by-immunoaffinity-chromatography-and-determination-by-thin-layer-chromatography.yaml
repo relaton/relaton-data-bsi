@@ -1,0 +1,68 @@
+---
+id: ISO146742005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14674 : 2005 Milk and milk powder'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of aflatoxin M1 content
+  type: title-main
+- language: en
+  script: Latn
+  content: Clean-up by immunoaffinity chromatography and determination by thin layer
+    chromatography
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO14674 : 2005 Milk and milk powder - Determination of aflatoxin M1 content
+    - Clean-up by immunoaffinity chromatography and determination by thin layer chromatography'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14674-2005-milk-and-milk-powder-determination-of-aflatoxin-m1-content-clean-up-by-immunoaffinity-chromatography-and-determination-by-thin-layer-chromatography
+docidentifier:
+- content: ISO 14674:2005
+  type: BSI
+  primary: true
+docnumber: '14674'
+date:
+- type: published
+  from: '2005-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 14674

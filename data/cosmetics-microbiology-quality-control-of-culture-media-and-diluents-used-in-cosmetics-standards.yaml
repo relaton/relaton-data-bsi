@@ -1,0 +1,60 @@
+---
+id: ISO49732023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cosmetics. Microbiology. Quality control of culture media and diluents
+    used in cosmetics standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Cosmetics. Microbiology. Quality control of culture media and diluents
+    used in cosmetics standards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cosmetics-microbiology-quality-control-of-culture-media-and-diluents-used-in-cosmetics-standards
+docidentifier:
+- content: ISO 4973:2023
+  type: BSI
+  primary: true
+docnumber: '4973'
+date:
+- type: published
+  from: '2023-09-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.40
+    text: Cosmetics microbiology
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 4973

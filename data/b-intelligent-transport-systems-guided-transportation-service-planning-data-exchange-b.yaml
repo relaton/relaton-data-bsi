@@ -1,0 +1,62 @@
+---
+id: ISOTS43982022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Guided transportation service planning data
+    exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Guided transportation service planning data
+    exchange
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/b-intelligent-transport-systems-guided-transportation-service-planning-data-exchange-b
+docidentifier:
+- content: ISO/TS 4398:2022
+  type: BSI
+  primary: true
+docnumber: '4398'
+date:
+- type: published
+  from: '2022-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.30
+    text: Transport by rail
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO/TS 4398

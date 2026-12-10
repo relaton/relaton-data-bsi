@@ -1,0 +1,76 @@
+---
+id: BSISO84542024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cigarettes. Determination of carbon monoxide in the vapour phase of cigarette
+    smoke. NDIR method
+  type: title-main
+- language: en
+  script: Latn
+  content: Cigarettes. Determination of carbon monoxide in the vapour phase of cigarette
+    smoke. NDIR method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cigarettes-determination-of-carbon-monoxide-in-the-vapour-phase-of-cigarette-smoke-ndir-method-1
+docidentifier:
+- content: BS ISO 8454:2024
+  type: BSI
+  primary: true
+docnumber: '8454'
+date:
+- type: published
+  from: '2024-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: BS ISO 8454

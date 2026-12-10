@@ -1,0 +1,62 @@
+---
+id: ISOTR184012017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nanotechnologies. Plain language explanation of selected terms from the
+    ISO/IEC 80004 series
+  type: title-main
+- language: en
+  script: Latn
+  content: Nanotechnologies. Plain language explanation of selected terms from the
+    ISO/IEC 80004 series
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nanotechnologies-plain-language-explanation-of-selected-terms-from-the-iso-iec-80004-series-1
+docidentifier:
+- content: ISO/TR 18401:2017
+  type: BSI
+  primary: true
+docnumber: '18401'
+date:
+- type: published
+  from: '2017-05-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.07
+    text: Natural and applied sciences (Vocabularies)
+  - code: '07.120'
+    text: Nanotechnologies
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO/TR 18401

@@ -1,0 +1,59 @@
+---
+id: ASTMF379525
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Application of Risk Management to Exoskeletons
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Application of Risk Management to Exoskeletons
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-application-of-risk-management-to-exoskeletons
+docidentifier:
+- content: ASTM F3795 - 25
+  type: BSI
+  primary: true
+docnumber: '3795'
+date:
+- type: published
+  from: '2025-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.180.10
+    text: Aids and adaptation for moving
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3795 - 25

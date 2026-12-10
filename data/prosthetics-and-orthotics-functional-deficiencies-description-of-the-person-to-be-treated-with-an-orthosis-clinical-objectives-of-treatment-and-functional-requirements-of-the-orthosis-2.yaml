@@ -1,0 +1,62 @@
+---
+id: ISO85512020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Prosthetics and orthotics. Functional deficiencies. Description of the
+    person to be treated with an orthosis, clinical objectives of treatment, and functional
+    requirements of the orthosis
+  type: title-main
+- language: en
+  script: Latn
+  content: Prosthetics and orthotics. Functional deficiencies. Description of the
+    person to be treated with an orthosis, clinical objectives of treatment, and functional
+    requirements of the orthosis
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/prosthetics-and-orthotics-functional-deficiencies-description-of-the-person-to-be-treated-with-an-orthosis-clinical-objectives-of-treatment-and-functional-requirements-of-the-orthosis-2
+docidentifier:
+- content: ISO 8551:2020
+  type: BSI
+  primary: true
+docnumber: '8551'
+date:
+- type: published
+  from: '2020-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 8551

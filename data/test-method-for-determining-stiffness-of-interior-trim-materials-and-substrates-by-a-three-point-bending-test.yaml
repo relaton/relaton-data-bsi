@@ -1,0 +1,60 @@
+---
+id: SAEJ949_2022082022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Method For Determining Stiffness Of Interior Trim Materials And Substrates
+    By A Three-Point Bending Test
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Method For Determining Stiffness Of Interior Trim Materials And Substrates
+    By A Three-Point Bending Test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-method-for-determining-stiffness-of-interior-trim-materials-and-substrates-by-a-three-point-bending-test
+docidentifier:
+- content: SAE J949_202208:2022
+  type: BSI
+  primary: true
+docnumber: '949'
+date:
+- type: published
+  from: '2021-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J949_202208

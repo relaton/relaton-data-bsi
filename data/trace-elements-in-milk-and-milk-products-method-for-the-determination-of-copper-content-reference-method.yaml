@@ -1,0 +1,79 @@
+---
+id: BS639411983
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Trace elements in milk and milk products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for the determination of copper content (reference method)
+  type: title-main
+- language: en
+  script: Latn
+  content: Trace elements in milk and milk products - Method for the determination
+    of copper content (reference method)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/trace-elements-in-milk-and-milk-products-method-for-the-determination-of-copper-content-reference-method
+docidentifier:
+- content: BS 6394-1:1983
+  type: BSI
+  primary: true
+docnumber: '6394'
+date:
+- type: published
+  from: '1983-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.01
+    text: Milk and milk products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1983'
+      content: BS 6394-1

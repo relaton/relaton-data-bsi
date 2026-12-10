@@ -1,0 +1,67 @@
+---
+id: ISOTR1456912007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TR 14569-1 Dental materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidance on testing of wear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Wear by toothbrushing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/TR 14569-1 Dental materials - Guidance on testing of wear - Part 1:
+    Wear by toothbrushing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr-14569-1-dental-materials-guidance-on-testing-of-wear-part-1-wear-by-toothbrushing
+docidentifier:
+- content: ISO/TR 14569-1:2007
+  type: BSI
+  primary: true
+docnumber: '14569'
+date:
+- type: published
+  from: '2007-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.10
+    text: Dental materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/TR 14569-1

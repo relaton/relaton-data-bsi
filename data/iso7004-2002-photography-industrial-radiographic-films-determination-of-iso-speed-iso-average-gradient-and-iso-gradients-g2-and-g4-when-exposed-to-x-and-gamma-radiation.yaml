@@ -1,0 +1,65 @@
+---
+id: ISO70042002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO7004 : 2002 Photography'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Industrial radiographic films- Determination of ISO speed ISO average gradient
+    and ISO gradients G2 and G4 when exposed to X- and gamma-radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO7004 : 2002 Photography - Industrial radiographic films- Determination
+    of ISO speed ISO average gradient and ISO gradients G2 and G4 when exposed to
+    X- and gamma-radiation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7004-2002-photography-industrial-radiographic-films-determination-of-iso-speed-iso-average-gradient-and-iso-gradients-g2-and-g4-when-exposed-to-x-and-gamma-radiation
+docidentifier:
+- content: ISO 7004:2002
+  type: BSI
+  primary: true
+docnumber: '7004'
+date:
+- type: published
+  from: '2002-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.25
+    text: Radiographic films
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 7004

@@ -1,0 +1,63 @@
+---
+id: ISO199332007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 19933:2007 Space systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Format for spacecraft launch environment test report
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 19933:2007 Space systems - Format for spacecraft launch environment
+    test report
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-19933-2007-space-systems-format-for-spacecraft-launch-environment-test-report
+docidentifier:
+- content: ISO 19933:2007
+  type: BSI
+  primary: true
+docnumber: '19933'
+date:
+- type: published
+  from: '2007-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 19933

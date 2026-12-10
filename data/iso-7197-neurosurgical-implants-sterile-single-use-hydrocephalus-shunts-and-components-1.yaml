@@ -1,0 +1,63 @@
+---
+id: ISO71972006COR12007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 7197 Neurosurgical implants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sterile, single-use hydrocephalus shunts and components
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 7197 Neurosurgical implants - Sterile, single-use hydrocephalus shunts
+    and components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-7197-neurosurgical-implants-sterile-single-use-hydrocephalus-shunts-and-components-1
+docidentifier:
+- content: ISO 7197:2006/COR 1:2007
+  type: BSI
+  primary: true
+docnumber: '7197'
+date:
+- type: published
+  from: '2007-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: 2006/COR 1
+      content: ISO 7197

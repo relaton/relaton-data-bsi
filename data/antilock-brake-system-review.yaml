@@ -1,0 +1,55 @@
+---
+id: SAEJ2246_2014042014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Antilock Brake System Review
+  type: title-main
+- language: en
+  script: Latn
+  content: Antilock Brake System Review
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/antilock-brake-system-review
+docidentifier:
+- content: SAE J2246_201404:2014
+  type: BSI
+  primary: true
+docnumber: '2246'
+date:
+- type: published
+  from: '2014-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE J2246_201404

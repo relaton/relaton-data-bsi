@@ -1,0 +1,60 @@
+---
+id: SAEARP66212019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Predicting Photometric Degradation Of Exterior Aircraft Lights
+  type: title-main
+- language: en
+  script: Latn
+  content: Predicting Photometric Degradation Of Exterior Aircraft Lights
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/predicting-photometric-degradation-of-exterior-aircraft-lights
+docidentifier:
+- content: SAE ARP 6621:2019
+  type: BSI
+  primary: true
+docnumber: '6621'
+date:
+- type: published
+  from: '2019-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  - code: '49.095'
+    text: Passenger and cabin equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE ARP 6621

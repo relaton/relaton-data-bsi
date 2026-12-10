@@ -1,0 +1,68 @@
+---
+id: SAEAMS70062022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion- And Heat-Resistant, Powder For Additive Manufacturing
+    52.5Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 19Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 3.0Mo -- 5.1Cb (Nb) -- 0.90Ti -- 0.50Al -- 18Fe
+  type: title-part
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion- And Heat-Resistant, Powder For Additive Manufacturing
+    52.5Ni - 19Cr - 3.0Mo - 5.1Cb (Nb) - 0.90Ti - 0.50Al - 18Fe
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-alloy-corrosion-and-heat-resistant-powder-for-additive-manufacturing-52-5ni-19cr-3-0mo-5-1cb-nb-0-90ti-0-50al-18fe
+docidentifier:
+- content: SAE AMS 7006:2022
+  type: BSI
+  primary: true
+docnumber: '7006'
+date:
+- type: published
+  from: '2022-03-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.15
+    text: Non-ferrous alloys in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 7006

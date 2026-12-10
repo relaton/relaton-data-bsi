@@ -1,0 +1,66 @@
+---
+id: ISO92492007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO 9249 : 2007 Earth-moving machinery'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Engine test code
+  type: title-main
+- language: en
+  script: Latn
+  content: Net power
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 9249 : 2007 Earth-moving machinery - Engine test code - Net power'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-9249-2007-earth-moving-machinery-engine-test-code-net-power
+docidentifier:
+- content: ISO 9249:2007
+  type: BSI
+  primary: true
+docnumber: '9249'
+date:
+- type: published
+  from: '2007-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 9249

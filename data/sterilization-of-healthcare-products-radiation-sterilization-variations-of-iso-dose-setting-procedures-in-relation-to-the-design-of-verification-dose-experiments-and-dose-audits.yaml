@@ -1,0 +1,62 @@
+---
+id: ISOTS158432000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sterilization of healthcare products. Radiation sterilization. Variations
+    of ISO dose setting procedures in relation to the design of verification dose
+    experiments and dose audits
+  type: title-main
+- language: en
+  script: Latn
+  content: Sterilization of healthcare products. Radiation sterilization. Variations
+    of ISO dose setting procedures in relation to the design of verification dose
+    experiments and dose audits
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sterilization-of-healthcare-products-radiation-sterilization-variations-of-iso-dose-setting-procedures-in-relation-to-the-design-of-verification-dose-experiments-and-dose-audits
+docidentifier:
+- content: ISO/TS 15843:2000
+  type: BSI
+  primary: true
+docnumber: '15843'
+date:
+- type: published
+  from: '2000-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO/TS 15843

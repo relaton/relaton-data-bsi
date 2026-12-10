@@ -1,0 +1,60 @@
+---
+id: SAEAS14274A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pin, Quick Release, Positive Locking, "L" Handle, Single Action, Detent
+    Wrench/Safety Pin (Slotted)
+  type: title-main
+- language: en
+  script: Latn
+  content: Pin, Quick Release, Positive Locking, "L" Handle, Single Action, Detent
+    Wrench/Safety Pin (Slotted)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pin-quick-release-positive-locking-l-handle-single-action-detent-wrench-safety-pin-slotted
+docidentifier:
+- content: SAE AS 14274A:2018
+  type: BSI
+  primary: true
+docnumber: '14274'
+date:
+- type: published
+  from: '2018-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.50
+    text: Washers and other locking elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 14274A

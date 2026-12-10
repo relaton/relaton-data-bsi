@@ -1,0 +1,82 @@
+---
+id: BS1006B01CLFS81987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of test for colour fastness of textiles and leather. Blue wool
+    standards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference standard for no. 8
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of test for colour fastness of textiles and leather. Blue wool
+    standards - Reference standard for no. 8
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-test-for-colour-fastness-of-textiles-and-leather-blue-wool-standards-reference-standard-for-no-8
+docidentifier:
+- content: BS 1006:B01C:LFS8:1987
+  type: BSI
+  primary: true
+docnumber: '1006'
+date:
+- type: published
+  from: '1987-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  - code: 59.140.30
+    text: Leather and furs
+  structuredidentifier:
+  - project_number:
+      origyr: B01C
+      content: BS 1006

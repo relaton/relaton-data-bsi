@@ -1,0 +1,80 @@
+---
+id: BSEN502712002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical apparatus for the detection and measurement of combustible gases,
+    toxic gases or oxygen. Requirements and tests for apparatus using software and/or
+    digital technologies
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical apparatus for the detection and measurement of combustible gases,
+    toxic gases or oxygen. Requirements and tests for apparatus using software and/or
+    digital technologies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-apparatus-for-the-detection-and-measurement-of-combustible-gases-toxic-gases-or-oxygen-requirements-and-tests-for-apparatus-using-software-and-or-digital-technologies-1
+docidentifier:
+- content: BS EN 50271:2002
+  type: BSI
+  primary: true
+docnumber: '50271'
+date:
+- type: published
+  from: '2002-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 50271

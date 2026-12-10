@@ -1,0 +1,58 @@
+---
+id: ASMEA171CSAB44Handbook2007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety code for elevators and escalators
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety code for elevators and escalators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-code-for-elevators-and-escalators-6
+docidentifier:
+- content: ASME A17.1/CSA B44 Handbook:2007
+  type: BSI
+  primary: true
+docnumber: '17'
+date:
+- type: published
+  from: '2007-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ASME A17.1/CSA B44 Handbook

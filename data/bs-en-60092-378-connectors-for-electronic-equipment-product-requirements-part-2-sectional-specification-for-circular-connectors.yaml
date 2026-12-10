@@ -1,0 +1,78 @@
+---
+id: 2230454420DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 60092-378. Connectors for electronic equipment. Product requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2. Sectional specification for circular connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 60092-378. Connectors for electronic equipment. Product requirements
+    - Part 2. Sectional specification for circular connectors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-60092-378-connectors-for-electronic-equipment-product-requirements-part-2-sectional-specification-for-circular-connectors
+docidentifier:
+- content: 22/30454420 DC
+  type: BSI
+  primary: true
+docnumber: '22'
+date:
+- type: published
+  from: '2022-05-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - project_number:
+      content: 22/30454420 DC

@@ -1,0 +1,58 @@
+---
+id: ISO239832025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Food products. Characteristics of fresh and dry baker’s yeast
+  type: title-main
+- language: en
+  script: Latn
+  content: Food products. Characteristics of fresh and dry baker’s yeast
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/food-products-characteristics-of-fresh-and-dry-baker-s-yeast-1
+docidentifier:
+- content: ISO 23983:2025
+  type: BSI
+  primary: true
+docnumber: '23983'
+date:
+- type: published
+  from: '2025-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.220.20
+    text: Food additives
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 23983

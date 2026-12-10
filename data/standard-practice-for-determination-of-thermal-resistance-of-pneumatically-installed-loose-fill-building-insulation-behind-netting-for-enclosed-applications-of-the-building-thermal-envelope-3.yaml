@@ -1,0 +1,61 @@
+---
+id: ASTMC185923
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Determination of Thermal Resistance of Pneumatically
+    Installed Loose-Fill Building Insulation (Behind Netting) for Enclosed Applications
+    of the Building Thermal Envelope
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Determination of Thermal Resistance of Pneumatically
+    Installed Loose-Fill Building Insulation (Behind Netting) for Enclosed Applications
+    of the Building Thermal Envelope
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-determination-of-thermal-resistance-of-pneumatically-installed-loose-fill-building-insulation-behind-netting-for-enclosed-applications-of-the-building-thermal-envelope-3
+docidentifier:
+- content: ASTM C1859 - 23
+  type: BSI
+  primary: true
+docnumber: '1859'
+date:
+- type: published
+  from: '2023-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1859 - 23

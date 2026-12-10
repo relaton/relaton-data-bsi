@@ -1,0 +1,67 @@
+---
+id: ISO16000162008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Indoor air
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 16: Detection and enumeration of moulds'
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling by filtration
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Indoor air - Part 16: Detection and enumeration of moulds - Sampling by
+    filtration'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/indoor-air-part-16-detection-and-enumeration-of-moulds-sampling-by-filtration
+docidentifier:
+- content: ISO 16000-16:2008
+  type: BSI
+  primary: true
+docnumber: '16000'
+date:
+- type: published
+  from: '2008-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 16000-16

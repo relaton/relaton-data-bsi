@@ -1,0 +1,62 @@
+---
+id: ISO2029722023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial trucks. Lorry-mounted trucks.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Safe use requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial trucks. Lorry-mounted trucks. - Part 2: Safe use requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-trucks-lorry-mounted-trucks-part-2-safe-use-requirements
+docidentifier:
+- content: ISO 20297-2:2023
+  type: BSI
+  primary: true
+docnumber: '20297'
+date:
+- type: published
+  from: '2023-05-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 20297-2

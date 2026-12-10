@@ -1,0 +1,58 @@
+---
+id: SAEJ1832_2023022023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-Pressure Gasoline Fuel Injector
+  type: title-main
+- language: en
+  script: Latn
+  content: Low-Pressure Gasoline Fuel Injector
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/low-pressure-gasoline-fuel-injector
+docidentifier:
+- content: SAE J1832_202302:2023
+  type: BSI
+  primary: true
+docnumber: '1832'
+date:
+- type: published
+  from: '1989-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J1832_202302

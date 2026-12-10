@@ -1,0 +1,76 @@
+---
+id: BS16741976
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for equipment and general procedure for mixing and vulcanizing
+    rubber test mixes
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for equipment and general procedure for mixing and vulcanizing
+    rubber test mixes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-equipment-and-general-procedure-for-mixing-and-vulcanizing-rubber-test-mixes-1
+docidentifier:
+- content: BS 1674:1976
+  type: BSI
+  primary: true
+docnumber: '1674'
+date:
+- type: published
+  from: '1976-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: BS 1674

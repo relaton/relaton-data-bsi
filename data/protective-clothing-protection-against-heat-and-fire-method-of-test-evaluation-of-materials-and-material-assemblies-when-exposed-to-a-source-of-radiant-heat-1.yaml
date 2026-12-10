@@ -1,0 +1,78 @@
+---
+id: BSEN3661993
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Protective clothing. Protection against heat and fire. Method of test:
+    evaluation of materials and material assemblies when exposed to a source of radiant
+    heat'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Protective clothing. Protection against heat and fire. Method of test:
+    evaluation of materials and material assemblies when exposed to a source of radiant
+    heat'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/protective-clothing-protection-against-heat-and-fire-method-of-test-evaluation-of-materials-and-material-assemblies-when-exposed-to-a-source-of-radiant-heat-1
+docidentifier:
+- content: BS EN 366:1993
+  type: BSI
+  primary: true
+docnumber: '366'
+date:
+- type: published
+  from: '1993-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: BS EN 366

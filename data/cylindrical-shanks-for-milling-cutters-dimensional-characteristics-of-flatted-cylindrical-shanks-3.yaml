@@ -1,0 +1,63 @@
+---
+id: ISO333822013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cylindrical shanks for milling cutters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dimensional characteristics of flatted cylindrical shanks
+  type: title-main
+- language: en
+  script: Latn
+  content: Cylindrical shanks for milling cutters - Dimensional characteristics of
+    flatted cylindrical shanks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cylindrical-shanks-for-milling-cutters-dimensional-characteristics-of-flatted-cylindrical-shanks-3
+docidentifier:
+- content: ISO 3338-2:2013
+  type: BSI
+  primary: true
+docnumber: '3338'
+date:
+- type: published
+  from: '2013-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.100.20
+    text: Milling tools
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 3338-2

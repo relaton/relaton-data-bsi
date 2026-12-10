@@ -1,0 +1,75 @@
+---
+id: 2030391789DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 23887. Aerospace. Blind fasteners, threaded type, self-locking.
+    Test method for locking torque
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 23887. Aerospace. Blind fasteners, threaded type, self-locking.
+    Test method for locking torque
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-23887-aerospace-blind-fasteners-threaded-type-self-locking-test-method-for-locking-torque
+docidentifier:
+- content: 20/30391789 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      content: 20/30391789 DC

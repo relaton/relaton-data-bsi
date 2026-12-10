@@ -1,0 +1,65 @@
+---
+id: IEC6085321989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Calculation of the cyclic and emergency current rating of cables
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cyclic rating of cables greater than 18/30 (36) kV and emergency ratings
+    for cables of all voltages
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation of the cyclic and emergency current rating of cables - Cyclic
+    rating of cables greater than 18/30 (36) kV and emergency ratings for cables of
+    all voltages
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/calculation-of-the-cyclic-and-emergency-current-rating-of-cables-cyclic-rating-of-cables-greater-than-18-30-36-kv-and-emergency-ratings-for-cables-of-all-voltages
+docidentifier:
+- content: IEC 60853-2:1989
+  type: BSI
+  primary: true
+docnumber: '60853'
+date:
+- type: published
+  from: '1989-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: IEC 60853-2

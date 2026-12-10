@@ -1,0 +1,60 @@
+---
+id: SAEAS813062B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Band Installation Tool, Hand, Two Step Terminal, For As85049/128 Connector
+    Accessory Cable Shield Termination Bands
+  type: title-main
+- language: en
+  script: Latn
+  content: Band Installation Tool, Hand, Two Step Terminal, For As85049/128 Connector
+    Accessory Cable Shield Termination Bands
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/band-installation-tool-hand-two-step-terminal-for-as85049-128-connector-accessory-cable-shield-termination-bands
+docidentifier:
+- content: SAE AS 81306/2B:2024
+  type: BSI
+  primary: true
+docnumber: '81306'
+date:
+- type: published
+  from: '2024-11-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 81306/2B

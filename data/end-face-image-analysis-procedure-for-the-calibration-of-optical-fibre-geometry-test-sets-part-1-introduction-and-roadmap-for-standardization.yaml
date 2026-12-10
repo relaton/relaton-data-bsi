@@ -1,0 +1,80 @@
+---
+id: BSENIEC617452017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: End-face image analysis procedure for the calibration of optical fibre
+    geometry test sets
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Introduction and roadmap for standardization'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'End-face image analysis procedure for the calibration of optical fibre
+    geometry test sets - Part 1: Introduction and roadmap for standardization'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/end-face-image-analysis-procedure-for-the-calibration-of-optical-fibre-geometry-test-sets-part-1-introduction-and-roadmap-for-standardization
+docidentifier:
+- content: BS EN IEC 61745:2017
+  type: BSI
+  primary: true
+docnumber: '61745'
+date:
+- type: published
+  from: '2017-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS EN 61745

@@ -1,0 +1,76 @@
+---
+id: BSISO214462019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Infant formula and adult nutritionals. Determination of trans and total
+    (cis + trans) vitamin K<sub>1</sub> content. Normal phase HPLC
+  type: title-main
+- language: en
+  script: Latn
+  content: Infant formula and adult nutritionals. Determination of trans and total
+    (cis + trans) vitamin K<sub>1</sub> content. Normal phase HPLC
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/infant-formula-and-adult-nutritionals-determination-of-i-trans-i-and-total-i-cis-i-i-trans-i-vitamin-k-sub-1-sub-content-normal-phase-hplc
+docidentifier:
+- content: BS ISO 21446:2019
+  type: BSI
+  primary: true
+docnumber: '21446'
+date:
+- type: published
+  from: '2019-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS ISO 21446

@@ -1,0 +1,82 @@
+---
+id: 2430499862DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 12875-2 Mechanical dishwashing resistance of utensils
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Inspection and evaluation'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS EN 12875-2 Mechanical dishwashing resistance of utensils - Part 2:
+    Inspection and evaluation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-12875-2-mechanical-dishwashing-resistance-of-utensils-part-2-inspection-and-evaluation
+docidentifier:
+- content: 24/30499862 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2026-03-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.250'
+    text: Materials and articles in contact with foodstuffs
+  - code: 97.040.40
+    text: Dishwashers
+  - code: 97.040.60
+    text: Cookware, cutlery and flatware
+  structuredidentifier:
+  - project_number:
+      content: 24/30499862 DC

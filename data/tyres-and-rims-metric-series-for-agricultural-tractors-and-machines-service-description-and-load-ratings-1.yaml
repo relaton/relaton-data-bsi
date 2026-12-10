@@ -1,0 +1,63 @@
+---
+id: ISO786722005Amd12010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tyres and rims (metric series) for agricultural tractors and machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service description and load ratings
+  type: title-main
+- language: en
+  script: Latn
+  content: Tyres and rims (metric series) for agricultural tractors and machines -
+    Service description and load ratings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tyres-and-rims-metric-series-for-agricultural-tractors-and-machines-service-description-and-load-ratings-1
+docidentifier:
+- content: ISO 7867-2:2005/Amd 1:2010
+  type: BSI
+  primary: true
+docnumber: '7867'
+date:
+- type: published
+  from: '2010-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.30
+    text: Tyres for agricultural machinery
+  structuredidentifier:
+  - project_number:
+      origyr: 2005/Amd 1
+      content: ISO 7867-2

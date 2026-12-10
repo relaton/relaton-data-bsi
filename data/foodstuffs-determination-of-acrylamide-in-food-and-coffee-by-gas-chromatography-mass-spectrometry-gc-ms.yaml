@@ -1,0 +1,82 @@
+---
+id: PDCENTS170832017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Foodstuffs. Determination of acrylamide in food and coffee by gas chromatography-mass
+    spectrometry (GC-MS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Foodstuffs. Determination of acrylamide in food and coffee by gas chromatography-mass
+    spectrometry (GC-MS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/foodstuffs-determination-of-acrylamide-in-food-and-coffee-by-gas-chromatography-mass-spectrometry-gc-ms
+docidentifier:
+- content: PD CEN/TS 17083:2017
+  type: BSI
+  primary: true
+docnumber: '17083'
+date:
+- type: published
+  from: '2017-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  - code: 67.080.20
+    text: Vegetables and derived products
+  - code: 67.140.20
+    text: Coffee and coffee substitutes
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: PD CEN/TS 17083

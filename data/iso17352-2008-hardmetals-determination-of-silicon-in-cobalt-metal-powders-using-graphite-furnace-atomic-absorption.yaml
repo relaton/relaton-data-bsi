@@ -1,0 +1,60 @@
+---
+id: ISO173522008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO17352 : 2008 Hardmetals. Determination of silicon in cobalt metal powders
+    using graphite-furnace atomic absorption'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO17352 : 2008 Hardmetals. Determination of silicon in cobalt metal powders
+    using graphite-furnace atomic absorption'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso17352-2008-hardmetals-determination-of-silicon-in-cobalt-metal-powders-using-graphite-furnace-atomic-absorption
+docidentifier:
+- content: ISO 17352:2008
+  type: BSI
+  primary: true
+docnumber: '17352'
+date:
+- type: published
+  from: '2008-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 17352

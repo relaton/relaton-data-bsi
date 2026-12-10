@@ -1,0 +1,58 @@
+---
+id: SAEAS79852020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: O-Ring Molded From Ams7601 Butyl Rubber
+  type: title-main
+- language: en
+  script: Latn
+  content: O-Ring Molded From Ams7601 Butyl Rubber
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/o-ring-molded-from-ams7601-butyl-rubber
+docidentifier:
+- content: SAE AS 7985:2020
+  type: BSI
+  primary: true
+docnumber: '7985'
+date:
+- type: published
+  from: '2020-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.60
+    text: Rings, bushes, sleeves, collars
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 7985

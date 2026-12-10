@@ -1,0 +1,62 @@
+---
+id: ISO137312001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13731 : 2001 Ergonomics of the thermal environment- Vocabulary and
+    symbols'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO13731 : 2001 Ergonomics of the thermal environment- Vocabulary and
+    symbols'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13731-2001-ergonomics-of-the-thermal-environment-vocabulary-and-symbols
+docidentifier:
+- content: ISO 13731:2001
+  type: BSI
+  primary: true
+docnumber: '13731'
+date:
+- type: published
+  from: '2001-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.13
+    text: Environment. Health protection. Safety (Vocabularies)
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 13731

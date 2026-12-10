@@ -1,0 +1,64 @@
+---
+id: ISO1264332023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphic technology. Safety requirements for graphic technology equipment
+    and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Binding and finishing equipment and systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphic technology. Safety requirements for graphic technology equipment
+    and systems - Binding and finishing equipment and systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphic-technology-safety-requirements-for-graphic-technology-equipment-and-systems-binding-and-finishing-equipment-and-systems-2
+docidentifier:
+- content: ISO 12643-3:2023
+  type: BSI
+  primary: true
+docnumber: '12643'
+date:
+- type: published
+  from: '2023-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 12643-3

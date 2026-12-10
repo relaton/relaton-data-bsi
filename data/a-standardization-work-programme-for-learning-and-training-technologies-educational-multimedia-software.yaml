@@ -1,0 +1,60 @@
+---
+id: CWA140402000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A standardization work programme for learning and training technologies
+    & educational multimedia software
+  type: title-main
+- language: en
+  script: Latn
+  content: A standardization work programme for learning and training technologies
+    & educational multimedia software
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/a-standardization-work-programme-for-learning-and-training-technologies-educational-multimedia-software
+docidentifier:
+- content: CWA 14040:2000
+  type: BSI
+  primary: true
+docnumber: '14040'
+date:
+- type: published
+  from: '2000-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '03.180'
+    text: Education
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: CWA 14040

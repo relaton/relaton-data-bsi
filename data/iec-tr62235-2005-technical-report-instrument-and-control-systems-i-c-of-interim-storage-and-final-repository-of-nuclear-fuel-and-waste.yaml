@@ -1,0 +1,64 @@
+---
+id: IECTR622352005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC/TR62235 : 2005 Technical report'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrument and Control Systems (I&C) of interim storage and final repository
+    of nuclear fuel and waste
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC/TR62235 : 2005 Technical report - Instrument and Control Systems (I&C)
+    of interim storage and final repository of nuclear fuel and waste'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-tr62235-2005-technical-report-instrument-and-control-systems-i-c-of-interim-storage-and-final-repository-of-nuclear-fuel-and-waste
+docidentifier:
+- content: IEC TR 62235:2005
+  type: BSI
+  primary: true
+docnumber: '62235'
+date:
+- type: published
+  from: '2005-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: IEC TR 62235

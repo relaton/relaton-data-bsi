@@ -1,0 +1,70 @@
+---
+id: SAEAMS4132H2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Die and Hand Forgings, Rolled Rings, and Forging Stock,
+    2.3Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.6Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.1Fe -- 1.0Ni -- 0.18Si -- 0.07Ti (2618-T61), Solution and Precipitation
+    Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Die and Hand Forgings, Rolled Rings, and Forging Stock,
+    2.3Cu - 1.6Mg - 1.1Fe - 1.0Ni - 0.18Si - 0.07Ti (2618-T61), Solution and Precipitation
+    Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-die-and-hand-forgings-rolled-rings-and-forging-stock-2-3cu-1-6mg-1-1fe-1-0ni-0-18si-0-07ti-2618-t61-solution-and-precipitation-heat-treated
+docidentifier:
+- content: SAE AMS4132H:2019
+  type: BSI
+  primary: true
+docnumber: '4132'
+date:
+- type: published
+  from: '2019-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS4132H

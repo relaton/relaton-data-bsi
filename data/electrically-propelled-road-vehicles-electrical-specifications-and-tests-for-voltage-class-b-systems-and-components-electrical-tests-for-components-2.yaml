@@ -1,0 +1,64 @@
+---
+id: ISO2149822021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles. Electrical specifications and tests
+    for voltage class B systems and components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical tests for components
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles. Electrical specifications and tests
+    for voltage class B systems and components - Electrical tests for components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrically-propelled-road-vehicles-electrical-specifications-and-tests-for-voltage-class-b-systems-and-components-electrical-tests-for-components-2
+docidentifier:
+- content: ISO 21498-2:2021
+  type: BSI
+  primary: true
+docnumber: '21498'
+date:
+- type: published
+  from: '2021-03-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 21498-2

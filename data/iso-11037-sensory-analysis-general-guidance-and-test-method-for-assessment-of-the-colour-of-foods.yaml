@@ -1,0 +1,63 @@
+---
+id: ISO110371999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 11037 Sensory analysis
+  type: title-intro
+- language: en
+  script: Latn
+  content: General guidance and test method for assessment of the colour of foods
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 11037 Sensory analysis - General guidance and test method for assessment
+    of the colour of foods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-11037-sensory-analysis-general-guidance-and-test-method-for-assessment-of-the-colour-of-foods
+docidentifier:
+- content: ISO 11037:1999
+  type: BSI
+  primary: true
+docnumber: '11037'
+date:
+- type: published
+  from: '1999-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.240'
+    text: Sensory analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 11037

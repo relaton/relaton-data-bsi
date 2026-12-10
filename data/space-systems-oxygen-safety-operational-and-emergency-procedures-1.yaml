@@ -1,0 +1,62 @@
+---
+id: ISO2253852010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space systems. Oxygen safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Operational and emergency procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: Space systems. Oxygen safety - Operational and emergency procedures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-systems-oxygen-safety-operational-and-emergency-procedures-1
+docidentifier:
+- content: ISO 22538-5:2010
+  type: BSI
+  primary: true
+docnumber: '22538'
+date:
+- type: published
+  from: '2010-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 22538-5

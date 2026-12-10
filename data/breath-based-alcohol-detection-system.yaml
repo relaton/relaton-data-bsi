@@ -1,0 +1,60 @@
+---
+id: SAEJ3214_2023052023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Breath-Based Alcohol Detection System
+  type: title-main
+- language: en
+  script: Latn
+  content: Breath-Based Alcohol Detection System
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/breath-based-alcohol-detection-system
+docidentifier:
+- content: SAE J3214_202305:2023
+  type: BSI
+  primary: true
+docnumber: '3214'
+date:
+- type: published
+  from: '2021-01-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J3214_202305

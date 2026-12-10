@@ -1,0 +1,64 @@
+---
+id: IEC606012542022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements for the basic safety and essential performance
+    of X-ray equipment for radiography and radioscopy
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electrical equipment - Particular requirements for the basic safety
+    and essential performance of X-ray equipment for radiography and radioscopy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-x-ray-equipment-for-radiography-and-radioscopy-2
+docidentifier:
+- content: IEC 60601-2-54:2022
+  type: BSI
+  primary: true
+docnumber: '60601'
+date:
+- type: published
+  from: '2022-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: IEC 60601-2-54

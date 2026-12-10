@@ -1,0 +1,80 @@
+---
+id: 2130391764DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 15639-2. Radio frequency identification of animals. Standardization
+    of injection sites for different animal species
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2. Equine (horses, donkeys, and zebras)
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 15639-2. Radio frequency identification of animals. Standardization
+    of injection sites for different animal species - Part 2. Equine (horses, donkeys,
+    and zebras)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-15639-2-radio-frequency-identification-of-animals-standardization-of-injection-sites-for-different-animal-species-part-2-equine-horses-donkeys-and-zebras
+docidentifier:
+- content: 21/30391764 DC
+  type: BSI
+  primary: true
+docnumber: '21'
+date:
+- type: published
+  from: '2021-05-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+  - project_number:
+      content: 21/30391764 DC

@@ -1,0 +1,62 @@
+---
+id: SAEJ5183_2021082021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic Flange Clamps, Two-Screw Flange Connection To Be Used With Sae
+    J518-1 (Code 61) Connections Where Only Low Pressure Is Required
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic Flange Clamps, Two-Screw Flange Connection To Be Used With Sae
+    J518-1 (Code 61) Connections Where Only Low Pressure Is Required
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-flange-clamps-two-screw-flange-connection-to-be-used-with-sae-j518-1-code-61-connections-where-only-low-pressure-is-required
+docidentifier:
+- content: SAE J518/3_202108:2021
+  type: BSI
+  primary: true
+docnumber: '518'
+date:
+- type: published
+  from: '2015-11-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J518/3_202108

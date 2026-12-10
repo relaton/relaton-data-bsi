@@ -1,0 +1,78 @@
+---
+id: BS389511965
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for the assessment of packaging for the transport of radioactive
+    materials. Materials other than large radioactive sources and fissle materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for the assessment of packaging for the transport of radioactive
+    materials. Materials other than large radioactive sources and fissle materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-the-assessment-of-packaging-for-the-transport-of-radioactive-materials-materials-other-than-large-radioactive-sources-and-fissle-materials
+docidentifier:
+- content: BS 3895-1:1965
+  type: BSI
+  primary: true
+docnumber: '3895'
+date:
+- type: published
+  from: '1965-05-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1965'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.300'
+    text: Protection against dangerous goods
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+  - project_number:
+      origyr: '1965'
+      content: BS 3895-1

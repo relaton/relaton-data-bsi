@@ -1,0 +1,65 @@
+---
+id: ISO2200762014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Determination of thermal conductivity and thermal diffusivity
+  type: title-intro
+- language: en
+  script: Latn
+  content: Comparative method for low thermal conductivities using a temperature-modulation
+    technique
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Determination of thermal conductivity and thermal diffusivity
+    - Comparative method for low thermal conductivities using a temperature-modulation
+    technique
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-determination-of-thermal-conductivity-and-thermal-diffusivity-comparative-method-for-low-thermal-conductivities-using-a-temperature-modulation-technique-1
+docidentifier:
+- content: ISO 22007-6:2014
+  type: BSI
+  primary: true
+docnumber: '22007'
+date:
+- type: published
+  from: '2014-05-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 22007-6

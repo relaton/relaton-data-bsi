@@ -1,0 +1,60 @@
+---
+id: ISO119502016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cold-reduced tinmill products. Electrolytic chromium/chromium oxide-coated
+    steel
+  type: title-main
+- language: en
+  script: Latn
+  content: Cold-reduced tinmill products. Electrolytic chromium/chromium oxide-coated
+    steel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cold-reduced-tinmill-products-electrolytic-chromium-chromium-oxide-coated-steel
+docidentifier:
+- content: ISO 11950:2016
+  type: BSI
+  primary: true
+docnumber: '11950'
+date:
+- type: published
+  from: '2016-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 11950

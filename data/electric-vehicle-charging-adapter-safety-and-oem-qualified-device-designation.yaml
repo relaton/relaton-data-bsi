@@ -1,0 +1,58 @@
+---
+id: SAEJ34001_2025042025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric Vehicle Charging Adapter Safety And Oem-Qualified Device Designation
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric Vehicle Charging Adapter Safety And Oem-Qualified Device Designation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electric-vehicle-charging-adapter-safety-and-oem-qualified-device-designation
+docidentifier:
+- content: SAE J3400/1_202504:2025
+  type: BSI
+  primary: true
+docnumber: '3400'
+date:
+- type: published
+  from: '2025-04-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE J3400/1_202504

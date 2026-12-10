@@ -1,0 +1,63 @@
+---
+id: ISO1160842022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Needle-based injection systems for medical use. Requirements and test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Needle-based injection systems containing electronics
+  type: title-main
+- language: en
+  script: Latn
+  content: Needle-based injection systems for medical use. Requirements and test methods
+    - Needle-based injection systems containing electronics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/needle-based-injection-systems-for-medical-use-requirements-and-test-methods-needle-based-injection-systems-containing-electronics
+docidentifier:
+- content: ISO 11608-4:2022
+  type: BSI
+  primary: true
+docnumber: '11608'
+date:
+- type: published
+  from: '2022-04-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.25
+    text: Syringes, needles and catheters
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 11608-4

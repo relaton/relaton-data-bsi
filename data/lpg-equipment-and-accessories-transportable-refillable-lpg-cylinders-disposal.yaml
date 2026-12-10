@@ -1,0 +1,78 @@
+---
+id: BSEN128162010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: LPG equipment and accessories. Transportable refillable LPG cylinders.
+    Disposal
+  type: title-main
+- language: en
+  script: Latn
+  content: LPG equipment and accessories. Transportable refillable LPG cylinders.
+    Disposal
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lpg-equipment-and-accessories-transportable-refillable-lpg-cylinders-disposal
+docidentifier:
+- content: BS EN 12816:2010
+  type: BSI
+  primary: true
+docnumber: '12816'
+date:
+- type: published
+  from: '2011-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.50
+    text: Recycling
+  - code: 23.020.35
+    text: Gas cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN 12816

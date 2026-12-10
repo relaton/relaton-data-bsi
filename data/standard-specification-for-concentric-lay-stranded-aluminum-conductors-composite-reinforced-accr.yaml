@@ -1,0 +1,61 @@
+---
+id: ASTMB978B978M14
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Concentric-Lay-Stranded Aluminum Conductors,
+    Composite Reinforced (ACCR)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Concentric-Lay-Stranded Aluminum Conductors,
+    Composite Reinforced (ACCR)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-concentric-lay-stranded-aluminum-conductors-composite-reinforced-accr
+docidentifier:
+- content: ASTM B978/B978M - 14
+  type: BSI
+  primary: true
+docnumber: '978'
+date:
+- type: published
+  from: '2014-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.10
+    text: Wires
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - project_number:
+      content: ASTM B978/B978M - 14

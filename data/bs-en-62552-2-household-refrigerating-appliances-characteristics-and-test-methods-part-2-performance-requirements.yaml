@@ -1,0 +1,77 @@
+---
+id: 1330257810DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 62552-2. Household refrigerating appliances. Characteristics and
+    test methods. Part 2. Performance requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 62552-2. Household refrigerating appliances. Characteristics and
+    test methods. Part 2. Performance requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-62552-2-household-refrigerating-appliances-characteristics-and-test-methods-part-2-performance-requirements
+docidentifier:
+- content: 13/30257810 DC
+  type: BSI
+  primary: true
+docnumber: '13'
+date:
+- type: published
+  from: '2013-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  - code: 97.040.30
+    text: Domestic refrigerating appliances
+  structuredidentifier:
+  - project_number:
+      content: 13/30257810 DC

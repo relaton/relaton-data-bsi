@@ -1,0 +1,61 @@
+---
+id: ASTME243112
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Determining the Resistance of Single Glazed Annealed
+    Architectural Flat Glass to Thermal Loadings
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Determining the Resistance of Single Glazed Annealed
+    Architectural Flat Glass to Thermal Loadings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-determining-the-resistance-of-single-glazed-annealed-architectural-flat-glass-to-thermal-loadings-1
+docidentifier:
+- content: ASTM E2431 - 12
+  type: BSI
+  primary: true
+docnumber: '2431'
+date:
+- type: published
+  from: '2012-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.040.20
+    text: Glass in building
+  - code: 91.060.50
+    text: Doors and windows
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2431 - 12

@@ -1,0 +1,59 @@
+---
+id: ASTMD797522
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Standard Test Method for Determination of Vapor Pressure of Crude Oil:
+    VPCR<sub>x</sub> -F(Tm°C)?(Manual Expansion Field Method)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Standard Test Method for Determination of Vapor Pressure of Crude Oil:
+    VPCR<sub>x</sub> -F(Tm°C)?(Manual Expansion Field Method)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-determination-of-vapor-pressure-of-crude-oil-vpcr-sub-x-sub-ftm-c-manual-expansion-field-method
+docidentifier:
+- content: ASTM D7975 - 22
+  type: BSI
+  primary: true
+docnumber: '7975'
+date:
+- type: published
+  from: '2022-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM D7975 - 22

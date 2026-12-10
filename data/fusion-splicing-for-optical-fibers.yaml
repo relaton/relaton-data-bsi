@@ -1,0 +1,60 @@
+---
+id: SAEAIR61622024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fusion Splicing For Optical Fibers
+  type: title-main
+- language: en
+  script: Latn
+  content: Fusion Splicing For Optical Fibers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fusion-splicing-for-optical-fibers
+docidentifier:
+- content: SAE AIR 6162:2024
+  type: BSI
+  primary: true
+docnumber: '6162'
+date:
+- type: published
+  from: '2024-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AIR 6162

@@ -1,0 +1,80 @@
+---
+id: BS3521Parts121962
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glossary of terms relating to ophthalmic lenses and spectacle frames
+  type: title-intro
+- language: en
+  script: Latn
+  content: Glossary relating to ophthalmic lenses. Glossary relating to spectacle
+    frames.
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of terms relating to ophthalmic lenses and spectacle frames -
+    Glossary relating to ophthalmic lenses. Glossary relating to spectacle frames.
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glossary-of-terms-relating-to-ophthalmic-lenses-and-spectacle-frames-glossary-relating-to-ophthalmic-lenses-glossary-relating-to-spectacle-frames
+docidentifier:
+- content: BS 3521:Parts 1 & 2:1962
+  type: BSI
+  primary: true
+docnumber: '3521'
+date:
+- type: published
+  from: '1962-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1962'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: Parts 1 & 2
+      content: BS 3521

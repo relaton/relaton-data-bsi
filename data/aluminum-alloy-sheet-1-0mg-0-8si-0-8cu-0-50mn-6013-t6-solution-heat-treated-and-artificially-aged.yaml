@@ -1,0 +1,67 @@
+---
+id: SAEAMS4216C2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Sheet 1.0Mg
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.8Si
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.8Cu -- 0.50Mn (6013-T6) Solution Heat Treated And Artificially Aged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Sheet 1.0Mg - 0.8Si - 0.8Cu - 0.50Mn (6013-T6) Solution
+    Heat Treated And Artificially Aged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-sheet-1-0mg-0-8si-0-8cu-0-50mn-6013-t6-solution-heat-treated-and-artificially-aged
+docidentifier:
+- content: SAE AMS 4216C:2020
+  type: BSI
+  primary: true
+docnumber: '4216'
+date:
+- type: published
+  from: '2020-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AMS 4216C

@@ -1,0 +1,62 @@
+---
+id: ISO39391977
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fluid power systems and components. Multiple lip packing sets. Methods
+    for measuring stack heights
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid power systems and components. Multiple lip packing sets. Methods
+    for measuring stack heights
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fluid-power-systems-and-components-multiple-lip-packing-sets-methods-for-measuring-stack-heights
+docidentifier:
+- content: ISO 3939:1977
+  type: BSI
+  primary: true
+docnumber: '3939'
+date:
+- type: published
+  from: '1977-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1977'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.99
+    text: Other fluid power system components
+  - code: 83.140.50
+    text: Seals
+  structuredidentifier:
+  - project_number:
+      origyr: '1977'
+      content: ISO 3939

@@ -1,0 +1,62 @@
+---
+id: SAEJ1341_2023052023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Method For Measuring Power Consumption Of Hydraulic Pumps For Trucks
+    And Buses
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Method For Measuring Power Consumption Of Hydraulic Pumps For Trucks
+    And Buses
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-method-for-measuring-power-consumption-of-hydraulic-pumps-for-trucks-and-buses
+docidentifier:
+- content: SAE J1341_202305:2023
+  type: BSI
+  primary: true
+docnumber: '1341'
+date:
+- type: published
+  from: '2023-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.10
+    text: Pumps and motors
+  - code: 43.080.01
+    text: Commercial vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J1341_202305

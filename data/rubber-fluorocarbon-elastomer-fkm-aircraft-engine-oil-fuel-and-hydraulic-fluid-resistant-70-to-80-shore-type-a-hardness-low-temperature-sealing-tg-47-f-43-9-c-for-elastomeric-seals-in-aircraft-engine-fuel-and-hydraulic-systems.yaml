@@ -1,0 +1,64 @@
+---
+id: SAEAMS74102021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Rubber: Fluorocarbon Elastomer (Fkm) Aircraft Engine Oil, Fuel And Hydraulic
+    Fluid Resistant 70 To 80 Shore Type A Hardness Low Temperature Sealing Tg -47
+    °F (-43.9 °C) For Elastomeric Seals In Aircraft Engine, Fuel And Hydraulic Systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rubber: Fluorocarbon Elastomer (Fkm) Aircraft Engine Oil, Fuel And Hydraulic
+    Fluid Resistant 70 To 80 Shore Type A Hardness Low Temperature Sealing Tg -47
+    °F (-43.9 °C) For Elastomeric Seals In Aircraft Engine, Fuel And Hydraulic Systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-fluorocarbon-elastomer-fkm-aircraft-engine-oil-fuel-and-hydraulic-fluid-resistant-70-to-80-shore-type-a-hardness-low-temperature-sealing-tg-47-f-43-9-c-for-elastomeric-seals-in-aircraft-engine-fuel-and-hydraulic-systems
+docidentifier:
+- content: SAE AMS 7410:2021
+  type: BSI
+  primary: true
+docnumber: '7410'
+date:
+- type: published
+  from: '2021-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 7410

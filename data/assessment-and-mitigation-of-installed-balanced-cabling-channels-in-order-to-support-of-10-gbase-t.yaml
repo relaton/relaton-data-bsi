@@ -1,0 +1,60 @@
+---
+id: ISOIECTR247502007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assessment and mitigation of installed balanced Cabling channels in order
+    to support of 10 GBASE-T
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment and mitigation of installed balanced Cabling channels in order
+    to support of 10 GBASE-T
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/assessment-and-mitigation-of-installed-balanced-cabling-channels-in-order-to-support-of-10-gbase-t
+docidentifier:
+- content: ISO/IEC TR 24750:2007
+  type: BSI
+  primary: true
+docnumber: '24750'
+date:
+- type: published
+  from: '2007-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/IEC TR 24750

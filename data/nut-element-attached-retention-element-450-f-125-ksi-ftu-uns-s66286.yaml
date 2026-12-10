@@ -1,0 +1,58 @@
+---
+id: SAEAS3602A2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut Element, Attached Retention Element, 450 °F, 125 Ksi Ftu, Uns S66286
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut Element, Attached Retention Element, 450 °F, 125 Ksi Ftu, Uns S66286
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-element-attached-retention-element-450-f-125-ksi-ftu-uns-s66286
+docidentifier:
+- content: SAE AS 3602A:2019
+  type: BSI
+  primary: true
+docnumber: '3602'
+date:
+- type: published
+  from: '2019-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 3602A

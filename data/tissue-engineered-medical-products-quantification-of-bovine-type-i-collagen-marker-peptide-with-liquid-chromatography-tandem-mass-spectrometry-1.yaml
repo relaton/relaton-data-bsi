@@ -1,0 +1,60 @@
+---
+id: ISO66312025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tissue-engineered medical products. Quantification of bovine type I collagen
+    marker peptide with liquid chromatography. Tandem mass spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Tissue-engineered medical products. Quantification of bovine type I collagen
+    marker peptide with liquid chromatography. Tandem mass spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tissue-engineered-medical-products-quantification-of-bovine-type-i-collagen-marker-peptide-with-liquid-chromatography-tandem-mass-spectrometry-1
+docidentifier:
+- content: ISO 6631:2025
+  type: BSI
+  primary: true
+docnumber: '6631'
+date:
+- type: published
+  from: '2025-11-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 6631

@@ -1,0 +1,85 @@
+---
+id: 2430448290DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 5059-1 Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Dimensional measuring equipment: inside micrometers'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Two-point inside micrometers. Design and metrological characteristics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 5059-1 Geometrical product specifications (GPS) - Dimensional measuring
+    equipment: inside micrometers - Part 1: Two-point inside micrometers. Design and
+    metrological characteristics'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-5059-1-geometrical-product-specifications-gps-dimensional-measuring-equipment-inside-micrometers-part-1-two-point-inside-micrometers-design-and-metrological-characteristics
+docidentifier:
+- content: 24/30448290 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - project_number:
+      content: 24/30448290 DC

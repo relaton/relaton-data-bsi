@@ -1,0 +1,87 @@
+---
+id: BS7755142000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Terminology and classification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terms and definitions related to the rehabilitation of soils and sites
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Section 1.4: Terms and definitions related to the rehabilitation of soils
+    and sites'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Soil quality. Terminology and classification - Terms and definitions related
+    to the rehabilitation of soils and sites - Section 1.4: Terms and definitions
+    related to the rehabilitation of soils and sites'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-terminology-and-classification-terms-and-definitions-related-to-the-rehabilitation-of-soils-and-sites-section-1-4-terms-and-definitions-related-to-the-rehabilitation-of-soils-and-sites
+docidentifier:
+- content: BS 7755-1.4:2000
+  type: BSI
+  primary: true
+docnumber: '7755'
+date:
+- type: published
+  from: '2000-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.13
+    text: Environment. Health protection. Safety (Vocabularies)
+  - code: 13.080.01
+    text: Soil quality and pedology in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS 7755-1.4

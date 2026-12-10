@@ -1,0 +1,60 @@
+---
+id: ISO228572013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. Guidelines on data protection to facilitate trans-border
+    flows of personal health data
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. Guidelines on data protection to facilitate trans-border
+    flows of personal health data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-guidelines-on-data-protection-to-facilitate-trans-border-flows-of-personal-health-data
+docidentifier:
+- content: ISO 22857:2013
+  type: BSI
+  primary: true
+docnumber: '22857'
+date:
+- type: published
+  from: '2013-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 22857

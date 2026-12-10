@@ -1,0 +1,83 @@
+---
+id: BS71341111989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Testing of engineering ceramics. General and textural properties
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for determination of the presence of cracks and other defects by
+    dye penetration tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing of engineering ceramics. General and textural properties - Method
+    for determination of the presence of cracks and other defects by dye penetration
+    tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/testing-of-engineering-ceramics-general-and-textural-properties-method-for-determination-of-the-presence-of-cracks-and-other-defects-by-dye-penetration-tests
+docidentifier:
+- content: BS 7134-1-1.1:1989
+  type: BSI
+  primary: true
+docnumber: '7134'
+date:
+- type: published
+  from: '1989-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  - code: 81.060.20
+    text: Ceramic products
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: BS 7134-1-1.1

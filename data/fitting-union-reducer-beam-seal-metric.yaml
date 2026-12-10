@@ -1,0 +1,60 @@
+---
+id: SAEMA23042015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting, Union, Reducer, Beam Seal, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting, Union, Reducer, Beam Seal, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-union-reducer-beam-seal-metric
+docidentifier:
+- content: SAE MA 2304:2015
+  type: BSI
+  primary: true
+docnumber: '2304'
+date:
+- type: published
+  from: '1994-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 2304

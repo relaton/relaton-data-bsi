@@ -1,0 +1,67 @@
+---
+id: ISO1133412007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11334-1 : 2007 Assistive products for walking manipulated by one arm'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Elbow crutches'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO11334-1 : 2007 Assistive products for walking manipulated by one arm
+    - Requirements and test methods - Part 1: Elbow crutches'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11334-1-2007-assistive-products-for-walking-manipulated-by-one-arm-requirements-and-test-methods-part-1-elbow-crutches
+docidentifier:
+- content: ISO 11334-1:2007
+  type: BSI
+  primary: true
+docnumber: '11334'
+date:
+- type: published
+  from: '2007-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.180.10
+    text: Aids and adaptation for moving
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 11334-1

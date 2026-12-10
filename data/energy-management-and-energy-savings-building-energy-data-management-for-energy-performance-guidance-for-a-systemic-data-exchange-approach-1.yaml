@@ -1,0 +1,62 @@
+---
+id: ISOTS500082018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management and energy savings. Building energy data management for
+    energy performance. Guidance for a systemic data exchange approach
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy management and energy savings. Building energy data management for
+    energy performance. Guidance for a systemic data exchange approach
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/energy-management-and-energy-savings-building-energy-data-management-for-energy-performance-guidance-for-a-systemic-data-exchange-approach-1
+docidentifier:
+- content: ISO/TS 50008:2018
+  type: BSI
+  primary: true
+docnumber: '50008'
+date:
+- type: published
+  from: '2018-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO/TS 50008

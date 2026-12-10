@@ -1,0 +1,64 @@
+---
+id: ISO74852000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 7485 Animal feeding stuffs
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of potassium and sodium contents -Flame emission spectrometric
+    method
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 7485 Animal feeding stuffs - Determination of potassium and sodium
+    contents -Flame emission spectrometric method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-7485-animal-feeding-stuffs-determination-of-potassium-and-sodium-contents-flame-emission-spectrometric-method
+docidentifier:
+- content: ISO 7485:2000
+  type: BSI
+  primary: true
+docnumber: '7485'
+date:
+- type: published
+  from: '2000-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 7485

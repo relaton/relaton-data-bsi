@@ -1,0 +1,64 @@
+---
+id: ISO1181622003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11816-2 : 2003 Milk and milk products- Determination of alkaline phosphatase
+    activity using a fluorimetric method'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Fluorometric method for cheese'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO11816-2 : 2003 Milk and milk products- Determination of alkaline phosphatase
+    activity using a fluorimetric method - Part 2: Fluorometric method for cheese'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11816-2-2003-milk-and-milk-products-determination-of-alkaline-phosphatase-activity-using-a-fluorimetric-method-part-2-fluorometric-method-for-cheese
+docidentifier:
+- content: ISO 11816-2:2003
+  type: BSI
+  primary: true
+docnumber: '11816'
+date:
+- type: published
+  from: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.30
+    text: Cheese
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 11816-2

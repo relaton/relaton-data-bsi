@@ -1,0 +1,67 @@
+---
+id: ISO1827822004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO18278-2 : 2004 Resistance welding'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Weldability
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 2: Alternative procedures for the assessment of steel sheets for spot welding"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO18278-2 : 2004 Resistance welding - Weldability - - Part 2: Alternative
+    procedures for the assessment of steel sheets for spot welding'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso18278-2-2004-resistance-welding-weldability-part-2-alternative-procedures-for-the-assessment-of-steel-sheets-for-spot-welding
+docidentifier:
+- content: ISO 18278-2:2004
+  type: BSI
+  primary: true
+docnumber: '18278'
+date:
+- type: published
+  from: '2004-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 18278-2

@@ -1,0 +1,62 @@
+---
+id: ISO116112007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11611 : 2007 Protective clothing. Requirements for clothing used in
+    welding'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO11611 : 2007 Protective clothing. Requirements for clothing used in
+    welding'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11611-2007-protective-clothing-requirements-for-clothing-used-in-welding
+docidentifier:
+- content: ISO 11611:2007
+  type: BSI
+  primary: true
+docnumber: '11611'
+date:
+- type: published
+  from: '2007-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 11611

@@ -1,0 +1,74 @@
+---
+id: BSISO62662013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alpine skis. Determination of fatigue indexes. Cyclic loading test
+  type: title-main
+- language: en
+  script: Latn
+  content: Alpine skis. Determination of fatigue indexes. Cyclic loading test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alpine-skis-determination-of-fatigue-indexes-cyclic-loading-test
+docidentifier:
+- content: BS ISO 6266:2013
+  type: BSI
+  primary: true
+docnumber: '6266'
+date:
+- type: published
+  from: '2013-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.220.20
+    text: Winter sports equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: BS ISO 6266

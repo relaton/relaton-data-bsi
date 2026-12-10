@@ -1,0 +1,64 @@
+---
+id: ISO2147412020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: In vitro diagnostic medical devices. Multiplex molecular testing for nucleic
+    acids
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminology and general requirements for nucleic acid quality evaluation
+  type: title-main
+- language: en
+  script: Latn
+  content: In vitro diagnostic medical devices. Multiplex molecular testing for nucleic
+    acids - Terminology and general requirements for nucleic acid quality evaluation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/in-vitro-diagnostic-medical-devices-multiplex-molecular-testing-for-nucleic-acids-terminology-and-general-requirements-for-nucleic-acid-quality-evaluation-1
+docidentifier:
+- content: ISO 21474-1:2020
+  type: BSI
+  primary: true
+docnumber: '21474'
+date:
+- type: published
+  from: '2020-08-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.100.10
+    text: In vitro diagnostic test systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 21474-1

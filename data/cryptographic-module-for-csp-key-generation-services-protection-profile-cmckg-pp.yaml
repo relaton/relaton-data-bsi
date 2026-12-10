@@ -1,0 +1,62 @@
+---
+id: CWA1416732004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cryptographic module for CSP key generation services. Protection profile
+    (CMCKG-PP)
+  type: title-main
+- language: en
+  script: Latn
+  content: Cryptographic module for CSP key generation services. Protection profile
+    (CMCKG-PP)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cryptographic-module-for-csp-key-generation-services-protection-profile-cmckg-pp
+docidentifier:
+- content: CWA 14167-3:2004
+  type: BSI
+  primary: true
+docnumber: '14167'
+date:
+- type: published
+  from: '2004-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: CWA 14167-3

@@ -1,0 +1,58 @@
+---
+id: ISOIEC95791999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Remote Database Access for SQL (RDA/SQL)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Remote Database Access for SQL (RDA/SQL)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-remote-database-access-for-sql-rda-sql
+docidentifier:
+- content: ISO/IEC 9579:1999
+  type: BSI
+  primary: true
+docnumber: '9579'
+date:
+- type: published
+  from: '1999-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/IEC 9579

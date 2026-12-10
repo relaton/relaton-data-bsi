@@ -1,0 +1,58 @@
+---
+id: SAEMA5405B2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Splices, Fiber Optics, For Aerospace Inter-Connection Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Splices, Fiber Optics, For Aerospace Inter-Connection Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/splices-fiber-optics-for-aerospace-inter-connection-systems
+docidentifier:
+- content: SAE MA 5405B:2018
+  type: BSI
+  primary: true
+docnumber: '5405'
+date:
+- type: published
+  from: '2018-03-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE MA 5405B

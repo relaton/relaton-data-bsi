@@ -1,0 +1,58 @@
+---
+id: SAEAMS7493L2003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rings, flash welded ferritic and martensitic corrosion resistant steels
+  type: title-main
+- language: en
+  script: Latn
+  content: Rings, flash welded ferritic and martensitic corrosion resistant steels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rings-flash-welded-ferritic-and-martensitic-corrosion-resistant-steels
+docidentifier:
+- content: SAE AMS 7493L:2003
+  type: BSI
+  primary: true
+docnumber: '7493'
+date:
+- type: published
+  from: '2003-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: SAE AMS 7493L

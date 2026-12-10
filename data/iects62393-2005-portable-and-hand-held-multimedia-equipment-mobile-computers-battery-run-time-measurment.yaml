@@ -1,0 +1,69 @@
+---
+id: IECTS623932005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IECTS62393 : 2005 Portable and hand-held multimedia equipment'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mobile computers
+  type: title-main
+- language: en
+  script: Latn
+  content: Battery run-time measurment
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IECTS62393 : 2005 Portable and hand-held multimedia equipment - Mobile
+    computers - Battery run-time measurment'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iects62393-2005-portable-and-hand-held-multimedia-equipment-mobile-computers-battery-run-time-measurment
+docidentifier:
+- content: IEC TS 62393:2005
+  type: BSI
+  primary: true
+docnumber: '62393'
+date:
+- type: published
+  from: '2005-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.99
+    text: Other cells and batteries
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: IEC TS 62393

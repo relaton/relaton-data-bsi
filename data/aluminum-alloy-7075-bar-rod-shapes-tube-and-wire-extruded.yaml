@@ -1,0 +1,58 @@
+---
+id: SAEAMSQQA20011A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy 7075, Bar, Rod, Shapes, Tube, and Wire, Extruded
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminum Alloy 7075, Bar, Rod, Shapes, Tube, and Wire, Extruded
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-7075-bar-rod-shapes-tube-and-wire-extruded
+docidentifier:
+- content: SAE AMS QQA200/11A:2014
+  type: BSI
+  primary: true
+docnumber: '200'
+date:
+- type: published
+  from: '2014-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AMS QQA200/11A

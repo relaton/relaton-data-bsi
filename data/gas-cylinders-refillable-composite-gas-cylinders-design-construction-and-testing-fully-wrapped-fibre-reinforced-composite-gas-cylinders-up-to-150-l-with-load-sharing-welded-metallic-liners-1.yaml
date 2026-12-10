@@ -1,0 +1,66 @@
+---
+id: ISO1111942016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas cylinders. Refillable composite gas cylinders. Design, construction
+    and testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fully wrapped fibre reinforced composite gas cylinders up to 150 l with
+    load-sharing welded metallic liners
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas cylinders. Refillable composite gas cylinders. Design, construction
+    and testing - Fully wrapped fibre reinforced composite gas cylinders up to 150
+    l with load-sharing welded metallic liners
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-cylinders-refillable-composite-gas-cylinders-design-construction-and-testing-fully-wrapped-fibre-reinforced-composite-gas-cylinders-up-to-150-l-with-load-sharing-welded-metallic-liners-1
+docidentifier:
+- content: ISO 11119-4:2016
+  type: BSI
+  primary: true
+docnumber: '11119'
+date:
+- type: published
+  from: '2016-02-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.35
+    text: Gas cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 11119-4

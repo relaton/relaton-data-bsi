@@ -1,0 +1,67 @@
+---
+id: IEC6119612052008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC61196 : 2008 Coaxial communication cables'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1-205:Environmental test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Resistance to solvents and contaminating fluids
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC61196 : 2008 Coaxial communication cables - Part 1-205:Environmental
+    test methods - Resistance to solvents and contaminating fluids'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec61196-2008-coaxial-communication-cables-part-1-205-environmental-test-methods-resistance-to-solvents-and-contaminating-fluids
+docidentifier:
+- content: IEC 61196-1-205:2008
+  type: BSI
+  primary: true
+docnumber: '61196'
+date:
+- type: published
+  from: '2008-02-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: IEC 61196-1-205

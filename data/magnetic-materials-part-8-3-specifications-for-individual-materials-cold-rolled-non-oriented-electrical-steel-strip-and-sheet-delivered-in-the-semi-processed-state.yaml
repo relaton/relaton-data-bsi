@@ -1,0 +1,67 @@
+---
+id: IEC60404832023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnetic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 8-3: Specifications for individual materials. Cold-rolled non-oriented
+    electrical steel strip and sheet delivered in the semi-processed state'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Magnetic materials - Part 8-3: Specifications for individual materials.
+    Cold-rolled non-oriented electrical steel strip and sheet delivered in the semi-processed
+    state'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/magnetic-materials-part-8-3-specifications-for-individual-materials-cold-rolled-non-oriented-electrical-steel-strip-and-sheet-delivered-in-the-semi-processed-state
+docidentifier:
+- content: IEC 60404-8-3:2023
+  type: BSI
+  primary: true
+docnumber: '60404'
+date:
+- type: published
+  from: '2023-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '29.030'
+    text: Magnetic materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: IEC 60404-8-3

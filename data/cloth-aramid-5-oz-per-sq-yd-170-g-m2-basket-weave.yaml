@@ -1,0 +1,58 @@
+---
+id: SAEAMS390712022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cloth, Aramid 5 Oz Per Sq Yd (170 G/M2) Basket Weave
+  type: title-main
+- language: en
+  script: Latn
+  content: Cloth, Aramid 5 Oz Per Sq Yd (170 G/M2) Basket Weave
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cloth-aramid-5-oz-per-sq-yd-170-g-m2-basket-weave
+docidentifier:
+- content: SAE AMS 3907/1:2022
+  type: BSI
+  primary: true
+docnumber: '3907'
+date:
+- type: published
+  from: '2022-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 3907/1

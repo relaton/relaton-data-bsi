@@ -1,0 +1,68 @@
+---
+id: SAEJ3029_2023012023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Forward Collision Warning And Automatic Emergency Braking Test Procedure
+    And Minimum Performance Requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Truck And Bus
+  type: title-main
+- language: en
+  script: Latn
+  content: Forward Collision Warning And Automatic Emergency Braking Test Procedure
+    And Minimum Performance Requirements - Truck And Bus
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/forward-collision-warning-and-automatic-emergency-braking-test-procedure-and-minimum-performance-requirements-truck-and-bus
+docidentifier:
+- content: SAE J3029_202301:2023
+  type: BSI
+  primary: true
+docnumber: '3029'
+date:
+- type: published
+  from: '2015-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.99
+    text: Other road vehicle systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J3029_202301

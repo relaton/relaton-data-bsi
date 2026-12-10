@@ -1,0 +1,78 @@
+---
+id: BS35891963
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glossary of general building terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of general building terms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glossary-of-general-building-terms
+docidentifier:
+- content: BS 3589:1963
+  type: BSI
+  primary: true
+docnumber: '3589'
+date:
+- type: published
+  from: '1963-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1963'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.91
+    text: Construction materials and building (Vocabularies)
+  - code: 01.040.93
+    text: Civil engineering (Vocabularies)
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1963'
+      content: BS 3589

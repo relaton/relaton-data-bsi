@@ -1,0 +1,67 @@
+---
+id: ISO143142004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14314 : 2004 Reciprocating internal combustion engines'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Recoil starting equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: General safety requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO14314 : 2004 Reciprocating internal combustion engines - Recoil starting
+    equipment - General safety requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14314-2004-reciprocating-internal-combustion-engines-recoil-starting-equipment-general-safety-requirements
+docidentifier:
+- content: ISO 14314:2004
+  type: BSI
+  primary: true
+docnumber: '14314'
+date:
+- type: published
+  from: '2004-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 14314

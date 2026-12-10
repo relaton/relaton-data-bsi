@@ -1,0 +1,62 @@
+---
+id: ISOTR1080912023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cast irons
+  type: title-intro
+- language: en
+  script: Latn
+  content: Materials and properties for design
+  type: title-main
+- language: en
+  script: Latn
+  content: Cast irons - Materials and properties for design
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cast-irons-materials-and-properties-for-design-2
+docidentifier:
+- content: ISO/TR 10809-1:2023
+  type: BSI
+  primary: true
+docnumber: '10809'
+date:
+- type: published
+  from: '2023-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.080.10
+    text: Irons
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/TR 10809-1

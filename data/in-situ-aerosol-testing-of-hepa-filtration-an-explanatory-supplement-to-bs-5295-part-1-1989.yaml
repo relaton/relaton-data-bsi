@@ -1,0 +1,80 @@
+---
+id: PD66091996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: In situ aerosol testing of HEPA filtration. An explanatory supplement to
+    BS 5295
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: 1989'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'In situ aerosol testing of HEPA filtration. An explanatory supplement
+    to BS 5295 - Part 1: 1989'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/in-situ-aerosol-testing-of-hepa-filtration-an-explanatory-supplement-to-bs-5295-part-1-1989
+docidentifier:
+- content: PD 6609:1996
+  type: BSI
+  primary: true
+docnumber: '6609'
+date:
+- type: published
+  from: '1996-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: PD 6609

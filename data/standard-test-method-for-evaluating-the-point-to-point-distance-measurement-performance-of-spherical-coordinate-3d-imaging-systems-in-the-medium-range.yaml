@@ -1,0 +1,61 @@
+---
+id: ASTME312517
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluating the Point-to-Point Distance Measurement
+    Performance of Spherical Coordinate 3D Imaging Systems in the Medium Range
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluating the Point-to-Point Distance Measurement
+    Performance of Spherical Coordinate 3D Imaging Systems in the Medium Range
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-evaluating-the-point-to-point-distance-measurement-performance-of-spherical-coordinate-3d-imaging-systems-in-the-medium-range
+docidentifier:
+- content: ASTM E3125 - 17
+  type: BSI
+  primary: true
+docnumber: '3125'
+date:
+- type: published
+  from: '2017-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.99
+    text: Other standards related to linear and angular measurements
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+  - project_number:
+      content: ASTM E3125 - 17

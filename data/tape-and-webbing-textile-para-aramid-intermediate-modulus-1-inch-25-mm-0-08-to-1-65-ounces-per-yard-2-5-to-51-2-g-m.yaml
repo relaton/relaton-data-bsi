@@ -1,0 +1,60 @@
+---
+id: SAEAMS37934B2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tape And Webbing, Textile, Para-Aramid Intermediate Modulus 1 Inch (25
+    Mm), 0.08 To 1.65 Ounces Per Yard (2.5 To 51.2 G/M)
+  type: title-main
+- language: en
+  script: Latn
+  content: Tape And Webbing, Textile, Para-Aramid Intermediate Modulus 1 Inch (25
+    Mm), 0.08 To 1.65 Ounces Per Yard (2.5 To 51.2 G/M)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tape-and-webbing-textile-para-aramid-intermediate-modulus-1-inch-25-mm-0-08-to-1-65-ounces-per-yard-2-5-to-51-2-g-m
+docidentifier:
+- content: SAE AMS 3793/4B:2013
+  type: BSI
+  primary: true
+docnumber: '3793'
+date:
+- type: published
+  from: '2013-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AMS 3793/4B

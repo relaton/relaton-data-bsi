@@ -1,0 +1,64 @@
+---
+id: ISO40942017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Paper, board and pulps. General requirements for the competence of laboratories
+    authorized for the issue of optical reference transfer standards of level 3
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper, board and pulps. General requirements for the competence of laboratories
+    authorized for the issue of optical reference transfer standards of level 3
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/paper-board-and-pulps-general-requirements-for-the-competence-of-laboratories-authorized-for-the-issue-of-optical-reference-transfer-standards-of-level-4
+docidentifier:
+- content: ISO 4094:2017
+  type: BSI
+  primary: true
+docnumber: '4094'
+date:
+- type: published
+  from: '2017-12-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.020'
+    text: Paper production processes
+  - code: '85.040'
+    text: Pulps
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 4094

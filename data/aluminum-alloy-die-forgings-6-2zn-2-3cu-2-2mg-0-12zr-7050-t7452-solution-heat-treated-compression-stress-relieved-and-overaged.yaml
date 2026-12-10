@@ -1,0 +1,68 @@
+---
+id: SAEAMS4333E2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Die Forgings 6.2Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.3Cu
+  type: title-main
+- language: en
+  script: Latn
+  content: 2.2Mg -- 0.12Zr (7050-T7452) Solution Heat Treated, Compression Stress-Relieved,
+    And Overaged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Die Forgings 6.2Zn - 2.3Cu - 2.2Mg - 0.12Zr (7050-T7452)
+    Solution Heat Treated, Compression Stress-Relieved, And Overaged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-die-forgings-6-2zn-2-3cu-2-2mg-0-12zr-7050-t7452-solution-heat-treated-compression-stress-relieved-and-overaged
+docidentifier:
+- content: SAE AMS 4333E:2022
+  type: BSI
+  primary: true
+docnumber: '4333'
+date:
+- type: published
+  from: '2022-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4333E

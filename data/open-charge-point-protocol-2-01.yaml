@@ -1,0 +1,74 @@
+---
+id: BSENIEC635842012026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Charge Point Protocol 2.01
+  type: title-main
+- language: en
+  script: Latn
+  content: Open Charge Point Protocol 2.01
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/open-charge-point-protocol-2-01
+docidentifier:
+- content: BS EN IEC 63584-201:2026
+  type: BSI
+  primary: true
+docnumber: '63584'
+date:
+- type: published
+  from: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: BS EN IEC 63584-201

@@ -1,0 +1,68 @@
+---
+id: ISO3041985
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface active agents. Determination of surface tension by drawing up liquid
+    films
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface active agents. Determination of surface tension by drawing up liquid
+    films
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-active-agents-determination-of-surface-tension-by-drawing-up-liquid-films
+docidentifier:
+- content: ISO 304:1985
+  type: BSI
+  primary: true
+docnumber: '304'
+date:
+- type: published
+  from: '1985-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.30
+    text: Construction drawings
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 71.100.40
+    text: Surface active agents
+  - code: 81.040.20
+    text: Glass in building
+  - code: '97.150'
+    text: Floor coverings
+  structuredidentifier:
+  - project_number:
+      origyr: '1985'
+      content: ISO 304

@@ -1,0 +1,84 @@
+---
+id: 2430487861DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 4604-009 Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cable, electrical, for signal transmission
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 009 : Cable, coaxial, light weight, 50 Ohms, 180 °C, type KW (light
+    WN) -- Product standard'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 4604-009 Aerospace series - Cable, electrical, for signal transmission
+    - Part 009 : Cable, coaxial, light weight, 50 Ohms, 180 °C, type KW (light WN)
+    - Product standard'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-4604-009-aerospace-series-cable-electrical-for-signal-transmission-part-009-cable-coaxial-light-weight-50-ohms-180-c-type-kw-light-wn-product-standard
+docidentifier:
+- content: 24/30487861 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      content: 24/30487861 DC

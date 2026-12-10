@@ -1,0 +1,58 @@
+---
+id: SAEARP5141A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Chassis Mounted Lifts Used To Board Airline Passengers With Mobility Impairments
+  type: title-main
+- language: en
+  script: Latn
+  content: Chassis Mounted Lifts Used To Board Airline Passengers With Mobility Impairments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/chassis-mounted-lifts-used-to-board-airline-passengers-with-mobility-impairments
+docidentifier:
+- content: SAE ARP 5141A:2014
+  type: BSI
+  primary: true
+docnumber: '5141'
+date:
+- type: published
+  from: '2014-03-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE ARP 5141A

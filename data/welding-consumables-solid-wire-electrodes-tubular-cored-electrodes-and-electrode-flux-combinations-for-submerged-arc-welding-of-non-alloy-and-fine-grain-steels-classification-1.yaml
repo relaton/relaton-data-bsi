@@ -1,0 +1,78 @@
+---
+id: BSENISO141712010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welding consumables. Solid wire electrodes, tubular cored electrodes and
+    electrode/flux combinations for submerged arc welding of non alloy and fine grain
+    steels. Classification
+  type: title-main
+- language: en
+  script: Latn
+  content: Welding consumables. Solid wire electrodes, tubular cored electrodes and
+    electrode/flux combinations for submerged arc welding of non alloy and fine grain
+    steels. Classification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/welding-consumables-solid-wire-electrodes-tubular-cored-electrodes-and-electrode-flux-combinations-for-submerged-arc-welding-of-non-alloy-and-fine-grain-steels-classification-1
+docidentifier:
+- content: BS EN ISO 14171:2010
+  type: BSI
+  primary: true
+docnumber: '14171'
+date:
+- type: published
+  from: '2010-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN ISO 14171

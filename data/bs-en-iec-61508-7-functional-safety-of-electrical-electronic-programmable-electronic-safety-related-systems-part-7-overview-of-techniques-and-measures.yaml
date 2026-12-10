@@ -1,0 +1,87 @@
+---
+id: 2530507505DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 61508-7 Functional safety of electrical/electronic/programmable
+    electronic safety-related systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7: Overview of techniques and measures'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS EN IEC 61508-7 Functional safety of electrical/electronic/programmable
+    electronic safety-related systems - Part 7: Overview of techniques and measures'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-61508-7-functional-safety-of-electrical-electronic-programmable-electronic-safety-related-systems-part-7-overview-of-techniques-and-measures
+docidentifier:
+- content: 25/30507505 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-02-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock. Live working
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '35.080'
+    text: Software
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      content: 25/30507505 DC

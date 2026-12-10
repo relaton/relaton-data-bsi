@@ -1,0 +1,64 @@
+---
+id: CWA146422003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical interface for domestic cogeneration. Requirements for distribution
+    network connection for micro cogeneration systems for domestic use up to 16 A
+    per phase low-voltage distribution networks (230/400 V)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical interface for domestic cogeneration. Requirements for distribution
+    network connection for micro cogeneration systems for domestic use up to 16 A
+    per phase low-voltage distribution networks (230/400 V)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-interface-for-domestic-cogeneration-requirements-for-distribution-network-connection-for-micro-cogeneration-systems-for-domestic-use-up-to-16-a-per-phase-low-voltage-distribution-networks-230-400-v
+docidentifier:
+- content: CWA 14642:2003
+  type: BSI
+  primary: true
+docnumber: '14642'
+date:
+- type: published
+  from: '2003-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '27.010'
+    text: Energy and heat transfer engineering in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: CWA 14642

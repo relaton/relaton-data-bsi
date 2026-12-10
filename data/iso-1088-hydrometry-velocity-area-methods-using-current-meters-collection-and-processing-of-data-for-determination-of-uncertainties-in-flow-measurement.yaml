@@ -1,0 +1,68 @@
+---
+id: ISO10882007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 1088 Hydrometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Velocity-area methods using current-meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Collection and processing of data for determination of uncertainties in
+    flow measurement
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 1088 Hydrometry - Velocity-area methods using current-meters - Collection
+    and processing of data for determination of uncertainties in flow measurement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-1088-hydrometry-velocity-area-methods-using-current-meters-collection-and-processing-of-data-for-determination-of-uncertainties-in-flow-measurement
+docidentifier:
+- content: ISO 1088:2007
+  type: BSI
+  primary: true
+docnumber: '1088'
+date:
+- type: published
+  from: '2007-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.20
+    text: Flow in open channels
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 1088

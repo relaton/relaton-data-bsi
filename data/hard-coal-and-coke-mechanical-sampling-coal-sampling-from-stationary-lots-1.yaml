@@ -1,0 +1,79 @@
+---
+id: BSISO1390932001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hard coal and coke. Mechanical sampling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coal. Sampling from stationary lots
+  type: title-main
+- language: en
+  script: Latn
+  content: Hard coal and coke. Mechanical sampling - Coal. Sampling from stationary
+    lots
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hard-coal-and-coke-mechanical-sampling-coal-sampling-from-stationary-lots-1
+docidentifier:
+- content: BS ISO 13909-3:2001
+  type: BSI
+  primary: true
+docnumber: '13909'
+date:
+- type: published
+  from: '2002-01-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS ISO 13909-3

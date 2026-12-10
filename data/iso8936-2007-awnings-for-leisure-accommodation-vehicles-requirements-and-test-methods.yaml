@@ -1,0 +1,65 @@
+---
+id: ISO89362007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8936 : 2007 Awnings for leisure accommodation vehicles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8936 : 2007 Awnings for leisure accommodation vehicles - Requirements
+    and test methods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8936-2007-awnings-for-leisure-accommodation-vehicles-requirements-and-test-methods
+docidentifier:
+- content: ISO 8936:2007
+  type: BSI
+  primary: true
+docnumber: '8936'
+date:
+- type: published
+  from: '2007-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.100'
+    text: Passenger cars. Caravans and light trailers
+  - code: 97.200.30
+    text: Camping equipment and camp-sites
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 8936

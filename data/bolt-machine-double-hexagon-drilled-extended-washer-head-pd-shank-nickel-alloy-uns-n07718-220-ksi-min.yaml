@@ -1,0 +1,60 @@
+---
+id: SAEAS36622020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Machine, Double Hexagon, Drilled, Extended Washer Head, Pd Shank,
+    Nickel Alloy, Uns N07718, 220 Ksi Min
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Machine, Double Hexagon, Drilled, Extended Washer Head, Pd Shank,
+    Nickel Alloy, Uns N07718, 220 Ksi Min
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-machine-double-hexagon-drilled-extended-washer-head-pd-shank-nickel-alloy-uns-n07718-220-ksi-min
+docidentifier:
+- content: SAE AS 3662:2020
+  type: BSI
+  primary: true
+docnumber: '3662'
+date:
+- type: published
+  from: '2020-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 3662

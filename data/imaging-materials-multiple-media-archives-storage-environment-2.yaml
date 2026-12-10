@@ -1,0 +1,58 @@
+---
+id: ISO189342011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Imaging materials. Multiple media archives. Storage environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Imaging materials. Multiple media archives. Storage environment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/imaging-materials-multiple-media-archives-storage-environment-2
+docidentifier:
+- content: ISO 18934:2011
+  type: BSI
+  primary: true
+docnumber: '18934'
+date:
+- type: published
+  from: '2011-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.99
+    text: Other standards related to photography
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 18934

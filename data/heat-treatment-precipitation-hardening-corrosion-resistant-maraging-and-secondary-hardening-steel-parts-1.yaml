@@ -1,0 +1,60 @@
+---
+id: SAEAMS27593K2026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heat Treatment, Precipitation-Hardening Corrosion-Resistant, Maraging,
+    and Secondary Hardening Steel Parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Heat Treatment, Precipitation-Hardening Corrosion-Resistant, Maraging,
+    and Secondary Hardening Steel Parts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/heat-treatment-precipitation-hardening-corrosion-resistant-maraging-and-secondary-hardening-steel-parts-1
+docidentifier:
+- content: SAE AMS 2759/3K:2026
+  type: BSI
+  primary: true
+docnumber: '2759'
+date:
+- type: published
+  from: '2026-07-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: SAE AMS 2759/3K

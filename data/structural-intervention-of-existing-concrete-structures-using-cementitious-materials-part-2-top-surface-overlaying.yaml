@@ -1,0 +1,64 @@
+---
+id: ISO509122023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Structural intervention of existing concrete structures using cementitious
+    materials.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Top‐surface overlaying'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Structural intervention of existing concrete structures using cementitious
+    materials. - Part 2: Top‐surface overlaying'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/structural-intervention-of-existing-concrete-structures-using-cementitious-materials-part-2-top-surface-overlaying
+docidentifier:
+- content: ISO 5091-2:2023
+  type: BSI
+  primary: true
+docnumber: '5091'
+date:
+- type: published
+  from: '2023-07-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 5091-2

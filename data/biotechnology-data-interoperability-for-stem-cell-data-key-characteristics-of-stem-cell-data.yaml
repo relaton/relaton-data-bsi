@@ -1,0 +1,79 @@
+---
+id: BSISO847222026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Biotechnology. Data interoperability for stem cell data
+  type: title-intro
+- language: en
+  script: Latn
+  content: Key characteristics of stem cell data
+  type: title-main
+- language: en
+  script: Latn
+  content: Biotechnology. Data interoperability for stem cell data - Key characteristics
+    of stem cell data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/biotechnology-data-interoperability-for-stem-cell-data-key-characteristics-of-stem-cell-data
+docidentifier:
+- content: BS ISO 8472-2:2026
+  type: BSI
+  primary: true
+docnumber: '8472'
+date:
+- type: published
+  from: '2026-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.080'
+    text: Biology. Botany. Zoology
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: BS ISO 8472-2

@@ -1,0 +1,57 @@
+---
+id: ASTMF3668F3668M23
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Occupant Survivability in Orbital Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Occupant Survivability in Orbital Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-occupant-survivability-in-orbital-vehicles
+docidentifier:
+- content: ASTM F3668/F3668M - 23
+  type: BSI
+  primary: true
+docnumber: '3668'
+date:
+- type: published
+  from: '2023-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3668/F3668M - 23

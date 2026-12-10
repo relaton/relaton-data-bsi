@@ -1,0 +1,58 @@
+---
+id: SAEJ879A_1968021968
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Passenger Car Front Seat And Seat Adjuster
+  type: title-main
+- language: en
+  script: Latn
+  content: Passenger Car Front Seat And Seat Adjuster
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/passenger-car-front-seat-and-seat-adjuster
+docidentifier:
+- content: SAE J879A_196802:1968
+  type: BSI
+  primary: true
+docnumber: '879'
+date:
+- type: published
+  from: '1970-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1970'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1968'
+      content: SAE J879A_196802

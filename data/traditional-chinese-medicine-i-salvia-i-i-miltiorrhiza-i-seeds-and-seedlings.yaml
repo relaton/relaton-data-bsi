@@ -1,0 +1,58 @@
+---
+id: ISO203112017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traditional Chinese medicine. Salvia miltiorrhiza seeds and seedlings
+  type: title-main
+- language: en
+  script: Latn
+  content: Traditional Chinese medicine. Salvia miltiorrhiza seeds and seedlings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/traditional-chinese-medicine-i-salvia-i-i-miltiorrhiza-i-seeds-and-seedlings
+docidentifier:
+- content: ISO 20311:2017
+  type: BSI
+  primary: true
+docnumber: '20311'
+date:
+- type: published
+  from: '2017-03-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.020.20
+    text: Plant growing
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 20311

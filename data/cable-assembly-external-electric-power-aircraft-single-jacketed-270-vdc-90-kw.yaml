@@ -1,0 +1,60 @@
+---
+id: SAEAS79745B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable Assembly, External Electric Power, Aircraft, Single-Jacketed 270
+    Vdc, 90 Kw
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable Assembly, External Electric Power, Aircraft, Single-Jacketed 270
+    Vdc, 90 Kw
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cable-assembly-external-electric-power-aircraft-single-jacketed-270-vdc-90-kw
+docidentifier:
+- content: SAE AS 7974/5B:2024
+  type: BSI
+  primary: true
+docnumber: '7974'
+date:
+- type: published
+  from: '2024-10-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 7974/5B

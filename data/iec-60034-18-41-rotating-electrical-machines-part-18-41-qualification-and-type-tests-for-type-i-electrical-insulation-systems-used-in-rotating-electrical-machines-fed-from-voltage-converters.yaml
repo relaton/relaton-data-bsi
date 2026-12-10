@@ -1,0 +1,64 @@
+---
+id: IEC6003418412006ED1
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 60034-18-41 Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 18-41: Qualification and type tests for Type I electrical insulation systems used in rotating electrical machines fed from voltage converters"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC 60034-18-41 Rotating electrical machines - - Part 18-41: Qualification
+    and type tests for Type I electrical insulation systems used in rotating electrical
+    machines fed from voltage converters'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-60034-18-41-rotating-electrical-machines-part-18-41-qualification-and-type-tests-for-type-i-electrical-insulation-systems-used-in-rotating-electrical-machines-fed-from-voltage-converters
+docidentifier:
+- content: IEC 60034-18-41:2006 ED1
+  type: BSI
+  primary: true
+docnumber: '60034'
+date:
+- type: published
+  from: '2006-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2006 Ed 1
+      content: IEC 60034-18-41

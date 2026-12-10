@@ -1,0 +1,64 @@
+---
+id: ISO1831222012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical vibration and shock. Measurement of vibration power flow from
+    machines into connected support structures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Indirect method
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration and shock. Measurement of vibration power flow from
+    machines into connected support structures - Indirect method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-vibration-and-shock-measurement-of-vibration-power-flow-from-machines-into-connected-support-structures-indirect-method-1
+docidentifier:
+- content: ISO 18312-2:2012
+  type: BSI
+  primary: true
+docnumber: '18312'
+date:
+- type: published
+  from: '2012-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 18312-2

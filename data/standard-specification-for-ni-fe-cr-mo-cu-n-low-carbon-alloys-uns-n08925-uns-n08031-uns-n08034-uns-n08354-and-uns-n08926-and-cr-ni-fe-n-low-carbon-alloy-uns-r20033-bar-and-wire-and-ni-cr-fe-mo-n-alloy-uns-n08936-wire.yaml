@@ -1,0 +1,61 @@
+---
+id: ASTMB64917
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Ni-Fe-Cr-Mo-Cu-N Low-Carbon Alloys (UNS N08925,
+    UNS N08031, UNS N08034, UNS N08354, and UNS N08926), and Cr-Ni-Fe-N Low-Carbon
+    Alloy (UNS R20033) Bar and Wire, and Ni-Cr-Fe-Mo-N Alloy (UNS N08936) Wire
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Ni-Fe-Cr-Mo-Cu-N Low-Carbon Alloys (UNS N08925,
+    UNS N08031, UNS N08034, UNS N08354, and UNS N08926), and Cr-Ni-Fe-N Low-Carbon
+    Alloy (UNS R20033) Bar and Wire, and Ni-Cr-Fe-Mo-N Alloy (UNS N08936) Wire
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-ni-fe-cr-mo-cu-n-low-carbon-alloys-uns-n08925-uns-n08031-uns-n08034-uns-n08354-and-uns-n08926-and-cr-ni-fe-n-low-carbon-alloy-uns-r20033-bar-and-wire-and-ni-cr-fe-mo-n-alloy-uns-n08936-wire
+docidentifier:
+- content: ASTM B649 - 17
+  type: BSI
+  primary: true
+docnumber: '649'
+date:
+- type: published
+  from: '2017-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.40
+    text: Nickel and chromium products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B649 - 17

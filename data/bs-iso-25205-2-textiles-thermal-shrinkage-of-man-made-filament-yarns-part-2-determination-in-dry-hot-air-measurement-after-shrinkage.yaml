@@ -1,0 +1,82 @@
+---
+id: 2630503175DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 25205-2 Textiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal shrinkage of man-made filament yarns
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Determination in dry-hot air (measurement after shrinkage)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 25205-2 Textiles — Thermal shrinkage of man-made filament yarns
+    - Part 2: Determination in dry-hot air (measurement after shrinkage)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-25205-2-textiles-thermal-shrinkage-of-man-made-filament-yarns-part-2-determination-in-dry-hot-air-measurement-after-shrinkage
+docidentifier:
+- content: 26/30503175 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2025-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.20
+    text: Yarns
+  structuredidentifier:
+  - project_number:
+      content: 26/30503175 DC

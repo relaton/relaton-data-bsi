@@ -1,0 +1,65 @@
+---
+id: IEC614912002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC61491 : 2002 Electrical equipment of industrial machines'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Serial data link for real-time communication between control and drives
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC61491 : 2002 Electrical equipment of industrial machines - Serial data
+    link for real-time communication between control and drives'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec61491-2002-electrical-equipment-of-industrial-machines-serial-data-link-for-real-time-communication-between-control-and-drives
+docidentifier:
+- content: IEC 61491:2002
+  type: BSI
+  primary: true
+docnumber: '61491'
+date:
+- type: published
+  from: '2002-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: IEC 61491

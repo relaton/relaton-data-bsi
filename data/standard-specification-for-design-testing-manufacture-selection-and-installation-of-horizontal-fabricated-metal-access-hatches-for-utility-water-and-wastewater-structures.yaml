@@ -1,0 +1,67 @@
+---
+id: ASTMC180220
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Design, Testing, Manufacture, Selection, and
+    Installation of Horizontal Fabricated Metal Access Hatches for Utility, Water,
+    and Wastewater Structures
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Design, Testing, Manufacture, Selection, and
+    Installation of Horizontal Fabricated Metal Access Hatches for Utility, Water,
+    and Wastewater Structures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-design-testing-manufacture-selection-and-installation-of-horizontal-fabricated-metal-access-hatches-for-utility-water-and-wastewater-structures
+docidentifier:
+- content: ASTM C1802 - 20
+  type: BSI
+  primary: true
+docnumber: '1802'
+date:
+- type: published
+  from: '2020-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.60
+    text: Water supply systems
+  - code: 91.140.80
+    text: Drainage systems
+  - code: '93.025'
+    text: External water conveyance systems
+  - code: '93.030'
+    text: External sewage systems
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1802 - 20

@@ -1,0 +1,67 @@
+---
+id: ISO68482004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO6848 : 2004 Arc welding and cutting'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Nonconsumable tungsten electrodes
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO6848 : 2004 Arc welding and cutting - Nonconsumable tungsten electrodes
+    - Classification'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso6848-2004-arc-welding-and-cutting-nonconsumable-tungsten-electrodes-classification
+docidentifier:
+- content: ISO 6848:2004
+  type: BSI
+  primary: true
+docnumber: '6848'
+date:
+- type: published
+  from: '2004-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 6848

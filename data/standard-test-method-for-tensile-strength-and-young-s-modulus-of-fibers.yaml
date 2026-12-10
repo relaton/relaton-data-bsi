@@ -1,0 +1,57 @@
+---
+id: ASTMC155714
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Tensile Strength and Young’s Modulus of Fibers
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Tensile Strength and Young’s Modulus of Fibers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-tensile-strength-and-young-s-modulus-of-fibers
+docidentifier:
+- content: ASTM C1557 - 14
+  type: BSI
+  primary: true
+docnumber: '1557'
+date:
+- type: published
+  from: '2014-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1557 - 14

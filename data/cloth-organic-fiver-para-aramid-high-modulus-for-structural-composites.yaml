@@ -1,0 +1,58 @@
+---
+id: SAEAMS3902E2000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cloth, Organic Fiver (Para-Aramid), High Modulus, For Structural Composites
+  type: title-main
+- language: en
+  script: Latn
+  content: Cloth, Organic Fiver (Para-Aramid), High Modulus, For Structural Composites
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cloth-organic-fiver-para-aramid-high-modulus-for-structural-composites
+docidentifier:
+- content: SAE AMS 3902E:2000
+  type: BSI
+  primary: true
+docnumber: '3902'
+date:
+- type: published
+  from: '1988-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: SAE AMS 3902E

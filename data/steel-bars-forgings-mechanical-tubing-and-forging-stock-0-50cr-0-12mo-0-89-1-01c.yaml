@@ -1,0 +1,67 @@
+---
+id: SAEAMS6476F2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Bars, Forgings, Mechanical Tubing And Forging Stock 0.50Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.12Mo (0.89
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.01C)
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Bars, Forgings, Mechanical Tubing And Forging Stock 0.50Cr - 0.12Mo
+    (0.89 - 1.01C)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-forgings-mechanical-tubing-and-forging-stock-0-50cr-0-12mo-0-89-1-01c
+docidentifier:
+- content: SAE AMS 6476F:2021
+  type: BSI
+  primary: true
+docnumber: '6476'
+date:
+- type: published
+  from: '2021-11-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 6476F

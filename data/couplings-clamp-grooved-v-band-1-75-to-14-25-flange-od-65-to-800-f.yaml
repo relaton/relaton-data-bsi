@@ -1,0 +1,60 @@
+---
+id: SAEAS53551B2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Couplings, Clamp, Grooved, V-Band, 1.75 To 14.25 Flange Od (-65 To 800
+    °F)
+  type: title-main
+- language: en
+  script: Latn
+  content: Couplings, Clamp, Grooved, V-Band, 1.75 To 14.25 Flange Od (-65 To 800
+    °F)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/couplings-clamp-grooved-v-band-1-75-to-14-25-flange-od-65-to-800-f
+docidentifier:
+- content: SAE AS 5355/1B:2017
+  type: BSI
+  primary: true
+docnumber: '5355'
+date:
+- type: published
+  from: '2017-04-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS 5355/1B

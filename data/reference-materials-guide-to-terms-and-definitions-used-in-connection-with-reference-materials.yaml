@@ -1,0 +1,85 @@
+---
+id: PDISOGuide301993A12008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reference materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide to terms and definitions used in connection with reference materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Reference materials - Guide to terms and definitions used in connection
+    with reference materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reference-materials-guide-to-terms-and-definitions-used-in-connection-with-reference-materials
+docidentifier:
+- content: PD ISO Guide 30:1993+A1:2008
+  type: BSI
+  primary: true
+docnumber: '30'
+date:
+- type: published
+  from: '1993-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 01.040.19
+    text: Testing (Vocabularies)
+  - code: 01.040.71
+    text: Chemical technology (Vocabularies)
+  - code: '01.120'
+    text: Standardization. General rules
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+  - project_number:
+      origyr: 1993+A1
+      content: PD ISO Guide 30

@@ -1,0 +1,88 @@
+---
+id: BSEN6194722002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic projection. Measurement and documentation of key performance
+    criteria
+  type: title-intro
+- language: en
+  script: Latn
+  content: Variable resolution projectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic projection. Measurement and documentation of key performance
+    criteria - Variable resolution projectors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electronic-projection-measurement-and-documentation-of-key-performance-criteria-variable-resolution-projectors
+docidentifier:
+- content: BS EN 61947-2:2002
+  type: BSI
+  primary: true
+docnumber: '61947'
+date:
+- type: published
+  from: '2002-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  - code: 33.160.99
+    text: Other audio, video and audiovisual equipment
+  - code: '35.140'
+    text: Computer graphics
+  - code: '37.020'
+    text: Optical equipment
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 61947-2

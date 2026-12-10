@@ -1,0 +1,64 @@
+---
+id: ISO136802020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries. Corrosion-resistant alloy seamless
+    tubular products for use as casing, tubing, coupling stock and accessory material.
+    Technical delivery conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries. Corrosion-resistant alloy seamless
+    tubular products for use as casing, tubing, coupling stock and accessory material.
+    Technical delivery conditions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-and-natural-gas-industries-corrosion-resistant-alloy-seamless-tubular-products-for-use-as-casing-tubing-coupling-stock-and-accessory-material-technical-delivery-conditions-1
+docidentifier:
+- content: ISO 13680:2020
+  type: BSI
+  primary: true
+docnumber: '13680'
+date:
+- type: published
+  from: '2020-05-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 13680

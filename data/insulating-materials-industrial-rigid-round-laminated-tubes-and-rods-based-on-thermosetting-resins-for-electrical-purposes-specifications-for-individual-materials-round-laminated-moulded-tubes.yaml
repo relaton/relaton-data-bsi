@@ -1,0 +1,85 @@
+---
+id: BSEN61212322006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insulating materials. Industrial rigid round laminated tubes and rods based
+    on thermosetting resins for electrical purposes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications for individual materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Round laminated moulded tubes
+  type: title-part
+- language: en
+  script: Latn
+  content: Insulating materials. Industrial rigid round laminated tubes and rods based
+    on thermosetting resins for electrical purposes - Specifications for individual
+    materials - Round laminated moulded tubes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/insulating-materials-industrial-rigid-round-laminated-tubes-and-rods-based-on-thermosetting-resins-for-electrical-purposes-specifications-for-individual-materials-round-laminated-moulded-tubes
+docidentifier:
+- content: BS EN 61212-3-2:2006
+  type: BSI
+  primary: true
+docnumber: '61212'
+date:
+- type: published
+  from: '2006-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: BS EN 61212-3-2

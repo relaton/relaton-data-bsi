@@ -1,0 +1,82 @@
+---
+id: BSENISO1782712024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid biofuels. Determination of particle size distribution for uncompressed
+    fuels
+  type: title-intro
+- language: en
+  script: Latn
+  content: Oscillating screen method using sieves with apertures of 3,15 mm and above
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid biofuels. Determination of particle size distribution for uncompressed
+    fuels - Oscillating screen method using sieves with apertures of 3,15 mm and above
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/solid-biofuels-determination-of-particle-size-distribution-for-uncompressed-fuels-oscillating-screen-method-using-sieves-with-apertures-of-3-15-mm-and-above-2
+docidentifier:
+- content: BS EN ISO 17827-1:2024
+  type: BSI
+  primary: true
+docnumber: '17827'
+date:
+- type: published
+  from: '2024-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.190'
+    text: Biological sources and alternative sources of energy
+  - code: 75.160.40
+    text: Biofuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: BS EN ISO 17827-1

@@ -1,0 +1,62 @@
+---
+id: ISO57341986
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acceptance conditions of mechanical dividing heads for machine tools. Testing
+    of accuracy
+  type: title-main
+- language: en
+  script: Latn
+  content: Acceptance conditions of mechanical dividing heads for machine tools. Testing
+    of accuracy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acceptance-conditions-of-mechanical-dividing-heads-for-machine-tools-testing-of-accuracy
+docidentifier:
+- content: ISO 5734:1986
+  type: BSI
+  primary: true
+docnumber: '5734'
+date:
+- type: published
+  from: '1986-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.060.20
+    text: Dividing and tool-workpiece holding devices
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: ISO 5734

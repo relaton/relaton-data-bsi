@@ -1,0 +1,64 @@
+---
+id: SAEJ430_2016112016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical And Chemical Requirements For Nonthreaded Fasteners Carbon Steel
+    Solid Rivets
+  type: title-intro
+- language: en
+  script: Latn
+  content: Inch Series
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical And Chemical Requirements For Nonthreaded Fasteners Carbon Steel
+    Solid Rivets - Inch Series
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-and-chemical-requirements-for-nonthreaded-fasteners-carbon-steel-solid-rivets-inch-series
+docidentifier:
+- content: SAE J430_201611:2016
+  type: BSI
+  primary: true
+docnumber: '430'
+date:
+- type: published
+  from: '2013-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE J430_201611

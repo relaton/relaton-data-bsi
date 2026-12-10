@@ -1,0 +1,68 @@
+---
+id: ISOIEC1977632007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 19776-3 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Computer graphics, image processing and environmental data representation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Extensible 3D (X3D) encodings -- Part 3: Compressed binary encoding'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC 19776-3 Information technology - Computer graphics, image processing
+    and environmental data representation - Extensible 3D (X3D) encodings - Part 3:
+    Compressed binary encoding'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-19776-3-information-technology-computer-graphics-image-processing-and-environmental-data-representation-extensible-3d-x3d-encodings-part-3-compressed-binary-encoding
+docidentifier:
+- content: ISO/IEC 19776-3:2007
+  type: BSI
+  primary: true
+docnumber: '19776'
+date:
+- type: published
+  from: '2007-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.140'
+    text: Computer graphics
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/IEC 19776-3

@@ -1,0 +1,79 @@
+---
+id: DDCENTS1623312011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Foodstuffs. HPLC method for the determination of xanthophylls in fish flesh
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of astaxanthin and canthaxanthin
+  type: title-main
+- language: en
+  script: Latn
+  content: Foodstuffs. HPLC method for the determination of xanthophylls in fish flesh
+    - Determination of astaxanthin and canthaxanthin
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/foodstuffs-hplc-method-for-the-determination-of-xanthophylls-in-fish-flesh-determination-of-astaxanthin-and-canthaxanthin
+docidentifier:
+- content: DD CEN/TS 16233-1:2011
+  type: BSI
+  primary: true
+docnumber: '16233'
+date:
+- type: published
+  from: '2011-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.120.30
+    text: Fish and fishery products
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: DD CEN/TS 16233-1

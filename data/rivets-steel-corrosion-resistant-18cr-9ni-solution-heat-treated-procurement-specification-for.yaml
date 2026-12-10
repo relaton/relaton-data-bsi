@@ -1,0 +1,63 @@
+---
+id: SAEAS7228B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rivets, Steel, Corrosion-Resistant 18Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 9Ni Solution Heat Treated, Procurement Specification For
+  type: title-main
+- language: en
+  script: Latn
+  content: Rivets, Steel, Corrosion-Resistant 18Cr - 9Ni Solution Heat Treated, Procurement
+    Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rivets-steel-corrosion-resistant-18cr-9ni-solution-heat-treated-procurement-specification-for
+docidentifier:
+- content: SAE AS 7228B:2023
+  type: BSI
+  primary: true
+docnumber: '7228'
+date:
+- type: published
+  from: '2023-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 7228B

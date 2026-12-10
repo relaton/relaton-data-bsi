@@ -1,0 +1,64 @@
+---
+id: ISO543622001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO5436-2 : 2001 Geometric Product Specifications (GPS) Surface texture:
+    Profile method Calibration'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Soft gauges'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO5436-2 : 2001 Geometric Product Specifications (GPS) Surface texture:
+    Profile method Calibration - Part 2: Soft gauges'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso5436-2-2001-geometric-product-specifications-gps-surface-texture-profile-method-calibration-part-2-soft-gauges
+docidentifier:
+- content: ISO 5436-2:2001
+  type: BSI
+  primary: true
+docnumber: '5436'
+date:
+- type: published
+  from: '2001-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 5436-2

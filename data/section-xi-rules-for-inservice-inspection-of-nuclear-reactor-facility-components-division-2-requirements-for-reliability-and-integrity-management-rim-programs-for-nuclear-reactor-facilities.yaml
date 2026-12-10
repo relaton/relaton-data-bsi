@@ -1,0 +1,62 @@
+---
+id: ASME11DIV22025Hardcopy
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Section XI, Rules for Inservice Inspection of Nuclear Reactor Facility
+    Components, Division 2, Requirements for Reliability and Integrity Management
+    (RIM) Programs for Nuclear Reactor Facilities
+  type: title-main
+- language: en
+  script: Latn
+  content: Section XI, Rules for Inservice Inspection of Nuclear Reactor Facility
+    Components, Division 2, Requirements for Reliability and Integrity Management
+    (RIM) Programs for Nuclear Reactor Facilities
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/section-xi-rules-for-inservice-inspection-of-nuclear-reactor-facility-components-division-2-requirements-for-reliability-and-integrity-management-rim-programs-for-nuclear-reactor-facilities
+docidentifier:
+- content: ASME 11 DIV2:2025 (Hardcopy)
+  type: BSI
+  primary: true
+docnumber: '11'
+date:
+- type: published
+  from: '2025-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 2025 (Hardcopy)
+      content: ASME 11 DIV2

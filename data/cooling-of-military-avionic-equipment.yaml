@@ -1,0 +1,58 @@
+---
+id: SAEAIR1277B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cooling Of Military Avionic Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Cooling Of Military Avionic Equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cooling-of-military-avionic-equipment
+docidentifier:
+- content: SAE AIR 1277B:2024
+  type: BSI
+  primary: true
+docnumber: '1277'
+date:
+- type: published
+  from: '2024-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AIR 1277B

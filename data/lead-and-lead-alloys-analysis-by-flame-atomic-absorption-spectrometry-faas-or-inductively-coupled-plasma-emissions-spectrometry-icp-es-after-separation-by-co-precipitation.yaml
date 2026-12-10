@@ -1,0 +1,78 @@
+---
+id: DDENV141382001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lead and lead alloys. Analysis by flame atomic absorption spectrometry
+    (FAAS) or inductively coupled plasma emissions spectrometry (ICP-ES), after separation
+    by co-precipitation
+  type: title-main
+- language: en
+  script: Latn
+  content: Lead and lead alloys. Analysis by flame atomic absorption spectrometry
+    (FAAS) or inductively coupled plasma emissions spectrometry (ICP-ES), after separation
+    by co-precipitation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lead-and-lead-alloys-analysis-by-flame-atomic-absorption-spectrometry-faas-or-inductively-coupled-plasma-emissions-spectrometry-icp-es-after-separation-by-co-precipitation
+docidentifier:
+- content: DD ENV 14138:2001
+  type: BSI
+  primary: true
+docnumber: '14138'
+date:
+- type: published
+  from: '2001-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: DD ENV 14138

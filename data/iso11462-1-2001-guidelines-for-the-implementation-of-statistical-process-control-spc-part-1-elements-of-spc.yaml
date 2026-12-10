@@ -1,0 +1,64 @@
+---
+id: ISO1146212001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11462-1 : 2001 Guidelines for the implementation of statistical process
+    control (SPC)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Elements of SPC'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO11462-1 : 2001 Guidelines for the implementation of statistical process
+    control (SPC) - Part 1: Elements of SPC'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11462-1-2001-guidelines-for-the-implementation-of-statistical-process-control-spc-part-1-elements-of-spc
+docidentifier:
+- content: ISO 11462-1:2001
+  type: BSI
+  primary: true
+docnumber: '11462'
+date:
+- type: published
+  from: '2001-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 11462-1

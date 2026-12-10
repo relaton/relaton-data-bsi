@@ -1,0 +1,63 @@
+---
+id: ISOIEC9075112023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Database languages SQL.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11: Information and definition schemas (SQL/Schemata)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Database languages SQL. - Part 11: Information
+    and definition schemas (SQL/Schemata)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-database-languages-sql-part-11-information-and-definition-schemas-sql-schemata
+docidentifier:
+- content: ISO/IEC 9075-11:2023
+  type: BSI
+  primary: true
+docnumber: '9075'
+date:
+- type: published
+  from: '2023-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/IEC 9075-11

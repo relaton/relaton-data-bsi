@@ -1,0 +1,66 @@
+---
+id: IEC600923502014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations in ships
+  type: title-intro
+- language: en
+  script: Latn
+  content: General construction and test methods of power, control and instrumentation
+    cables for shipboard and offshore applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations in ships - General construction and test methods
+    of power, control and instrumentation cables for shipboard and offshore applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-installations-in-ships-general-construction-and-test-methods-of-power-control-and-instrumentation-cables-for-shipboard-and-offshore-applications-1
+docidentifier:
+- content: IEC 60092-350:2014
+  type: BSI
+  primary: true
+docnumber: '60092'
+date:
+- type: published
+  from: '2014-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: IEC 60092-350

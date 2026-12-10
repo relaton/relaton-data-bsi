@@ -1,0 +1,59 @@
+---
+id: ASTMB72518
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Welded Nickel (UNS N02200/UNS N02201) and Nickel
+    Copper Alloy (UNS N04400) Pipe
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Welded Nickel (UNS N02200/UNS N02201) and Nickel
+    Copper Alloy (UNS N04400) Pipe
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-welded-nickel-uns-n02200-uns-n02201-and-nickel-copper-alloy-uns-n04400-pipe
+docidentifier:
+- content: ASTM B725 - 18
+  type: BSI
+  primary: true
+docnumber: '725'
+date:
+- type: published
+  from: '2018-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.40
+    text: Nickel, chromium and their alloys
+  structuredidentifier:
+  - project_number:
+      content: ASTM B725 - 18

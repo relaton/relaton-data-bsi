@@ -1,0 +1,77 @@
+---
+id: 2530528712DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN IEC 60038/AMD2/FRAG1 ED7 Amendment 2 (Fragment 1). Standard
+    voltages for LVDC supply and LVDC equipment (Proposed horizontal standard)
+  type: title-main
+- language: en
+  script: Latn
+  content: Draft BS EN IEC 60038/AMD2/FRAG1 ED7 Amendment 2 (Fragment 1). Standard
+    voltages for LVDC supply and LVDC equipment (Proposed horizontal standard)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-iec-60038-amd2-frag1-ed7-amendment-2-fragment-1-standard-voltages-for-lvdc-supply-and-lvdc-equipment-proposed-horizontal-standard
+docidentifier:
+- content: 25/30528712 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-06-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.240.30
+    text: Control equipment for electric power systems
+  structuredidentifier:
+  - project_number:
+      content: 25/30528712 DC

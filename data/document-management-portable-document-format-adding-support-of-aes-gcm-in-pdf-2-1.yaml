@@ -1,0 +1,62 @@
+---
+id: ISOTS320032023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Document management. Portable Document Format. Adding support of AES-GCM
+    in PDF 2.0
+  type: title-main
+- language: en
+  script: Latn
+  content: Document management. Portable Document Format. Adding support of AES-GCM
+    in PDF 2.0
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/document-management-portable-document-format-adding-support-of-aes-gcm-in-pdf-2-1
+docidentifier:
+- content: ISO/TS 32003:2023
+  type: BSI
+  primary: true
+docnumber: '32003'
+date:
+- type: published
+  from: '2023-05-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: 37.100.99
+    text: Other standards related to graphic technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/TS 32003

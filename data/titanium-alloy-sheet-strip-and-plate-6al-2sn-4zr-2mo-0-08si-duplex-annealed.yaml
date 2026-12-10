@@ -1,0 +1,67 @@
+---
+id: SAEAMS4919K2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy Sheet, Strip, And Plate 6Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2Sn
+  type: title-main
+- language: en
+  script: Latn
+  content: 4Zr -- 2Mo -- 0.08Si Duplex Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Titanium Alloy Sheet, Strip, And Plate 6Al - 2Sn - 4Zr - 2Mo - 0.08Si Duplex
+    Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-sheet-strip-and-plate-6al-2sn-4zr-2mo-0-08si-duplex-annealed
+docidentifier:
+- content: SAE AMS 4919K:2024
+  type: BSI
+  primary: true
+docnumber: '4919'
+date:
+- type: published
+  from: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4919K

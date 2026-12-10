@@ -1,0 +1,58 @@
+---
+id: ISO208192018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Wood-plastic recycled composites (WPRC). Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Wood-plastic recycled composites (WPRC). Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-wood-plastic-recycled-composites-wprc-specification-3
+docidentifier:
+- content: ISO 20819:2018
+  type: BSI
+  primary: true
+docnumber: '20819'
+date:
+- type: published
+  from: '2018-03-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.99
+    text: Other rubber and plastics products
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 20819

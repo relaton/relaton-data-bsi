@@ -1,0 +1,82 @@
+---
+id: BSISOIEC1333512004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Security techniques. Management of information
+    and communications technology security
+  type: title-intro
+- language: en
+  script: Latn
+  content: Concepts and models for information and communications technology security
+    management
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Security techniques. Management of information
+    and communications technology security - Concepts and models for information and
+    communications technology security management
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-security-techniques-management-of-information-and-communications-technology-security-concepts-and-models-for-information-and-communications-technology-security-management
+docidentifier:
+- content: BS ISO/IEC 13335-1:2004
+  type: BSI
+  primary: true
+docnumber: '13335'
+date:
+- type: published
+  from: '2004-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS ISO/IEC 13335-1

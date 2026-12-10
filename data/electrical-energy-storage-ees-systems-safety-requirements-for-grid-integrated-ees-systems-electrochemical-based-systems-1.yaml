@@ -1,0 +1,64 @@
+---
+id: IEC62933522025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical energy storage (EES) systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements for grid-integrated EES systems. Electrochemical-based
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical energy storage (EES) systems - Safety requirements for grid-integrated
+    EES systems. Electrochemical-based systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-energy-storage-ees-systems-safety-requirements-for-grid-integrated-ees-systems-electrochemical-based-systems-1
+docidentifier:
+- content: IEC 62933-5-2:2025
+  type: BSI
+  primary: true
+docnumber: '62933'
+date:
+- type: published
+  from: '2025-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.30
+    text: Environmental impact assessment
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: IEC 62933-5-2

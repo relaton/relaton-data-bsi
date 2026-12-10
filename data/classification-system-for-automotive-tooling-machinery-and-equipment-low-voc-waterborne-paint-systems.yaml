@@ -1,0 +1,60 @@
+---
+id: SAEUSCAR91998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Classification System For Automotive Tooling, Machinery And Equipment Low
+    Voc Waterborne Paint Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification System For Automotive Tooling, Machinery And Equipment Low
+    Voc Waterborne Paint Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/classification-system-for-automotive-tooling-machinery-and-equipment-low-voc-waterborne-paint-systems
+docidentifier:
+- content: SAE USCAR 9:1998
+  type: BSI
+  primary: true
+docnumber: '9'
+date:
+- type: published
+  from: '1998-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: SAE USCAR 9

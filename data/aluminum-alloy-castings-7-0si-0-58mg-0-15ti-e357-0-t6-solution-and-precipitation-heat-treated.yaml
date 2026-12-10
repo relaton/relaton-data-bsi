@@ -1,0 +1,67 @@
+---
+id: SAEAMS42882016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy Castings 7.0Si
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.58Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.15Ti (E357.0-T6) Solution And Precipitation Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy Castings 7.0Si - 0.58Mg - 0.15Ti (E357.0-T6) Solution And
+    Precipitation Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-castings-7-0si-0-58mg-0-15ti-e357-0-t6-solution-and-precipitation-heat-treated
+docidentifier:
+- content: SAE AMS 4288:2016
+  type: BSI
+  primary: true
+docnumber: '4288'
+date:
+- type: published
+  from: '2016-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 4288

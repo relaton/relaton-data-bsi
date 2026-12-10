@@ -1,0 +1,60 @@
+---
+id: SAEJ1130_1983051983
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination Of Emissions From Gas Turbine Powered Light Duty Surface
+    Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination Of Emissions From Gas Turbine Powered Light Duty Surface
+    Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-emissions-from-gas-turbine-powered-light-duty-surface-vehicles
+docidentifier:
+- content: SAE J1130_198305:1983
+  type: BSI
+  primary: true
+docnumber: '1130'
+date:
+- type: published
+  from: '1983-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.20
+    text: Pressure charging and air/exhaust gas ducting systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1983'
+      content: SAE J1130_198305

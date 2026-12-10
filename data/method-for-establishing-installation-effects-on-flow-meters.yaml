@@ -1,0 +1,57 @@
+---
+id: ASMEMFC10M2000R2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method for Establishing Installation Effects on Flow Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for Establishing Installation Effects on Flow Meters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/method-for-establishing-installation-effects-on-flow-meters
+docidentifier:
+- content: ASME MFC-10M-2000 (R2021)
+  type: BSI
+  primary: true
+docnumber: '10'
+date:
+- type: published
+  from: '2000-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME MFC-10M-2000 (R2021)

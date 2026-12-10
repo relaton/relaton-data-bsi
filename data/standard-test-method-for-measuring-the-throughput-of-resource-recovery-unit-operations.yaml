@@ -1,0 +1,61 @@
+---
+id: ASTME110715
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Measuring the Throughput of Resource-Recovery
+    Unit Operations
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Measuring the Throughput of Resource-Recovery
+    Unit Operations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-measuring-the-throughput-of-resource-recovery-unit-operations
+docidentifier:
+- content: ASTM E1107 - 15
+  type: BSI
+  primary: true
+docnumber: '1107'
+date:
+- type: published
+  from: '2015-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.50
+    text: Production. Production management
+  - code: 75.160.10
+    text: Solid fuels
+  structuredidentifier:
+  - project_number:
+      content: ASTM E1107 - 15

@@ -1,0 +1,68 @@
+---
+id: ISO1036012000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Acceptance test and reverification
+    test for coordinate measuring machines (CMM)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terms and definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Acceptance test and reverification
+    test for coordinate measuring machines (CMM) - Terms and definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geometrical-product-specifications-gps-acceptance-test-and-reverification-test-for-coordinate-measuring-machines-cmm-terms-and-definitions
+docidentifier:
+- content: ISO 10360-1:2000
+  type: BSI
+  primary: true
+docnumber: '10360'
+date:
+- type: published
+  from: '2000-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.17
+    text: Metrology and measurement. Physical phenomena (Vocabularies)
+  - code: 17.040.30
+    text: Measuring instruments
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 10360-1

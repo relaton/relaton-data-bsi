@@ -1,0 +1,62 @@
+---
+id: ISO47882005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4788 : 2005 Laboratory glassware'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Graduated measuring cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO4788 : 2005 Laboratory glassware - Graduated measuring cylinders'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4788-2005-laboratory-glassware-graduated-measuring-cylinders
+docidentifier:
+- content: ISO 4788:2005
+  type: BSI
+  primary: true
+docnumber: '4788'
+date:
+- type: published
+  from: '2005-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.060'
+    text: Measurement of volume, mass, density, viscosity
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 4788

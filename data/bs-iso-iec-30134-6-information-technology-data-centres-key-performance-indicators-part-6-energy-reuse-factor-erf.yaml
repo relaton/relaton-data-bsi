@@ -1,0 +1,79 @@
+---
+id: 1830346208DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO/IEC 30134-6. Information technology. Data centres. Key performance
+    indicators
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 6. Energy Reuse Factor (ERF)
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO/IEC 30134-6. Information technology. Data centres. Key performance
+    indicators - Part 6. Energy Reuse Factor (ERF)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-iec-30134-6-information-technology-data-centres-key-performance-indicators-part-6-energy-reuse-factor-erf
+docidentifier:
+- content: 18/30346208 DC
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2018-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      content: 18/30346208 DC

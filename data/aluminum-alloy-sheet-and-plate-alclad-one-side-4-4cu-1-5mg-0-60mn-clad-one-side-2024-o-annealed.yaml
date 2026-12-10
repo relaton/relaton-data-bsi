@@ -1,0 +1,67 @@
+---
+id: SAEAMS4077J2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy Sheet And Plate, Alclad One Side 4.4Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.5Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.60Mn (Clad One Side 2024-O) Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy Sheet And Plate, Alclad One Side 4.4Cu - 1.5Mg - 0.60Mn
+    (Clad One Side 2024-O) Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-sheet-and-plate-alclad-one-side-4-4cu-1-5mg-0-60mn-clad-one-side-2024-o-annealed
+docidentifier:
+- content: SAE AMS 4077J:2021
+  type: BSI
+  primary: true
+docnumber: '4077'
+date:
+- type: published
+  from: '2021-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 4077J

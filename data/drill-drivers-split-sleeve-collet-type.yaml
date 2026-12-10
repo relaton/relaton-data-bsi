@@ -1,0 +1,57 @@
+---
+id: ASMEB94351972
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Drill Drivers, Split-Sleeve, Collet Type
+  type: title-main
+- language: en
+  script: Latn
+  content: Drill Drivers, Split-Sleeve, Collet Type
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/drill-drivers-split-sleeve-collet-type
+docidentifier:
+- content: ASME B94.35-1972
+  type: BSI
+  primary: true
+docnumber: '94'
+date:
+- type: published
+  from: '1972-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1972'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B94.35-1972

@@ -1,0 +1,61 @@
+---
+id: ASTMUOP64910
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Total Oxygen in Solid, Semi-solid, and High Boiling Point Liquid Hydrocarbons
+    by Pyrolysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Total Oxygen in Solid, Semi-solid, and High Boiling Point Liquid Hydrocarbons
+    by Pyrolysis
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/total-oxygen-in-solid-semi-solid-and-high-boiling-point-liquid-hydrocarbons-by-pyrolysis
+docidentifier:
+- content: ASTM UOP649 - 10
+  type: BSI
+  primary: true
+docnumber: '649'
+date:
+- type: published
+  from: '2010-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.080.01
+    text: Organic chemicals in general
+  - code: 71.080.99
+    text: Other organic chemicals
+  structuredidentifier:
+  - project_number:
+      content: ASTM UOP649 - 10

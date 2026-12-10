@@ -1,0 +1,76 @@
+---
+id: BSEN160692012A12015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal insulation products for buildings. Factory made products of polyethylene
+    foam (PEF). Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal insulation products for buildings. Factory made products of polyethylene
+    foam (PEF). Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermal-insulation-products-for-buildings-factory-made-products-of-polyethylene-foam-pef-specification
+docidentifier:
+- content: BS EN 16069:2012+A1:2015
+  type: BSI
+  primary: true
+docnumber: '16069'
+date:
+- type: published
+  from: '2012-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: 2012+A1
+      content: BS EN 16069

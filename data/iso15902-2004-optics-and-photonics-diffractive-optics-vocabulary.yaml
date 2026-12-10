@@ -1,0 +1,68 @@
+---
+id: ISO159022004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15902 : 2004 Optics and photonics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Diffractive optics
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15902 : 2004 Optics and photonics - Diffractive optics - Vocabulary'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15902-2004-optics-and-photonics-diffractive-optics-vocabulary
+docidentifier:
+- content: ISO 15902:2004
+  type: BSI
+  primary: true
+docnumber: '15902'
+date:
+- type: published
+  from: '2004-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.31
+    text: Electronics (Vocabularies)
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 15902

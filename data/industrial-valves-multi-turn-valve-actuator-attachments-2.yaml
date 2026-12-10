@@ -1,0 +1,60 @@
+---
+id: ISO52102023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial valves. Multi-turn valve actuator attachments
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial valves. Multi-turn valve actuator attachments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-valves-multi-turn-valve-actuator-attachments-2
+docidentifier:
+- content: ISO 5210:2023
+  type: BSI
+  primary: true
+docnumber: '5210'
+date:
+- type: published
+  from: '2023-09-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.060.01
+    text: Valves in general
+  - code: 23.060.99
+    text: Other valves
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 5210

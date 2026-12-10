@@ -1,0 +1,58 @@
+---
+id: SAEJ2717_2018112018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tests To Define Tire Size (Geometry), Mass, Inertias
+  type: title-main
+- language: en
+  script: Latn
+  content: Tests To Define Tire Size (Geometry), Mass, Inertias
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tests-to-define-tire-size-geometry-mass-inertias
+docidentifier:
+- content: SAE J2717_201811:2018
+  type: BSI
+  primary: true
+docnumber: '2717'
+date:
+- type: published
+  from: '2012-06-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.01
+    text: Tyres in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE J2717_201811

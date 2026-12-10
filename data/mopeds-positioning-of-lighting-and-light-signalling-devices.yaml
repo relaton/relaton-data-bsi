@@ -1,0 +1,58 @@
+---
+id: ISO103552004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mopeds. Positioning of lighting and light-signalling devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Mopeds. Positioning of lighting and light-signalling devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mopeds-positioning-of-lighting-and-light-signalling-devices
+docidentifier:
+- content: ISO 10355:2004
+  type: BSI
+  primary: true
+docnumber: '10355'
+date:
+- type: published
+  from: '2004-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 10355

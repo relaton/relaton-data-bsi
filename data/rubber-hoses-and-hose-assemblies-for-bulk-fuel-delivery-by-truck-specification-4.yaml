@@ -1,0 +1,60 @@
+---
+id: ISO29292014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber hoses and hose assemblies for bulk fuel delivery by truck. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber hoses and hose assemblies for bulk fuel delivery by truck. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-hoses-and-hose-assemblies-for-bulk-fuel-delivery-by-truck-specification-4
+docidentifier:
+- content: ISO 2929:2014
+  type: BSI
+  primary: true
+docnumber: '2929'
+date:
+- type: published
+  from: '2014-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  - code: 83.140.40
+    text: Hoses
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 2929

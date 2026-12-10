@@ -1,0 +1,80 @@
+---
+id: BS608351984
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hearing aids
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for dimensions of the nipple and sealing device for insert
+    earphones
+  type: title-main
+- language: en
+  script: Latn
+  content: Hearing aids - Specification for dimensions of the nipple and sealing device
+    for insert earphones
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hearing-aids-specification-for-dimensions-of-the-nipple-and-sealing-device-for-insert-earphones
+docidentifier:
+- content: BS 6083-5:1984
+  type: BSI
+  primary: true
+docnumber: '6083'
+date:
+- type: published
+  from: '1984-03-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - project_number:
+      origyr: '1984'
+      content: BS 6083-5

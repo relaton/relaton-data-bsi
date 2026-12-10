@@ -1,0 +1,60 @@
+---
+id: ISO125842013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Hydraulic fluid components. Expression of particulate contamination
+    levels
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Hydraulic fluid components. Expression of particulate contamination
+    levels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-hydraulic-fluid-components-expression-of-particulate-contamination-levels-1
+docidentifier:
+- content: ISO 12584:2013
+  type: BSI
+  primary: true
+docnumber: '12584'
+date:
+- type: published
+  from: '2013-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 12584

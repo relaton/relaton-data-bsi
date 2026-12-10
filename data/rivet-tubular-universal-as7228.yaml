@@ -1,0 +1,62 @@
+---
+id: SAEAS3229B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rivet
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tubular, Universal, As7228
+  type: title-main
+- language: en
+  script: Latn
+  content: Rivet - Tubular, Universal, As7228
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rivet-tubular-universal-as7228
+docidentifier:
+- content: SAE AS 3229B:2023
+  type: BSI
+  primary: true
+docnumber: '3229'
+date:
+- type: published
+  from: '2023-05-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 3229B

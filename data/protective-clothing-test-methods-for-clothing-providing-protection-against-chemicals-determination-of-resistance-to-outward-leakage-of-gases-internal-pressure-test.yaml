@@ -1,0 +1,82 @@
+---
+id: BSISO1749112012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protective clothing. Test methods for clothing providing protection against
+    chemicals
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of resistance to outward leakage of gases (internal pressure
+    test)
+  type: title-main
+- language: en
+  script: Latn
+  content: Protective clothing. Test methods for clothing providing protection against
+    chemicals - Determination of resistance to outward leakage of gases (internal
+    pressure test)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/protective-clothing-test-methods-for-clothing-providing-protection-against-chemicals-determination-of-resistance-to-outward-leakage-of-gases-internal-pressure-test
+docidentifier:
+- content: BS ISO 17491-1:2012
+  type: BSI
+  primary: true
+docnumber: '17491'
+date:
+- type: published
+  from: '2012-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS ISO 17491-1

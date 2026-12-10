@@ -1,0 +1,86 @@
+---
+id: 2530540337DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN IEC 60034-14 Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 14: Mechanical vibration of certain machines with shaft heights 56
+    mm and higher'
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement, evaluation and limits of vibration severity
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Draft BS EN IEC 60034-14 Rotating electrical machines - Part 14: Mechanical
+    vibration of certain machines with shaft heights 56 mm and higher - Measurement,
+    evaluation and limits of vibration severity'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-iec-60034-14-rotating-electrical-machines-part-14-mechanical-vibration-of-certain-machines-with-shaft-heights-56-mm-and-higher-measurement-evaluation-and-limits-of-vibration-severity
+docidentifier:
+- content: 25/30540337 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - project_number:
+      content: 25/30540337 DC

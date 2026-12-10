@@ -1,0 +1,58 @@
+---
+id: IECTS624612026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiation protection instrumentation. Determination of uncertainty in measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiation protection instrumentation. Determination of uncertainty in measurement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radiation-protection-instrumentation-determination-of-uncertainty-in-measurement-1
+docidentifier:
+- content: IEC TS 62461:2026
+  type: BSI
+  primary: true
+docnumber: '62461'
+date:
+- type: published
+  from: '2026-07-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: IEC TS 62461

@@ -1,0 +1,63 @@
+---
+id: ISO610132014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber. Determination of metal content by atomic absorption spectrometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of copper content
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber. Determination of metal content by atomic absorption spectrometry
+    - Determination of copper content
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-determination-of-metal-content-by-atomic-absorption-spectrometry-determination-of-copper-content-3
+docidentifier:
+- content: ISO 6101-3:2014
+  type: BSI
+  primary: true
+docnumber: '6101'
+date:
+- type: published
+  from: '2014-07-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 6101-3

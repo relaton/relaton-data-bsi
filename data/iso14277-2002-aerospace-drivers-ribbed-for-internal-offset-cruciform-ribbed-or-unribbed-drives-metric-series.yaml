@@ -1,0 +1,67 @@
+---
+id: ISO142772002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14277 : 2002 Aerospace'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Drivers, ribbed, for internal offset cruciform ribbed or unribbed drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Metric series
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO14277 : 2002 Aerospace - Drivers, ribbed, for internal offset cruciform
+    ribbed or unribbed drives - Metric series'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14277-2002-aerospace-drivers-ribbed-for-internal-offset-cruciform-ribbed-or-unribbed-drives-metric-series
+docidentifier:
+- content: ISO 14277:2002
+  type: BSI
+  primary: true
+docnumber: '14277'
+date:
+- type: published
+  from: '2002-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 14277

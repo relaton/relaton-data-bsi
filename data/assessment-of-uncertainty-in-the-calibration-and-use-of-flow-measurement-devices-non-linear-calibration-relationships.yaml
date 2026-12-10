@@ -1,0 +1,66 @@
+---
+id: ISO706621988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assessment of uncertainty in the calibration and use of flow measurement
+    devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Non-linear calibration relationships
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment of uncertainty in the calibration and use of flow measurement
+    devices - Non-linear calibration relationships
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/assessment-of-uncertainty-in-the-calibration-and-use-of-flow-measurement-devices-non-linear-calibration-relationships
+docidentifier:
+- content: ISO 7066-2:1988
+  type: BSI
+  primary: true
+docnumber: '7066'
+date:
+- type: published
+  from: '1988-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: ISO 7066-2

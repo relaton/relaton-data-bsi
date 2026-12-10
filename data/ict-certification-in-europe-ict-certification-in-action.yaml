@@ -1,0 +1,62 @@
+---
+id: CWA1605222013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ICT Certification in Europe
+  type: title-intro
+- language: en
+  script: Latn
+  content: ICT Certification in Action
+  type: title-main
+- language: en
+  script: Latn
+  content: ICT Certification in Europe - ICT Certification in Action
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ict-certification-in-europe-ict-certification-in-action
+docidentifier:
+- content: CWA 16052-2:2013
+  type: BSI
+  primary: true
+docnumber: '16052'
+date:
+- type: published
+  from: '2013-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: CWA 16052-2

@@ -1,0 +1,78 @@
+---
+id: BSENISO220322026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Determination of polybrominated diphenyl ethers (PBDE) in
+    sediment, suspended particulate matter and biota. Method using gas chromatography
+    coupled with tandem mass spectrometry (GC-MS/MS) or with high resolution mass…
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Determination of polybrominated diphenyl ethers (PBDE) in
+    sediment, suspended particulate matter and biota. Method using gas chromatography
+    coupled with tandem mass spectrometry (GC-MS/MS) or with high resolution mass…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-polybrominated-diphenyl-ethers-pbde-in-sediment-suspended-particulate-matter-and-biota-method-using-gas-chromatography-coupled-with-tandem-mass-spectrometry-gc-ms-ms-or-with-high-resolution-mass-1
+docidentifier:
+- content: BS EN ISO 22032:2026
+  type: BSI
+  primary: true
+docnumber: '22032'
+date:
+- type: published
+  from: '2026-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: BS EN ISO 22032

@@ -1,0 +1,61 @@
+---
+id: ASTMF290025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Characterization of Hydrogels Used in Regenerative Medicine
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Characterization of Hydrogels Used in Regenerative Medicine
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-characterization-of-hydrogels-used-in-regenerative-medicine
+docidentifier:
+- content: ASTM F2900 - 25
+  type: BSI
+  primary: true
+docnumber: '2900'
+date:
+- type: published
+  from: '2025-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.020.20
+    text: Medical science
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  - code: 11.120.10
+    text: Medicaments
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2900 - 25

@@ -1,0 +1,80 @@
+---
+id: 2130439037DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS IEC 63150-2. Semiconductor devices. Measurement and evaluation methods
+    of kinetic energy harvesting devices under practical vibration environment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2. Human arm swing motion
+  type: title-main
+- language: en
+  script: Latn
+  content: BS IEC 63150-2. Semiconductor devices. Measurement and evaluation methods
+    of kinetic energy harvesting devices under practical vibration environment - Part
+    2. Human arm swing motion
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iec-63150-2-semiconductor-devices-measurement-and-evaluation-methods-of-kinetic-energy-harvesting-devices-under-practical-vibration-environment-part-2-human-arm-swing-motion
+docidentifier:
+- content: 21/30439037 DC
+  type: BSI
+  primary: true
+docnumber: '21'
+date:
+- type: published
+  from: '2021-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - project_number:
+      content: 21/30439037 DC

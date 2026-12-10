@@ -1,0 +1,61 @@
+---
+id: ASTME233915
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Digital Imaging and Communication in Nondestructive
+    Evaluation (DICONDE)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Digital Imaging and Communication in Nondestructive
+    Evaluation (DICONDE)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-digital-imaging-and-communication-in-nondestructive-evaluation-diconde
+docidentifier:
+- content: ASTM E2339 - 15
+  type: BSI
+  primary: true
+docnumber: '2339'
+date:
+- type: published
+  from: '2015-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  - code: '35.140'
+    text: Computer graphics
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2339 - 15

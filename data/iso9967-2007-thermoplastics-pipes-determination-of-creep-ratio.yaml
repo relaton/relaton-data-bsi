@@ -1,0 +1,58 @@
+---
+id: ISO99672007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9967 : 2007 Thermoplastics pipes. Determination of creep ratio'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9967 : 2007 Thermoplastics pipes. Determination of creep ratio'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9967-2007-thermoplastics-pipes-determination-of-creep-ratio
+docidentifier:
+- content: ISO 9967:2007
+  type: BSI
+  primary: true
+docnumber: '9967'
+date:
+- type: published
+  from: '2007-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 9967

@@ -1,0 +1,80 @@
+---
+id: PDCENISOTS1912422025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information — Calibration and validation of remote sensing data
+    and derived products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Synthetic aperture radar (SAR)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information — Calibration and validation of remote sensing data
+    and derived products - Synthetic aperture radar (SAR)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geographic-information-calibration-and-validation-of-remote-sensing-data-and-derived-products-synthetic-aperture-radar-sar
+docidentifier:
+- content: PD CEN ISO/TS 19124-2:2025
+  type: BSI
+  primary: true
+docnumber: '19124'
+date:
+- type: published
+  from: '2026-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: PD CEN ISO/TS 19124-2

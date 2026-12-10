@@ -1,0 +1,63 @@
+---
+id: ISO116292004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11629 : 2004 Cranes'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of the mass of a crane and it's components
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO11629 : 2004 Cranes - Measurement of the mass of a crane and it''s
+    components'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11629-2004-cranes-measurement-of-the-mass-of-a-crane-and-its-components
+docidentifier:
+- content: ISO 11629:2004
+  type: BSI
+  primary: true
+docnumber: '11629'
+date:
+- type: published
+  from: '2004-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 11629

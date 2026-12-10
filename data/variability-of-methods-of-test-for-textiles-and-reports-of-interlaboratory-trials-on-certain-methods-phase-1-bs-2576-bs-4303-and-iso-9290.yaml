@@ -1,0 +1,80 @@
+---
+id: PD653711993
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Variability of methods of test for textiles and reports of interlaboratory
+    trials on certain methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Phase 1: BS 2576, BS 4303 and ISO 9290'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Variability of methods of test for textiles and reports of interlaboratory
+    trials on certain methods - Phase 1: BS 2576, BS 4303 and ISO 9290'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/variability-of-methods-of-test-for-textiles-and-reports-of-interlaboratory-trials-on-certain-methods-phase-1-bs-2576-bs-4303-and-iso-9290
+docidentifier:
+- content: PD 6537-1:1993
+  type: BSI
+  primary: true
+docnumber: '6537'
+date:
+- type: published
+  from: '1993-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: PD 6537-1

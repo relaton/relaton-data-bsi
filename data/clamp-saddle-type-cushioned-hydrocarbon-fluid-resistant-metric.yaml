@@ -1,0 +1,58 @@
+---
+id: SAEMA215112015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clamp, Saddle Type, Cushioned, Hydrocarbon Fluid Resistant, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Clamp, Saddle Type, Cushioned, Hydrocarbon Fluid Resistant, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/clamp-saddle-type-cushioned-hydrocarbon-fluid-resistant-metric
+docidentifier:
+- content: SAE MA 2151/1:2015
+  type: BSI
+  primary: true
+docnumber: '2151'
+date:
+- type: published
+  from: '2023-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 2151/1

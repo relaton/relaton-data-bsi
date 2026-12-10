@@ -1,0 +1,57 @@
+---
+id: APIPUBL23802002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: '2001 Survey on Petroleum Industry Occupational Injuries, Illness, and
+    Fatalities Summary Report: Aggregate Data Only'
+  type: title-main
+- language: en
+  script: Latn
+  content: '2001 Survey on Petroleum Industry Occupational Injuries, Illness, and
+    Fatalities Summary Report: Aggregate Data Only'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/2001-survey-on-petroleum-industry-occupational-injuries-illness-and-fatalities-summary-report-aggregate-data-only
+docidentifier:
+- content: API PUBL 2380:2002
+  type: BSI
+  primary: true
+docnumber: '2380'
+date:
+- type: published
+  from: '2026-01-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: API PUBL 2380

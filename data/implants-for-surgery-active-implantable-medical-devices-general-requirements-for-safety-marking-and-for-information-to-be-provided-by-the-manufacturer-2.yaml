@@ -1,0 +1,61 @@
+---
+id: ANSIAAMIISO1470812014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Implants for surgery. Active implantable medical devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements for safety, marking and for information to be provided
+    by the manufacturer
+  type: title-main
+- language: en
+  script: Latn
+  content: Implants for surgery. Active implantable medical devices - General requirements
+    for safety, marking and for information to be provided by the manufacturer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/implants-for-surgery-active-implantable-medical-devices-general-requirements-for-safety-marking-and-for-information-to-be-provided-by-the-manufacturer-2
+docidentifier:
+- content: ANSI/AAMI/ISO 14708-1:2014
+  type: BSI
+  primary: true
+docnumber: '14708'
+date:
+- type: published
+  from: '2014-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ANSI/AAMI/ISO 14708-1

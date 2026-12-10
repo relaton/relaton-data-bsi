@@ -1,0 +1,60 @@
+---
+id: SAEAS8196922A2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Removal Tools, Connector, Electrical Contact (Crimp Removable), Type Ii,
+    Class 1, Composition A
+  type: title-main
+- language: en
+  script: Latn
+  content: Removal Tools, Connector, Electrical Contact (Crimp Removable), Type Ii,
+    Class 1, Composition A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/removal-tools-connector-electrical-contact-crimp-removable-type-ii-class-1-composition-a
+docidentifier:
+- content: SAE AS 81969/22A:2020
+  type: BSI
+  primary: true
+docnumber: '81969'
+date:
+- type: published
+  from: '2020-08-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 81969/22A

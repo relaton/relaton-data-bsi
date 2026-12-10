@@ -1,0 +1,65 @@
+---
+id: ISO1065162004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10651-6 : 2004 Lung ventilators for medical use -- Particular requirements
+    for basic safety and essential performance --'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6: Home care ventilatory support devices'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO10651-6 : 2004 Lung ventilators for medical use -- Particular requirements
+    for basic safety and essential performance -- - Part 6: Home care ventilatory
+    support devices'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10651-6-2004-lung-ventilators-for-medical-use-particular-requirements-for-basic-safety-and-essential-performance-part-6-home-care-ventilatory-support-devices
+docidentifier:
+- content: ISO 10651-6:2004
+  type: BSI
+  primary: true
+docnumber: '10651'
+date:
+- type: published
+  from: '2004-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 10651-6

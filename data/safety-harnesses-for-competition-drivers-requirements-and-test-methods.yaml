@@ -1,0 +1,62 @@
+---
+id: ISO88531989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety harnesses for competition drivers. Requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety harnesses for competition drivers. Requirements and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-harnesses-for-competition-drivers-requirements-and-test-methods
+docidentifier:
+- content: ISO 8853:1989
+  type: BSI
+  primary: true
+docnumber: '8853'
+date:
+- type: published
+  from: '1989-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.80
+    text: Crash protection and restraint systems
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 97.220.99
+    text: Other sports equipment and facilities
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 8853

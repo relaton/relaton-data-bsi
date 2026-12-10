@@ -1,0 +1,76 @@
+---
+id: BSENISO153292008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys. Anodic test for evaluation of intergranular
+    corrosion susceptibility of heat-treatable aluminium alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys. Anodic test for evaluation of intergranular
+    corrosion susceptibility of heat-treatable aluminium alloys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/corrosion-of-metals-and-alloys-anodic-test-for-evaluation-of-intergranular-corrosion-susceptibility-of-heat-treatable-aluminium-alloys
+docidentifier:
+- content: BS EN ISO 15329:2008
+  type: BSI
+  primary: true
+docnumber: '15329'
+date:
+- type: published
+  from: '2006-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: BS EN ISO 15329

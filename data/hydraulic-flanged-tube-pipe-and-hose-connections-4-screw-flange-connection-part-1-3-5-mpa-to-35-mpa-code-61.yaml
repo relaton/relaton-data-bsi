@@ -1,0 +1,62 @@
+---
+id: SAEJ51812023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Hydraulic Flanged Tube, Pipe, and Hose Connections, 4-Screw Flange Connection
+    Part 1: 3.5 MPa to 35 MPa (Code 61)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Hydraulic Flanged Tube, Pipe, and Hose Connections, 4-Screw Flange Connection
+    Part 1: 3.5 MPa to 35 MPa (Code 61)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-flanged-tube-pipe-and-hose-connections-4-screw-flange-connection-part-1-3-5-mpa-to-35-mpa-code-61
+docidentifier:
+- content: SAE J518/1:2023
+  type: BSI
+  primary: true
+docnumber: '518'
+date:
+- type: published
+  from: '2023-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J518/1

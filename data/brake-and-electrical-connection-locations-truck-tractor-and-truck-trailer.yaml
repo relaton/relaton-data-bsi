@@ -1,0 +1,62 @@
+---
+id: SAEJ702_2013012013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Brake And Electrical Connection Locations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Truck-Tractor And Truck-Trailer
+  type: title-main
+- language: en
+  script: Latn
+  content: Brake And Electrical Connection Locations - Truck-Tractor And Truck-Trailer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/brake-and-electrical-connection-locations-truck-tractor-and-truck-trailer
+docidentifier:
+- content: SAE J702_201301:2013
+  type: BSI
+  primary: true
+docnumber: '702'
+date:
+- type: published
+  from: '2014-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE J702_201301

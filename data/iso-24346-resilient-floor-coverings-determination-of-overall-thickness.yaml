@@ -1,0 +1,62 @@
+---
+id: ISO243462006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 24346 Resilient floor coverings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of overall thickness
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 24346 Resilient floor coverings - Determination of overall thickness
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-24346-resilient-floor-coverings-determination-of-overall-thickness
+docidentifier:
+- content: ISO 24346:2006
+  type: BSI
+  primary: true
+docnumber: '24346'
+date:
+- type: published
+  from: '2006-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.150'
+    text: Floor coverings
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 24346

@@ -1,0 +1,63 @@
+---
+id: SAEJ111312_2022092022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical Interference By Conduction And Coupling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Capacitive And Inductive Coupling Via Lines Other Than Supply Lines
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical Interference By Conduction And Coupling - Capacitive And Inductive
+    Coupling Via Lines Other Than Supply Lines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-interference-by-conduction-and-coupling-capacitive-and-inductive-coupling-via-lines-other-than-supply-lines
+docidentifier:
+- content: SAE J1113/12_202209:2022
+  type: BSI
+  primary: true
+docnumber: '1113'
+date:
+- type: published
+  from: '2022-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J1113/12_202209

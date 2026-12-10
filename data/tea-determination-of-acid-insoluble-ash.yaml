@@ -1,0 +1,60 @@
+---
+id: ISO15771987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tea. Determination of acid-insoluble ash
+  type: title-main
+- language: en
+  script: Latn
+  content: Tea. Determination of acid-insoluble ash
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tea-determination-of-acid-insoluble-ash
+docidentifier:
+- content: ISO 1577:1987
+  type: BSI
+  primary: true
+docnumber: '1577'
+date:
+- type: published
+  from: '1987-09-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.140.10
+    text: Tea
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 1577

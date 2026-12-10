@@ -1,0 +1,55 @@
+---
+id: SAEJ242A_1976031976
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metric Thread Fuel Injection Tubing Connections
+  type: title-main
+- language: en
+  script: Latn
+  content: Metric Thread Fuel Injection Tubing Connections
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/metric-thread-fuel-injection-tubing-connections
+docidentifier:
+- content: SAE J242A_197603:1976
+  type: BSI
+  primary: true
+docnumber: '242'
+date:
+- type: published
+  from: '1976-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: SAE J242A_197603

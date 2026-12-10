@@ -1,0 +1,58 @@
+---
+id: SAEJ9421999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Passenger Car Windshield Washer Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Passenger Car Windshield Washer Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/passenger-car-windshield-washer-systems
+docidentifier:
+- content: SAE J942:1999
+  type: BSI
+  primary: true
+docnumber: '942'
+date:
+- type: published
+  from: '1999-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.99
+    text: Other road vehicle systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: SAE J942

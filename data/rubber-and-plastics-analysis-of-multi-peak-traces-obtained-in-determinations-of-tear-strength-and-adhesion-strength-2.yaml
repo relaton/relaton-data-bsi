@@ -1,0 +1,62 @@
+---
+id: ISO61332015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber and plastics. Analysis of multi-peak traces obtained in determinations
+    of tear strength and adhesion strength
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber and plastics. Analysis of multi-peak traces obtained in determinations
+    of tear strength and adhesion strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-and-plastics-analysis-of-multi-peak-traces-obtained-in-determinations-of-tear-strength-and-adhesion-strength-2
+docidentifier:
+- content: ISO 6133:2015
+  type: BSI
+  primary: true
+docnumber: '6133'
+date:
+- type: published
+  from: '2015-08-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 6133

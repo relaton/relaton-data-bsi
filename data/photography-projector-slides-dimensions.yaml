@@ -1,0 +1,60 @@
+---
+id: ISO17551987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photography. Projector slides. Dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Photography. Projector slides. Dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/photography-projector-slides-dimensions
+docidentifier:
+- content: ISO 1755:1987
+  type: BSI
+  primary: true
+docnumber: '1755'
+date:
+- type: published
+  from: '1987-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 1755

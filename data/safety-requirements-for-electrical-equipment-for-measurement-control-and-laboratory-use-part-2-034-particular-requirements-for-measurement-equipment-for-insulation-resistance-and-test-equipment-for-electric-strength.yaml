@@ -1,0 +1,68 @@
+---
+id: IEC6101020342023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-034: Particular requirements for measurement equipment for insulation
+    resistance and test equipment for electric strength'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety requirements for electrical equipment for measurement, control,
+    and laboratory use - Part 2-034: Particular requirements for measurement equipment
+    for insulation resistance and test equipment for electric strength'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-requirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-part-2-034-particular-requirements-for-measurement-equipment-for-insulation-resistance-and-test-equipment-for-electric-strength
+docidentifier:
+- content: IEC 61010-2-034:2023
+  type: BSI
+  primary: true
+docnumber: '61010'
+date:
+- type: published
+  from: '2023-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: IEC 61010-2-034

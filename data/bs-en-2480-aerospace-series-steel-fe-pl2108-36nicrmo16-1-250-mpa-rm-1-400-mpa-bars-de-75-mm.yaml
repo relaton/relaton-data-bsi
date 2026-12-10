@@ -1,0 +1,82 @@
+---
+id: 2430499591DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 2480 Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Steel FE-PL2108 (36NiCrMo16)
+  type: title-main
+- language: en
+  script: Latn
+  content: 1 250 MPa ≤ Rm ≤ 1 400 MPa -- Bars -- De ≤ 75 mm
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN 2480 Aerospace series - Steel FE-PL2108 (36NiCrMo16) - 1 250 MPa
+    ≤ Rm ≤ 1 400 MPa - Bars - De ≤ 75 mm
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-2480-aerospace-series-steel-fe-pl2108-36nicrmo16-1-250-mpa-rm-1-400-mpa-bars-de-75-mm
+docidentifier:
+- content: 24/30499591 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      content: 24/30499591 DC

@@ -1,0 +1,58 @@
+---
+id: SAEAMS3795B2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Webbing, Woven Nylon Fabric
+  type: title-main
+- language: en
+  script: Latn
+  content: Webbing, Woven Nylon Fabric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/webbing-woven-nylon-fabric
+docidentifier:
+- content: SAE AMS 3795B:2016
+  type: BSI
+  primary: true
+docnumber: '3795'
+date:
+- type: published
+  from: '2016-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3795B

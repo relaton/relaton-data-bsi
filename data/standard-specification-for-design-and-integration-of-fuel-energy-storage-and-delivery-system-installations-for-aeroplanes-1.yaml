@@ -1,0 +1,61 @@
+---
+id: ASTMF3063F3063M16
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Design and Integration of Fuel/Energy Storage
+    and Delivery System Installations for Aeroplanes
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Design and Integration of Fuel/Energy Storage
+    and Delivery System Installations for Aeroplanes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-design-and-integration-of-fuel-energy-storage-and-delivery-system-installations-for-aeroplanes-1
+docidentifier:
+- content: ASTM F3063/F3063M - 16
+  type: BSI
+  primary: true
+docnumber: '3063'
+date:
+- type: published
+  from: '2016-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3063/F3063M - 16

@@ -1,0 +1,59 @@
+---
+id: SAEJ2394_2020022020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Seven Conductor Cable For Abs Power
+  type: title-intro
+- language: en
+  script: Latn
+  content: Truck And Bus
+  type: title-main
+- language: en
+  script: Latn
+  content: Seven Conductor Cable For Abs Power - Truck And Bus
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/seven-conductor-cable-for-abs-power-truck-and-bus
+docidentifier:
+- content: SAE J2394_202002:2020
+  type: BSI
+  primary: true
+docnumber: '2394'
+date:
+- type: published
+  from: '2020-02-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J2394_202002

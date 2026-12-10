@@ -1,0 +1,60 @@
+---
+id: ISO141462024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiological protection. Criteria and performance limits for the periodic
+    evaluation of dosimetry services for external radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiological protection. Criteria and performance limits for the periodic
+    evaluation of dosimetry services for external radiation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radiological-protection-criteria-and-performance-limits-for-the-periodic-evaluation-of-dosimetry-services-for-external-radiation
+docidentifier:
+- content: ISO 14146:2024
+  type: BSI
+  primary: true
+docnumber: '14146'
+date:
+- type: published
+  from: '2024-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 14146

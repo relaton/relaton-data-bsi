@@ -1,0 +1,66 @@
+---
+id: ISO153782015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Primary packaging materials for medicinal products. Particular requirements
+    for the application of ISO 9001:2008, with reference to Good Manufacturing Practice
+    (GMP)
+  type: title-main
+- language: en
+  script: Latn
+  content: Primary packaging materials for medicinal products. Particular requirements
+    for the application of ISO 9001:2008, with reference to Good Manufacturing Practice
+    (GMP)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/primary-packaging-materials-for-medicinal-products-particular-requirements-for-the-application-of-iso-9001-2008-with-reference-to-good-manufacturing-practice-gmp-3
+docidentifier:
+- content: ISO 15378:2015
+  type: BSI
+  primary: true
+docnumber: '15378'
+date:
+- type: published
+  from: '2015-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 15378

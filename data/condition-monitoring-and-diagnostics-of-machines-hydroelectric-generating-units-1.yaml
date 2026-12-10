@@ -1,0 +1,62 @@
+---
+id: ISO192832020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Condition monitoring and diagnostics of machines. Hydroelectric generating
+    units
+  type: title-main
+- language: en
+  script: Latn
+  content: Condition monitoring and diagnostics of machines. Hydroelectric generating
+    units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/condition-monitoring-and-diagnostics-of-machines-hydroelectric-generating-units-1
+docidentifier:
+- content: ISO 19283:2020
+  type: BSI
+  primary: true
+docnumber: '19283'
+date:
+- type: published
+  from: '2020-04-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 19283

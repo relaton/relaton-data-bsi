@@ -1,0 +1,64 @@
+---
+id: ISOIEC154372001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC15437 : 2001 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Enhancements to LOTOS (E-LOTOS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC15437 : 2001 Information technology - Enhancements to LOTOS (E-LOTOS)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec15437-2001-information-technology-enhancements-to-lotos-e-lotos
+docidentifier:
+- content: ISO/IEC 15437:2001
+  type: BSI
+  primary: true
+docnumber: '15437'
+date:
+- type: published
+  from: '2001-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO/IEC 15437

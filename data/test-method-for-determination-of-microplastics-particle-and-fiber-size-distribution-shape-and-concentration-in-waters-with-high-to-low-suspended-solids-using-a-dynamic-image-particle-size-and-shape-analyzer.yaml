@@ -1,0 +1,63 @@
+---
+id: ASTMD848923
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Method for Determination of Microplastics Particle and Fiber Size,
+    Distribution, Shape, and Concentration in Waters with High to Low Suspended Solids
+    Using a Dynamic Image Particle Size and Shape Analyzer
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Method for Determination of Microplastics Particle and Fiber Size,
+    Distribution, Shape, and Concentration in Waters with High to Low Suspended Solids
+    Using a Dynamic Image Particle Size and Shape Analyzer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-method-for-determination-of-microplastics-particle-and-fiber-size-distribution-shape-and-concentration-in-waters-with-high-to-low-suspended-solids-using-a-dynamic-image-particle-size-and-shape-analyzer
+docidentifier:
+- content: ASTM D8489 - 23
+  type: BSI
+  primary: true
+docnumber: '8489'
+date:
+- type: published
+  from: '2023-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.01
+    text: Water quality in general
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM D8489 - 23

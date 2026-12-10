@@ -1,0 +1,58 @@
+---
+id: SAEUSCAR372008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High Voltage Connector Performance Supplement To Sae/Uscar-2
+  type: title-main
+- language: en
+  script: Latn
+  content: High Voltage Connector Performance Supplement To Sae/Uscar-2
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/high-voltage-connector-performance-supplement-to-sae-uscar-2
+docidentifier:
+- content: SAE USCAR 37:2008
+  type: BSI
+  primary: true
+docnumber: '37'
+date:
+- type: published
+  from: '2008-08-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: SAE USCAR 37

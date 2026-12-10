@@ -1,0 +1,60 @@
+---
+id: SAEAIR52782016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Composite And Bonded Structure Engineers: Training Document'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Composite And Bonded Structure Engineers: Training Document'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/composite-and-bonded-structure-engineers-training-document
+docidentifier:
+- content: SAE AIR 5278:2016
+  type: BSI
+  primary: true
+docnumber: '5278'
+date:
+- type: published
+  from: '2016-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AIR 5278

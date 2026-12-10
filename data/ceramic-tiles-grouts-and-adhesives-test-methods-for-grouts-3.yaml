@@ -1,0 +1,64 @@
+---
+id: ISO1300742013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ceramic tiles. Grouts and adhesives
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for grouts
+  type: title-main
+- language: en
+  script: Latn
+  content: Ceramic tiles. Grouts and adhesives - Test methods for grouts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ceramic-tiles-grouts-and-adhesives-test-methods-for-grouts-3
+docidentifier:
+- content: ISO 13007-4:2013
+  type: BSI
+  primary: true
+docnumber: '13007'
+date:
+- type: published
+  from: '2013-09-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  - code: 91.100.23
+    text: Ceramic tiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 13007-4

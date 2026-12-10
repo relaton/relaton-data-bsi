@@ -1,0 +1,65 @@
+---
+id: ISO13022002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO1302 : 2002 Geometrical Product Specifications (GPS)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Indication of surface texture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO1302 : 2002 Geometrical Product Specifications (GPS) - Indication of
+    surface texture'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso1302-2002-geometrical-product-specifications-gps-indication-of-surface-texture
+docidentifier:
+- content: ISO 1302:2002
+  type: BSI
+  primary: true
+docnumber: '1302'
+date:
+- type: published
+  from: '2002-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  - code: 17.040.20
+    text: Properties of surfaces
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 1302

@@ -1,0 +1,76 @@
+---
+id: BSEN157612009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pre-shaped growing media. Determination of length, width, height, volume
+    and bulk density
+  type: title-main
+- language: en
+  script: Latn
+  content: Pre-shaped growing media. Determination of length, width, height, volume
+    and bulk density
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pre-shaped-growing-media-determination-of-length-width-height-volume-and-bulk-density
+docidentifier:
+- content: BS EN 15761:2009
+  type: BSI
+  primary: true
+docnumber: '15761'
+date:
+- type: published
+  from: '2010-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: BS EN 15761

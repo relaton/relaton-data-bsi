@@ -1,0 +1,63 @@
+---
+id: ISO70212001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Machine tools. Spindle noses and face plates. sizes for interchangability
+  type: title-intro
+- language: en
+  script: Latn
+  content: Type A
+  type: title-main
+- language: en
+  script: Latn
+  content: Machine tools. Spindle noses and face plates. sizes for interchangability
+    - Type A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/machine-tools-spindle-noses-and-face-plates-sizes-for-interchangability-type-a
+docidentifier:
+- content: ISO 702-1:2001
+  type: BSI
+  primary: true
+docnumber: '702'
+date:
+- type: published
+  from: '2001-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.060.20
+    text: Dividing and tool-workpiece holding devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 702-1

@@ -1,0 +1,79 @@
+---
+id: BSEN5042312005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Overhead electrical lines exceeding AC 1 kV up to and including AC 45 kV
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements. Common specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Overhead electrical lines exceeding AC 1 kV up to and including AC 45 kV
+    - General requirements. Common specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/overhead-electrical-lines-exceeding-ac-1-kv-up-to-and-including-ac-45-kv-general-requirements-common-specifications
+docidentifier:
+- content: BS EN 50423-1:2005
+  type: BSI
+  primary: true
+docnumber: '50423'
+date:
+- type: published
+  from: '2005-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS EN 50423-1

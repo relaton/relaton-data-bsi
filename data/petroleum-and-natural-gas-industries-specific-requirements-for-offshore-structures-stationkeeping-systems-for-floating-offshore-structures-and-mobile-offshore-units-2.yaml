@@ -1,0 +1,66 @@
+---
+id: ISO1990172013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries. Specific requirements for offshore
+    structures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Stationkeeping systems for floating offshore structures and mobile offshore
+    units
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries. Specific requirements for offshore
+    structures - Stationkeeping systems for floating offshore structures and mobile
+    offshore units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-and-natural-gas-industries-specific-requirements-for-offshore-structures-stationkeeping-systems-for-floating-offshore-structures-and-mobile-offshore-units-2
+docidentifier:
+- content: ISO 19901-7:2013
+  type: BSI
+  primary: true
+docnumber: '19901'
+date:
+- type: published
+  from: '2013-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 19901-7

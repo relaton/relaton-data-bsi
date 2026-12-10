@@ -1,0 +1,62 @@
+---
+id: SAEAS172271A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Washer, Key
+  type: title-intro
+- language: en
+  script: Latn
+  content: Single, Ams 6350 (Asg)
+  type: title-main
+- language: en
+  script: Latn
+  content: Washer, Key - Single, Ams 6350 (Asg)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/washer-key-single-ams-6350-asg
+docidentifier:
+- content: SAE AS 172271A:2018
+  type: BSI
+  primary: true
+docnumber: '172271'
+date:
+- type: published
+  from: '2018-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.50
+    text: Washers and other locking elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 172271A

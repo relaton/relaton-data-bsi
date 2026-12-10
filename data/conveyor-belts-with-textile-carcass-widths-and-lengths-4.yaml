@@ -1,0 +1,58 @@
+---
+id: ISO2512012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Conveyor belts with textile carcass. Widths and lengths
+  type: title-main
+- language: en
+  script: Latn
+  content: Conveyor belts with textile carcass. Widths and lengths
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/conveyor-belts-with-textile-carcass-widths-and-lengths-4
+docidentifier:
+- content: ISO 251:2012
+  type: BSI
+  primary: true
+docnumber: '251'
+date:
+- type: published
+  from: '2012-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.040.20
+    text: Components for conveyors
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 251

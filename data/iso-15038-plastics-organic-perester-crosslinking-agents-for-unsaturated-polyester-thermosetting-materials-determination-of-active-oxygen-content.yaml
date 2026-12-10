@@ -1,0 +1,68 @@
+---
+id: ISO150381999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 15038 Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Organic-perester crosslinking agents for unsaturated-polyester thermosetting
+    materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of active-oxygen content
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 15038 Plastics - Organic-perester crosslinking agents for unsaturated-polyester
+    thermosetting materials - Determination of active-oxygen content
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-15038-plastics-organic-perester-crosslinking-agents-for-unsaturated-polyester-thermosetting-materials-determination-of-active-oxygen-content
+docidentifier:
+- content: ISO 15038:1999
+  type: BSI
+  primary: true
+docnumber: '15038'
+date:
+- type: published
+  from: '1999-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.30
+    text: Auxiliary materials and additives for plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 15038

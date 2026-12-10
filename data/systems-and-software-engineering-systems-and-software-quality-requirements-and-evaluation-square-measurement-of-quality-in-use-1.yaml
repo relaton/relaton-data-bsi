@@ -1,0 +1,60 @@
+---
+id: ISOIEC250222016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Systems and software engineering. Systems and software quality requirements
+    and evaluation (SQuaRE). Measurement of quality in use
+  type: title-main
+- language: en
+  script: Latn
+  content: Systems and software engineering. Systems and software quality requirements
+    and evaluation (SQuaRE). Measurement of quality in use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/systems-and-software-engineering-systems-and-software-quality-requirements-and-evaluation-square-measurement-of-quality-in-use-1
+docidentifier:
+- content: ISO/IEC 25022:2016
+  type: BSI
+  primary: true
+docnumber: '25022'
+date:
+- type: published
+  from: '2016-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO/IEC 25022

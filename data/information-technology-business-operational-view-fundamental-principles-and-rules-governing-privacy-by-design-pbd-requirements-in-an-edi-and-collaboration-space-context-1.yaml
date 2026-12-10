@@ -1,0 +1,65 @@
+---
+id: ISOIEC15944172024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Business operational view
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fundamental principles and rules governing Privacy-by-Design (PbD) requirements
+    in an EDI and collaboration space context
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Business operational view - Fundamental principles
+    and rules governing Privacy-by-Design (PbD) requirements in an EDI and collaboration
+    space context
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-business-operational-view-fundamental-principles-and-rules-governing-privacy-by-design-pbd-requirements-in-an-edi-and-collaboration-space-context-1
+docidentifier:
+- content: ISO/IEC 15944-17:2024
+  type: BSI
+  primary: true
+docnumber: '15944'
+date:
+- type: published
+  from: '2024-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/IEC 15944-17

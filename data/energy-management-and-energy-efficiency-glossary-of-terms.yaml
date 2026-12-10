@@ -1,0 +1,76 @@
+---
+id: PDCENCLCTR161032010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management and energy efficiency. Glossary of terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy management and energy efficiency. Glossary of terms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/energy-management-and-energy-efficiency-glossary-of-terms
+docidentifier:
+- content: PD CEN/CLC/TR 16103:2010
+  type: BSI
+  primary: true
+docnumber: '16103'
+date:
+- type: published
+  from: '2010-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 01.040.27
+    text: Energy and heat transfer engineering (Vocabularies)
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: PD CEN/CLC TR 16103

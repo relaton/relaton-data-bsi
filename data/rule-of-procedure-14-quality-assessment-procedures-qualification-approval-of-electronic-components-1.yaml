@@ -1,0 +1,81 @@
+---
+id: BSCECC0011421995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rule of procedure 14. Quality assessment procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Qualification approval of electronic components
+  type: title-main
+- language: en
+  script: Latn
+  content: Rule of procedure 14. Quality assessment procedures - Qualification approval
+    of electronic components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rule-of-procedure-14-quality-assessment-procedures-qualification-approval-of-electronic-components-1
+docidentifier:
+- content: BS CECC 00114-2:1995
+  type: BSI
+  primary: true
+docnumber: '00114'
+date:
+- type: published
+  from: '1995-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS CECC 00114-2

@@ -1,0 +1,76 @@
+---
+id: PAS662009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Official identification eartags for sheep and goats. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Official identification eartags for sheep and goats. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/official-identification-eartags-for-sheep-and-goats-specification
+docidentifier:
+- content: PAS 66:2009
+  type: BSI
+  primary: true
+docnumber: '66'
+date:
+- type: published
+  from: '2009-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: PAS 66

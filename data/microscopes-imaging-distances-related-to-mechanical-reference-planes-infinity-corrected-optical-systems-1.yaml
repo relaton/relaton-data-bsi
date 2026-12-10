@@ -1,0 +1,63 @@
+---
+id: ISO934522014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microscopes. Imaging distances related to mechanical reference planes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Infinity-corrected optical systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Microscopes. Imaging distances related to mechanical reference planes -
+    Infinity-corrected optical systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microscopes-imaging-distances-related-to-mechanical-reference-planes-infinity-corrected-optical-systems-1
+docidentifier:
+- content: ISO 9345-2:2014
+  type: BSI
+  primary: true
+docnumber: '9345'
+date:
+- type: published
+  from: '2014-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 9345-2

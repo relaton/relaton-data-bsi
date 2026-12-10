@@ -1,0 +1,60 @@
+---
+id: SAEAS525952022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Crimping Tool And Accessories, Hand Operated, Lightweight, Die Type, Wire
+    Size 8 To 00 Un-Insulated And 8 Thru 2 Insulated Crimp Barrels
+  type: title-main
+- language: en
+  script: Latn
+  content: Crimping Tool And Accessories, Hand Operated, Lightweight, Die Type, Wire
+    Size 8 To 00 Un-Insulated And 8 Thru 2 Insulated Crimp Barrels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/crimping-tool-and-accessories-hand-operated-lightweight-die-type-wire-size-8-to-00-un-insulated-and-8-thru-2-insulated-crimp-barrels
+docidentifier:
+- content: SAE AS 5259/5:2022
+  type: BSI
+  primary: true
+docnumber: '5259'
+date:
+- type: published
+  from: '2022-07-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 5259/5

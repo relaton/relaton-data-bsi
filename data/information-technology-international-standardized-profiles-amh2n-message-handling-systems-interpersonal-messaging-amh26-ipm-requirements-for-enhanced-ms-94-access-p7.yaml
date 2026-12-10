@@ -1,0 +1,67 @@
+---
+id: ISOIECISP1206262003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. International Standardized Profiles AMH2n. Message
+    Handling Systems. Interpersonal Messaging
+  type: title-intro
+- language: en
+  script: Latn
+  content: AMH26. IPM requirements for Enhanced MS 94 Access (P7)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. International Standardized Profiles AMH2n. Message
+    Handling Systems. Interpersonal Messaging - AMH26. IPM requirements for Enhanced
+    MS 94 Access (P7)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-international-standardized-profiles-amh2n-message-handling-systems-interpersonal-messaging-amh26-ipm-requirements-for-enhanced-ms-94-access-p7
+docidentifier:
+- content: ISO/IEC ISP 12062-6:2003
+  type: BSI
+  primary: true
+docnumber: '12062'
+date:
+- type: published
+  from: '2003-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO/IEC ISP 12062-6

@@ -1,0 +1,63 @@
+---
+id: ISO1441122020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Preparation of particulate reference materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Polydisperse spherical particles
+  type: title-main
+- language: en
+  script: Latn
+  content: Preparation of particulate reference materials - Polydisperse spherical
+    particles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/preparation-of-particulate-reference-materials-polydisperse-spherical-particles-1
+docidentifier:
+- content: ISO 14411-2:2020
+  type: BSI
+  primary: true
+docnumber: '14411'
+date:
+- type: published
+  from: '2020-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 14411-2

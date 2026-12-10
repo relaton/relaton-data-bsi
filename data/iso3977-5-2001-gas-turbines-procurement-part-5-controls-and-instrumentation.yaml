@@ -1,0 +1,70 @@
+---
+id: ISO397752001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3977-5 : 2001 Gas turbines'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Procurement
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Controls and instrumentation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO3977-5 : 2001 Gas turbines - Procurement - Part 5: Controls and instrumentation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3977-5-2001-gas-turbines-procurement-part-5-controls-and-instrumentation
+docidentifier:
+- content: ISO 3977-5:2001
+  type: BSI
+  primary: true
+docnumber: '3977'
+date:
+- type: published
+  from: '2001-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.040'
+    text: Gas and steam turbines. Steam engines
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  - code: 75.180.20
+    text: Processing equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 3977-5

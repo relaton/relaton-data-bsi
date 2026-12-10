@@ -1,0 +1,78 @@
+---
+id: 2330474910DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60076-2. Power transformers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2. Temperature rise for liquid-immersed transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 60076-2. Power transformers - Part 2. Temperature rise for liquid-immersed
+    transformers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60076-2-power-transformers-part-2-temperature-rise-for-liquid-immersed-transformers
+docidentifier:
+- content: 23/30474910 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - project_number:
+      content: 23/30474910 DC

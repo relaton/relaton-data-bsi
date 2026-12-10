@@ -1,0 +1,64 @@
+---
+id: ISO547422024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles. Functional and safety requirements
+    for power transfer between vehicle and external electric circuit
+  type: title-intro
+- language: en
+  script: Latn
+  content: AC power transfer
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles. Functional and safety requirements
+    for power transfer between vehicle and external electric circuit - AC power transfer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrically-propelled-road-vehicles-functional-and-safety-requirements-for-power-transfer-between-vehicle-and-external-electric-circuit-ac-power-transfer
+docidentifier:
+- content: ISO 5474-2:2024
+  type: BSI
+  primary: true
+docnumber: '5474'
+date:
+- type: published
+  from: '2024-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 5474-2

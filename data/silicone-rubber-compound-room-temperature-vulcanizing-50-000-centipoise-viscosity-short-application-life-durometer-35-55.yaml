@@ -1,0 +1,64 @@
+---
+id: SAEAMS3364D2012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Silicone Rubber Compound Room Temperature Vulcanizing, 50,000 Centipoise
+    Viscosity Short Application Life, Durometer 35
+  type: title-intro
+- language: en
+  script: Latn
+  content: '55'
+  type: title-main
+- language: en
+  script: Latn
+  content: Silicone Rubber Compound Room Temperature Vulcanizing, 50,000 Centipoise
+    Viscosity Short Application Life, Durometer 35 - 55
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/silicone-rubber-compound-room-temperature-vulcanizing-50-000-centipoise-viscosity-short-application-life-durometer-35-55
+docidentifier:
+- content: SAE AMS 3364D:2012
+  type: BSI
+  primary: true
+docnumber: '3364'
+date:
+- type: published
+  from: '2012-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE AMS 3364D

@@ -1,0 +1,58 @@
+---
+id: SAEJ1176_2012062012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: External Leakage Classifications For Hydraulic Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: External Leakage Classifications For Hydraulic Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/external-leakage-classifications-for-hydraulic-systems
+docidentifier:
+- content: SAE J1176_201206:2012
+  type: BSI
+  primary: true
+docnumber: '1176'
+date:
+- type: published
+  from: '2012-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.01
+    text: Fluid power systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE J1176_201206

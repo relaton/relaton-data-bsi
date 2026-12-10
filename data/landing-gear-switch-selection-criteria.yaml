@@ -1,0 +1,58 @@
+---
+id: SAEAIR5024A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Landing Gear Switch Selection Criteria
+  type: title-main
+- language: en
+  script: Latn
+  content: Landing Gear Switch Selection Criteria
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/landing-gear-switch-selection-criteria
+docidentifier:
+- content: SAE AIR 5024A:2022
+  type: BSI
+  primary: true
+docnumber: '5024'
+date:
+- type: published
+  from: '2022-07-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AIR 5024A

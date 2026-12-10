@@ -1,0 +1,80 @@
+---
+id: PDCENTS179012023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Information Interchange in the Insurance Industry. Electronic Premium
+    Invoice. Mapping to Electronic Invoice EN 16931-1:2017
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital Information Interchange in the Insurance Industry. Electronic Premium
+    Invoice. Mapping to Electronic Invoice EN 16931-1:2017
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/digital-information-interchange-in-the-insurance-industry-electronic-premium-invoice-mapping-to-electronic-invoice-en-16931-1-2017
+docidentifier:
+- content: PD CEN/TS 17901:2023
+  type: BSI
+  primary: true
+docnumber: '17901'
+date:
+- type: published
+  from: '2024-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: PD CEN/TS 17901

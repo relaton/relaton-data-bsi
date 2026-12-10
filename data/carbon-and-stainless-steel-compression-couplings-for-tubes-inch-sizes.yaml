@@ -1,0 +1,74 @@
+---
+id: BS436821968
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Carbon and stainless steel compression couplings for tubes. Inch sizes
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbon and stainless steel compression couplings for tubes. Inch sizes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/carbon-and-stainless-steel-compression-couplings-for-tubes-inch-sizes
+docidentifier:
+- content: BS 4368-2:1968
+  type: BSI
+  primary: true
+docnumber: '4368'
+date:
+- type: published
+  from: '1968-11-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1968'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+  - project_number:
+      origyr: '1968'
+      content: BS 4368-2

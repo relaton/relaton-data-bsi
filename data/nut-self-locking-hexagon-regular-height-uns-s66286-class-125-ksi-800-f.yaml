@@ -1,0 +1,60 @@
+---
+id: SAEAS3483C2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Nut, Self Locking, Hexagon, Regular Height, Uns S66286, Class: 125 Ksi/800
+    °F'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Nut, Self Locking, Hexagon, Regular Height, Uns S66286, Class: 125 Ksi/800
+    °F'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-self-locking-hexagon-regular-height-uns-s66286-class-125-ksi-800-f
+docidentifier:
+- content: SAE AS 3483C:2020
+  type: BSI
+  primary: true
+docnumber: '3483'
+date:
+- type: published
+  from: '2020-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 3483C

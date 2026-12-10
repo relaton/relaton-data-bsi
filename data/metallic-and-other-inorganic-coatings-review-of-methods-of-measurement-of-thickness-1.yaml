@@ -1,0 +1,62 @@
+---
+id: ISO38822024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic and other inorganic coatings. Review of methods of measurement
+    of thickness
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic and other inorganic coatings. Review of methods of measurement
+    of thickness
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/metallic-and-other-inorganic-coatings-review-of-methods-of-measurement-of-thickness-1
+docidentifier:
+- content: ISO 3882:2024
+  type: BSI
+  primary: true
+docnumber: '3882'
+date:
+- type: published
+  from: '2024-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  - code: 25.220.40
+    text: Metallic coatings
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 3882

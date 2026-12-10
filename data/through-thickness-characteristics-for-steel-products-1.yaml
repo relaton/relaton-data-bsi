@@ -1,0 +1,60 @@
+---
+id: ISOTR2838012014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Through-thickness characteristics for steel products
+  type: title-main
+- language: en
+  script: Latn
+  content: Through-thickness characteristics for steel products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/through-thickness-characteristics-for-steel-products-1
+docidentifier:
+- content: ISO/TR 28380-1:2014
+  type: BSI
+  primary: true
+docnumber: '28380'
+date:
+- type: published
+  from: '2014-02-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/TR 28380-1

@@ -1,0 +1,81 @@
+---
+id: BSEN93462019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Admixtures for concrete, mortar and grout
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sampling, assessment and verification of the constancy of performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Admixtures for concrete, mortar and grout - Sampling, assessment and verification
+    of the constancy of performance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/admixtures-for-concrete-mortar-and-grout-sampling-assessment-and-verification-of-the-constancy-of-performance
+docidentifier:
+- content: BS EN 934-6:2019
+  type: BSI
+  primary: true
+docnumber: '934'
+date:
+- type: published
+  from: '2019-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS EN 934-6

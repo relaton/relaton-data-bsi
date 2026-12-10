@@ -1,0 +1,85 @@
+---
+id: 1930398291DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 10893-10 AMD1. Non-destructive testing of steel tubes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 10. Automated full peripheral ultrasonic testing of seamless and welded
+    (except submerged arc-welded) steel tubes for the detection of longitudinal and/or
+    transverse…
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 10893-10 AMD1. Non-destructive testing of steel tubes - Part
+    10. Automated full peripheral ultrasonic testing of seamless and welded (except
+    submerged arc-welded) steel tubes for the detection of longitudinal and/or transverse…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-10893-10-amd1-non-destructive-testing-of-steel-tubes-part-10-automated-full-peripheral-ultrasonic-testing-of-seamless-and-welded-except-submerged-arc-welded-steel-tubes-for-the-detection-of-longitudinal-and-or-transverse
+docidentifier:
+- content: 19/30398291 DC
+  type: BSI
+  primary: true
+docnumber: '19'
+date:
+- type: published
+  from: '2019-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  - code: 77.040.20
+    text: Non-destructive testing of metals
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  structuredidentifier:
+  - project_number:
+      content: 19/30398291 DC

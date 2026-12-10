@@ -1,0 +1,60 @@
+---
+id: SAEAS39029101C2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Contacts, Electrical Connector, Socket, Crimp Removable (For Mil-Dtl-12883/44,
+    Mil-Dtl-12883/45, Mil-Dtl-12883/46, And Mil-Dtl-12883/52 Relay)
+  type: title-main
+- language: en
+  script: Latn
+  content: Contacts, Electrical Connector, Socket, Crimp Removable (For Mil-Dtl-12883/44,
+    Mil-Dtl-12883/45, Mil-Dtl-12883/46, And Mil-Dtl-12883/52 Relay)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/contacts-electrical-connector-socket-crimp-removable-for-mil-dtl-12883-44-mil-dtl-12883-45-mil-dtl-12883-46-and-mil-dtl-12883-52-relay
+docidentifier:
+- content: SAE AS 39029/101C:2022
+  type: BSI
+  primary: true
+docnumber: '39029'
+date:
+- type: published
+  from: '2022-01-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 39029/101C

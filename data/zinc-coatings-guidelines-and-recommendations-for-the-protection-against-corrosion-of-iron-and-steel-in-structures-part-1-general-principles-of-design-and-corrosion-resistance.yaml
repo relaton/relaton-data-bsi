@@ -1,0 +1,65 @@
+---
+id: ISO1471312009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Zinc coatings. Guidelines and recommendations for the protection against
+    corrosion of iron and steel in structures
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: General principles of design and corrosion resistance'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Zinc coatings. Guidelines and recommendations for the protection against
+    corrosion of iron and steel in structures - Part 1: General principles of design
+    and corrosion resistance'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/zinc-coatings-guidelines-and-recommendations-for-the-protection-against-corrosion-of-iron-and-steel-in-structures-part-1-general-principles-of-design-and-corrosion-resistance
+docidentifier:
+- content: ISO 14713-1:2009
+  type: BSI
+  primary: true
+docnumber: '14713'
+date:
+- type: published
+  from: '2009-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.40
+    text: Metallic coatings
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 14713-1

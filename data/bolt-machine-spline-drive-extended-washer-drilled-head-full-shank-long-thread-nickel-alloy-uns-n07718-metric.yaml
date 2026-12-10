@@ -1,0 +1,68 @@
+---
+id: SAEMA3366A2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Machine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spline Drive Extended Washer, Drilled Head, Full Shank, Long Thread, Nickel
+    Alloy (Uns N07718), Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Machine - Spline Drive Extended Washer, Drilled Head, Full Shank,
+    Long Thread, Nickel Alloy (Uns N07718), Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-machine-spline-drive-extended-washer-drilled-head-full-shank-long-thread-nickel-alloy-uns-n07718-metric
+docidentifier:
+- content: SAE MA 3366A:2021
+  type: BSI
+  primary: true
+docnumber: '3366'
+date:
+- type: published
+  from: '2021-03-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE MA 3366A

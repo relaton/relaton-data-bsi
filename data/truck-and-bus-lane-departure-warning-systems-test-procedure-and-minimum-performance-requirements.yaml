@@ -1,0 +1,62 @@
+---
+id: SAEJ3045_2025022025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Truck And Bus Lane Departure Warning Systems Test Procedure And Minimum
+    Performance Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Truck And Bus Lane Departure Warning Systems Test Procedure And Minimum
+    Performance Requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/truck-and-bus-lane-departure-warning-systems-test-procedure-and-minimum-performance-requirements
+docidentifier:
+- content: SAE J3045_202502:2025
+  type: BSI
+  primary: true
+docnumber: '3045'
+date:
+- type: published
+  from: '2015-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE J3045_202502

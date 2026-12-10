@@ -1,0 +1,60 @@
+---
+id: ISO44072025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic fluid power. Fluid contamination. Determination of particulate
+    contamination by the counting method using an optical microscope
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power. Fluid contamination. Determination of particulate
+    contamination by the counting method using an optical microscope
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-fluid-power-fluid-contamination-determination-of-particulate-contamination-by-the-counting-method-using-an-optical-microscope-2
+docidentifier:
+- content: ISO 4407:2025
+  type: BSI
+  primary: true
+docnumber: '4407'
+date:
+- type: published
+  from: '2025-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 4407

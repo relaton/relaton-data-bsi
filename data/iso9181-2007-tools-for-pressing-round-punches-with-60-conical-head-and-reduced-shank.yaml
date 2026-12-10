@@ -1,0 +1,63 @@
+---
+id: ISO91812007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9181 : 2007 Tools for pressing'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Round punches with 60° conical head and reduced shank
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9181 : 2007 Tools for pressing - Round punches with 60° conical head
+    and reduced shank'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9181-2007-tools-for-pressing-round-punches-with-60-conical-head-and-reduced-shank
+docidentifier:
+- content: ISO 9181:2007
+  type: BSI
+  primary: true
+docnumber: '9181'
+date:
+- type: published
+  from: '2007-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.120.10
+    text: Forging equipment. Presses. Shears
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 9181

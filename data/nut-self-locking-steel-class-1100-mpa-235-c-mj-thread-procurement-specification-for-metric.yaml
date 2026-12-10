@@ -1,0 +1,64 @@
+---
+id: SAEMA1573B2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut, Self-Locking
+  type: title-intro
+- language: en
+  script: Latn
+  content: Steel, Class 1100 Mpa/235 °C, Mj Thread Procurement Specification For,
+    Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut, Self-Locking - Steel, Class 1100 Mpa/235 °C, Mj Thread Procurement
+    Specification For, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-self-locking-steel-class-1100-mpa-235-c-mj-thread-procurement-specification-for-metric
+docidentifier:
+- content: SAE MA 1573B:2021
+  type: BSI
+  primary: true
+docnumber: '1573'
+date:
+- type: published
+  from: '1997-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE MA 1573B

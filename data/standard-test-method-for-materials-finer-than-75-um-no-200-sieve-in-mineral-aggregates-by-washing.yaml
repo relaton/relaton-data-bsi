@@ -1,0 +1,61 @@
+---
+id: ASTMC11704
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Materials Finer than 75-um (No. 200) Sieve in
+    Mineral Aggregates by Washing
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Materials Finer than 75-um (No. 200) Sieve in
+    Mineral Aggregates by Washing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-materials-finer-than-75-um-no-200-sieve-in-mineral-aggregates-by-washing
+docidentifier:
+- content: ASTM C117 - 04
+  type: BSI
+  primary: true
+docnumber: '117'
+date:
+- type: published
+  from: '2004-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.15
+    text: Mineral materials and products
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      content: ASTM C117 - 04

@@ -1,0 +1,66 @@
+---
+id: ISO78941986
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Agricultural tractors. Test procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of exhaust smoke
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural tractors. Test procedures - Measurement of exhaust smoke
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/agricultural-tractors-test-procedures-measurement-of-exhaust-smoke
+docidentifier:
+- content: ISO 789-4:1986
+  type: BSI
+  primary: true
+docnumber: '789'
+date:
+- type: published
+  from: '1986-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: ISO 789-4

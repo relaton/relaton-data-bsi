@@ -1,0 +1,79 @@
+---
+id: BS727352008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Code of practice for the operation of fire protection measures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical actuation of watermist systems (except pre-action systems)
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for the operation of fire protection measures - Electrical
+    actuation of watermist systems (except pre-action systems)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/code-of-practice-for-the-operation-of-fire-protection-measures-electrical-actuation-of-watermist-systems-except-pre-action-systems
+docidentifier:
+- content: BS 7273-5:2008
+  type: BSI
+  primary: true
+docnumber: '7273'
+date:
+- type: published
+  from: '2008-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: BS 7273-5

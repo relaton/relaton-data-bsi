@@ -1,0 +1,67 @@
+---
+id: ISO158252004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15825 : 2004 Rubber compounding ingredients'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Carbon black
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of aggregate size distribution by disc centrifuge photosedimentory
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15825 : 2004 Rubber compounding ingredients - Carbon black - Determination
+    of aggregate size distribution by disc centrifuge photosedimentory'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15825-2004-rubber-compounding-ingredients-carbon-black-determination-of-aggregate-size-distribution-by-disc-centrifuge-photosedimentory
+docidentifier:
+- content: ISO 15825:2004
+  type: BSI
+  primary: true
+docnumber: '15825'
+date:
+- type: published
+  from: '2004-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.20
+    text: Rubber compounding ingredients
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 15825

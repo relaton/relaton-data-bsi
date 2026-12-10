@@ -1,0 +1,60 @@
+---
+id: ISO102762019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear energy. Fuel technology. Trunnion systems for packages used to
+    transport radioactive material
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear energy. Fuel technology. Trunnion systems for packages used to
+    transport radioactive material
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-energy-fuel-technology-trunnion-systems-for-packages-used-to-transport-radioactive-material-2
+docidentifier:
+- content: ISO 10276:2019
+  type: BSI
+  primary: true
+docnumber: '10276'
+date:
+- type: published
+  from: '2019-12-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 10276

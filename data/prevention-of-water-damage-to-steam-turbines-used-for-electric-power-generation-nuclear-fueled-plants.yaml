@@ -1,0 +1,59 @@
+---
+id: ASMETDP22012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Prevention of Water Damage to Steam Turbines Used for Electric Power Generation:
+    Nuclear-Fueled Plants'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Prevention of Water Damage to Steam Turbines Used for Electric Power Generation:
+    Nuclear-Fueled Plants'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/prevention-of-water-damage-to-steam-turbines-used-for-electric-power-generation-nuclear-fueled-plants
+docidentifier:
+- content: ASME TDP-2-2012
+  type: BSI
+  primary: true
+docnumber: '2'
+date:
+- type: published
+  from: '2012-04-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME TDP-2-2012

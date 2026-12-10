@@ -1,0 +1,62 @@
+---
+id: ISO87512007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8751 Spring-type pins
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coiled, light duty
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 8751 Spring-type pins - Coiled, light duty
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8751-spring-type-pins-coiled-light-duty
+docidentifier:
+- content: ISO 8751:2007
+  type: BSI
+  primary: true
+docnumber: '8751'
+date:
+- type: published
+  from: '2007-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.50
+    text: Pins, nails
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 8751

@@ -1,0 +1,58 @@
+---
+id: SAEMA3450A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Retainer, Nut And Bolt, Cup Lock, 5 Mm And 6 Mm, Ams 5510, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Retainer, Nut And Bolt, Cup Lock, 5 Mm And 6 Mm, Ams 5510, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/retainer-nut-and-bolt-cup-lock-5-mm-and-6-mm-ams-5510-metric
+docidentifier:
+- content: SAE MA 3450A:2018
+  type: BSI
+  primary: true
+docnumber: '3450'
+date:
+- type: published
+  from: '1992-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE MA 3450A

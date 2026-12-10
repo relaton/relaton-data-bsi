@@ -1,0 +1,60 @@
+---
+id: SAEAS3272B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut ? Self-Locking, Clinch, Serrated Shank, 700 °F, Dry Film Coated, Uns
+    S66286, Unj Thread
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut ? Self-Locking, Clinch, Serrated Shank, 700 °F, Dry Film Coated, Uns
+    S66286, Unj Thread
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-self-locking-clinch-serrated-shank-700-f-dry-film-coated-uns-s66286-unj-thread
+docidentifier:
+- content: SAE AS 3272B:2024
+  type: BSI
+  primary: true
+docnumber: '3272'
+date:
+- type: published
+  from: '2024-01-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 3272B

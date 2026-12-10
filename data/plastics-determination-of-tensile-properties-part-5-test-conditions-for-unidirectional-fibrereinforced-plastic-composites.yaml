@@ -1,0 +1,69 @@
+---
+id: ISO52752009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of tensile properties
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Test conditions for unidirectional Fibrereinforced plastic composites'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Plastics - Determination of tensile properties - Part 5: Test conditions
+    for unidirectional Fibrereinforced plastic composites'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-determination-of-tensile-properties-part-5-test-conditions-for-unidirectional-fibrereinforced-plastic-composites
+docidentifier:
+- content: ISO 527-5:2009
+  type: BSI
+  primary: true
+docnumber: '527'
+date:
+- type: published
+  from: '2009-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.100.01
+    text: Materials for the reinforcement of composites in general
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 527-5

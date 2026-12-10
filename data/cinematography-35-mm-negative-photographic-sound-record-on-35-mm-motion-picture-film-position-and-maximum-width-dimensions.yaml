@@ -1,0 +1,67 @@
+---
+id: ISO701981
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cinematography
+  type: title-intro
+- language: en
+  script: Latn
+  content: 35 mm negative photographic sound record on 35 mm motion-picture film
+  type: title-main
+- language: en
+  script: Latn
+  content: Position and maximum width dimensions
+  type: title-part
+- language: en
+  script: Latn
+  content: Cinematography — 35 mm negative photographic sound record on 35 mm motion-picture
+    film — Position and maximum width dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cinematography-35-mm-negative-photographic-sound-record-on-35-mm-motion-picture-film-position-and-maximum-width-dimensions
+docidentifier:
+- content: ISO 70:1981
+  type: BSI
+  primary: true
+docnumber: '70'
+date:
+- type: published
+  from: '1981-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '1981'
+      content: ISO 70

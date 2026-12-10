@@ -1,0 +1,74 @@
+---
+id: BSEN60922016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Receptacle, floating, double lug
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Receptacle, floating, double lug
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-receptacle-floating-double-lug
+docidentifier:
+- content: BS EN 6092:2016
+  type: BSI
+  primary: true
+docnumber: '6092'
+date:
+- type: published
+  from: '2016-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: BS EN 6092

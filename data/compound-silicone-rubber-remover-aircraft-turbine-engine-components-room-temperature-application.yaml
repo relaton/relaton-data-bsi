@@ -1,0 +1,60 @@
+---
+id: SAEAMS1386A2004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Compound, Silicone Rubber Remover Aircraft Turbine Engine Components Room
+    Temperature Application
+  type: title-main
+- language: en
+  script: Latn
+  content: Compound, Silicone Rubber Remover Aircraft Turbine Engine Components Room
+    Temperature Application
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/compound-silicone-rubber-remover-aircraft-turbine-engine-components-room-temperature-application
+docidentifier:
+- content: SAE AMS 1386A:2004
+  type: BSI
+  primary: true
+docnumber: '1386'
+date:
+- type: published
+  from: '2004-02-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: SAE AMS 1386A

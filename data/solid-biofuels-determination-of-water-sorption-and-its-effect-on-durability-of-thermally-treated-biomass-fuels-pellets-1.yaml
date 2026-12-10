@@ -1,0 +1,66 @@
+---
+id: ISO2334312021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid biofuels. Determination of water sorption and its effect on durability
+    of thermally treated biomass fuels
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pellets
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid biofuels. Determination of water sorption and its effect on durability
+    of thermally treated biomass fuels - Pellets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/solid-biofuels-determination-of-water-sorption-and-its-effect-on-durability-of-thermally-treated-biomass-fuels-pellets-1
+docidentifier:
+- content: ISO 23343-1:2021
+  type: BSI
+  primary: true
+docnumber: '23343'
+date:
+- type: published
+  from: '2021-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.190'
+    text: Biological sources and alternative sources of energy
+  - code: 75.160.40
+    text: Biofuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 23343-1

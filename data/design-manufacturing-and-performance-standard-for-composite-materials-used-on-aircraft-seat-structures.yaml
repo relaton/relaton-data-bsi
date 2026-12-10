@@ -1,0 +1,60 @@
+---
+id: SAEARP63372020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design, Manufacturing, And Performance Standard For Composite Materials
+    Used On Aircraft Seat Structures
+  type: title-main
+- language: en
+  script: Latn
+  content: Design, Manufacturing, And Performance Standard For Composite Materials
+    Used On Aircraft Seat Structures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/design-manufacturing-and-performance-standard-for-composite-materials-used-on-aircraft-seat-structures
+docidentifier:
+- content: SAE ARP 6337:2020
+  type: BSI
+  primary: true
+docnumber: '6337'
+date:
+- type: published
+  from: '2020-11-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.095'
+    text: Passenger and cabin equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE ARP 6337

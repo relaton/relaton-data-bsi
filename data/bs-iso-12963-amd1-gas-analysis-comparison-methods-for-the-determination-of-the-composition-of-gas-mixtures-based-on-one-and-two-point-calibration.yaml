@@ -1,0 +1,75 @@
+---
+id: 2030419851DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 12963 AMD1. Gas analysis. Comparison methods for the determination
+    of the composition of gas mixtures based on one- and two-point calibration
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 12963 AMD1. Gas analysis. Comparison methods for the determination
+    of the composition of gas mixtures based on one- and two-point calibration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-12963-amd1-gas-analysis-comparison-methods-for-the-determination-of-the-composition-of-gas-mixtures-based-on-one-and-two-point-calibration
+docidentifier:
+- content: 20/30419851 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-07-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      content: 20/30419851 DC

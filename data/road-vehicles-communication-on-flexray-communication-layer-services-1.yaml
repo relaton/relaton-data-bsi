@@ -1,0 +1,62 @@
+---
+id: ISO1068122010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Communication on FlexRay
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication layer services
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Communication on FlexRay - Communication layer services
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-communication-on-flexray-communication-layer-services-1
+docidentifier:
+- content: ISO 10681-2:2010
+  type: BSI
+  primary: true
+docnumber: '10681'
+date:
+- type: published
+  from: '2010-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 10681-2

@@ -1,0 +1,62 @@
+---
+id: ISO224342006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transportable gas cylinders. Inspection and maintenance of cylinder valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Transportable gas cylinders. Inspection and maintenance of cylinder valves
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/transportable-gas-cylinders-inspection-and-maintenance-of-cylinder-valves-1
+docidentifier:
+- content: ISO 22434:2006
+  type: BSI
+  primary: true
+docnumber: '22434'
+date:
+- type: published
+  from: '2006-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  - code: 23.020.35
+    text: Gas cylinders
+  - code: 23.060.01
+    text: Valves in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 22434

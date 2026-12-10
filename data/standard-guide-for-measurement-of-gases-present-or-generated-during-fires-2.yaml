@@ -1,0 +1,57 @@
+---
+id: ASTME80026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Measurement of Gases Present or Generated During Fires
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Measurement of Gases Present or Generated During Fires
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-measurement-of-gases-present-or-generated-during-fires-2
+docidentifier:
+- content: ASTM E800 - 26
+  type: BSI
+  primary: true
+docnumber: '800'
+date:
+- type: published
+  from: '2026-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM E800 - 26

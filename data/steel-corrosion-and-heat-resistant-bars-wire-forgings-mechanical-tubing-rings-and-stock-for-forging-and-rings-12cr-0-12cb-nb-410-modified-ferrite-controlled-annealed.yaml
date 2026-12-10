@@ -1,0 +1,65 @@
+---
+id: SAEAMS5609F2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion And Heat Resistant, Bars, Wire, Forgings, Mechanical Tubing,
+    Rings And Stock For Forging And Rings 12Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.12Cb (Nb) (410 Modified) Ferrite Controlled, Annealed
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel, Corrosion And Heat Resistant, Bars, Wire, Forgings, Mechanical Tubing,
+    Rings And Stock For Forging And Rings 12Cr - 0.12Cb (Nb) (410 Modified) Ferrite
+    Controlled, Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-and-heat-resistant-bars-wire-forgings-mechanical-tubing-rings-and-stock-for-forging-and-rings-12cr-0-12cb-nb-410-modified-ferrite-controlled-annealed
+docidentifier:
+- content: SAE AMS 5609F:2024
+  type: BSI
+  primary: true
+docnumber: '5609'
+date:
+- type: published
+  from: '2024-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 5609F

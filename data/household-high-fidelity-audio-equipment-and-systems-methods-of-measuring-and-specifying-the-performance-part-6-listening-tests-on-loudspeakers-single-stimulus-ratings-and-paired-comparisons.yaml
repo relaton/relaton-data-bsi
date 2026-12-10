@@ -1,0 +1,68 @@
+---
+id: IECTR6130562005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household high-fidelity audio equipment and systems. Methods of measuring
+    and specifying the performance
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6: Listening tests on loudspeakers. Single stimulus ratings and paired
+    comparisons'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Household high-fidelity audio equipment and systems. Methods of measuring
+    and specifying the performance - Part 6: Listening tests on loudspeakers. Single
+    stimulus ratings and paired comparisons'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/household-high-fidelity-audio-equipment-and-systems-methods-of-measuring-and-specifying-the-performance-part-6-listening-tests-on-loudspeakers-single-stimulus-ratings-and-paired-comparisons
+docidentifier:
+- content: IEC TR 61305-6:2005
+  type: BSI
+  primary: true
+docnumber: '61305'
+date:
+- type: published
+  from: '2005-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.99
+    text: Other standards related to acoustics
+  - code: 33.160.50
+    text: Accessories
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: IEC TR 61305-6

@@ -1,0 +1,68 @@
+---
+id: ISO47032001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4703 : 2001 Acceptance conditions for surface grinding machines with
+    two columns'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Machines for grinding slideways
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing of accuracy
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO4703 : 2001 Acceptance conditions for surface grinding machines with
+    two columns - Machines for grinding slideways - Testing of accuracy'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4703-2001-acceptance-conditions-for-surface-grinding-machines-with-two-columns-machines-for-grinding-slideways-testing-of-accuracy
+docidentifier:
+- content: ISO 4703:2001
+  type: BSI
+  primary: true
+docnumber: '4703'
+date:
+- type: published
+  from: '2001-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.080.50
+    text: Grinding and polishing machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 4703

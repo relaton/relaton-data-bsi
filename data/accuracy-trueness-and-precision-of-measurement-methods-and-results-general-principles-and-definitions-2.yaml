@@ -1,0 +1,65 @@
+---
+id: ISO572512023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Accuracy (trueness and precision) of measurement methods and results
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles and definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Accuracy (trueness and precision) of measurement methods and results -
+    General principles and definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/accuracy-trueness-and-precision-of-measurement-methods-and-results-general-principles-and-definitions-2
+docidentifier:
+- content: ISO 5725-1:2023
+  type: BSI
+  primary: true
+docnumber: '5725'
+date:
+- type: published
+  from: '2023-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 5725-1

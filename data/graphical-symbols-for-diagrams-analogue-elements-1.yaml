@@ -1,0 +1,65 @@
+---
+id: IEC60617131993
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams
+  type: title-intro
+- language: en
+  script: Latn
+  content: analogue elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for diagrams - analogue elements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphical-symbols-for-diagrams-analogue-elements-1
+docidentifier:
+- content: IEC 60617-13:1993
+  type: BSI
+  primary: true
+docnumber: '60617'
+date:
+- type: published
+  from: '1993-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.40
+    text: Graphical symbols for use on electrical and electronics engineering drawings,
+      diagrams, charts and in relevant technical product documentation
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: IEC 60617-13

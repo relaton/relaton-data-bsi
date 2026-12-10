@@ -1,0 +1,60 @@
+---
+id: ISO153232002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15323 : 2002 Dried milk protein products- Determination of nitrogen
+    solubility index'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15323 : 2002 Dried milk protein products- Determination of nitrogen
+    solubility index'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15323-2002-dried-milk-protein-products-determination-of-nitrogen-solubility-index
+docidentifier:
+- content: ISO 15323:2002
+  type: BSI
+  primary: true
+docnumber: '15323'
+date:
+- type: published
+  from: '2002-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 15323

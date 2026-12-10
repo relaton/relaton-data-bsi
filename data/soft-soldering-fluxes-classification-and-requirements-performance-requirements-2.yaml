@@ -1,0 +1,62 @@
+---
+id: ISO945422020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soft soldering fluxes. Classification and requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Soft soldering fluxes. Classification and requirements - Performance requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soft-soldering-fluxes-classification-and-requirements-performance-requirements-2
+docidentifier:
+- content: ISO 9454-2:2020
+  type: BSI
+  primary: true
+docnumber: '9454'
+date:
+- type: published
+  from: '2020-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 9454-2

@@ -1,0 +1,80 @@
+---
+id: BSENISO162832003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Determination of the viscosity of polymers in dilute solution
+    using capillary viscometers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Polyethylenes and polypropylenes
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Determination of the viscosity of polymers in dilute solution
+    using capillary viscometers - Polyethylenes and polypropylenes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-determination-of-the-viscosity-of-polymers-in-dilute-solution-using-capillary-viscometers-polyethylenes-and-polypropylenes-2
+docidentifier:
+- content: BS EN ISO 1628-3:2003
+  type: BSI
+  primary: true
+docnumber: '1628'
+date:
+- type: published
+  from: '2004-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN ISO 1628-3

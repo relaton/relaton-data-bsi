@@ -1,0 +1,80 @@
+---
+id: 2630515385DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO/IEC/IEEE 26517 Systems and software engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Development of user assistance in mobile applications
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO/IEC/IEEE 26517 Systems and software engineering — Development of
+    user assistance in mobile applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-iec-ieee-26517-systems-and-software-engineering-development-of-user-assistance-in-mobile-applications
+docidentifier:
+- content: 26/30515385 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  - code: 35.240.95
+    text: Internet applications
+  structuredidentifier:
+  - project_number:
+      content: 26/30515385 DC

@@ -1,0 +1,64 @@
+---
+id: SAEAS3175B2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Machine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Double Hex Extended Washer Head, Drilled, Close Tol Shank, Ams5643 (Uns
+    S17400), 140 Ksi, 2500-28 Unjf-3A
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Machine - Double Hex Extended Washer Head, Drilled, Close Tol Shank,
+    Ams5643 (Uns S17400), 140 Ksi, 2500-28 Unjf-3A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-machine-double-hex-extended-washer-head-drilled-close-tol-shank-ams5643-uns-s17400-140-ksi-2500-28-unjf-3a
+docidentifier:
+- content: SAE AS 3175B:2019
+  type: BSI
+  primary: true
+docnumber: '3175'
+date:
+- type: published
+  from: '2019-09-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 3175B

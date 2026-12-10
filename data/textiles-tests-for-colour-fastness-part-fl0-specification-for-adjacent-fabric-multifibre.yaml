@@ -1,0 +1,63 @@
+---
+id: ISO105F101989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles. Tests for colour fastness
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part Fl0 : Specification for adjacent fabric. Multifibre'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Textiles. Tests for colour fastness - Part Fl0 : Specification for adjacent
+    fabric. Multifibre'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-tests-for-colour-fastness-part-fl0-specification-for-adjacent-fabric-multifibre
+docidentifier:
+- content: ISO 105-F10:1989
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '2009-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 105-F10

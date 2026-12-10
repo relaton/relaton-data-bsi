@@ -1,0 +1,69 @@
+---
+id: SAEAMS6516C2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Bars And Forgings And Forging Stock 1Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 10Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 7Co -- 2Mo -- 1.3W -- 0.1V -- (0.28 -- 0.32C) Vacuum Induction Melted,
+    Vacuum Arc Remelted, Normalized And Annealed Precipitation Hardenable
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Bars And Forgings And Forging Stock 1Cr - 10Ni - 7Co - 2Mo - 1.3W
+    - 0.1V - (0.28 - 0.32C) Vacuum Induction Melted, Vacuum Arc Remelted, Normalized
+    And Annealed Precipitation Hardenable
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-and-forgings-and-forging-stock-1cr-10ni-7co-2mo-1-3w-0-1v-0-28-0-32c-vacuum-induction-melted-vacuum-arc-remelted-normalized-and-annealed-precipitation-hardenable
+docidentifier:
+- content: SAE AMS 6516C:2021
+  type: BSI
+  primary: true
+docnumber: '6516'
+date:
+- type: published
+  from: '2021-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 6516C

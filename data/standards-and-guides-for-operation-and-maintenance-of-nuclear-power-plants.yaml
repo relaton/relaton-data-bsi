@@ -1,0 +1,58 @@
+---
+id: ASMEOMSG2007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standards and Guides for Operation and Maintenance of Nuclear Power Plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Standards and Guides for Operation and Maintenance of Nuclear Power Plants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standards-and-guides-for-operation-and-maintenance-of-nuclear-power-plants
+docidentifier:
+- content: ASME OM-S/G:2007
+  type: BSI
+  primary: true
+docnumber: '2007'
+date:
+- type: published
+  from: '2007-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ASME OM-S/G

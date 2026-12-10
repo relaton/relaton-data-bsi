@@ -1,0 +1,65 @@
+---
+id: ISO2028332006AMD12016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical vibration. Measurement of vibration on ships
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pre-installation vibration measurement of shipboard equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration. Measurement of vibration on ships - Pre-installation
+    vibration measurement of shipboard equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-vibration-measurement-of-vibration-on-ships-pre-installation-vibration-measurement-of-shipboard-equipment-2
+docidentifier:
+- content: ISO 20283-3:2006/AMD 1:2016
+  type: BSI
+  primary: true
+docnumber: '20283'
+date:
+- type: published
+  from: '2016-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: 2006/AMD 1
+      content: ISO 20283-3

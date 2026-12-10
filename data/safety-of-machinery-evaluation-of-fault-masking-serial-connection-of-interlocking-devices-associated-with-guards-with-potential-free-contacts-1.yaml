@@ -1,0 +1,60 @@
+---
+id: ISOTR241192015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery. Evaluation of fault masking serial connection of interlocking
+    devices associated with guards with potential free contacts
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery. Evaluation of fault masking serial connection of interlocking
+    devices associated with guards with potential free contacts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-of-machinery-evaluation-of-fault-masking-serial-connection-of-interlocking-devices-associated-with-guards-with-potential-free-contacts-1
+docidentifier:
+- content: ISO/TR 24119:2015
+  type: BSI
+  primary: true
+docnumber: '24119'
+date:
+- type: published
+  from: '2015-11-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO/TR 24119

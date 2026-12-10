@@ -1,0 +1,79 @@
+---
+id: 2630510689DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 61400-12-6 Ed.2.0 Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 12-6: Measurement based nacelle transfer function of electricity
+    producing wind turbines'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Draft BS EN 61400-12-6 Ed.2.0 Wind energy generation systems - Part 12-6:
+    Measurement based nacelle transfer function of electricity producing wind turbines'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-61400-12-6-ed-2-0-wind-energy-generation-systems-part-12-6-measurement-based-nacelle-transfer-function-of-electricity-producing-wind-turbines
+docidentifier:
+- content: 26/30510689 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - project_number:
+      content: 26/30510689 DC

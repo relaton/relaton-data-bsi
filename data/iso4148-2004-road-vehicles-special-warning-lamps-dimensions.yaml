@@ -1,0 +1,66 @@
+---
+id: ISO41482004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4148 : 2004 Road Vehicles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Special warning lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO4148 : 2004 Road Vehicles - Special warning lamps - Dimensions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4148-2004-road-vehicles-special-warning-lamps-dimensions
+docidentifier:
+- content: ISO 4148:2004
+  type: BSI
+  primary: true
+docnumber: '4148'
+date:
+- type: published
+  from: '2004-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 4148

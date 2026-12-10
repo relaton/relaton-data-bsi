@@ -1,0 +1,64 @@
+---
+id: ISO1520222020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Workplace air. Determination of metals and metalloids in airborne particulate
+    matter by inductively coupled plasma atomic emission spectrometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sample preparation
+  type: title-main
+- language: en
+  script: Latn
+  content: Workplace air. Determination of metals and metalloids in airborne particulate
+    matter by inductively coupled plasma atomic emission spectrometry - Sample preparation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/workplace-air-determination-of-metals-and-metalloids-in-airborne-particulate-matter-by-inductively-coupled-plasma-atomic-emission-spectrometry-sample-preparation-3
+docidentifier:
+- content: ISO 15202-2:2020
+  type: BSI
+  primary: true
+docnumber: '15202'
+date:
+- type: published
+  from: '2020-05-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 15202-2

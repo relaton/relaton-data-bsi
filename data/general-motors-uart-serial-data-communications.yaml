@@ -1,0 +1,58 @@
+---
+id: SAEJ2740_2019052019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General Motors Uart Serial Data Communications
+  type: title-main
+- language: en
+  script: Latn
+  content: General Motors Uart Serial Data Communications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/general-motors-uart-serial-data-communications
+docidentifier:
+- content: SAE J2740_201905:2019
+  type: BSI
+  primary: true
+docnumber: '2740'
+date:
+- type: published
+  from: '2019-05-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE J2740_201905

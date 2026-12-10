@@ -1,0 +1,62 @@
+---
+id: ISO913621999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 9136-2 Abrasive microgrits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of bulk density
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 9136-2 Abrasive microgrits - Determination of bulk density
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-9136-2-abrasive-microgrits-determination-of-bulk-density
+docidentifier:
+- content: ISO 9136-2:1999
+  type: BSI
+  primary: true
+docnumber: '9136'
+date:
+- type: published
+  from: '1999-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 9136-2

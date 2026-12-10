@@ -1,0 +1,67 @@
+---
+id: ISO68652000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 6865 Animal feeding stuffs
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of crude fibre content
+  type: title-main
+- language: en
+  script: Latn
+  content: Method with intermediate filtration
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 6865 Animal feeding stuffs - Determination of crude fibre content -
+    Method with intermediate filtration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-6865-animal-feeding-stuffs-determination-of-crude-fibre-content-method-with-intermediate-filtration
+docidentifier:
+- content: ISO 6865:2000
+  type: BSI
+  primary: true
+docnumber: '6865'
+date:
+- type: published
+  from: '2000-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 6865

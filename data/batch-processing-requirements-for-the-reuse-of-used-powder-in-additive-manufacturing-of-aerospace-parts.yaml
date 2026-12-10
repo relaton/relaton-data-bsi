@@ -1,0 +1,62 @@
+---
+id: SAEAMS70312022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Batch Processing Requirements For The Reuse Of Used Powder In Additive
+    Manufacturing Of Aerospace Parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Batch Processing Requirements For The Reuse Of Used Powder In Additive
+    Manufacturing Of Aerospace Parts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/batch-processing-requirements-for-the-reuse-of-used-powder-in-additive-manufacturing-of-aerospace-parts
+docidentifier:
+- content: SAE AMS 7031:2022
+  type: BSI
+  primary: true
+docnumber: '7031'
+date:
+- type: published
+  from: '2022-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  - code: 49.025.01
+    text: Materials for aerospace construction in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 7031

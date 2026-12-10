@@ -1,0 +1,67 @@
+---
+id: SAEAMS4207D2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy Sheet, Alclad, 5.7Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.2Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.6Cu -- 0.22Cr (7475-T61), Solution And Precipitation Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy Sheet, Alclad, 5.7Zn - 2.2Mg - 1.6Cu - 0.22Cr (7475-T61),
+    Solution And Precipitation Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-sheet-alclad-5-7zn-2-2mg-1-6cu-0-22cr-7475-t61-solution-and-precipitation-heat-treated
+docidentifier:
+- content: SAE AMS 4207D:2024
+  type: BSI
+  primary: true
+docnumber: '4207'
+date:
+- type: published
+  from: '2024-06-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4207D

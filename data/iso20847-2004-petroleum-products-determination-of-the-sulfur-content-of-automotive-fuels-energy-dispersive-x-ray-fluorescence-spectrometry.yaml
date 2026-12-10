@@ -1,0 +1,69 @@
+---
+id: ISO208472004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO20847 : 2004 Petroleum products'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the sulfur content of automotive fuels
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy-dispersive X-ray fluorescence spectrometry
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO20847 : 2004 Petroleum products - Determination of the sulfur content
+    of automotive fuels - Energy-dispersive X-ray fluorescence spectrometry'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso20847-2004-petroleum-products-determination-of-the-sulfur-content-of-automotive-fuels-energy-dispersive-x-ray-fluorescence-spectrometry
+docidentifier:
+- content: ISO 20847:2004
+  type: BSI
+  primary: true
+docnumber: '20847'
+date:
+- type: published
+  from: '2004-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 20847

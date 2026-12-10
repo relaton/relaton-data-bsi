@@ -1,0 +1,62 @@
+---
+id: ISO176282015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Geothermal testing. Determination
+    of thermal conductivity of soil and rock using a borehole heat exchanger
+  type: title-main
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Geothermal testing. Determination
+    of thermal conductivity of soil and rock using a borehole heat exchanger
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geotechnical-investigation-and-testing-geothermal-testing-determination-of-thermal-conductivity-of-soil-and-rock-using-a-borehole-heat-exchanger-1
+docidentifier:
+- content: ISO 17628:2015
+  type: BSI
+  primary: true
+docnumber: '17628'
+date:
+- type: published
+  from: '2015-07-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.20
+    text: Physical properties of soils
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 17628

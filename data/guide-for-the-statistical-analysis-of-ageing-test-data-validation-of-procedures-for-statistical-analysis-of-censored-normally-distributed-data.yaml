@@ -1,0 +1,80 @@
+---
+id: PDIECTR6049322010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for the statistical analysis of ageing test data
+  type: title-intro
+- language: en
+  script: Latn
+  content: Validation of procedures for statistical analysis of censored normally
+    distributed data
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for the statistical analysis of ageing test data - Validation of
+    procedures for statistical analysis of censored normally distributed data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guide-for-the-statistical-analysis-of-ageing-test-data-validation-of-procedures-for-statistical-analysis-of-censored-normally-distributed-data
+docidentifier:
+- content: PD IEC TR 60493-2:2010
+  type: BSI
+  primary: true
+docnumber: '60493'
+date:
+- type: published
+  from: '2016-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: PD IEC/TR 60493-2

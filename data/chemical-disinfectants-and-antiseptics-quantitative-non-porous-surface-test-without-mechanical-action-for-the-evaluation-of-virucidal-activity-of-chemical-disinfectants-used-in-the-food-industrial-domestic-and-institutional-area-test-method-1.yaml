@@ -1,0 +1,82 @@
+---
+id: BSEN179152025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Chemical disinfectants and antiseptics. Quantitative non-porous surface
+    test without mechanical action for the evaluation of virucidal activity of chemical
+    disinfectants used in the food, industrial, domestic and institutional area. Test
+    method…
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical disinfectants and antiseptics. Quantitative non-porous surface
+    test without mechanical action for the evaluation of virucidal activity of chemical
+    disinfectants used in the food, industrial, domestic and institutional area. Test
+    method…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/chemical-disinfectants-and-antiseptics-quantitative-non-porous-surface-test-without-mechanical-action-for-the-evaluation-of-virucidal-activity-of-chemical-disinfectants-used-in-the-food-industrial-domestic-and-institutional-area-test-method-1
+docidentifier:
+- content: BS EN 17915:2025
+  type: BSI
+  primary: true
+docnumber: '17915'
+date:
+- type: published
+  from: '2025-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.080.20
+    text: Disinfectants and antiseptics
+  - code: 71.100.35
+    text: Chemicals for industrial and domestic disinfection purposes
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: BS EN 17915

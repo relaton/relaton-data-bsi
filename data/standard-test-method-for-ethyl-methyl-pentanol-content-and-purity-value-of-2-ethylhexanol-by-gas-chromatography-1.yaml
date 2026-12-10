@@ -1,0 +1,61 @@
+---
+id: ASTMD5008072012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Ethyl Methyl Pentanol Content and Purity Value
+    of 2-Ethylhexanol By Gas Chromatography
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Ethyl Methyl Pentanol Content and Purity Value
+    of 2-Ethylhexanol By Gas Chromatography
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-ethyl-methyl-pentanol-content-and-purity-value-of-2-ethylhexanol-by-gas-chromatography-1
+docidentifier:
+- content: ASTM D5008 - 07(2012)
+  type: BSI
+  primary: true
+docnumber: '5008'
+date:
+- type: published
+  from: '2012-01-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.080.60
+    text: Alcohols. Ethers
+  - code: 87.060.30
+    text: Solvents
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5008 - 07(2012)

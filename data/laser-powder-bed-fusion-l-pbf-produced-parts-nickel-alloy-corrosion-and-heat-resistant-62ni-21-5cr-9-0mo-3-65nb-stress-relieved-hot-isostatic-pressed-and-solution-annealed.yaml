@@ -1,0 +1,69 @@
+---
+id: SAEAMS7000A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Laser-Powder Bed Fusion (L-Pbf) Produced Parts, Nickel Alloy, Corrosion-
+    And Heat-Resistant, 62Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 21.5Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 9.0Mo -- 3.65Nb Stress Relieved, Hot Isostatic Pressed And Solution Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Laser-Powder Bed Fusion (L-Pbf) Produced Parts, Nickel Alloy, Corrosion-
+    And Heat-Resistant, 62Ni - 21.5Cr - 9.0Mo - 3.65Nb Stress Relieved, Hot Isostatic
+    Pressed And Solution Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/laser-powder-bed-fusion-l-pbf-produced-parts-nickel-alloy-corrosion-and-heat-resistant-62ni-21-5cr-9-0mo-3-65nb-stress-relieved-hot-isostatic-pressed-and-solution-annealed
+docidentifier:
+- content: SAE AMS 7000A:2022
+  type: BSI
+  primary: true
+docnumber: '7000'
+date:
+- type: published
+  from: '2022-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 7000A

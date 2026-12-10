@@ -1,0 +1,58 @@
+---
+id: SAEJ485_2016112016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Holes In Bolt And Screw Shanks And Slots In Nuts For Cotter Pins
+  type: title-main
+- language: en
+  script: Latn
+  content: Holes In Bolt And Screw Shanks And Slots In Nuts For Cotter Pins
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/holes-in-bolt-and-screw-shanks-and-slots-in-nuts-for-cotter-pins
+docidentifier:
+- content: SAE J485_201611:2016
+  type: BSI
+  primary: true
+docnumber: '485'
+date:
+- type: published
+  from: '2013-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE J485_201611

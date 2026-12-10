@@ -1,0 +1,80 @@
+---
+id: PDIECTS6296632021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical structures for electrical and electronic equipment. Aisle containment
+    for it cabinets
+  type: title-intro
+- language: en
+  script: Latn
+  content: Aspects of operational and personal safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical structures for electrical and electronic equipment. Aisle containment
+    for it cabinets - Aspects of operational and personal safety
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-structures-for-electrical-and-electronic-equipment-aisle-containment-for-it-cabinets-aspects-of-operational-and-personal-safety
+docidentifier:
+- content: PD IEC TS 62966-3:2021
+  type: BSI
+  primary: true
+docnumber: '62966'
+date:
+- type: published
+  from: '2021-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD IEC TS 62966-3

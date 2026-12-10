@@ -1,0 +1,80 @@
+---
+id: BSENIEC6014342024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Series capacitors for power systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thyristor controlled series capacitors
+  type: title-main
+- language: en
+  script: Latn
+  content: Series capacitors for power systems - Thyristor controlled series capacitors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/series-capacitors-for-power-systems-thyristor-controlled-series-capacitors-1
+docidentifier:
+- content: BS EN IEC 60143-4:2024
+  type: BSI
+  primary: true
+docnumber: '60143'
+date:
+- type: published
+  from: '2024-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: BS EN IEC 60143-4

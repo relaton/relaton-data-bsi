@@ -1,0 +1,63 @@
+---
+id: ISO1843422019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Condition monitoring and diagnostics of machine systems. Thermography
+  type: title-intro
+- language: en
+  script: Latn
+  content: Image interpretation and diagnostics
+  type: title-main
+- language: en
+  script: Latn
+  content: Condition monitoring and diagnostics of machine systems. Thermography -
+    Image interpretation and diagnostics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/condition-monitoring-and-diagnostics-of-machine-systems-thermography-image-interpretation-and-diagnostics-1
+docidentifier:
+- content: ISO 18434-2:2019
+  type: BSI
+  primary: true
+docnumber: '18434'
+date:
+- type: published
+  from: '2019-03-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 18434-2

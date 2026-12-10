@@ -1,0 +1,84 @@
+---
+id: 1930390161DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 61076-8-106. Connectors for Electrical and Electronic Equipment.
+    Product Requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 8-106. Power connectors. Detail specification for 2 pole push-pull
+    and snap locking rectangular connectors with fuses, for rated voltage of…
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 61076-8-106. Connectors for Electrical and Electronic Equipment.
+    Product Requirements - Part 8-106. Power connectors. Detail specification for
+    2 pole push-pull and snap locking rectangular connectors with fuses, for rated
+    voltage of…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-61076-8-106-connectors-for-electrical-and-electronic-equipment-product-requirements-part-8-106-power-connectors-detail-specification-for-2-pole-push-pull-and-snap-locking-rectangular-connectors-with-fuses-for-rated-voltage-of
+docidentifier:
+- content: 19/30390161 DC
+  type: BSI
+  primary: true
+docnumber: '19'
+date:
+- type: published
+  from: '2019-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - project_number:
+      content: 19/30390161 DC

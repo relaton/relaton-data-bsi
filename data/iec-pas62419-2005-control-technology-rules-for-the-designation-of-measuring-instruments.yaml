@@ -1,0 +1,67 @@
+---
+id: IECPAS624192005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC/PAS62419 : 2005 Control Technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rules for the designation of measuring instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC/PAS62419 : 2005 Control Technology - Rules for the designation of
+    measuring instruments'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-pas62419-2005-control-technology-rules-for-the-designation-of-measuring-instruments
+docidentifier:
+- content: IEC PAS 62419:2005
+  type: BSI
+  primary: true
+docnumber: '62419'
+date:
+- type: published
+  from: '2005-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: '01.060'
+    text: Quantities and units
+  - code: '17.020'
+    text: Metrology and measurement in general
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: IEC PAS 62419

@@ -1,0 +1,76 @@
+---
+id: BSEN455012015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metrological aspects of non-automatic weighing instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Metrological aspects of non-automatic weighing instruments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/metrological-aspects-of-non-automatic-weighing-instruments
+docidentifier:
+- content: BS EN 45501:2015
+  type: BSI
+  primary: true
+docnumber: '45501'
+date:
+- type: published
+  from: '2015-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.060'
+    text: Measurement of volume, mass, density, viscosity
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: BS EN 45501

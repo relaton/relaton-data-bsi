@@ -1,0 +1,64 @@
+---
+id: ISO429611984
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manganese ores. Sampling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Increment sampling
+  type: title-main
+- language: en
+  script: Latn
+  content: Manganese ores. Sampling - Increment sampling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/manganese-ores-sampling-increment-sampling
+docidentifier:
+- content: ISO 4296-1:1984
+  type: BSI
+  primary: true
+docnumber: '4296'
+date:
+- type: published
+  from: '1984-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.060.20
+    text: Manganese ores
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1984'
+      content: ISO 4296-1

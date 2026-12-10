@@ -1,0 +1,58 @@
+---
+id: SAEMA144892015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clamp, Loop, Metal, Plain, Support, Aircraft, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Clamp, Loop, Metal, Plain, Support, Aircraft, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/clamp-loop-metal-plain-support-aircraft-metric-1
+docidentifier:
+- content: SAE MA 14489:2015
+  type: BSI
+  primary: true
+docnumber: '14489'
+date:
+- type: published
+  from: '1994-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 14489

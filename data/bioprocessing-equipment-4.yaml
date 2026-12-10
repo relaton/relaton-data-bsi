@@ -1,0 +1,58 @@
+---
+id: ASMEBPEAddendaA2004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bioprocessing equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Bioprocessing equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bioprocessing-equipment-4
+docidentifier:
+- content: ASME BPE Addenda A:2004
+  type: BSI
+  primary: true
+docnumber: '2004'
+date:
+- type: published
+  from: '2005-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ASME BPE Addenda A

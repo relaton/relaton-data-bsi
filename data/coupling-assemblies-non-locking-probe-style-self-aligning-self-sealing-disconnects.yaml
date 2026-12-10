@@ -1,0 +1,60 @@
+---
+id: SAEAS4251A2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coupling Assemblies, Non-Locking Probe Style, Self-Aligning, Self-Sealing
+    Disconnects
+  type: title-main
+- language: en
+  script: Latn
+  content: Coupling Assemblies, Non-Locking Probe Style, Self-Aligning, Self-Sealing
+    Disconnects
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/coupling-assemblies-non-locking-probe-style-self-aligning-self-sealing-disconnects
+docidentifier:
+- content: SAE AS 4251A:2025
+  type: BSI
+  primary: true
+docnumber: '4251'
+date:
+- type: published
+  from: '2025-04-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AS 4251A

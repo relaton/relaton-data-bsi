@@ -1,0 +1,64 @@
+---
+id: IEC600505411990
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: Printed circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary - Printed circuits
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-electrotechnical-vocabulary-printed-circuits
+docidentifier:
+- content: IEC 60050-541:1990
+  type: BSI
+  primary: true
+docnumber: '60050'
+date:
+- type: published
+  from: '1990-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.31
+    text: Electronics (Vocabularies)
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - project_number:
+      origyr: '1990'
+      content: IEC 60050-541

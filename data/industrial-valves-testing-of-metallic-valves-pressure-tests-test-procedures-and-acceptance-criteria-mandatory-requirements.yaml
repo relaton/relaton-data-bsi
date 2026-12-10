@@ -1,0 +1,79 @@
+---
+id: BSEN1226612012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial valves. Testing of metallic valves
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pressure tests, test procedures and acceptance criteria. Mandatory requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial valves. Testing of metallic valves - Pressure tests, test procedures
+    and acceptance criteria. Mandatory requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-valves-testing-of-metallic-valves-pressure-tests-test-procedures-and-acceptance-criteria-mandatory-requirements
+docidentifier:
+- content: BS EN 12266-1:2012
+  type: BSI
+  primary: true
+docnumber: '12266'
+date:
+- type: published
+  from: '2012-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.060.01
+    text: Valves in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS EN 12266-1

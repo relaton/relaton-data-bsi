@@ -1,0 +1,58 @@
+---
+id: ISO158722017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. UNJ threads. Gauging
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. UNJ threads. Gauging
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-unj-threads-gauging-2
+docidentifier:
+- content: ISO 15872:2017
+  type: BSI
+  primary: true
+docnumber: '15872'
+date:
+- type: published
+  from: '2017-03-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.10
+    text: Screw threads
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 15872

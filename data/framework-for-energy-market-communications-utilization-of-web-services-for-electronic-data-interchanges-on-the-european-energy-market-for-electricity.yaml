@@ -1,0 +1,64 @@
+---
+id: IECTS623255042015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Utilization of web services for electronic data interchanges on the European
+    energy market for electricity
+  type: title-main
+- language: en
+  script: Latn
+  content: Framework for energy market communications - Utilization of web services
+    for electronic data interchanges on the European energy market for electricity
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/framework-for-energy-market-communications-utilization-of-web-services-for-electronic-data-interchanges-on-the-european-energy-market-for-electricity
+docidentifier:
+- content: IEC TS 62325-504:2015
+  type: BSI
+  primary: true
+docnumber: '62325'
+date:
+- type: published
+  from: '2015-05-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: IEC TS 62325-504

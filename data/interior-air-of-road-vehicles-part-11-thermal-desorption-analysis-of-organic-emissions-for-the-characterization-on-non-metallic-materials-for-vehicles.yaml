@@ -1,0 +1,65 @@
+---
+id: ISO12219112025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interior air of road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 11: Thermal desorption analysis of organic emissions for the characterization on non-metallic materials for vehicles"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Interior air of road vehicles — - Part 11: Thermal desorption analysis
+    of organic emissions for the characterization on non-metallic materials for vehicles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/interior-air-of-road-vehicles-part-11-thermal-desorption-analysis-of-organic-emissions-for-the-characterization-on-non-metallic-materials-for-vehicles
+docidentifier:
+- content: ISO 12219-11:2025
+  type: BSI
+  primary: true
+docnumber: '12219'
+date:
+- type: published
+  from: '2025-05-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 12219-11

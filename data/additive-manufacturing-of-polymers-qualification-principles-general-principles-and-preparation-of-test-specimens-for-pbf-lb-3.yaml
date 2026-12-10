@@ -1,0 +1,79 @@
+---
+id: BSENISOASTM5293612023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing of polymers. Qualification principles
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles and preparation of test specimens for PBF-LB
+  type: title-main
+- language: en
+  script: Latn
+  content: Additive manufacturing of polymers. Qualification principles - General
+    principles and preparation of test specimens for PBF-LB
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/additive-manufacturing-of-polymers-qualification-principles-general-principles-and-preparation-of-test-specimens-for-pbf-lb-3
+docidentifier:
+- content: BS EN ISO/ASTM 52936-1:2023
+  type: BSI
+  primary: true
+docnumber: '52936'
+date:
+- type: published
+  from: '2023-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS EN ISO/ASTM 52936-1

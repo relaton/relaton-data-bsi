@@ -1,0 +1,76 @@
+---
+id: BSISO175062022A12025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. COLLADA<sup>TM</sup> digital
+    asset schema specification for 3D visualization of industrial data
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. COLLADA<sup>TM</sup> digital
+    asset schema specification for 3D visualization of industrial data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-collada-sup-tm-sup-digital-asset-schema-specification-for-3d-visualization-of-industrial-data
+docidentifier:
+- content: BS ISO 17506:2022+A1:2025
+  type: BSI
+  primary: true
+docnumber: '17506'
+date:
+- type: published
+  from: '2025-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: 2022+A1
+      content: BS ISO 17506

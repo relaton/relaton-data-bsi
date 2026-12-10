@@ -1,0 +1,55 @@
+---
+id: SAEJ2332_2013072013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Marking Of Rubber Parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Marking Of Rubber Parts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/marking-of-rubber-parts
+docidentifier:
+- content: SAE J2332_201307:2013
+  type: BSI
+  primary: true
+docnumber: '2332'
+date:
+- type: published
+  from: '2013-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE J2332_201307

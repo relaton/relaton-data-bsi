@@ -1,0 +1,71 @@
+---
+id: IEC60728712003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, Sound signals and interactive services
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-1: Hybrid Fibre coax outside plant. Status monitoring. Physical
+    (PHY) layer specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, Sound signals and interactive services
+    - Part 7-1: Hybrid Fibre coax outside plant. Status monitoring. Physical (PHY)
+    layer specification'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cable-networks-for-television-signals-sound-signals-and-interactive-services-part-7-1-hybrid-fibre-coax-outside-plant-status-monitoring-physical-phy-layer-specification
+docidentifier:
+- content: IEC 60728-7-1:2003
+  type: BSI
+  primary: true
+docnumber: '60728'
+date:
+- type: published
+  from: '2003-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.040.01
+    text: Telecommunication systems in general
+  - code: 33.040.40
+    text: Data communication networks
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  - code: 35.100.10
+    text: Physical layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: IEC 60728-7-1

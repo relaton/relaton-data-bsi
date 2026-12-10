@@ -1,0 +1,63 @@
+---
+id: SAEJ2280_2021122021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ship Systems And Equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Selection And Identification Guidance
+  type: title-part
+- language: en
+  script: Latn
+  content: Ship Systems And Equipment - Fasteners - Selection And Identification Guidance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ship-systems-and-equipment-fasteners-selection-and-identification-guidance
+docidentifier:
+- content: SAE J2280_202112:2021
+  type: BSI
+  primary: true
+docnumber: '2280'
+date:
+- type: published
+  from: '2021-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J2280_202112

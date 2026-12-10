@@ -1,0 +1,64 @@
+---
+id: ISO720332011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire extinguishing media. Foam concentrates
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for low-expansion foam concentrates for top application to
+    water-miscible liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire extinguishing media. Foam concentrates - Specification for low-expansion
+    foam concentrates for top application to water-miscible liquids
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-extinguishing-media-foam-concentrates-specification-for-low-expansion-foam-concentrates-for-top-application-to-water-miscible-liquids-1
+docidentifier:
+- content: ISO 7203-3:2011
+  type: BSI
+  primary: true
+docnumber: '7203'
+date:
+- type: published
+  from: '2011-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 7203-3

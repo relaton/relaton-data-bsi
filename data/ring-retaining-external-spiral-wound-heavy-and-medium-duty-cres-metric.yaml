@@ -1,0 +1,64 @@
+---
+id: SAEMA4016A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ring, Retaining
+  type: title-intro
+- language: en
+  script: Latn
+  content: External, Spiral Wound, Heavy And Medium Duty Cres, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Ring, Retaining - External, Spiral Wound, Heavy And Medium Duty Cres, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ring-retaining-external-spiral-wound-heavy-and-medium-duty-cres-metric
+docidentifier:
+- content: SAE MA 4016A:2018
+  type: BSI
+  primary: true
+docnumber: '4016'
+date:
+- type: published
+  from: '1991-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE MA 4016A

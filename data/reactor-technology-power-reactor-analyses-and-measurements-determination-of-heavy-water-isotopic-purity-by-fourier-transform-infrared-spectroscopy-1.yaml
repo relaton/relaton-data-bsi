@@ -1,0 +1,60 @@
+---
+id: ISO234682021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reactor technology. Power reactor analyses and measurements. Determination
+    of heavy water isotopic purity by Fourier transform infrared spectroscopy
+  type: title-main
+- language: en
+  script: Latn
+  content: Reactor technology. Power reactor analyses and measurements. Determination
+    of heavy water isotopic purity by Fourier transform infrared spectroscopy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reactor-technology-power-reactor-analyses-and-measurements-determination-of-heavy-water-isotopic-purity-by-fourier-transform-infrared-spectroscopy-1
+docidentifier:
+- content: ISO 23468:2021
+  type: BSI
+  primary: true
+docnumber: '23468'
+date:
+- type: published
+  from: '2021-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.10
+    text: Reactor engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 23468

@@ -1,0 +1,66 @@
+---
+id: ISO2410242013Amd12017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Communications access for land mobiles (CALM).
+    ITS station management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Station-internal management communications
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Communications access for land mobiles (CALM).
+    ITS station management - Station-internal management communications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-communications-access-for-land-mobiles-calm-its-station-management-station-internal-management-communications-1
+docidentifier:
+- content: ISO 24102-4:2013/Amd 1:2017
+  type: BSI
+  primary: true
+docnumber: '24102'
+date:
+- type: published
+  from: '2017-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: 2013/Amd 1
+      content: ISO 24102-4

@@ -1,0 +1,67 @@
+---
+id: SAEAMS4118M2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Rolled Or Cold Finished Bars, Rods, And Wire 4.0Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.70Mn
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.60Mg -- 0.50Si (2017; -T4, -T451) Solution Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Rolled Or Cold Finished Bars, Rods, And Wire 4.0Cu - 0.70Mn
+    - 0.60Mg - 0.50Si (2017; -T4, -T451) Solution Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-rolled-or-cold-finished-bars-rods-and-wire-4-0cu-0-70mn-0-60mg-0-50si-2017-t4-t451-solution-heat-treated
+docidentifier:
+- content: SAE AMS 4118M:2022
+  type: BSI
+  primary: true
+docnumber: '4118'
+date:
+- type: published
+  from: '2022-07-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4118M

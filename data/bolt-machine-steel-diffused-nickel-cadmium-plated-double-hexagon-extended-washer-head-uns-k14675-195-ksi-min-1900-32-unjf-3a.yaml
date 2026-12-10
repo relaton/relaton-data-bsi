@@ -1,0 +1,64 @@
+---
+id: SAEAS9208C2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Machine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Steel, Diffused Nickel-Cadmium Plated, Double Hexagon Extended Washer Head,
+    Uns K14675, 195 Ksi Min, .1900-32 Unjf-3A
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Machine - Steel, Diffused Nickel-Cadmium Plated, Double Hexagon Extended
+    Washer Head, Uns K14675, 195 Ksi Min, .1900-32 Unjf-3A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-machine-steel-diffused-nickel-cadmium-plated-double-hexagon-extended-washer-head-uns-k14675-195-ksi-min-1900-32-unjf-3a
+docidentifier:
+- content: SAE AS 9208C:2015
+  type: BSI
+  primary: true
+docnumber: '9208'
+date:
+- type: published
+  from: '2015-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AS 9208C

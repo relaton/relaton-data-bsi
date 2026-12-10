@@ -1,0 +1,67 @@
+---
+id: ISO58001987Cor12001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO5800 CORRIGENDUM Photography
+  type: title-intro
+- language: en
+  script: Latn
+  content: Colour negative films for still photography
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of ISO speed
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO5800 CORRIGENDUM Photography - Colour negative films for still photography
+    - Determination of ISO speed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso5800-corrigendum-photography-colour-negative-films-for-still-photography-determination-of-iso-speed
+docidentifier:
+- content: ISO 5800:1987/Cor 1:2001
+  type: BSI
+  primary: true
+docnumber: '5800'
+date:
+- type: published
+  from: '2001-06-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: 1987/Cor 1
+      content: ISO 5800

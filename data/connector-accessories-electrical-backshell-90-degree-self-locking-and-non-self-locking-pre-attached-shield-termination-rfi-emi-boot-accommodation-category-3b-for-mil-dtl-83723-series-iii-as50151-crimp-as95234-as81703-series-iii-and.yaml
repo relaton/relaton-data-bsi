@@ -1,0 +1,64 @@
+---
+id: SAEAS85049111D2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connector Accessories, Electrical Backshell, 90 Degree, Self Locking And
+    Non-Self Locking, Pre-Attached Shield Termination (Rfi/Emi), Boot Accommodation,
+    Category 3B (For Mil-Dtl-83723 Series Iii, As50151 Crimp, As95234, As81703 Series
+    Iii, And…
+  type: title-main
+- language: en
+  script: Latn
+  content: Connector Accessories, Electrical Backshell, 90 Degree, Self Locking And
+    Non-Self Locking, Pre-Attached Shield Termination (Rfi/Emi), Boot Accommodation,
+    Category 3B (For Mil-Dtl-83723 Series Iii, As50151 Crimp, As95234, As81703 Series
+    Iii, And…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connector-accessories-electrical-backshell-90-degree-self-locking-and-non-self-locking-pre-attached-shield-termination-rfi-emi-boot-accommodation-category-3b-for-mil-dtl-83723-series-iii-as50151-crimp-as95234-as81703-series-iii-and
+docidentifier:
+- content: SAE AS 85049/111D:2021
+  type: BSI
+  primary: true
+docnumber: '85049'
+date:
+- type: published
+  from: '2016-11-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 85049/111D

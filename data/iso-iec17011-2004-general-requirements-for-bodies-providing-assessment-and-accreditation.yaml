@@ -1,0 +1,60 @@
+---
+id: ISOIEC170112004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC17011 : 2004 General requirements for bodies providing assessment
+    and accreditation'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC17011 : 2004 General requirements for bodies providing assessment
+    and accreditation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec17011-2004-general-requirements-for-bodies-providing-assessment-and-accreditation
+docidentifier:
+- content: ISO/IEC 17011:2004
+  type: BSI
+  primary: true
+docnumber: '17011'
+date:
+- type: published
+  from: '2004-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/IEC 17011

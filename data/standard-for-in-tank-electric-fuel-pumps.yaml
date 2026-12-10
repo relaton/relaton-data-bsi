@@ -1,0 +1,58 @@
+---
+id: SAEUSCAR1312020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard For In-Tank Electric Fuel Pumps
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard For In-Tank Electric Fuel Pumps
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-for-in-tank-electric-fuel-pumps
+docidentifier:
+- content: SAE USCAR 13-1:2020
+  type: BSI
+  primary: true
+docnumber: '13'
+date:
+- type: published
+  from: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE USCAR 13-1

@@ -1,0 +1,61 @@
+---
+id: ASTME13616A
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Behavior of Materials in a Vertical Tube Furnace
+    at 750°C
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Behavior of Materials in a Vertical Tube Furnace
+    at 750°C
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-behavior-of-materials-in-a-vertical-tube-furnace-at-750-c
+docidentifier:
+- content: ASTM E136 - 16A
+  type: BSI
+  primary: true
+docnumber: '136'
+date:
+- type: published
+  from: '2016-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  - code: 91.100.01
+    text: Construction materials in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM E136 - 16A

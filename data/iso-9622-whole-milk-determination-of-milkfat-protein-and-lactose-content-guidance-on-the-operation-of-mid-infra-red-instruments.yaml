@@ -1,0 +1,67 @@
+---
+id: ISO96221999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 9622 Whole milk
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of milkfat, protein and lactose content
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance on the operation of mid-infra-red instruments
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 9622 Whole milk - Determination of milkfat, protein and lactose content
+    - Guidance on the operation of mid-infra-red instruments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-9622-whole-milk-determination-of-milkfat-protein-and-lactose-content-guidance-on-the-operation-of-mid-infra-red-instruments
+docidentifier:
+- content: ISO 9622:1999
+  type: BSI
+  primary: true
+docnumber: '9622'
+date:
+- type: published
+  from: '1999-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 9622

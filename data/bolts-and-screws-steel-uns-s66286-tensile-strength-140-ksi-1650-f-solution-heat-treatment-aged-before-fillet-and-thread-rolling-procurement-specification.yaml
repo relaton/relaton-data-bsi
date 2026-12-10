@@ -1,0 +1,60 @@
+---
+id: SAEAS4959A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolts And Screws, Steel, Uns S66286 Tensile Strength 140 Ksi 1650 °F Solution
+    Heat Treatment Aged Before Fillet And Thread Rolling Procurement Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolts And Screws, Steel, Uns S66286 Tensile Strength 140 Ksi 1650 °F Solution
+    Heat Treatment Aged Before Fillet And Thread Rolling Procurement Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolts-and-screws-steel-uns-s66286-tensile-strength-140-ksi-1650-f-solution-heat-treatment-aged-before-fillet-and-thread-rolling-procurement-specification
+docidentifier:
+- content: SAE AS 4959A:2018
+  type: BSI
+  primary: true
+docnumber: '4959'
+date:
+- type: published
+  from: '2018-01-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 4959A

@@ -1,0 +1,76 @@
+---
+id: PDCENTS168682015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ambient air. Sampling and analysis of airborne pollen grains and fungal
+    spores for allergy networks. Volumetric Hirst method
+  type: title-main
+- language: en
+  script: Latn
+  content: Ambient air. Sampling and analysis of airborne pollen grains and fungal
+    spores for allergy networks. Volumetric Hirst method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ambient-air-sampling-and-analysis-of-airborne-pollen-grains-and-fungal-spores-for-allergy-networks-volumetric-hirst-method
+docidentifier:
+- content: PD CEN/TS 16868:2015
+  type: BSI
+  primary: true
+docnumber: '16868'
+date:
+- type: published
+  from: '2015-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: PD CEN/TS 16868

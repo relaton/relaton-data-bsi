@@ -1,0 +1,65 @@
+---
+id: ISO85901985
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 15880 Binders for paints and varnishes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of MEQ value of water- dilutable binders
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 15880 Binders for paints and varnishes - Determination of MEQ value
+    of water- dilutable binders
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-15880-binders-for-paints-and-varnishes-determination-of-meq-value-of-water-dilutable-binders
+docidentifier:
+- content: ISO 8590:1985
+  type: BSI
+  primary: true
+docnumber: '8590'
+date:
+- type: published
+  from: '2000-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  - code: 87.060.20
+    text: Binders
+  structuredidentifier:
+  - project_number:
+      origyr: '1985'
+      content: ISO 8590

@@ -1,0 +1,67 @@
+---
+id: ISO157362006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15736 : 2006 Ships and marine technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pyrotechnic life-saving appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing, inspection and marking of production units
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15736 : 2006 Ships and marine technology - Pyrotechnic life-saving
+    appliances - Testing, inspection and marking of production units'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15736-2006-ships-and-marine-technology-pyrotechnic-life-saving-appliances-testing-inspection-and-marking-of-production-units
+docidentifier:
+- content: ISO 15736:2006
+  type: BSI
+  primary: true
+docnumber: '15736'
+date:
+- type: published
+  from: '2006-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 15736

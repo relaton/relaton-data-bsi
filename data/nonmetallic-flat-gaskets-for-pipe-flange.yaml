@@ -1,0 +1,58 @@
+---
+id: ASMEB16212005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: nonmetallic flat gaskets for pipe flange
+  type: title-main
+- language: en
+  script: Latn
+  content: nonmetallic flat gaskets for pipe flange
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nonmetallic-flat-gaskets-for-pipe-flange
+docidentifier:
+- content: ASME B16.21:2005
+  type: BSI
+  primary: true
+docnumber: '16'
+date:
+- type: published
+  from: '2005-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ASME B16.21

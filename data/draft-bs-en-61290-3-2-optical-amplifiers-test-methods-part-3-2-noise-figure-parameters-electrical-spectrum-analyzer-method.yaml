@@ -1,0 +1,82 @@
+---
+id: 2530516175DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 61290-3-2 Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-2: Noise figure parameters -- Electrical spectrum analyzer method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Draft BS EN 61290-3-2 Optical amplifiers - Test methods - Part 3-2: Noise
+    figure parameters - Electrical spectrum analyzer method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-61290-3-2-optical-amplifiers-test-methods-part-3-2-noise-figure-parameters-electrical-spectrum-analyzer-method
+docidentifier:
+- content: 25/30516175 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - project_number:
+      content: 25/30516175 DC

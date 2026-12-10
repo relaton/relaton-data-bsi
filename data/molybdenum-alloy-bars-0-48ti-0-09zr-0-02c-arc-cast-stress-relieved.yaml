@@ -1,0 +1,63 @@
+---
+id: SAEAMS7819F2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Molybdenum Alloy Bars, 0.48Ti
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.09Zr
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.02C, Arc Cast, Stress Relieved
+  type: title-part
+- language: en
+  script: Latn
+  content: Molybdenum Alloy Bars, 0.48Ti - 0.09Zr - 0.02C, Arc Cast, Stress Relieved
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/molybdenum-alloy-bars-0-48ti-0-09zr-0-02c-arc-cast-stress-relieved
+docidentifier:
+- content: SAE AMS 7819F:2025
+  type: BSI
+  primary: true
+docnumber: '7819'
+date:
+- type: published
+  from: '2025-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 7819F

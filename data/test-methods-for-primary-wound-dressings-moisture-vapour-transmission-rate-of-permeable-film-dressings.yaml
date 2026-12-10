@@ -1,0 +1,79 @@
+---
+id: BSEN1372622002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test methods for primary wound dressings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Moisture vapour transmission rate of permeable film dressings
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for primary wound dressings - Moisture vapour transmission
+    rate of permeable film dressings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-methods-for-primary-wound-dressings-moisture-vapour-transmission-rate-of-permeable-film-dressings
+docidentifier:
+- content: BS EN 13726-2:2002
+  type: BSI
+  primary: true
+docnumber: '13726'
+date:
+- type: published
+  from: '2002-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.120.20
+    text: Wound dressings and compresses
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 13726-2

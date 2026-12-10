@@ -1,0 +1,60 @@
+---
+id: CWA173002018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: City Resilience Development. Operational Guidance
+  type: title-main
+- language: en
+  script: Latn
+  content: City Resilience Development. Operational Guidance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/city-resilience-development-operational-guidance
+docidentifier:
+- content: CWA 17300:2018
+  type: BSI
+  primary: true
+docnumber: '17300'
+date:
+- type: published
+  from: '2018-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: '13.200'
+    text: Accident and disaster control
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: CWA 17300

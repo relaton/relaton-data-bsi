@@ -1,0 +1,65 @@
+---
+id: ISO1199232003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Interchange of digital information on electrical connections
+    between towing and towed vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application layer for equipment other than brakes and running gear
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Interchange of digital information on electrical connections
+    between towing and towed vehicles - Application layer for equipment other than
+    brakes and running gear
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-interchange-of-digital-information-on-electrical-connections-between-towing-and-towed-vehicles-application-layer-for-equipment-other-than-brakes-and-running-gear
+docidentifier:
+- content: ISO 11992-3:2003
+  type: BSI
+  primary: true
+docnumber: '11992'
+date:
+- type: published
+  from: '2003-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 11992-3

@@ -1,0 +1,82 @@
+---
+id: 2530510575DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 60071-14 Insulation co-ordination
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 14: Insulation co-ordination for AC/DC filters of HVDC system'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Draft BS EN 60071-14 Insulation co-ordination - Part 14: Insulation co-ordination
+    for AC/DC filters of HVDC system'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-60071-14-insulation-co-ordination-part-14-insulation-co-ordination-for-ac-dc-filters-of-hvdc-system
+docidentifier:
+- content: 25/30510575 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-07-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: 29.080.30
+    text: Insulation systems
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  structuredidentifier:
+  - project_number:
+      content: 25/30510575 DC

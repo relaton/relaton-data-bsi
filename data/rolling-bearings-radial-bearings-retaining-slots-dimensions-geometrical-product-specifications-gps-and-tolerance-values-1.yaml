@@ -1,0 +1,60 @@
+---
+id: ISO205152021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rolling bearings. Radial bearings, retaining slots. Dimensions, geometrical
+    product specifications (GPS) and tolerance values
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings. Radial bearings, retaining slots. Dimensions, geometrical
+    product specifications (GPS) and tolerance values
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rolling-bearings-radial-bearings-retaining-slots-dimensions-geometrical-product-specifications-gps-and-tolerance-values-1
+docidentifier:
+- content: ISO 20515:2021
+  type: BSI
+  primary: true
+docnumber: '20515'
+date:
+- type: published
+  from: '2021-09-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 20515

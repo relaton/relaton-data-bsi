@@ -1,0 +1,62 @@
+---
+id: SAEJ198_2025022025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Windshield Wiper Systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Trucks, Buses, And Multipurpose Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Windshield Wiper Systems - Trucks, Buses, And Multipurpose Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/windshield-wiper-systems-trucks-buses-and-multipurpose-vehicles
+docidentifier:
+- content: SAE J198_202502:2025
+  type: BSI
+  primary: true
+docnumber: '198'
+date:
+- type: published
+  from: '1993-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.65
+    text: Glazing and wiper systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE J198_202502

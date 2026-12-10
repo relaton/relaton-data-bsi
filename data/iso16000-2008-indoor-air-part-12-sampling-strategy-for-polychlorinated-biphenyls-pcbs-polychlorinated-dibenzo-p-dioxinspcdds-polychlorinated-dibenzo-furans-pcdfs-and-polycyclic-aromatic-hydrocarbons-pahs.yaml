@@ -1,0 +1,66 @@
+---
+id: ISO16000122008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16000 : 2008 Indoor air'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 12:Sampling strategy for polychlorinated biphenyls (PCBs), polychlorinated
+    dibenzo-p-dioxins(PCDDs), polychlorinated dibenzo-furans (PCDFs) and polycyclic
+    aromatic hydrocarbons (PAHs)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO16000 : 2008 Indoor air - Part 12:Sampling strategy for polychlorinated
+    biphenyls (PCBs), polychlorinated dibenzo-p-dioxins(PCDDs), polychlorinated dibenzo-furans
+    (PCDFs) and polycyclic aromatic hydrocarbons (PAHs)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16000-2008-indoor-air-part-12-sampling-strategy-for-polychlorinated-biphenyls-pcbs-polychlorinated-dibenzo-p-dioxinspcdds-polychlorinated-dibenzo-furans-pcdfs-and-polycyclic-aromatic-hydrocarbons-pahs
+docidentifier:
+- content: ISO 16000-12:2008
+  type: BSI
+  primary: true
+docnumber: '16000'
+date:
+- type: published
+  from: '2008-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 16000-12

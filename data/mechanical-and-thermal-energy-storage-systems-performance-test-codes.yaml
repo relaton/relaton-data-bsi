@@ -1,0 +1,61 @@
+---
+id: ASMEPTC532022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical and Thermal Energy Storage Systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance Test Codes
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical and Thermal Energy Storage Systems - Performance Test Codes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-and-thermal-energy-storage-systems-performance-test-codes
+docidentifier:
+- content: ASME PTC 53-2022
+  type: BSI
+  primary: true
+docnumber: '53'
+date:
+- type: published
+  from: '2023-06-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME PTC 53-2022

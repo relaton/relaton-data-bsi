@@ -1,0 +1,80 @@
+---
+id: BSEN6113611998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor power convertors. Adjustable speed electric drive systems.
+    General requirements.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rating specifications, particularly for d.c. motor drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor power convertors. Adjustable speed electric drive systems.
+    General requirements. - Rating specifications, particularly for d.c. motor drives
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/semiconductor-power-convertors-adjustable-speed-electric-drive-systems-general-requirements-rating-specifications-particularly-for-d-c-motor-drives
+docidentifier:
+- content: BS EN 61136-1:1998
+  type: BSI
+  primary: true
+docnumber: '61136'
+date:
+- type: published
+  from: '1998-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS EN 61136-1

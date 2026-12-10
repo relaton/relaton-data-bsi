@@ -1,0 +1,60 @@
+---
+id: ISO2552023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Belt drives. Pulleys for V-belts (system based on datum width). Geometrical
+    inspection of grooves
+  type: title-main
+- language: en
+  script: Latn
+  content: Belt drives. Pulleys for V-belts (system based on datum width). Geometrical
+    inspection of grooves
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/belt-drives-pulleys-for-v-belts-system-based-on-datum-width-geometrical-inspection-of-grooves-2
+docidentifier:
+- content: ISO 255:2023
+  type: BSI
+  primary: true
+docnumber: '255'
+date:
+- type: published
+  from: '2023-02-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.220.10
+    text: Belt drives and their components
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 255

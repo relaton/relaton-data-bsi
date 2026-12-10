@@ -1,0 +1,69 @@
+---
+id: ISO128231999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 128-23 Technical drawings
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles of presentation-
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 23 : Lines on construction drawings'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 128-23 Technical drawings - General principles of presentation- -
+    Part 23 : Lines on construction drawings'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-128-23-technical-drawings-general-principles-of-presentation-part-23-lines-on-construction-drawings
+docidentifier:
+- content: ISO 128-23:1999
+  type: BSI
+  primary: true
+docnumber: '128'
+date:
+- type: published
+  from: '1999-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.30
+    text: Construction drawings
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 128-23

@@ -1,0 +1,63 @@
+---
+id: ISO1923312017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Implants for surgery. Orthopaedic joint prosthesis
+  type: title-intro
+- language: en
+  script: Latn
+  content: Procedure for producing parametric 3D bone models from CT data of the knee
+  type: title-main
+- language: en
+  script: Latn
+  content: Implants for surgery. Orthopaedic joint prosthesis - Procedure for producing
+    parametric 3D bone models from CT data of the knee
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/implants-for-surgery-orthopaedic-joint-prosthesis-procedure-for-producing-parametric-3d-bone-models-from-ct-data-of-the-knee-1
+docidentifier:
+- content: ISO 19233-1:2017
+  type: BSI
+  primary: true
+docnumber: '19233'
+date:
+- type: published
+  from: '2017-05-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 19233-1

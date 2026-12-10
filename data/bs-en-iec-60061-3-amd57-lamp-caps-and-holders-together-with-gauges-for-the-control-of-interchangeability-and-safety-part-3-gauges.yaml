@@ -1,0 +1,83 @@
+---
+id: 1830379226DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60061-3 AMD57. Lamp caps and holders together with gauges for
+    the control of interchangeability and safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 3. Gauges
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 60061-3 AMD57. Lamp caps and holders together with gauges for
+    the control of interchangeability and safety - Part 3. Gauges
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60061-3-amd57-lamp-caps-and-holders-together-with-gauges-for-the-control-of-interchangeability-and-safety-part-3-gauges
+docidentifier:
+- content: 18/30379226 DC
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2018-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  - code: 29.140.10
+    text: Lamp caps and holders
+  - code: 29.140.40
+    text: Luminaires
+  structuredidentifier:
+  - project_number:
+      content: 18/30379226 DC

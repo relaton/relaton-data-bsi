@@ -1,0 +1,76 @@
+---
+id: BS2G2381996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for electric cables for general airframe or equipment interconnect
+    use (260°C), nickel plated copper and copper alloy conductors, with wrapped insulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for electric cables for general airframe or equipment interconnect
+    use (260°C), nickel plated copper and copper alloy conductors, with wrapped insulation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-electric-cables-for-general-airframe-or-equipment-interconnect-use-260-c-nickel-plated-copper-and-copper-alloy-conductors-with-wrapped-insulation
+docidentifier:
+- content: BS 2G 238:1996
+  type: BSI
+  primary: true
+docnumber: '2'
+date:
+- type: published
+  from: '1996-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: BS 2G 238

@@ -1,0 +1,69 @@
+---
+id: SAEAMS6511C2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Maraging, Bars, Forgings, Mechanical Tubing, Rings, And Stock For
+    Forging And Rings 18Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 8.5Co
+  type: title-main
+- language: en
+  script: Latn
+  content: 3.2Mo -- 0.20Ti -- 0.10Al Double Vacuum Melted, Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Maraging, Bars, Forgings, Mechanical Tubing, Rings, And Stock For
+    Forging And Rings 18Ni - 8.5Co - 3.2Mo - 0.20Ti - 0.10Al Double Vacuum Melted,
+    Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-maraging-bars-forgings-mechanical-tubing-rings-and-stock-for-forging-and-rings-18ni-8-5co-3-2mo-0-20ti-0-10al-double-vacuum-melted-annealed
+docidentifier:
+- content: SAE AMS 6511C:2023
+  type: BSI
+  primary: true
+docnumber: '6511'
+date:
+- type: published
+  from: '2023-03-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 6511C

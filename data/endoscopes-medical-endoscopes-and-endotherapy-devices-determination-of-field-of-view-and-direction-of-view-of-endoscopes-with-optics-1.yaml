@@ -1,0 +1,64 @@
+---
+id: ISO860032019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Endoscopes. Medical endoscopes and endotherapy devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of field of view and direction of view of endoscopes with
+    optics
+  type: title-main
+- language: en
+  script: Latn
+  content: Endoscopes. Medical endoscopes and endotherapy devices - Determination
+    of field of view and direction of view of endoscopes with optics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/endoscopes-medical-endoscopes-and-endotherapy-devices-determination-of-field-of-view-and-direction-of-view-of-endoscopes-with-optics-1
+docidentifier:
+- content: ISO 8600-3:2019
+  type: BSI
+  primary: true
+docnumber: '8600'
+date:
+- type: published
+  from: '2019-07-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.55
+    text: Diagnostic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 8600-3

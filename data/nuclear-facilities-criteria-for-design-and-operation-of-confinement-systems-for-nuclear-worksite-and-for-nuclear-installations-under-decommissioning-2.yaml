@@ -1,0 +1,60 @@
+---
+id: ISO166472018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear facilities. Criteria for design and operation of confinement systems
+    for nuclear worksite and for nuclear installations under decommissioning
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear facilities. Criteria for design and operation of confinement systems
+    for nuclear worksite and for nuclear installations under decommissioning
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-facilities-criteria-for-design-and-operation-of-confinement-systems-for-nuclear-worksite-and-for-nuclear-installations-under-decommissioning-2
+docidentifier:
+- content: ISO 16647:2018
+  type: BSI
+  primary: true
+docnumber: '16647'
+date:
+- type: published
+  from: '2018-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 16647

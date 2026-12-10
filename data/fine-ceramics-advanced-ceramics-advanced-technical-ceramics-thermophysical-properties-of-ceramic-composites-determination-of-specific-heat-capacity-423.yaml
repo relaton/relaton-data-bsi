@@ -1,0 +1,60 @@
+---
+id: ISO196282017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fine ceramics (advanced ceramics, advanced technical ceramics). Thermophysical
+    properties of ceramic composites. Determination of specific heat capacity
+  type: title-main
+- language: en
+  script: Latn
+  content: Fine ceramics (advanced ceramics, advanced technical ceramics). Thermophysical
+    properties of ceramic composites. Determination of specific heat capacity
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fine-ceramics-advanced-ceramics-advanced-technical-ceramics-thermophysical-properties-of-ceramic-composites-determination-of-specific-heat-capacity-423
+docidentifier:
+- content: ISO 19628:2017
+  type: BSI
+  primary: true
+docnumber: '19628'
+date:
+- type: published
+  from: '2017-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 19628

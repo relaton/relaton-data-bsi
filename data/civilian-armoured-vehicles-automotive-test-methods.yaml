@@ -1,0 +1,76 @@
+---
+id: PAS3012017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Civilian armoured vehicles. Automotive test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Civilian armoured vehicles. Automotive test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/civilian-armoured-vehicles-automotive-test-methods
+docidentifier:
+- content: PAS 301:2017
+  type: BSI
+  primary: true
+docnumber: '301'
+date:
+- type: published
+  from: '2017-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 03.220.99
+    text: Other forms of transport
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: PAS 301

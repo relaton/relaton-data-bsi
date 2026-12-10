@@ -1,0 +1,73 @@
+---
+id: BS32491960
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cables and flexible cords insulated with varnished cambric and heat-resisting
+    fibre
+  type: title-main
+- language: en
+  script: Latn
+  content: Cables and flexible cords insulated with varnished cambric and heat-resisting
+    fibre
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cables-and-flexible-cords-insulated-with-varnished-cambric-and-heat-resisting-fibre
+docidentifier:
+- content: BS 3249:1960
+  type: BSI
+  primary: true
+docnumber: '3249'
+date:
+- type: published
+  from: '1960-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1960'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1960'
+      content: BS 3249

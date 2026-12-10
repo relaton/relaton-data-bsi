@@ -1,0 +1,66 @@
+---
+id: SAEAMS6371M2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Mechanical Tubing 0.95Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.20Mo (0.28
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.33C) (Sae 4130)
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Mechanical Tubing 0.95Cr - 0.20Mo (0.28 - 0.33C) (Sae 4130)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-mechanical-tubing-0-95cr-0-20mo-0-28-0-33c-sae-4130
+docidentifier:
+- content: SAE AMS 6371M:2022
+  type: BSI
+  primary: true
+docnumber: '6371'
+date:
+- type: published
+  from: '2022-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 6371M

@@ -1,0 +1,62 @@
+---
+id: IEC620351999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 62035 Discharge lamps (excluding fluorescent lamps)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: IEC 62035 Discharge lamps (excluding fluorescent lamps) - Safety specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-62035-discharge-lamps-excluding-fluorescent-lamps-safety-specifications
+docidentifier:
+- content: IEC 62035:1999
+  type: BSI
+  primary: true
+docnumber: '62035'
+date:
+- type: published
+  from: '1999-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: IEC 62035

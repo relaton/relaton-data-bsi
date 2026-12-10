@@ -1,0 +1,69 @@
+---
+id: ISO279712008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 27971 Cereals and cereal products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Common wheat (Triticum aestivum L.)
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of alveograph properties of dough at constant hydration from
+    commercial or test flours and test milling methodology
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 27971 Cereals and cereal products - Common wheat (Triticum aestivum
+    L.) - Determination of alveograph properties of dough at constant hydration from
+    commercial or test flours and test milling methodology
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-27971-cereals-and-cereal-products-common-wheat-triticum-aestivum-l-determination-of-alveograph-properties-of-dough-at-constant-hydration-from-commercial-or-test-flours-and-test-milling-methodology
+docidentifier:
+- content: ISO 27971:2008
+  type: BSI
+  primary: true
+docnumber: '27971'
+date:
+- type: published
+  from: '2008-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 27971

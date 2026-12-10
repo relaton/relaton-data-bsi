@@ -1,0 +1,76 @@
+---
+id: BSENISO185922009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Resistance welding. Destructive testing of welds. Method for the fatigue
+    testing of multispot- welded specimens
+  type: title-main
+- language: en
+  script: Latn
+  content: Resistance welding. Destructive testing of welds. Method for the fatigue
+    testing of multispot- welded specimens
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/resistance-welding-destructive-testing-of-welds-method-for-the-fatigue-testing-of-multispot-welded-specimens
+docidentifier:
+- content: BS EN ISO 18592:2009
+  type: BSI
+  primary: true
+docnumber: '18592'
+date:
+- type: published
+  from: '2010-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: BS EN ISO 18592

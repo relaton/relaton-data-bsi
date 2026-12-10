@@ -1,0 +1,64 @@
+---
+id: SAEAMS7271K2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Rubber: Acrylonitrile-Butadiene Rubber (Nbr) Fuel And Low Temperature
+    Resistant 60'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 70 Type ?A? Hardness For Seals In Fuel Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rubber: Acrylonitrile-Butadiene Rubber (Nbr) Fuel And Low Temperature
+    Resistant 60 - 70 Type ?A? Hardness For Seals In Fuel Systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-acrylonitrile-butadiene-rubber-nbr-fuel-and-low-temperature-resistant-60-70-type-a-hardness-for-seals-in-fuel-systems
+docidentifier:
+- content: SAE AMS 7271K:2019
+  type: BSI
+  primary: true
+docnumber: '7271'
+date:
+- type: published
+  from: '2019-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS 7271K

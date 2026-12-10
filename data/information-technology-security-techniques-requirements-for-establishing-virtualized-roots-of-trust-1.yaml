@@ -1,0 +1,60 @@
+---
+id: ISOIEC270702021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Security techniques. Requirements for establishing
+    virtualized roots of trust
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Security techniques. Requirements for establishing
+    virtualized roots of trust
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-security-techniques-requirements-for-establishing-virtualized-roots-of-trust-1
+docidentifier:
+- content: ISO/IEC 27070:2021
+  type: BSI
+  primary: true
+docnumber: '27070'
+date:
+- type: published
+  from: '2021-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/IEC 27070

@@ -1,0 +1,60 @@
+---
+id: ISO92002024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum measurement systems. Metering of viscous and high temperature
+    liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum measurement systems. Metering of viscous and high temperature
+    liquids
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-measurement-systems-metering-of-viscous-and-high-temperature-liquids-1
+docidentifier:
+- content: ISO 9200:2024
+  type: BSI
+  primary: true
+docnumber: '9200'
+date:
+- type: published
+  from: '2024-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.30
+    text: Volumetric equipment and measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 9200

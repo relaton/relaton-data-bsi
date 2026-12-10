@@ -1,0 +1,79 @@
+---
+id: BSISO879132017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Paper and board. Determination of roughness/smoothness (air leak methods)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sheffield method
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper and board. Determination of roughness/smoothness (air leak methods)
+    - Sheffield method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/paper-and-board-determination-of-roughness-smoothness-air-leak-methods-sheffield-method
+docidentifier:
+- content: BS ISO 8791-3:2017
+  type: BSI
+  primary: true
+docnumber: '8791'
+date:
+- type: published
+  from: '2017-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS ISO 8791-3

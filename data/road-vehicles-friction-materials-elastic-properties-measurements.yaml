@@ -1,0 +1,66 @@
+---
+id: SAEJ2725_2023042023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road Vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Friction Materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Elastic Properties Measurements
+  type: title-part
+- language: en
+  script: Latn
+  content: Road Vehicles - Friction Materials - Elastic Properties Measurements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-friction-materials-elastic-properties-measurements
+docidentifier:
+- content: SAE J2725_202304:2023
+  type: BSI
+  primary: true
+docnumber: '2725'
+date:
+- type: published
+  from: '2017-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J2725_202304

@@ -1,0 +1,61 @@
+---
+id: ASTMF119316
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Quality, Manufacture, and Construction of Amusement
+    Rides and Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Quality, Manufacture, and Construction of Amusement
+    Rides and Devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-quality-manufacture-and-construction-of-amusement-rides-and-devices-6
+docidentifier:
+- content: ASTM F1193 - 16
+  type: BSI
+  primary: true
+docnumber: '1193'
+date:
+- type: published
+  from: '2016-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.200.40
+    text: Playgrounds
+  - code: 97.200.99
+    text: Other equipment for entertainment
+  structuredidentifier:
+  - project_number:
+      content: ASTM F1193 - 16

@@ -1,0 +1,84 @@
+---
+id: 2530515447DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60297-3-101 Mechanical structures for electrical and electronic
+    equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dimensions of mechanical structures of the 482,6 mm (19 in) series
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-101: Subracks and associated plug-in units'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN IEC 60297-3-101 Mechanical structures for electrical and electronic
+    equipment - Dimensions of mechanical structures of the 482,6 mm (19 in) series
+    - Part 3-101: Subracks and associated plug-in units'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60297-3-101-mechanical-structures-for-electrical-and-electronic-equipment-dimensions-of-mechanical-structures-of-the-482-6-mm-19-in-series-part-3-101-subracks-and-associated-plug-in-units
+docidentifier:
+- content: 25/30515447 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+  - project_number:
+      content: 25/30515447 DC

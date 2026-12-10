@@ -1,0 +1,62 @@
+---
+id: ISO31852021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Bolts, normal bihexagonal head, normal shank, short or medium
+    length MJ threads, metallic material, coated or uncoated, strength classes less
+    than or equal to 1 100 MPa. Dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Bolts, normal bihexagonal head, normal shank, short or medium
+    length MJ threads, metallic material, coated or uncoated, strength classes less
+    than or equal to 1 100 MPa. Dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-bolts-normal-bihexagonal-head-normal-shank-short-or-medium-length-mj-threads-metallic-material-coated-or-uncoated-strength-classes-less-than-or-equal-to-1-100-mpa-dimensions-1
+docidentifier:
+- content: ISO 3185:2021
+  type: BSI
+  primary: true
+docnumber: '3185'
+date:
+- type: published
+  from: '2021-03-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 3185

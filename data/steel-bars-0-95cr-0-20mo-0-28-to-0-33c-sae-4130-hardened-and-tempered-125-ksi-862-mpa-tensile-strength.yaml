@@ -1,0 +1,64 @@
+---
+id: SAEAMS6346D2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Bars 0.95Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.20Mo (0.28 to 0.33C) (SAE 4130) Hardened and Tempered, 125 Ksi (862 MPa)
+    Tensile Strength
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel Bars 0.95Cr - 0.20Mo (0.28 to 0.33C) (SAE 4130) Hardened and Tempered,
+    125 Ksi (862 MPa) Tensile Strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-0-95cr-0-20mo-0-28-to-0-33c-sae-4130-hardened-and-tempered-125-ksi-862-mpa-tensile-strength
+docidentifier:
+- content: SAE AMS 6346D:2023
+  type: BSI
+  primary: true
+docnumber: '6346'
+date:
+- type: published
+  from: '2023-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 6346D

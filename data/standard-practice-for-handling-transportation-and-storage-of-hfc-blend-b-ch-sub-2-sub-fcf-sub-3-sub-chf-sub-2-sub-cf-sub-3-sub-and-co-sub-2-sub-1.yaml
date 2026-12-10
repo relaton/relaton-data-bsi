@@ -1,0 +1,61 @@
+---
+id: ASTMD732617
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Handling, Transportation, and Storage of HFC Blend
+    B (CH<sub>2</sub>FCF<sub>3</sub>, CHF<sub>2</sub> CF<sub>3</sub>, and CO<sub>2</sub>)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Handling, Transportation, and Storage of HFC Blend
+    B (CH<sub>2</sub>FCF<sub>3</sub>, CHF<sub>2</sub> CF<sub>3</sub>, and CO<sub>2</sub>)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-handling-transportation-and-storage-of-hfc-blend-b-ch-sub-2-sub-fcf-sub-3-sub-chf-sub-2-sub-cf-sub-3-sub-and-co-sub-2-sub-1
+docidentifier:
+- content: ASTM D7326 - 17
+  type: BSI
+  primary: true
+docnumber: '7326'
+date:
+- type: published
+  from: '2017-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  - code: 71.080.20
+    text: Halogenated hydrocarbons
+  structuredidentifier:
+  - project_number:
+      content: ASTM D7326 - 17

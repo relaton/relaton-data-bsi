@@ -1,0 +1,83 @@
+---
+id: BSEN46441332011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Connector, electrical and optical, rectangular, modular,
+    rectangular inserts, operating temperature 175 °C (or 125 °C) continuous
+  type: title-intro
+- language: en
+  script: Latn
+  content: Size 3 receptacle for rack and panel application. Product standard
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Connector, electrical and optical, rectangular, modular,
+    rectangular inserts, operating temperature 175 °C (or 125 °C) continuous - Size
+    3 receptacle for rack and panel application. Product standard
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-connector-electrical-and-optical-rectangular-modular-rectangular-inserts-operating-temperature-175-c-or-125-c-continuous-size-3-receptacle-for-rack-and-panel-application-product-standard
+docidentifier:
+- content: BS EN 4644-133:2011
+  type: BSI
+  primary: true
+docnumber: '4644'
+date:
+- type: published
+  from: '2011-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: BS EN 4644-133

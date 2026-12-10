@@ -1,0 +1,67 @@
+---
+id: ISOIEC2482422006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Generic Applications of ASN.1
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2
+  type: title-main
+- language: en
+  script: Latn
+  content: Fast Web Services
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology. Generic Applications of ASN.1 - Part 2 - Fast Web
+    Services
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-generic-applications-of-asn-1-part-2-fast-web-services
+docidentifier:
+- content: ISO/IEC 24824-2:2006
+  type: BSI
+  primary: true
+docnumber: '24824'
+date:
+- type: published
+  from: '2006-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.60
+    text: Presentation layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/IEC 24824-2

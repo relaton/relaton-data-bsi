@@ -1,0 +1,60 @@
+---
+id: ISO4922023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rolling bearings. Radial bearings. Geometrical product specifications (GPS)
+    and tolerance values
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings. Radial bearings. Geometrical product specifications (GPS)
+    and tolerance values
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rolling-bearings-radial-bearings-geometrical-product-specifications-gps-and-tolerance-values-2
+docidentifier:
+- content: ISO 492:2023
+  type: BSI
+  primary: true
+docnumber: '492'
+date:
+- type: published
+  from: '2023-08-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 492

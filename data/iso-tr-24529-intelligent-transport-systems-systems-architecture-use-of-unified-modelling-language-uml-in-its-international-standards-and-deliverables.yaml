@@ -1,0 +1,70 @@
+---
+id: ISOTR245292008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TR 24529 Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Systems architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: Use of unified modelling language (UML) in ITS International Standards
+    and deliverables
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/TR 24529 Intelligent transport systems - Systems architecture - Use
+    of unified modelling language (UML) in ITS International Standards and deliverables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr-24529-intelligent-transport-systems-systems-architecture-use-of-unified-modelling-language-uml-in-its-international-standards-and-deliverables
+docidentifier:
+- content: ISO/TR 24529:2008
+  type: BSI
+  primary: true
+docnumber: '24529'
+date:
+- type: published
+  from: '2008-04-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/TR 24529

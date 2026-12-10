@@ -1,0 +1,68 @@
+---
+id: IEC6079411042024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibre cables
+  type: title-intro
+- language: en
+  script: Latn
+  content: Generic specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic optical cable test procedures Mechanical tests methods -- Impact,
+    method E4
+  type: title-part
+- language: en
+  script: Latn
+  content: Optical fibre cables - Generic specification - Basic optical cable test
+    procedures Mechanical tests methods - Impact, method E4
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optical-fibre-cables-generic-specification-basic-optical-cable-test-procedures-mechanical-tests-methods-impact-method-e4
+docidentifier:
+- content: IEC 60794-1-104:2024
+  type: BSI
+  primary: true
+docnumber: '60794'
+date:
+- type: published
+  from: '2024-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: IEC 60794-1-104

@@ -1,0 +1,57 @@
+---
+id: ASTME212817
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Evaluating Water Leakage of Building Walls
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Evaluating Water Leakage of Building Walls
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-evaluating-water-leakage-of-building-walls-1
+docidentifier:
+- content: ASTM E2128 - 17
+  type: BSI
+  primary: true
+docnumber: '2128'
+date:
+- type: published
+  from: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.060.10
+    text: Walls. Partitions. Façades
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2128 - 17

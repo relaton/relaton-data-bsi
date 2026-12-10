@@ -1,0 +1,63 @@
+---
+id: ISO1614052020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbiology of the food chain. Method validation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Protocol for factorial interlaboratory validation for non-proprietary methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbiology of the food chain. Method validation - Protocol for factorial
+    interlaboratory validation for non-proprietary methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microbiology-of-the-food-chain-method-validation-protocol-for-factorial-interlaboratory-validation-for-non-proprietary-methods
+docidentifier:
+- content: ISO 16140-5:2020
+  type: BSI
+  primary: true
+docnumber: '16140'
+date:
+- type: published
+  from: '2020-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 16140-5

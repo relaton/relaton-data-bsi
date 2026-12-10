@@ -1,0 +1,62 @@
+---
+id: ISO46261980
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Volatile organic liquids. Determination of boiling range of organic solvents
+    used as raw materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Volatile organic liquids. Determination of boiling range of organic solvents
+    used as raw materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/volatile-organic-liquids-determination-of-boiling-range-of-organic-solvents-used-as-raw-materials
+docidentifier:
+- content: ISO 4626:1980
+  type: BSI
+  primary: true
+docnumber: '4626'
+date:
+- type: published
+  from: '1980-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1980'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 87.060.30
+    text: Solvents
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1980'
+      content: ISO 4626

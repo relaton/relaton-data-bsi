@@ -1,0 +1,78 @@
+---
+id: BSEN1250312013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sports mats
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gymnastic mats, safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Sports mats - Gymnastic mats, safety requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sports-mats-gymnastic-mats-safety-requirements
+docidentifier:
+- content: BS EN 12503-1:2013
+  type: BSI
+  primary: true
+docnumber: '12503'
+date:
+- type: published
+  from: '2013-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.220.30
+    text: Indoor sports equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: BS EN 12503-1

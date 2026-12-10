@@ -1,0 +1,74 @@
+---
+id: BS841840
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for parallel screw threads of Whitworth form
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for parallel screw threads of Whitworth form
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-parallel-screw-threads-of-whitworth-form-1
+docidentifier:
+- content: BS 84:1840
+  type: BSI
+  primary: true
+docnumber: '84'
+date:
+- type: published
+  from: '1940-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1940'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.040.20
+    text: Inch screw threads
+  structuredidentifier:
+  - project_number:
+      origyr: '1840'
+      content: BS 84

@@ -1,0 +1,81 @@
+---
+id: BSISO2365512022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Nickel-59 and nickel-63
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test method using liquid scintillation counting
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Nickel-59 and nickel-63 - Test method using liquid scintillation
+    counting
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-nickel-59-and-nickel-63-test-method-using-liquid-scintillation-counting
+docidentifier:
+- content: BS ISO 23655-1:2022
+  type: BSI
+  primary: true
+docnumber: '23655'
+date:
+- type: published
+  from: '2022-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: BS ISO 23655-1

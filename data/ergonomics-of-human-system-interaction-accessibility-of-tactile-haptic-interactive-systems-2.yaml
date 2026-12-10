@@ -1,0 +1,65 @@
+---
+id: ISO92419712020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction
+  type: title-intro
+- language: en
+  script: Latn
+  content: Accessibility of tactile/haptic interactive systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction - Accessibility of tactile/haptic
+    interactive systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ergonomics-of-human-system-interaction-accessibility-of-tactile-haptic-interactive-systems-2
+docidentifier:
+- content: ISO 9241-971:2020
+  type: BSI
+  primary: true
+docnumber: '9241'
+date:
+- type: published
+  from: '2020-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 9241-971

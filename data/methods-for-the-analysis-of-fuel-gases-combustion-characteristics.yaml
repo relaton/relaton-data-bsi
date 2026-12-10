@@ -1,0 +1,78 @@
+---
+id: BS315631968
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for the analysis of fuel gases.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Combustion characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for the analysis of fuel gases. - Combustion characteristics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-the-analysis-of-fuel-gases-combustion-characteristics
+docidentifier:
+- content: BS 3156-3:1968
+  type: BSI
+  primary: true
+docnumber: '3156'
+date:
+- type: published
+  from: '1968-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1968'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+  - project_number:
+      origyr: '1968'
+      content: BS 3156-3

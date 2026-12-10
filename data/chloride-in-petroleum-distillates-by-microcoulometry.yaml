@@ -1,0 +1,59 @@
+---
+id: ASTMUOP77908
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Chloride in Petroleum Distillates by Microcoulometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Chloride in Petroleum Distillates by Microcoulometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/chloride-in-petroleum-distillates-by-microcoulometry
+docidentifier:
+- content: ASTM UOP779 - 08
+  type: BSI
+  primary: true
+docnumber: '779'
+date:
+- type: published
+  from: '2008-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.020'
+    text: Extraction and processing of petroleum and natural gas
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - project_number:
+      content: ASTM UOP779 - 08

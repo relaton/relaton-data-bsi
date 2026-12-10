@@ -1,0 +1,69 @@
+---
+id: ISOIECTS238842021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Computer graphics, image processing and environmental data representation
+  type: title-main
+- language: en
+  script: Latn
+  content: Material property and parameter representation for model-based haptic simulation
+    of objects in virtual, mixed and augmented reality (VR/MAR)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Computer graphics, image processing and environmental
+    data representation - Material property and parameter representation for model-based
+    haptic simulation of objects in virtual, mixed and augmented reality (VR/MAR)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-computer-graphics-image-processing-and-environmental-data-representation-material-property-and-parameter-representation-for-model-based-haptic-simulation-of-objects-in-virtual-mixed-and-augmented-reality-vr-mar-1
+docidentifier:
+- content: ISO/IEC TS 23884:2021
+  type: BSI
+  primary: true
+docnumber: '23884'
+date:
+- type: published
+  from: '2021-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.140'
+    text: Computer graphics
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/IEC TS 23884

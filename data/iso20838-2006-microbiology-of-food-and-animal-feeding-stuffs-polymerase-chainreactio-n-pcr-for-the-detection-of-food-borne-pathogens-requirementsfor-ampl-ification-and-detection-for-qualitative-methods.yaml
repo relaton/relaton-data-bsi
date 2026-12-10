@@ -1,0 +1,68 @@
+---
+id: ISO208382006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO20838 : 2006 Microbiology of food and animal feeding stuffs'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Polymerase chainreactio n (PCR) for the detection of food-borne pathogens
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirementsfor ampl ification and detection for qualitative methods
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO20838 : 2006 Microbiology of food and animal feeding stuffs - Polymerase
+    chainreactio n (PCR) for the detection of food-borne pathogens - Requirementsfor
+    ampl ification and detection for qualitative methods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso20838-2006-microbiology-of-food-and-animal-feeding-stuffs-polymerase-chainreactio-n-pcr-for-the-detection-of-food-borne-pathogens-requirementsfor-ampl-ification-and-detection-for-qualitative-methods
+docidentifier:
+- content: ISO 20838:2006
+  type: BSI
+  primary: true
+docnumber: '20838'
+date:
+- type: published
+  from: '2006-04-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 20838

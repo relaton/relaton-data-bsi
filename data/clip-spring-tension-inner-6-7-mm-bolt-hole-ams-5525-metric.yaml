@@ -1,0 +1,64 @@
+---
+id: SAEMA3394A2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clip
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spring, Tension, Inner 6.7 Mm Bolt Hole, Ams 5525, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Clip - Spring, Tension, Inner 6.7 Mm Bolt Hole, Ams 5525, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/clip-spring-tension-inner-6-7-mm-bolt-hole-ams-5525-metric
+docidentifier:
+- content: SAE MA 3394A:2015
+  type: BSI
+  primary: true
+docnumber: '3394'
+date:
+- type: published
+  from: '1996-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.10
+    text: Pumps and motors
+  - code: 43.040.01
+    text: Road vehicle systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 3394A

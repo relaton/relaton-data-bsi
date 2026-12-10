@@ -1,0 +1,64 @@
+---
+id: IEC60839522016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm and electronic security systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Alarm transmission systems. Requirements for supervised premises transceiver
+    (SPT)
+  type: title-main
+- language: en
+  script: Latn
+  content: Alarm and electronic security systems - Alarm transmission systems. Requirements
+    for supervised premises transceiver (SPT)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alarm-and-electronic-security-systems-alarm-transmission-systems-requirements-for-supervised-premises-transceiver-spt
+docidentifier:
+- content: IEC 60839-5-2:2016
+  type: BSI
+  primary: true
+docnumber: '60839'
+date:
+- type: published
+  from: '2016-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: IEC 60839-5-2

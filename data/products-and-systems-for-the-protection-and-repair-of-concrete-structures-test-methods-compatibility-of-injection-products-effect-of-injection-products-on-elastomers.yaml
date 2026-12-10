@@ -1,0 +1,81 @@
+---
+id: BSEN1263732003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Products and systems for the protection and repair of concrete structures.
+    Test methods. Compatibility of injection products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Effect of injection products on elastomers
+  type: title-main
+- language: en
+  script: Latn
+  content: Products and systems for the protection and repair of concrete structures.
+    Test methods. Compatibility of injection products - Effect of injection products
+    on elastomers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/products-and-systems-for-the-protection-and-repair-of-concrete-structures-test-methods-compatibility-of-injection-products-effect-of-injection-products-on-elastomers
+docidentifier:
+- content: BS EN 12637-3:2003
+  type: BSI
+  primary: true
+docnumber: '12637'
+date:
+- type: published
+  from: '2003-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN 12637-3

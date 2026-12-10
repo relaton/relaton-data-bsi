@@ -1,0 +1,79 @@
+---
+id: BSEN6120462001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low voltage power supplies, d.c. output
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for low-voltage power supplies of assessed performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Low voltage power supplies, d.c. output - Requirements for low-voltage
+    power supplies of assessed performance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/low-voltage-power-supplies-d-c-output-requirements-for-low-voltage-power-supplies-of-assessed-performance
+docidentifier:
+- content: BS EN 61204-6:2001
+  type: BSI
+  primary: true
+docnumber: '61204'
+date:
+- type: published
+  from: '2001-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS EN 61204-6

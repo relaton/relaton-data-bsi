@@ -1,0 +1,69 @@
+---
+id: SAEAMS4778M2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel Alloy, Brazing Filler Metal, 92Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 4.5Si
+  type: title-main
+- language: en
+  script: Latn
+  content: 3.1B, 1800 To 1900 °F Solidus-Liquidus Range
+  type: title-part
+- language: en
+  script: Latn
+  content: Nickel Alloy, Brazing Filler Metal, 92Ni - 4.5Si - 3.1B, 1800 To 1900 °F
+    Solidus-Liquidus Range
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-alloy-brazing-filler-metal-92ni-4-5si-3-1b-1800-to-1900-f-solidus-liquidus-range
+docidentifier:
+- content: SAE AMS 4778M:2025
+  type: BSI
+  primary: true
+docnumber: '4778'
+date:
+- type: published
+  from: '2025-01-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 4778M

@@ -1,0 +1,73 @@
+---
+id: IECTR62153402007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC62153 : 2007 Metallic communication cable test methods'
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 4"
+  type: title-main
+- language: en
+  script: Latn
+  content: 0:Electromagnetic compatibility (EMC) -- Relationship between surface transfer
+    impedance and screening attenuation, recommended limits
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC62153 : 2007 Metallic communication cable test methods - - Part 4 -
+    0:Electromagnetic compatibility (EMC) - Relationship between surface transfer
+    impedance and screening attenuation, recommended limits'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec62153-2007-metallic-communication-cable-test-methods-part-4-0-electromagnetic-compatibility-emc-relationship-between-surface-transfer-impedance-and-screening-attenuation-recommended-limits
+docidentifier:
+- content: IEC TR 62153-4-0:2007
+  type: BSI
+  primary: true
+docnumber: '62153'
+date:
+- type: published
+  from: '2007-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  - code: 33.100.10
+    text: Emission
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC TR 62153-4-0

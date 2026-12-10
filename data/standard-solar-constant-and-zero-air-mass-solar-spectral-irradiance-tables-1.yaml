@@ -1,0 +1,57 @@
+---
+id: ASTME49022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Solar Constant and Zero Air Mass Solar Spectral Irradiance Tables
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Solar Constant and Zero Air Mass Solar Spectral Irradiance Tables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-solar-constant-and-zero-air-mass-solar-spectral-irradiance-tables-1
+docidentifier:
+- content: ASTM E490 - 22
+  type: BSI
+  primary: true
+docnumber: '490'
+date:
+- type: published
+  from: '2022-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - project_number:
+      content: ASTM E490 - 22

@@ -1,0 +1,68 @@
+---
+id: SAEAMS6378J2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Bars 1.0Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.20Mo
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.45Se (0.39 -- 0.48C) (4142H Modified) Die-Drawn, 130 Ksi (896 Mpa) Yield
+    Strength Free Machining
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel Bars 1.0Cr - 0.20Mo - 0.45Se (0.39 - 0.48C) (4142H Modified) Die-Drawn,
+    130 Ksi (896 Mpa) Yield Strength Free Machining
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-1-0cr-0-20mo-0-45se-0-39-0-48c-4142h-modified-die-drawn-130-ksi-896-mpa-yield-strength-free-machining
+docidentifier:
+- content: SAE AMS 6378J:2024
+  type: BSI
+  primary: true
+docnumber: '6378'
+date:
+- type: published
+  from: '2024-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 6378J

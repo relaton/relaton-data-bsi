@@ -1,0 +1,65 @@
+---
+id: IECTR61156132011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multicore and symmetrical pair/quad cables for digital communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical transmission parameters for modelling cable assemblies using
+    symmetrical pair/quad cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Multicore and symmetrical pair/quad cables for digital communications -
+    Electrical transmission parameters for modelling cable assemblies using symmetrical
+    pair/quad cables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/multicore-and-symmetrical-pair-quad-cables-for-digital-communications-electrical-transmission-parameters-for-modelling-cable-assemblies-using-symmetrical-pair-quad-cables
+docidentifier:
+- content: IEC TR 61156-1-3:2011
+  type: BSI
+  primary: true
+docnumber: '61156'
+date:
+- type: published
+  from: '2011-04-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.120.20
+    text: Wires and symmetrical cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: IEC TR 61156-1-3

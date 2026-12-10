@@ -1,0 +1,60 @@
+---
+id: SAEJ164_2020012020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cooling System Metallic Caps And Filler Necks
+  type: title-main
+- language: en
+  script: Latn
+  content: Cooling System Metallic Caps And Filler Necks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cooling-system-metallic-caps-and-filler-necks
+docidentifier:
+- content: SAE J164_202001:2020
+  type: BSI
+  primary: true
+docnumber: '164'
+date:
+- type: published
+  from: '2020-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.060.40
+    text: Pressure regulators
+  - code: 43.060.30
+    text: Cooling systems. Lubricating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J164_202001

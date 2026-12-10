@@ -1,0 +1,82 @@
+---
+id: 2530472695DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 13565-2:2018+AC:2019/A1 Fixed firefighting systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Foam systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Design, construction and maintenance'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 13565-2:2018+AC:2019/A1 Fixed firefighting systems - Foam systems
+    - Part 2: Design, construction and maintenance'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-13565-2-2018-ac-2019-a1-fixed-firefighting-systems-foam-systems-part-2-design-construction-and-maintenance
+docidentifier:
+- content: 25/30472695 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-01-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+  - project_number:
+      content: 25/30472695 DC

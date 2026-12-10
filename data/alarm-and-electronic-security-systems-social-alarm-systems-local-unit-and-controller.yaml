@@ -1,0 +1,63 @@
+---
+id: IEC6285132014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm and electronic security systems. Social alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Local unit and controller
+  type: title-main
+- language: en
+  script: Latn
+  content: Alarm and electronic security systems. Social alarm systems - Local unit
+    and controller
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alarm-and-electronic-security-systems-social-alarm-systems-local-unit-and-controller
+docidentifier:
+- content: IEC 62851-3:2014
+  type: BSI
+  primary: true
+docnumber: '62851'
+date:
+- type: published
+  from: '2014-04-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: IEC 62851-3

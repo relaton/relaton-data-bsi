@@ -1,0 +1,60 @@
+---
+id: SAEAMS3379A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sealing Compound, Polysulfide Rubber Performed Strips For Sealing Removable
+    Doors, Skins, And Panels
+  type: title-main
+- language: en
+  script: Latn
+  content: Sealing Compound, Polysulfide Rubber Performed Strips For Sealing Removable
+    Doors, Skins, And Panels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sealing-compound-polysulfide-rubber-performed-strips-for-sealing-removable-doors-skins-and-panels
+docidentifier:
+- content: SAE AMS 3379A:2023
+  type: BSI
+  primary: true
+docnumber: '3379'
+date:
+- type: published
+  from: '2023-08-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 3379A

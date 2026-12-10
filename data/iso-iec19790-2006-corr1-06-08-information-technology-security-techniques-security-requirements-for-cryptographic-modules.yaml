@@ -1,0 +1,67 @@
+---
+id: ISOIEC197902006COR12008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC19790 : 2006 CORR1 (06/08) Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Security requirements for cryptographic modules
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC19790 : 2006 CORR1 (06/08) Information technology - Security techniques
+    - Security requirements for cryptographic modules'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec19790-2006-corr1-06-08-information-technology-security-techniques-security-requirements-for-cryptographic-modules
+docidentifier:
+- content: ISO/IEC 19790:2006/COR 1:2008
+  type: BSI
+  primary: true
+docnumber: '19790'
+date:
+- type: published
+  from: '2008-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - project_number:
+      origyr: 2006/COR 1
+      content: ISO/IEC 19790

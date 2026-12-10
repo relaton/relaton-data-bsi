@@ -1,0 +1,85 @@
+---
+id: 2430469312DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO/IEC 19896-2 Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for the competence of IT security conformance assessment body
+    personnel
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Knowledge and skills requirements for ISO/IEC 19790 testers and…'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN ISO/IEC 19896-2 Information security, cybersecurity and privacy
+    protection — Requirements for the competence of IT security conformance assessment
+    body personnel - Part 2: Knowledge and skills requirements for ISO/IEC 19790 testers
+    and…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-iec-19896-2-information-security-cybersecurity-and-privacy-protection-requirements-for-the-competence-of-it-security-conformance-assessment-body-personnel-part-2-knowledge-and-skills-requirements-for-iso-iec-19790-testers-and
+docidentifier:
+- content: 24/30469312 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-11-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - project_number:
+      content: 24/30469312 DC

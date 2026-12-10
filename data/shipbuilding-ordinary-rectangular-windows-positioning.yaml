@@ -1,0 +1,60 @@
+---
+id: ISO57791987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shipbuilding. Ordinary rectangular windows. Positioning
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipbuilding. Ordinary rectangular windows. Positioning
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/shipbuilding-ordinary-rectangular-windows-positioning
+docidentifier:
+- content: ISO 5779:1987
+  type: BSI
+  primary: true
+docnumber: '5779'
+date:
+- type: published
+  from: '1987-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.10
+    text: Hulls and their structure elements
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 5779

@@ -1,0 +1,58 @@
+---
+id: IEC600382009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC standard voltages
+  type: title-main
+- language: en
+  script: Latn
+  content: IEC standard voltages
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-standard-voltages
+docidentifier:
+- content: IEC 60038:2009
+  type: BSI
+  primary: true
+docnumber: '60038'
+date:
+- type: published
+  from: '2009-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: IEC 60038

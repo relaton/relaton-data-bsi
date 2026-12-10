@@ -1,0 +1,63 @@
+---
+id: SAEMA3444A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut, Self Locking
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spline Drive, Captive Washer, Uns S66286, Silver Plate, Mj Thread, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut, Self Locking - Spline Drive, Captive Washer, Uns S66286, Silver Plate,
+    Mj Thread, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-self-locking-spline-drive-captive-washer-uns-s66286-silver-plate-mj-thread-metric
+docidentifier:
+- content: SAE MA 3444A:2014
+  type: BSI
+  primary: true
+docnumber: '3444'
+date:
+- type: published
+  from: '2016-02-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE MA 3444A

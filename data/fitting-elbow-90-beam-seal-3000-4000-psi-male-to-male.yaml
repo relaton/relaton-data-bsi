@@ -1,0 +1,58 @@
+---
+id: SAEAS8542112D2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting, Elbow, 90°, Beam Seal, 3000/4000 Psi, Male To Male
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting, Elbow, 90°, Beam Seal, 3000/4000 Psi, Male To Male
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-elbow-90-beam-seal-3000-4000-psi-male-to-male
+docidentifier:
+- content: SAE AS 85421/12D:2022
+  type: BSI
+  primary: true
+docnumber: '85421'
+date:
+- type: published
+  from: '2022-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 85421/12D

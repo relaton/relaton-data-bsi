@@ -1,0 +1,60 @@
+---
+id: SAEAS25018A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connector, Receptacle External Electric Power, Aircraft, 28 Volt Dc, Jet
+    Starting
+  type: title-main
+- language: en
+  script: Latn
+  content: Connector, Receptacle External Electric Power, Aircraft, 28 Volt Dc, Jet
+    Starting
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connector-receptacle-external-electric-power-aircraft-28-volt-dc-jet-starting
+docidentifier:
+- content: SAE AS 25018A:2014
+  type: BSI
+  primary: true
+docnumber: '25018'
+date:
+- type: published
+  from: '2014-11-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 25018A

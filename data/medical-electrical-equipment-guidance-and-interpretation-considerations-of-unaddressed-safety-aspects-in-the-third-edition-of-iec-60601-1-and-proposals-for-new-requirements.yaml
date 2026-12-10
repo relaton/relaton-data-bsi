@@ -1,0 +1,81 @@
+---
+id: PDIECTR60601432018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidance and interpretation. Considerations of unaddressed safety aspects
+    in the third edition of IEC 60601-1 and proposals for new requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electrical equipment - Guidance and interpretation. Considerations
+    of unaddressed safety aspects in the third edition of IEC 60601-1 and proposals
+    for new requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/medical-electrical-equipment-guidance-and-interpretation-considerations-of-unaddressed-safety-aspects-in-the-third-edition-of-iec-60601-1-and-proposals-for-new-requirements
+docidentifier:
+- content: PD IEC TR 60601-4-3:2018
+  type: BSI
+  primary: true
+docnumber: '60601'
+date:
+- type: published
+  from: '2018-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: PD IEC/TR 60601-4-3

@@ -1,0 +1,82 @@
+---
+id: 2430490920DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 14723 Oil and gas industries including lower carbon energy
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pipeline transportation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Subsea pipeline valves
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN ISO 14723 Oil and gas industries including lower carbon energy -
+    Pipeline transportation systems - Subsea pipeline valves
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-14723-oil-and-gas-industries-including-lower-carbon-energy-pipeline-transportation-systems-subsea-pipeline-valves
+docidentifier:
+- content: 24/30490920 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - project_number:
+      content: 24/30490920 DC

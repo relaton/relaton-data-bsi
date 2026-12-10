@@ -1,0 +1,60 @@
+---
+id: IEC625392007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC62399 : 2007 Guide for the statistical analysis of electrical insulation
+    breakdown data'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC62399 : 2007 Guide for the statistical analysis of electrical insulation
+    breakdown data'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec62399-2007-guide-for-the-statistical-analysis-of-electrical-insulation-breakdown-data
+docidentifier:
+- content: IEC 62539:2007
+  type: BSI
+  primary: true
+docnumber: '62539'
+date:
+- type: published
+  from: '2007-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC 62539

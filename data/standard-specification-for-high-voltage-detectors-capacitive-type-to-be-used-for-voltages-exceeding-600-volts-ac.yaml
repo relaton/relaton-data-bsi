@@ -1,0 +1,62 @@
+---
+id: ASTMF1796092014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for High Voltage Detectors
+  type: title-intro
+- language: en
+  script: Latn
+  content: Capacitive Type to be Used for Voltages Exceeding 600 Volts AC
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for High Voltage Detectors - Capacitive Type to
+    be Used for Voltages Exceeding 600 Volts AC
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-high-voltage-detectors-capacitive-type-to-be-used-for-voltages-exceeding-600-volts-ac
+docidentifier:
+- content: ASTM F1796 - 09(2014)
+  type: BSI
+  primary: true
+docnumber: '1796'
+date:
+- type: published
+  from: '2014-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - project_number:
+      content: ASTM F1796 - 09(2014)

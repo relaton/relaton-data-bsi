@@ -1,0 +1,62 @@
+---
+id: ISO501002026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management systems and energy savings. Decarbonization. Requirements
+    with guidance for use
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy management systems and energy savings. Decarbonization. Requirements
+    with guidance for use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/energy-management-systems-and-energy-savings-decarbonization-requirements-with-guidance-for-use
+docidentifier:
+- content: ISO 50100:2026
+  type: BSI
+  primary: true
+docnumber: '50100'
+date:
+- type: published
+  from: '2026-03-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.40
+    text: Pollution, pollution control and conservation
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 50100

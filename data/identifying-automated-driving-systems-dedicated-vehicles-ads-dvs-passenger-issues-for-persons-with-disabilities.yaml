@@ -1,0 +1,62 @@
+---
+id: SAEJ3171_2019112019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identifying Automated Driving Systems-Dedicated Vehicles (Ads-Dvs) Passenger
+    Issues For Persons With Disabilities
+  type: title-main
+- language: en
+  script: Latn
+  content: Identifying Automated Driving Systems-Dedicated Vehicles (Ads-Dvs) Passenger
+    Issues For Persons With Disabilities
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/identifying-automated-driving-systems-dedicated-vehicles-ads-dvs-passenger-issues-for-persons-with-disabilities
+docidentifier:
+- content: SAE J3171_201911:2019
+  type: BSI
+  primary: true
+docnumber: '3171'
+date:
+- type: published
+  from: '2019-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.180.01
+    text: Aids for disabled and handicapped persons in general
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE J3171_201911

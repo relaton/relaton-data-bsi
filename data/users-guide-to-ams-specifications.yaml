@@ -1,0 +1,60 @@
+---
+id: SAEAIR4779D2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: User'S Guide To Ams Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: User'S Guide To Ams Specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/users-guide-to-ams-specifications
+docidentifier:
+- content: SAE AIR 4779D:2021
+  type: BSI
+  primary: true
+docnumber: '4779'
+date:
+- type: published
+  from: '2021-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AIR 4779D

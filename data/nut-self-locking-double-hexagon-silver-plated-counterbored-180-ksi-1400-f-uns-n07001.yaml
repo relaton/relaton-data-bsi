@@ -1,0 +1,60 @@
+---
+id: SAEAS3553B2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut, Self-Locking, Double Hexagon, Silver Plated, Counterbored 180 Ksi,
+    1400 °F, Uns N07001
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut, Self-Locking, Double Hexagon, Silver Plated, Counterbored 180 Ksi,
+    1400 °F, Uns N07001
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-self-locking-double-hexagon-silver-plated-counterbored-180-ksi-1400-f-uns-n07001
+docidentifier:
+- content: SAE AS 3553B:2019
+  type: BSI
+  primary: true
+docnumber: '3553'
+date:
+- type: published
+  from: '2019-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 3553B

@@ -1,0 +1,67 @@
+---
+id: ISO932911989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Seamless steel tubes for pressure purposes. Technical delivery conditions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Unalloyed steels with specified room temperature properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Seamless steel tubes for pressure purposes. Technical delivery conditions
+    - Unalloyed steels with specified room temperature properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/seamless-steel-tubes-for-pressure-purposes-technical-delivery-conditions-unalloyed-steels-with-specified-room-temperature-properties
+docidentifier:
+- content: ISO 9329-1:1989
+  type: BSI
+  primary: true
+docnumber: '9329'
+date:
+- type: published
+  from: '1989-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 9329-1

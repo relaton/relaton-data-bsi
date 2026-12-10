@@ -1,0 +1,62 @@
+---
+id: ISOTS225832024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements and recommendations for supervisors and operators of point-of-care
+    testing (POCT) equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements and recommendations for supervisors and operators of point-of-care
+    testing (POCT) equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/requirements-and-recommendations-for-supervisors-and-operators-of-point-of-care-testing-poct-equipment-1
+docidentifier:
+- content: ISO/TS 22583:2024
+  type: BSI
+  primary: true
+docnumber: '22583'
+date:
+- type: published
+  from: '2024-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: 11.100.01
+    text: Laboratory medicine in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/TS 22583

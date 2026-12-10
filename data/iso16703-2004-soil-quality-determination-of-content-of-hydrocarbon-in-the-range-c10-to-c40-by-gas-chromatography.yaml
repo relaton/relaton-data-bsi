@@ -1,0 +1,64 @@
+---
+id: ISO167032004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16703 : 2004 Soil quality'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of content of hydrocarbon in the range C10 to C40 by gas
+    chromatography
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO16703 : 2004 Soil quality - Determination of content of hydrocarbon
+    in the range C10 to C40 by gas chromatography'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16703-2004-soil-quality-determination-of-content-of-hydrocarbon-in-the-range-c10-to-c40-by-gas-chromatography
+docidentifier:
+- content: ISO 16703:2004
+  type: BSI
+  primary: true
+docnumber: '16703'
+date:
+- type: published
+  from: '2004-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 16703

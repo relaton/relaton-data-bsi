@@ -1,0 +1,60 @@
+---
+id: SAEJ649_2023092023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic Transmission Functions?Terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic Transmission Functions?Terminology
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automatic-transmission-functions-terminology
+docidentifier:
+- content: SAE J649_202309:2023
+  type: BSI
+  primary: true
+docnumber: '649'
+date:
+- type: published
+  from: '1983-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J649_202309

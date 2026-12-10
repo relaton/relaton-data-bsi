@@ -1,0 +1,60 @@
+---
+id: ISOTR186902006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO18690 : 2006 Guidance for the selection, use and maintenance of safety,
+    protectiveand occupational footwear'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO18690 : 2006 Guidance for the selection, use and maintenance of safety,
+    protectiveand occupational footwear'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso18690-2006-guidance-for-the-selection-use-and-maintenance-of-safety-protectiveand-occupational-footwear
+docidentifier:
+- content: ISO/TR 18690:2006
+  type: BSI
+  primary: true
+docnumber: '18690'
+date:
+- type: published
+  from: '2006-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.50
+    text: Leg and foot protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/TR 18690

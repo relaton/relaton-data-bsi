@@ -1,0 +1,60 @@
+---
+id: CWA184102026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methodology to quantify food loss at primary production
+  type: title-main
+- language: en
+  script: Latn
+  content: Methodology to quantify food loss at primary production
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methodology-to-quantify-food-loss-at-primary-production
+docidentifier:
+- content: CWA 18410:2026
+  type: BSI
+  primary: true
+docnumber: '18410'
+date:
+- type: published
+  from: '2026-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 65.020.99
+    text: Other standards related to farming and forestry
+  - code: '67.020'
+    text: Processes in the food industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: CWA 18410

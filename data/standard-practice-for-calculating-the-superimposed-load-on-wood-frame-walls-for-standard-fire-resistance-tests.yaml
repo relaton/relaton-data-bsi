@@ -1,0 +1,61 @@
+---
+id: ASTMD651314
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Calculating the Superimposed Load on Wood-frame Walls
+    for Standard Fire-Resistance Tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Calculating the Superimposed Load on Wood-frame Walls
+    for Standard Fire-Resistance Tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-calculating-the-superimposed-load-on-wood-frame-walls-for-standard-fire-resistance-tests
+docidentifier:
+- content: ASTM D6513 - 14
+  type: BSI
+  primary: true
+docnumber: '6513'
+date:
+- type: published
+  from: '2014-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM D6513 - 14

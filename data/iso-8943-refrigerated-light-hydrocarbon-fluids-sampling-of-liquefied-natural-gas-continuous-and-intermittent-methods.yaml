@@ -1,0 +1,67 @@
+---
+id: ISO89432007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8943 Refrigerated light hydrocarbon fluids
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sampling of liquefied natural gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Continuous and intermittent methods
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 8943 Refrigerated light hydrocarbon fluids — Sampling of liquefied
+    natural gas — Continuous and intermittent methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8943-refrigerated-light-hydrocarbon-fluids-sampling-of-liquefied-natural-gas-continuous-and-intermittent-methods
+docidentifier:
+- content: ISO 8943:2007
+  type: BSI
+  primary: true
+docnumber: '8943'
+date:
+- type: published
+  from: '2007-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 8943

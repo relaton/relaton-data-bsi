@@ -1,0 +1,62 @@
+---
+id: ISO71201987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum products and lubricants. Petroleum oils and other fluids. Determination
+    of rust-preventing characteristics in the presence of water
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum products and lubricants. Petroleum oils and other fluids. Determination
+    of rust-preventing characteristics in the presence of water
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-products-and-lubricants-petroleum-oils-and-other-fluids-determination-of-rust-preventing-characteristics-in-the-presence-of-water
+docidentifier:
+- content: ISO 7120:1987
+  type: BSI
+  primary: true
+docnumber: '7120'
+date:
+- type: published
+  from: '1987-03-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 7120

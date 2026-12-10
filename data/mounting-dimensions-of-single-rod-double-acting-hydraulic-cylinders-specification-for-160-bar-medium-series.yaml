@@ -1,0 +1,79 @@
+---
+id: BS633111983
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mounting dimensions of single rod double acting hydraulic cylinders
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for 160 bar medium series
+  type: title-main
+- language: en
+  script: Latn
+  content: Mounting dimensions of single rod double acting hydraulic cylinders - Specification
+    for 160 bar medium series
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mounting-dimensions-of-single-rod-double-acting-hydraulic-cylinders-specification-for-160-bar-medium-series
+docidentifier:
+- content: BS 6331-1:1983
+  type: BSI
+  primary: true
+docnumber: '6331'
+date:
+- type: published
+  from: '1983-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.20
+    text: Cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '1983'
+      content: BS 6331-1

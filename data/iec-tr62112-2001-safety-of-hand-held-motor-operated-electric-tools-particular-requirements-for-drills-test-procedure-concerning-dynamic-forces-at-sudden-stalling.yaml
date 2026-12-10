@@ -1,0 +1,70 @@
+---
+id: IECTR621122001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC/TR62112 : 2001 Safety of hand-held motor-operated electric tools'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements for drills
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedure concerning dynamic forces at sudden stalling
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC/TR62112 : 2001 Safety of hand-held motor-operated electric tools -
+    Particular requirements for drills - Test procedure concerning dynamic forces
+    at sudden stalling'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-tr62112-2001-safety-of-hand-held-motor-operated-electric-tools-particular-requirements-for-drills-test-procedure-concerning-dynamic-forces-at-sudden-stalling
+docidentifier:
+- content: IEC TR 62112:2001
+  type: BSI
+  primary: true
+docnumber: '62112'
+date:
+- type: published
+  from: '2001-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.080.40
+    text: Drilling machines
+  - code: 25.140.20
+    text: Electric tools
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC TR 62112

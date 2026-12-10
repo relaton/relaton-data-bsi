@@ -1,0 +1,69 @@
+---
+id: SAEAMS4416B2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extruded Profiles (2196-T8511) 2.9Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.7Li
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.4Mg -- 0.4Ag -- 0.10Zr Solution Heat Treated, Stress Relieved By Stretching
+    And Artificially Aged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extruded Profiles (2196-T8511) 2.9Cu - 1.7Li - 0.4Mg -
+    0.4Ag - 0.10Zr Solution Heat Treated, Stress Relieved By Stretching And Artificially
+    Aged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-extruded-profiles-2196-t8511-2-9cu-1-7li-0-4mg-0-4ag-0-10zr-solution-heat-treated-stress-relieved-by-stretching-and-artificially-aged
+docidentifier:
+- content: SAE AMS 4416B:2017
+  type: BSI
+  primary: true
+docnumber: '4416'
+date:
+- type: published
+  from: '2017-05-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 4416B

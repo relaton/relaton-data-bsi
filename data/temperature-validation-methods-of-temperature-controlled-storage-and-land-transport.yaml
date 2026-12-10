@@ -1,0 +1,60 @@
+---
+id: ISO315132026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Temperature validation methods of temperature-controlled storage and land
+    transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Temperature validation methods of temperature-controlled storage and land
+    transport
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/temperature-validation-methods-of-temperature-controlled-storage-and-land-transport
+docidentifier:
+- content: ISO 31513:2026
+  type: BSI
+  primary: true
+docnumber: '31513'
+date:
+- type: published
+  from: '2026-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 31513

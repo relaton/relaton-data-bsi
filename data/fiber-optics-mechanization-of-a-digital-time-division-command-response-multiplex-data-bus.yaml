@@ -1,0 +1,60 @@
+---
+id: SAEAS1773A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fiber Optics Mechanization Of A Digital Time Division Command/Response
+    Multiplex Data Bus
+  type: title-main
+- language: en
+  script: Latn
+  content: Fiber Optics Mechanization Of A Digital Time Division Command/Response
+    Multiplex Data Bus
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fiber-optics-mechanization-of-a-digital-time-division-command-response-multiplex-data-bus
+docidentifier:
+- content: SAE AS 1773A:2018
+  type: BSI
+  primary: true
+docnumber: '1773'
+date:
+- type: published
+  from: '2018-03-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 1773A

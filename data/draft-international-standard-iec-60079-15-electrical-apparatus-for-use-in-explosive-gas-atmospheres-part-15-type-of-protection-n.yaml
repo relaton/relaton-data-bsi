@@ -1,0 +1,64 @@
+---
+id: IEC60079152001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft International Standard IEC 60079-15 Electrical apparatus for use
+    in explosive gas atmospheres
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 15 Type of protection 'n'
+  type: title-main
+- language: en
+  script: Latn
+  content: Draft International Standard IEC 60079-15 Electrical apparatus for use
+    in explosive gas atmospheres - Part 15 Type of protection 'n'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-international-standard-iec-60079-15-electrical-apparatus-for-use-in-explosive-gas-atmospheres-part-15-type-of-protection-n
+docidentifier:
+- content: IEC 60079-15:2001
+  type: BSI
+  primary: true
+docnumber: '60079'
+date:
+- type: published
+  from: '2001-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC 60079-15

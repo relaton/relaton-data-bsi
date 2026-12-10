@@ -1,0 +1,67 @@
+---
+id: ISO406422005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4064-2 : 2005 Measurement of water flow in closed fully charged conduits'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Meters for cold potable water and hot water
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Installation requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO4064-2 : 2005 Measurement of water flow in closed fully charged conduits
+    - Meters for cold potable water and hot water - Part 2: Installation requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4064-2-2005-measurement-of-water-flow-in-closed-fully-charged-conduits-meters-for-cold-potable-water-and-hot-water-part-2-installation-requirements
+docidentifier:
+- content: ISO 4064-2:2005
+  type: BSI
+  primary: true
+docnumber: '4064'
+date:
+- type: published
+  from: '2005-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.60
+    text: Water supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 4064-2

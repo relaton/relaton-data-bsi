@@ -1,0 +1,64 @@
+---
+id: ISO1152022001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 11520-2 Agricultural grain dryers-determination of drying performance.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification of crop quality,moisture content& performance correction
+    method.
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 11520-2 Agricultural grain dryers-determination of drying performance.
+    - Specification of crop quality,moisture content& performance correction method.
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-11520-2-agricultural-grain-dryers-determination-of-drying-performance-specification-of-crop-quality-moisture-content-performance-correction-method
+docidentifier:
+- content: ISO 11520-2:2001
+  type: BSI
+  primary: true
+docnumber: '11520'
+date:
+- type: published
+  from: '2001-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.040.20
+    text: Buildings and installations for processing and storage of agricultural produce
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 11520-2

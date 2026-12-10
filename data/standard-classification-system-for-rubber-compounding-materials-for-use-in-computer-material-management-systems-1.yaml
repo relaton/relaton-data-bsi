@@ -1,0 +1,61 @@
+---
+id: ASTMD589923
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Classification System for Rubber Compounding Materials for Use
+    in Computer Material Management Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Classification System for Rubber Compounding Materials for Use
+    in Computer Material Management Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-classification-system-for-rubber-compounding-materials-for-use-in-computer-material-management-systems-1
+docidentifier:
+- content: ASTM D5899 - 23
+  type: BSI
+  primary: true
+docnumber: '5899'
+date:
+- type: published
+  from: '2023-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.50
+    text: Production. Production management
+  - code: '83.020'
+    text: Manufacturing processes in the rubber and plastics industries
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5899 - 23

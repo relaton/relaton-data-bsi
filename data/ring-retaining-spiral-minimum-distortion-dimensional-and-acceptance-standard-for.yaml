@@ -1,0 +1,60 @@
+---
+id: SAEAS3219B2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ring, Retaining, Spiral, Minimum Distortion, Dimensional And Acceptance
+    Standard For
+  type: title-main
+- language: en
+  script: Latn
+  content: Ring, Retaining, Spiral, Minimum Distortion, Dimensional And Acceptance
+    Standard For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ring-retaining-spiral-minimum-distortion-dimensional-and-acceptance-standard-for
+docidentifier:
+- content: SAE AS 3219B:2019
+  type: BSI
+  primary: true
+docnumber: '3219'
+date:
+- type: published
+  from: '2019-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 3219B

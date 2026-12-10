@@ -1,0 +1,67 @@
+---
+id: ISO34212022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries
+  type: title-intro
+- language: en
+  script: Latn
+  content: Drilling and production equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Offshore conductor design, setting depth and installation
+  type: title-part
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries - Drilling and production equipment
+    - Offshore conductor design, setting depth and installation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-and-natural-gas-industries-drilling-and-production-equipment-offshore-conductor-design-setting-depth-and-installation-1
+docidentifier:
+- content: ISO 3421:2022
+  type: BSI
+  primary: true
+docnumber: '3421'
+date:
+- type: published
+  from: '2022-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 3421

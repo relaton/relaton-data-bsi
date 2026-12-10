@@ -1,0 +1,59 @@
+---
+id: ASTMA325M09
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Structural Bolts, Steel, Heat Treated 830 MPa
+    Minimum Tensile Strength [Metric]
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Structural Bolts, Steel, Heat Treated 830 MPa
+    Minimum Tensile Strength [Metric]
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-structural-bolts-steel-heat-treated-830-mpa-minimum-tensile-strength-metric
+docidentifier:
+- content: ASTM A325M - 09
+  type: BSI
+  primary: true
+docnumber: '325'
+date:
+- type: published
+  from: '2009-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      content: ASTM A325M - 09

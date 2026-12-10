@@ -1,0 +1,67 @@
+---
+id: ISO133282000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13328 Motorcycle tyres
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of tyre rolling circumference
+  type: title-main
+- language: en
+  script: Latn
+  content: Loaded new tyres
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 13328 Motorcycle tyres - Measurement of tyre rolling circumference
+    - Loaded new tyres
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13328-motorcycle-tyres-measurement-of-tyre-rolling-circumference-loaded-new-tyres
+docidentifier:
+- content: ISO 13328:2000
+  type: BSI
+  primary: true
+docnumber: '13328'
+date:
+- type: published
+  from: '2000-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 13328

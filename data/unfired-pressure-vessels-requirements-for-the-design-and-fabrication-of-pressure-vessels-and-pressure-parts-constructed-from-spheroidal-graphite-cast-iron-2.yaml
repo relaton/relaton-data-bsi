@@ -1,0 +1,81 @@
+---
+id: BSEN1344562014A22018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Unfired pressure vessels
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for the design and fabrication of pressure vessels and pressure
+    parts constructed from spheroidal graphite cast iron
+  type: title-main
+- language: en
+  script: Latn
+  content: Unfired pressure vessels - Requirements for the design and fabrication
+    of pressure vessels and pressure parts constructed from spheroidal graphite cast
+    iron
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/unfired-pressure-vessels-requirements-for-the-design-and-fabrication-of-pressure-vessels-and-pressure-parts-constructed-from-spheroidal-graphite-cast-iron-2
+docidentifier:
+- content: BS EN 13445-6:2014+A2:2018
+  type: BSI
+  primary: true
+docnumber: '13445'
+date:
+- type: published
+  from: '2020-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+  - project_number:
+      origyr: 2014+A2
+      content: BS EN 13445-6

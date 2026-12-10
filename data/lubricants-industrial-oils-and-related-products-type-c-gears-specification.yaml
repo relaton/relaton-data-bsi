@@ -1,0 +1,55 @@
+---
+id: SAEMS1002_2017102017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lubricants, Industrial Oils, And Related Products Type C (Gears) Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricants, Industrial Oils, And Related Products Type C (Gears) Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lubricants-industrial-oils-and-related-products-type-c-gears-specification
+docidentifier:
+- content: SAE MS 1002_201710:2017
+  type: BSI
+  primary: true
+docnumber: '1002'
+date:
+- type: published
+  from: '2017-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE MS 1002_201710

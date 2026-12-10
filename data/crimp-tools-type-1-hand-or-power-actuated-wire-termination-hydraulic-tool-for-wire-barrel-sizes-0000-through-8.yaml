@@ -1,0 +1,62 @@
+---
+id: SAEAS2252048A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Crimp Tools, Type 1, Hand Or Power Actuated, Wire Termination, Hydraulic
+    Tool For Wire Barrel Sizes 0000 Through 8
+  type: title-main
+- language: en
+  script: Latn
+  content: Crimp Tools, Type 1, Hand Or Power Actuated, Wire Termination, Hydraulic
+    Tool For Wire Barrel Sizes 0000 Through 8
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/crimp-tools-type-1-hand-or-power-actuated-wire-termination-hydraulic-tool-for-wire-barrel-sizes-0000-through-8
+docidentifier:
+- content: SAE AS 22520/48A:2023
+  type: BSI
+  primary: true
+docnumber: '22520'
+date:
+- type: published
+  from: '2023-05-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 22520/48A

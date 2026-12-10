@@ -1,0 +1,80 @@
+---
+id: 2630494696DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 19232-1. Non-destructive testing. Image quality of radiographs
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1. Determination of the image quality value using wire-type image
+    quality indicators
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 19232-1. Non-destructive testing. Image quality of radiographs
+    - Part 1. Determination of the image quality value using wire-type image quality
+    indicators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-19232-1-non-destructive-testing-image-quality-of-radiographs-part-1-determination-of-the-image-quality-value-using-wire-type-image-quality-indicators
+docidentifier:
+- content: 26/30494696 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      content: 26/30494696 DC

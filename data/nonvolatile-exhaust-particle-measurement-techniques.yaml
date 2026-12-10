@@ -1,0 +1,58 @@
+---
+id: SAEAIR5892B2012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nonvolatile Exhaust Particle Measurement Techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Nonvolatile Exhaust Particle Measurement Techniques
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nonvolatile-exhaust-particle-measurement-techniques
+docidentifier:
+- content: SAE AIR 5892B:2012
+  type: BSI
+  primary: true
+docnumber: '5892'
+date:
+- type: published
+  from: '2012-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE AIR 5892B

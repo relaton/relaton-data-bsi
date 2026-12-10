@@ -1,0 +1,76 @@
+---
+id: BS384811965
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Weft pirns for woollen and worsted yarns. Pirns for use in shuttles in
+    shuttles fitted with tongues
+  type: title-main
+- language: en
+  script: Latn
+  content: Weft pirns for woollen and worsted yarns. Pirns for use in shuttles in
+    shuttles fitted with tongues
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/weft-pirns-for-woollen-and-worsted-yarns-pirns-for-use-in-shuttles-in-shuttles-fitted-with-tongues
+docidentifier:
+- content: BS 3848-1:1965
+  type: BSI
+  primary: true
+docnumber: '3848'
+date:
+- type: published
+  from: '1965-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1965'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.30
+    text: Looms. Weaving machines
+  structuredidentifier:
+  - project_number:
+      origyr: '1965'
+      content: BS 3848-1

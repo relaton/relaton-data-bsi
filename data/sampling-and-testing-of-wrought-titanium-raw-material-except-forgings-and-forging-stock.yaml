@@ -1,0 +1,60 @@
+---
+id: SAEAMS2368E2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sampling And Testing Of Wrought Titanium Raw Material Except Forgings And
+    Forging Stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling And Testing Of Wrought Titanium Raw Material Except Forgings And
+    Forging Stock
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sampling-and-testing-of-wrought-titanium-raw-material-except-forgings-and-forging-stock
+docidentifier:
+- content: SAE AMS 2368E:2022
+  type: BSI
+  primary: true
+docnumber: '2368'
+date:
+- type: published
+  from: '2022-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 2368E

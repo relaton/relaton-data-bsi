@@ -1,0 +1,60 @@
+---
+id: ISO361999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 36 Rubber, vulcanized or thermoplastic- Determination of adhesion to
+    textile fabric
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 36 Rubber, vulcanized or thermoplastic- Determination of adhesion to
+    textile fabric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-36-rubber-vulcanized-or-thermoplastic-determination-of-adhesion-to-textile-fabric
+docidentifier:
+- content: ISO 36:1999
+  type: BSI
+  primary: true
+docnumber: '36'
+date:
+- type: published
+  from: '1999-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 36

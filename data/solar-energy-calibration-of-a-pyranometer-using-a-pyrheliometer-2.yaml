@@ -1,0 +1,58 @@
+---
+id: ISO98462025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solar energy. Calibration of a pyranometer using a pyrheliometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Solar energy. Calibration of a pyranometer using a pyrheliometer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/solar-energy-calibration-of-a-pyranometer-using-a-pyrheliometer-2
+docidentifier:
+- content: ISO 9846:2025
+  type: BSI
+  primary: true
+docnumber: '9846'
+date:
+- type: published
+  from: '2025-08-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 9846

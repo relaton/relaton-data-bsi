@@ -1,0 +1,80 @@
+---
+id: BS444331988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of test for flexible cellular materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method 8. Determination of creep. Method 9. Determination of dynamic cushioning
+    performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of test for flexible cellular materials - Method 8. Determination
+    of creep. Method 9. Determination of dynamic cushioning performance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-test-for-flexible-cellular-materials-method-8-determination-of-creep-method-9-determination-of-dynamic-cushioning-performance
+docidentifier:
+- content: BS 4443-3:1988
+  type: BSI
+  primary: true
+docnumber: '4443'
+date:
+- type: published
+  from: '1988-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.100'
+    text: Cellular materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: BS 4443-3

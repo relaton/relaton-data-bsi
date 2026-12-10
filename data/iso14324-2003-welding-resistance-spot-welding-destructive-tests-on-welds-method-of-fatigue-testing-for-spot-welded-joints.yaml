@@ -1,0 +1,68 @@
+---
+id: ISO143242003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14324 : 2003 Welding'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Resistance spot welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Destructive tests on welds -- Method of fatigue testing for spot welded
+    joints
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO14324 : 2003 Welding - Resistance spot welding - Destructive tests
+    on welds - Method of fatigue testing for spot welded joints'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14324-2003-welding-resistance-spot-welding-destructive-tests-on-welds-method-of-fatigue-testing-for-spot-welded-joints
+docidentifier:
+- content: ISO 14324:2003
+  type: BSI
+  primary: true
+docnumber: '14324'
+date:
+- type: published
+  from: '2003-07-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 14324

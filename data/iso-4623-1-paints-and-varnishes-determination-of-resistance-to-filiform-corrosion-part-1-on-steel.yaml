@@ -1,0 +1,67 @@
+---
+id: ISO462312000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 4623-1 Paints and varnishes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of resistance to filiform corrosion
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: On steel'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 4623-1 Paints and varnishes - Determination of resistance to filiform
+    corrosion - Part 1: On steel'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-4623-1-paints-and-varnishes-determination-of-resistance-to-filiform-corrosion-part-1-on-steel
+docidentifier:
+- content: ISO 4623-1:2000
+  type: BSI
+  primary: true
+docnumber: '4623'
+date:
+- type: published
+  from: '2000-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 4623-1

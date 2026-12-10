@@ -1,0 +1,60 @@
+---
+id: SAEJ565_2010022010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiautomatic Headlamp Beam Switching Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiautomatic Headlamp Beam Switching Devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/semiautomatic-headlamp-beam-switching-devices
+docidentifier:
+- content: SAE J565_201002:2010
+  type: BSI
+  primary: true
+docnumber: '565'
+date:
+- type: published
+  from: '2010-02-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: SAE J565_201002

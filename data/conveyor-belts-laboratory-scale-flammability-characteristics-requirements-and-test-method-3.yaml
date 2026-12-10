@@ -1,0 +1,62 @@
+---
+id: ISO3402013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Conveyor belts. Laboratory scale flammability characteristics. Requirements
+    and test method
+  type: title-main
+- language: en
+  script: Latn
+  content: Conveyor belts. Laboratory scale flammability characteristics. Requirements
+    and test method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/conveyor-belts-laboratory-scale-flammability-characteristics-requirements-and-test-method-3
+docidentifier:
+- content: ISO 340:2013
+  type: BSI
+  primary: true
+docnumber: '340'
+date:
+- type: published
+  from: '2013-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 53.040.20
+    text: Components for conveyors
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 340

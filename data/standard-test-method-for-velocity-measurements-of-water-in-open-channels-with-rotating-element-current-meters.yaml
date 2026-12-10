@@ -1,0 +1,61 @@
+---
+id: ASTMD4409952014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Velocity Measurements of Water in Open Channels
+    with Rotating Element Current Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Velocity Measurements of Water in Open Channels
+    with Rotating Element Current Meters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-velocity-measurements-of-water-in-open-channels-with-rotating-element-current-meters
+docidentifier:
+- content: ASTM D4409 - 95(2014)
+  type: BSI
+  primary: true
+docnumber: '4409'
+date:
+- type: published
+  from: '2014-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.10
+    text: Water of natural resources
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      content: ASTM D4409 - 95(2014)

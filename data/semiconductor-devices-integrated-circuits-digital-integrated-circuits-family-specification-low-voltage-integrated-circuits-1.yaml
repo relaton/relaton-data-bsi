@@ -1,0 +1,79 @@
+---
+id: BSIEC607482202000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices. Integrated circuits. Digital integrated circuits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Family specification. Low voltage integrated circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices. Integrated circuits. Digital integrated circuits
+    - Family specification. Low voltage integrated circuits
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/semiconductor-devices-integrated-circuits-digital-integrated-circuits-family-specification-low-voltage-integrated-circuits-1
+docidentifier:
+- content: BS IEC 60748-2-20:2000
+  type: BSI
+  primary: true
+docnumber: '60748'
+date:
+- type: published
+  from: '2001-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS IEC 60748-2-20

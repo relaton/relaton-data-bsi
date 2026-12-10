@@ -1,0 +1,84 @@
+---
+id: BS5981082005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sampling and examination of bituminous mixtures for roads and other paved
+    areas
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods for determination of the condition of the binder on coated chippings
+    and for measurement of the rate of spread of coated chippings
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling and examination of bituminous mixtures for roads and other paved
+    areas - Methods for determination of the condition of the binder on coated chippings
+    and for measurement of the rate of spread of coated chippings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sampling-and-examination-of-bituminous-mixtures-for-roads-and-other-paved-areas-methods-for-determination-of-the-condition-of-the-binder-on-coated-chippings-and-for-measurement-of-the-rate-of-spread-of-coated-chippings
+docidentifier:
+- content: BS 598-108:2005
+  type: BSI
+  primary: true
+docnumber: '598'
+date:
+- type: published
+  from: '2006-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.140'
+    text: Waxes, bituminous materials and other petroleum products
+  - code: 93.080.20
+    text: Road construction materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS 598-108

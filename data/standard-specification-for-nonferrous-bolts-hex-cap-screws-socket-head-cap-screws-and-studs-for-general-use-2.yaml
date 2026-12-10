@@ -1,0 +1,59 @@
+---
+id: ASTMF468232026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Nonferrous Bolts, Hex Cap Screws, Socket Head
+    Cap Screws, and Studs for General Use
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Nonferrous Bolts, Hex Cap Screws, Socket Head
+    Cap Screws, and Studs for General Use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-nonferrous-bolts-hex-cap-screws-socket-head-cap-screws-and-studs-for-general-use-2
+docidentifier:
+- content: ASTM F468 - 23(2026)
+  type: BSI
+  primary: true
+docnumber: '468'
+date:
+- type: published
+  from: '2026-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      content: ASTM F468 - 23(2026)

@@ -1,0 +1,60 @@
+---
+id: SAEAMS2263F2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tolerances Nickel, Nickel Alloy, And Cobalt Alloy Aircraft Tubing
+  type: title-main
+- language: en
+  script: Latn
+  content: Tolerances Nickel, Nickel Alloy, And Cobalt Alloy Aircraft Tubing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tolerances-nickel-nickel-alloy-and-cobalt-alloy-aircraft-tubing
+docidentifier:
+- content: SAE AMS 2263F:2022
+  type: BSI
+  primary: true
+docnumber: '2263'
+date:
+- type: published
+  from: '2022-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 2263F

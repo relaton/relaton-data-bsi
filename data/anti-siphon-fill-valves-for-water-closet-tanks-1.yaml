@@ -1,0 +1,58 @@
+---
+id: ASMEA11210022015CSAB125122015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Anti-Siphon Fill Valves for Water Closet Tanks
+  type: title-main
+- language: en
+  script: Latn
+  content: Anti-Siphon Fill Valves for Water Closet Tanks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/anti-siphon-fill-valves-for-water-closet-tanks-1
+docidentifier:
+- content: ASME A112.1002:2015/CSA B125.12:2015
+  type: BSI
+  primary: true
+docnumber: '112'
+date:
+- type: published
+  from: '2015-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 2015/CSA B125.12
+      content: ASME A112.1002

@@ -1,0 +1,82 @@
+---
+id: 2630502098DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 7781-2 Styrene-butadiene rubber, raw
+  type: title-intro
+- language: en
+  script: Latn
+  content: Soap and organic-acid content
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Qualitative analysis'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 7781-2 Styrene-butadiene rubber, raw — Soap and organic-acid content
+    - Part 2: Qualitative analysis'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-7781-2-styrene-butadiene-rubber-raw-soap-and-organic-acid-content-part-2-qualitative-analysis
+docidentifier:
+- content: 26/30502098 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-07-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.10
+    text: Latex and raw rubber
+  structuredidentifier:
+  - project_number:
+      content: 26/30502098 DC

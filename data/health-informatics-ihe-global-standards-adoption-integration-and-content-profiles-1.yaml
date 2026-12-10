@@ -1,0 +1,63 @@
+---
+id: ISOTR2838022014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. IHE global standards adoption
+  type: title-intro
+- language: en
+  script: Latn
+  content: Integration and content profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. IHE global standards adoption - Integration and content
+    profiles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-ihe-global-standards-adoption-integration-and-content-profiles-1
+docidentifier:
+- content: ISO/TR 28380-2:2014
+  type: BSI
+  primary: true
+docnumber: '28380'
+date:
+- type: published
+  from: '2014-02-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/TR 28380-2

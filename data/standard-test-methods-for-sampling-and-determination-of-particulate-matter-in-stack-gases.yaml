@@ -1,0 +1,61 @@
+---
+id: ASTMD3685D3685M13
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for Sampling and Determination of Particulate Matter
+    in Stack Gases
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for Sampling and Determination of Particulate Matter
+    in Stack Gases
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-methods-for-sampling-and-determination-of-particulate-matter-in-stack-gases
+docidentifier:
+- content: ASTM D3685/D3685M - 13
+  type: BSI
+  primary: true
+docnumber: '3685'
+date:
+- type: published
+  from: '2013-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+  - project_number:
+      content: ASTM D3685/D3685M - 13

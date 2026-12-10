@@ -1,0 +1,83 @@
+---
+id: BSEN1487912005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 0rganic coating systems and linings for protection of industrial apparatus
+    and plants against corrosion caused by aggressive media
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminology, design and preparation of substrate
+  type: title-main
+- language: en
+  script: Latn
+  content: 0rganic coating systems and linings for protection of industrial apparatus
+    and plants against corrosion caused by aggressive media - Terminology, design
+    and preparation of substrate
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/0rganic-coating-systems-and-linings-for-protection-of-industrial-apparatus-and-plants-against-corrosion-caused-by-aggressive-media-terminology-design-and-preparation-of-substrate
+docidentifier:
+- content: BS EN 14879-1:2005
+  type: BSI
+  primary: true
+docnumber: '14879'
+date:
+- type: published
+  from: '2005-11-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  - code: 25.220.60
+    text: Organic coatings
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS EN 14879-1

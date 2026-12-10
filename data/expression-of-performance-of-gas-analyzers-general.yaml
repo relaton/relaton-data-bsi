@@ -1,0 +1,82 @@
+---
+id: BSEN6120712010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Expression of performance of gas analyzers
+  type: title-intro
+- language: en
+  script: Latn
+  content: General
+  type: title-main
+- language: en
+  script: Latn
+  content: Expression of performance of gas analyzers - General
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/expression-of-performance-of-gas-analyzers-general
+docidentifier:
+- content: BS EN 61207-1:2010
+  type: BSI
+  primary: true
+docnumber: '61207'
+date:
+- type: published
+  from: '2011-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: '27.160'
+    text: Solar energy engineering
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN 61207-1

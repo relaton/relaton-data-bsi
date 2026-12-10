@@ -1,0 +1,58 @@
+---
+id: AAMINS42013R2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transcutaneous electrical nerve stimulators
+  type: title-main
+- language: en
+  script: Latn
+  content: Transcutaneous electrical nerve stimulators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/transcutaneous-electrical-nerve-stimulators
+docidentifier:
+- content: AAMI NS4:2013/(R)2017
+  type: BSI
+  primary: true
+docnumber: '4'
+date:
+- type: published
+  from: '2013-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '11.140'
+    text: Hospital equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2013/(R)2017
+      content: AAMI NS4

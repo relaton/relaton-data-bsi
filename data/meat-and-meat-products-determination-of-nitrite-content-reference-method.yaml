@@ -1,0 +1,58 @@
+---
+id: ISO29181975
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Meat and meat products. Determination of nitrite content (Reference method)
+  type: title-main
+- language: en
+  script: Latn
+  content: Meat and meat products. Determination of nitrite content (Reference method)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/meat-and-meat-products-determination-of-nitrite-content-reference-method
+docidentifier:
+- content: ISO 2918:1975
+  type: BSI
+  primary: true
+docnumber: '2918'
+date:
+- type: published
+  from: '1975-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1975'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.120.10
+    text: Meat and meat products
+  structuredidentifier:
+  - project_number:
+      origyr: '1975'
+      content: ISO 2918

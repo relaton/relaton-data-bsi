@@ -1,0 +1,64 @@
+---
+id: ISO1579212000Amd12011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welding consumables. Test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for all-weld metal test specimens in steel, nickel and nickel
+    alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Welding consumables. Test methods - Test methods for all-weld metal test
+    specimens in steel, nickel and nickel alloys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/welding-consumables-test-methods-test-methods-for-all-weld-metal-test-specimens-in-steel-nickel-and-nickel-alloys-2
+docidentifier:
+- content: ISO 15792-1:2000/Amd 1:2011
+  type: BSI
+  primary: true
+docnumber: '15792'
+date:
+- type: published
+  from: '2011-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  structuredidentifier:
+  - project_number:
+      origyr: 2000/Amd 1
+      content: ISO 15792-1

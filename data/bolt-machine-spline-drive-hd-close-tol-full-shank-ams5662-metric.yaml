@@ -1,0 +1,62 @@
+---
+id: SAEMA3447A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Machine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spline Drive Hd Close Tol Full Shank, Ams5662, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Machine - Spline Drive Hd Close Tol Full Shank, Ams5662, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-machine-spline-drive-hd-close-tol-full-shank-ams5662-metric
+docidentifier:
+- content: SAE MA 3447A:2022
+  type: BSI
+  primary: true
+docnumber: '3447'
+date:
+- type: published
+  from: '2014-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE MA 3447A

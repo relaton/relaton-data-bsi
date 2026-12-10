@@ -1,0 +1,60 @@
+---
+id: SAEAS4459B2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fittings, Tube, Fluid System 3000 Psig (21 000 Kpa) Rated Pressure, Externally
+    Swaged, Specification For
+  type: title-main
+- language: en
+  script: Latn
+  content: Fittings, Tube, Fluid System 3000 Psig (21 000 Kpa) Rated Pressure, Externally
+    Swaged, Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fittings-tube-fluid-system-3000-psig-21-000-kpa-rated-pressure-externally-swaged-specification-for
+docidentifier:
+- content: SAE AS 4459B:2013
+  type: BSI
+  primary: true
+docnumber: '4459'
+date:
+- type: published
+  from: '2013-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AS 4459B

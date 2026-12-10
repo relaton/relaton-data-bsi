@@ -1,0 +1,78 @@
+---
+id: BS317921962
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Comparison of british and overseas standards for steel. Chemical composition
+    of wrought alloy steels: British standard (S.A.E and AISI) and German (DIN and
+    Werkstoff)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Comparison of british and overseas standards for steel. Chemical composition
+    of wrought alloy steels: British standard (S.A.E and AISI) and German (DIN and
+    Werkstoff)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/comparison-of-british-and-overseas-standards-for-steel-chemical-composition-of-wrought-alloy-steels-british-standard-s-a-e-and-aisi-and-german-din-and-werkstoff
+docidentifier:
+- content: BS 3179-2:1962
+  type: BSI
+  primary: true
+docnumber: '3179'
+date:
+- type: published
+  from: '1962-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1962'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+  - project_number:
+      origyr: '1962'
+      content: BS 3179-2

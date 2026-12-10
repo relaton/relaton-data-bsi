@@ -1,0 +1,60 @@
+---
+id: ISO3552007Amd12012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rolling bearings. Tapered roller bearings. Boundary dimensions and series
+    designations
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings. Tapered roller bearings. Boundary dimensions and series
+    designations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rolling-bearings-tapered-roller-bearings-boundary-dimensions-and-series-designations-3
+docidentifier:
+- content: ISO 355:2007/Amd 1:2012
+  type: BSI
+  primary: true
+docnumber: '355'
+date:
+- type: published
+  from: '2012-01-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+  - project_number:
+      origyr: 2007/Amd 1
+      content: ISO 355

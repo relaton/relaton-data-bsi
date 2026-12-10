@@ -1,0 +1,65 @@
+---
+id: ISOTS2428332022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Qualification criteria and assessment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Qualified enterprise
+  type: title-main
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Qualification criteria and assessment
+    - Qualified enterprise
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geotechnical-investigation-and-testing-qualification-criteria-and-assessment-qualified-enterprise
+docidentifier:
+- content: ISO/TS 24283-3:2022
+  type: BSI
+  primary: true
+docnumber: '24283'
+date:
+- type: published
+  from: '2022-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO/TS 24283-3

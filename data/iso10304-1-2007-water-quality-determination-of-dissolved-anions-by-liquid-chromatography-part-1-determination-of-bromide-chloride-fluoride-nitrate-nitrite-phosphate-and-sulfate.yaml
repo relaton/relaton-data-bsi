@@ -1,0 +1,66 @@
+---
+id: ISO1030412007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10304-1 : 2007 Water quality. Determination of dissolved anions by
+    liquid chromatography'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Determination of bromide, chloride, fluoride, nitrate, nitrite,
+    phosphate and sulfate'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO10304-1 : 2007 Water quality. Determination of dissolved anions by
+    liquid chromatography - Part 1: Determination of bromide, chloride, fluoride,
+    nitrate, nitrite, phosphate and sulfate'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10304-1-2007-water-quality-determination-of-dissolved-anions-by-liquid-chromatography-part-1-determination-of-bromide-chloride-fluoride-nitrate-nitrite-phosphate-and-sulfate
+docidentifier:
+- content: ISO 10304-1:2007
+  type: BSI
+  primary: true
+docnumber: '10304'
+date:
+- type: published
+  from: '2007-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 10304-1

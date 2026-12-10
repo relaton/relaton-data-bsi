@@ -1,0 +1,59 @@
+---
+id: ASTMF50225
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Effects of Cleaning and Chemical Maintenance Materials
+    on Painted Aircraft Surfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Effects of Cleaning and Chemical Maintenance Materials
+    on Painted Aircraft Surfaces
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-effects-of-cleaning-and-chemical-maintenance-materials-on-painted-aircraft-surfaces-3
+docidentifier:
+- content: ASTM F502 - 25
+  type: BSI
+  primary: true
+docnumber: '502'
+date:
+- type: published
+  from: '2025-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      content: ASTM F502 - 25

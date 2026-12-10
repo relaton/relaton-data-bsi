@@ -1,0 +1,63 @@
+---
+id: ISO2002812017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Thermoplastic polyester (TP) moulding and extrusion materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Designation system and basis for specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Thermoplastic polyester (TP) moulding and extrusion materials
+    - Designation system and basis for specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-thermoplastic-polyester-tp-moulding-and-extrusion-materials-designation-system-and-basis-for-specifications-5
+docidentifier:
+- content: ISO 20028-1:2017
+  type: BSI
+  primary: true
+docnumber: '20028'
+date:
+- type: published
+  from: '2017-03-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 20028-1

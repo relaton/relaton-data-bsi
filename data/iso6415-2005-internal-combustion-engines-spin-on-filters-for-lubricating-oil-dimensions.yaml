@@ -1,0 +1,67 @@
+---
+id: ISO64152005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO6415 : 2005 Internal combustion engines'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spin-on filters for lubricating oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO6415 : 2005 Internal combustion engines - Spin-on filters for lubricating
+    oil - Dimensions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso6415-2005-internal-combustion-engines-spin-on-filters-for-lubricating-oil-dimensions
+docidentifier:
+- content: ISO 6415:2005
+  type: BSI
+  primary: true
+docnumber: '6415'
+date:
+- type: published
+  from: '2005-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.30
+    text: Cooling systems. Lubricating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 6415

@@ -1,0 +1,62 @@
+---
+id: SAEMA3295B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clip
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spring, Tension, Inner 5 Mm Bolt Hole, Ams5525, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Clip - Spring, Tension, Inner 5 Mm Bolt Hole, Ams5525, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/clip-spring-tension-inner-5-mm-bolt-hole-ams5525-metric
+docidentifier:
+- content: SAE MA3295B:2024
+  type: BSI
+  primary: true
+docnumber: '3295'
+date:
+- type: published
+  from: '2024-05-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE MA3295B

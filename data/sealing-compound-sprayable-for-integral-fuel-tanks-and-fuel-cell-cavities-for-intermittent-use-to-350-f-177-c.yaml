@@ -1,0 +1,60 @@
+---
+id: SAEAMS3279D2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sealing Compound, Sprayable For Integral Fuel Tanks And Fuel Cell Cavities,
+    For Intermittent Use To 350 °F (177 °C)
+  type: title-main
+- language: en
+  script: Latn
+  content: Sealing Compound, Sprayable For Integral Fuel Tanks And Fuel Cell Cavities,
+    For Intermittent Use To 350 °F (177 °C)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sealing-compound-sprayable-for-integral-fuel-tanks-and-fuel-cell-cavities-for-intermittent-use-to-350-f-177-c
+docidentifier:
+- content: SAE AMS 3279D:2013
+  type: BSI
+  primary: true
+docnumber: '3279'
+date:
+- type: published
+  from: '2013-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AMS 3279D

@@ -1,0 +1,62 @@
+---
+id: ISO153832001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protective gloves for firefighters. Laboratory test methods and performance
+    requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Protective gloves for firefighters. Laboratory test methods and performance
+    requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/protective-gloves-for-firefighters-laboratory-test-methods-and-performance-requirements
+docidentifier:
+- content: ISO 15383:2001
+  type: BSI
+  primary: true
+docnumber: '15383'
+date:
+- type: published
+  from: '2001-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  - code: 13.340.40
+    text: Hand and arm protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 15383

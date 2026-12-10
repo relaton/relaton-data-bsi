@@ -1,0 +1,62 @@
+---
+id: SAEJ987_2019112019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lattice Boom Cranes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method Of Test
+  type: title-main
+- language: en
+  script: Latn
+  content: Lattice Boom Cranes - Method Of Test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lattice-boom-cranes-method-of-test
+docidentifier:
+- content: SAE J987_201911:2019
+  type: BSI
+  primary: true
+docnumber: '987'
+date:
+- type: published
+  from: '1991-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE J987_201911

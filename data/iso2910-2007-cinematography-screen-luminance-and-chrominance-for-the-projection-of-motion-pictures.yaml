@@ -1,0 +1,63 @@
+---
+id: ISO29102007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO2910 : 2007 Cinematography'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Screen luminance and chrominance for the projection of motion pictures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO2910 : 2007 Cinematography - Screen luminance and chrominance for the
+    projection of motion pictures'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso2910-2007-cinematography-screen-luminance-and-chrominance-for-the-projection-of-motion-pictures
+docidentifier:
+- content: ISO 2910:2007
+  type: BSI
+  primary: true
+docnumber: '2910'
+date:
+- type: published
+  from: '2007-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.060.10
+    text: Motion picture equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 2910

@@ -1,0 +1,67 @@
+---
+id: ISO632612007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 6326-1 Natural gas
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of sulfur compounds
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General introduction'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 6326-1 Natural gas - Determination of sulfur compounds - Part 1: General
+    introduction'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-6326-1-natural-gas-determination-of-sulfur-compounds-part-1-general-introduction
+docidentifier:
+- content: ISO 6326-1:2007
+  type: BSI
+  primary: true
+docnumber: '6326'
+date:
+- type: published
+  from: '2007-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 6326-1

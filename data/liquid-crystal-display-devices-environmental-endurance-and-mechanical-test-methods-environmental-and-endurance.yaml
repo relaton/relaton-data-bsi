@@ -1,0 +1,64 @@
+---
+id: IEC617471022014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Liquid crystal display devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Environmental, endurance and mechanical test methods. Environmental and
+    endurance
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquid crystal display devices - Environmental, endurance and mechanical
+    test methods. Environmental and endurance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/liquid-crystal-display-devices-environmental-endurance-and-mechanical-test-methods-environmental-and-endurance
+docidentifier:
+- content: IEC 61747-10-2:2014
+  type: BSI
+  primary: true
+docnumber: '61747'
+date:
+- type: published
+  from: '2014-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.120'
+    text: Electronic display devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: IEC 61747-10-2

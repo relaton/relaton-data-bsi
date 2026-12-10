@@ -1,0 +1,60 @@
+---
+id: ISO238172026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ships and marine technology. Ballast water management systems (BWMS). Procedures
+    for commissioning and testing BWMS using electrolytic methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology. Ballast water management systems (BWMS). Procedures
+    for commissioning and testing BWMS using electrolytic methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ships-and-marine-technology-ballast-water-management-systems-bwms-procedures-for-commissioning-and-testing-bwms-using-electrolytic-methods
+docidentifier:
+- content: ISO 23817:2026
+  type: BSI
+  primary: true
+docnumber: '23817'
+date:
+- type: published
+  from: '2026-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.25
+    text: Water for industrial use
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 23817

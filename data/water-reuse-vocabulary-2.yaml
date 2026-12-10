@@ -1,0 +1,60 @@
+---
+id: ISO206702023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water reuse. Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Water reuse. Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-reuse-vocabulary-2
+docidentifier:
+- content: ISO 20670:2023
+  type: BSI
+  primary: true
+docnumber: '20670'
+date:
+- type: published
+  from: '2023-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.13
+    text: Environment. Health protection. Safety (Vocabularies)
+  - code: 13.060.01
+    text: Water quality in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 20670

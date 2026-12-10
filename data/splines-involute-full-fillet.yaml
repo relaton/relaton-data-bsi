@@ -1,0 +1,58 @@
+---
+id: SAEAS84D2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Splines, Involute (Full Fillet)
+  type: title-main
+- language: en
+  script: Latn
+  content: Splines, Involute (Full Fillet)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/splines-involute-full-fillet
+docidentifier:
+- content: SAE AS 84D:2014
+  type: BSI
+  primary: true
+docnumber: '84'
+date:
+- type: published
+  from: '2014-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 84D

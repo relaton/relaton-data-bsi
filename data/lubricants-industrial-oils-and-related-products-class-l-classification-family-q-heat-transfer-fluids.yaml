@@ -1,0 +1,65 @@
+---
+id: ISO6743121989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (class L). Classification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Family Q (Heat transfer fluids)
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (class L). Classification
+    - Family Q (Heat transfer fluids)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lubricants-industrial-oils-and-related-products-class-l-classification-family-q-heat-transfer-fluids
+docidentifier:
+- content: ISO 6743-12:1989
+  type: BSI
+  primary: true
+docnumber: '6743'
+date:
+- type: published
+  from: '1989-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 6743-12

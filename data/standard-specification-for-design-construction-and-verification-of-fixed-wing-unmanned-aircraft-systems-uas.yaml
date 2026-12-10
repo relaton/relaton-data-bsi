@@ -1,0 +1,59 @@
+---
+id: ASTMF329818
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Design, Construction, and Verification of Fixed-Wing
+    Unmanned Aircraft Systems (UAS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Design, Construction, and Verification of Fixed-Wing
+    Unmanned Aircraft Systems (UAS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-design-construction-and-verification-of-fixed-wing-unmanned-aircraft-systems-uas
+docidentifier:
+- content: ASTM F3298 - 18
+  type: BSI
+  primary: true
+docnumber: '3298'
+date:
+- type: published
+  from: '2018-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3298 - 18

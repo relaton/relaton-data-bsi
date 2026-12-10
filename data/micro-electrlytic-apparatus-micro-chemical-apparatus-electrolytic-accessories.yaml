@@ -1,0 +1,74 @@
+---
+id: BS1428J11954
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Micro-electrlytic apparatus micro chemical apparatus electrolytic accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Micro-electrlytic apparatus micro chemical apparatus electrolytic accessories
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/micro-electrlytic-apparatus-micro-chemical-apparatus-electrolytic-accessories
+docidentifier:
+- content: BS 1428-J1:1954
+  type: BSI
+  primary: true
+docnumber: '1428'
+date:
+- type: published
+  from: '1954-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1954'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.20
+    text: Laboratory ware and related apparatus
+  structuredidentifier:
+  - project_number:
+      origyr: '1954'
+      content: BS 1428-J1

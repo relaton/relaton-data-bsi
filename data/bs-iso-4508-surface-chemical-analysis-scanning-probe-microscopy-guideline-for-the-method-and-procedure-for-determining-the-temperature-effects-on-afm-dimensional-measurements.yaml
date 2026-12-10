@@ -1,0 +1,84 @@
+---
+id: 2530469630DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 4508 Surface chemical analysis
+  type: title-intro
+- language: en
+  script: Latn
+  content: Scanning probe microscopy
+  type: title-main
+- language: en
+  script: Latn
+  content: Guideline for the method and procedure for determining the temperature
+    effects on AFM dimensional measurements
+  type: title-part
+- language: en
+  script: Latn
+  content: BS ISO 4508 Surface chemical analysis - Scanning probe microscopy - Guideline
+    for the method and procedure for determining the temperature effects on AFM dimensional
+    measurements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-4508-surface-chemical-analysis-scanning-probe-microscopy-guideline-for-the-method-and-procedure-for-determining-the-temperature-effects-on-afm-dimensional-measurements
+docidentifier:
+- content: 25/30469630 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      content: 25/30469630 DC

@@ -1,0 +1,60 @@
+---
+id: SAEAS54193A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wire, Thermocouple, Fluoropolymer Insulated, Extruded Tfe Nickel/Chromium
+    (Kp); Nickel/Aluminum/Manganese (Kn) Thermocouple Extension, 260 °C
+  type: title-main
+- language: en
+  script: Latn
+  content: Wire, Thermocouple, Fluoropolymer Insulated, Extruded Tfe Nickel/Chromium
+    (Kp); Nickel/Aluminum/Manganese (Kn) Thermocouple Extension, 260 °C
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wire-thermocouple-fluoropolymer-insulated-extruded-tfe-nickel-chromium-kp-nickel-aluminum-manganese-kn-thermocouple-extension-260-c
+docidentifier:
+- content: SAE AS 5419/3A:2018
+  type: BSI
+  primary: true
+docnumber: '5419'
+date:
+- type: published
+  from: '2018-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 5419/3A

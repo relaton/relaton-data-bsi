@@ -1,0 +1,60 @@
+---
+id: SAEAMS7273D2011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Rubber: Fluorosilicone (Fvmq) High Temperature Fuel And Oil Resistant
+    For Seals In Fuel Systems And Specific Engine Oil Systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rubber: Fluorosilicone (Fvmq) High Temperature Fuel And Oil Resistant
+    For Seals In Fuel Systems And Specific Engine Oil Systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-fluorosilicone-fvmq-high-temperature-fuel-and-oil-resistant-for-seals-in-fuel-systems-and-specific-engine-oil-systems
+docidentifier:
+- content: SAE AMS 7273D:2011
+  type: BSI
+  primary: true
+docnumber: '7273'
+date:
+- type: published
+  from: '2011-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE AMS 7273D

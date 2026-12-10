@@ -1,0 +1,58 @@
+---
+id: ISO88992003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8899 : 2003 Oil of lemon petitgrain [Citrus limon (L.) Burm.f.]'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8899 : 2003 Oil of lemon petitgrain [Citrus limon (L.) Burm.f.]'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8899-2003-oil-of-lemon-petitgrain-citrus-limon-l-burm-f
+docidentifier:
+- content: ISO 8899:2003
+  type: BSI
+  primary: true
+docnumber: '8899'
+date:
+- type: published
+  from: '2003-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 8899

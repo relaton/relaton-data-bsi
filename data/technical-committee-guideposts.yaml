@@ -1,0 +1,55 @@
+---
+id: SAEJ1271_1979081979
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical Committee Guideposts
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical Committee Guideposts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/technical-committee-guideposts
+docidentifier:
+- content: SAE J1271_197908:1979
+  type: BSI
+  primary: true
+docnumber: '1271'
+date:
+- type: published
+  from: '1979-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1979'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1979'
+      content: SAE J1271_197908

@@ -1,0 +1,63 @@
+---
+id: ISOTS1588352005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Washer-disinfectors
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test soils and methods for demonstrating cleaning efficacy
+  type: title-main
+- language: en
+  script: Latn
+  content: Washer-disinfectors - Test soils and methods for demonstrating cleaning
+    efficacy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/washer-disinfectors-test-soils-and-methods-for-demonstrating-cleaning-efficacy
+docidentifier:
+- content: ISO/TS 15883-5:2005
+  type: BSI
+  primary: true
+docnumber: '15883'
+date:
+- type: published
+  from: '2005-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.080.10
+    text: Sterilizing equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/TS 15883-5

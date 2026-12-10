@@ -1,0 +1,63 @@
+---
+id: ISO110021998COR12000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: MEASUREMENT OF LIQUID FLOW IN OPEN CHANNELS
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'PART 2: DETERMINATION OF THE STAGE- DISCHARGE RELATION'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'MEASUREMENT OF LIQUID FLOW IN OPEN CHANNELS - PART 2: DETERMINATION OF
+    THE STAGE- DISCHARGE RELATION'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-liquid-flow-in-open-channels-part-2-determination-of-the-stage-discharge-relation
+docidentifier:
+- content: ISO 1100-2:1998/COR 1:2000
+  type: BSI
+  primary: true
+docnumber: '1100'
+date:
+- type: published
+  from: '2000-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.20
+    text: Flow in open channels
+  structuredidentifier:
+  - project_number:
+      origyr: 1998/COR 1
+      content: ISO 1100-2

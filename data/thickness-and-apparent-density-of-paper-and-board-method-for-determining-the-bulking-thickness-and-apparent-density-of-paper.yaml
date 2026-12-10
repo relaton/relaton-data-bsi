@@ -1,0 +1,79 @@
+---
+id: BS398311982
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thickness and apparent density of paper and board
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for determining the bulking thickness and apparent density of paper
+  type: title-main
+- language: en
+  script: Latn
+  content: Thickness and apparent density of paper and board - Method for determining
+    the bulking thickness and apparent density of paper
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thickness-and-apparent-density-of-paper-and-board-method-for-determining-the-bulking-thickness-and-apparent-density-of-paper
+docidentifier:
+- content: BS 3983-1:1982
+  type: BSI
+  primary: true
+docnumber: '3983'
+date:
+- type: published
+  from: '1982-02-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1982'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '1982'
+      content: BS 3983-1

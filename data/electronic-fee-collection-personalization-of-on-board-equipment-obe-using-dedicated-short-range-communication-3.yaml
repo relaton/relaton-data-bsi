@@ -1,0 +1,65 @@
+---
+id: ISOTS2171922018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection. Personalization of on-board equipment (OBE)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Using dedicated short-range communication
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection. Personalization of on-board equipment (OBE)
+    - Using dedicated short-range communication
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electronic-fee-collection-personalization-of-on-board-equipment-obe-using-dedicated-short-range-communication-3
+docidentifier:
+- content: ISO/TS 21719-2:2018
+  type: BSI
+  primary: true
+docnumber: '21719'
+date:
+- type: published
+  from: '2018-01-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO/TS 21719-2

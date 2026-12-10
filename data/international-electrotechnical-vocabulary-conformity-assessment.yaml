@@ -1,0 +1,64 @@
+---
+id: IEC600509022013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International electrotechnical vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conformity assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: International electrotechnical vocabulary - Conformity assessment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-electrotechnical-vocabulary-conformity-assessment
+docidentifier:
+- content: IEC 60050-902:2013
+  type: BSI
+  primary: true
+docnumber: '60050'
+date:
+- type: published
+  from: '2013-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.01
+    text: Generalities. Terminology. Standardization. Documentation (Vocabularies)
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: IEC 60050-902

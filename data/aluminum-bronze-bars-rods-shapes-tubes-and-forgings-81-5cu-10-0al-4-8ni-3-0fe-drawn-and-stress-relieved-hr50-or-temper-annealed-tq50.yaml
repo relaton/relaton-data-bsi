@@ -1,0 +1,69 @@
+---
+id: SAEAMS4640J2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Bronze, Bars, Rods, Shapes, Tubes, and Forgings, 81.5Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 10.0Al
+  type: title-main
+- language: en
+  script: Latn
+  content: 4.8Ni -- 3.0Fe, Drawn and Stress Relieved (HR50) or Temper Annealed (TQ50)
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Bronze, Bars, Rods, Shapes, Tubes, and Forgings, 81.5Cu - 10.0Al
+    - 4.8Ni - 3.0Fe, Drawn and Stress Relieved (HR50) or Temper Annealed (TQ50)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-bronze-bars-rods-shapes-tubes-and-forgings-81-5cu-10-0al-4-8ni-3-0fe-drawn-and-stress-relieved-hr50-or-temper-annealed-tq50
+docidentifier:
+- content: SAE AMS 4640J:2023
+  type: BSI
+  primary: true
+docnumber: '4640'
+date:
+- type: published
+  from: '2023-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 4640J

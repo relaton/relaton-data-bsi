@@ -1,0 +1,61 @@
+---
+id: ASTMC24220
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Terminology of Ceramic Whitewares and Related Products
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Terminology of Ceramic Whitewares and Related Products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-terminology-of-ceramic-whitewares-and-related-products-5
+docidentifier:
+- content: ASTM C242 - 20
+  type: BSI
+  primary: true
+docnumber: '242'
+date:
+- type: published
+  from: '2020-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.81
+    text: Glass and ceramics industries (Vocabularies)
+  - code: 81.060.20
+    text: Ceramic products
+  - code: 97.040.60
+    text: Cookware, cutlery and flatware
+  structuredidentifier:
+  - project_number:
+      content: ASTM C242 - 20

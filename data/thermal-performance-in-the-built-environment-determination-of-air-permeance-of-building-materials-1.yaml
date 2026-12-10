@@ -1,0 +1,60 @@
+---
+id: ISO148572014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal performance in the built environment. Determination of air permeance
+    of building materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal performance in the built environment. Determination of air permeance
+    of building materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermal-performance-in-the-built-environment-determination-of-air-permeance-of-building-materials-1
+docidentifier:
+- content: ISO 14857:2014
+  type: BSI
+  primary: true
+docnumber: '14857'
+date:
+- type: published
+  from: '2014-02-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 14857

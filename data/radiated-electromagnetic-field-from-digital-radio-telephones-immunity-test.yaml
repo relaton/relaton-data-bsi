@@ -1,0 +1,78 @@
+---
+id: DDENV502041996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiated electromagnetic field from digital radio telephones. Immunity
+    test
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiated electromagnetic field from digital radio telephones. Immunity
+    test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radiated-electromagnetic-field-from-digital-radio-telephones-immunity-test
+docidentifier:
+- content: DD ENV 50204:1996
+  type: BSI
+  primary: true
+docnumber: '50204'
+date:
+- type: published
+  from: '1996-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 33.050.10
+    text: Telephone equipment
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: DD ENV 50204

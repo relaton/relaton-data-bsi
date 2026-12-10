@@ -1,0 +1,81 @@
+---
+id: BS60431112000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of sampling and test for carbonaceous materials used in aluminium
+    manufacture
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the atomic C/H ratio of the quinoline-insoluble material
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of sampling and test for carbonaceous materials used in aluminium
+    manufacture - Determination of the atomic C/H ratio of the quinoline-insoluble
+    material
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-sampling-and-test-for-carbonaceous-materials-used-in-aluminium-manufacture-determination-of-the-atomic-c-h-ratio-of-the-quinoline-insoluble-material
+docidentifier:
+- content: BS 6043-1.11:2000
+  type: BSI
+  primary: true
+docnumber: '6043'
+date:
+- type: published
+  from: '2000-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.10
+    text: Materials for aluminium production
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS 6043-1.11

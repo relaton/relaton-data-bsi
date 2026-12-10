@@ -1,0 +1,80 @@
+---
+id: BS478341988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Storage, transportation and maintenance of media for use in data processing
+    and information storage
+  type: title-intro
+- language: en
+  script: Latn
+  content: Recommendations for magnetic tape cartridges and cassettes
+  type: title-main
+- language: en
+  script: Latn
+  content: Storage, transportation and maintenance of media for use in data processing
+    and information storage - Recommendations for magnetic tape cartridges and cassettes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/storage-transportation-and-maintenance-of-media-for-use-in-data-processing-and-information-storage-recommendations-for-magnetic-tape-cartridges-and-cassettes
+docidentifier:
+- content: BS 4783-4:1988
+  type: BSI
+  primary: true
+docnumber: '4783'
+date:
+- type: published
+  from: '1988-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.220.23
+    text: Cassettes and cartridges for magnetic tapes
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: BS 4783-4

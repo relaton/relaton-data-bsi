@@ -1,0 +1,67 @@
+---
+id: ISOIEC230262006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 23026 Software Engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Recommended Practice for the Internet
+  type: title-main
+- language: en
+  script: Latn
+  content: Web Site Engineering, Web Site Management, and Web Site Life Cycle
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/IEC 23026 Software Engineering - Recommended Practice for the Internet
+    - Web Site Engineering, Web Site Management, and Web Site Life Cycle
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-23026-software-engineering-recommended-practice-for-the-internet-web-site-engineering-web-site-management-and-web-site-life-cycle
+docidentifier:
+- content: ISO/IEC 23026:2006
+  type: BSI
+  primary: true
+docnumber: '23026'
+date:
+- type: published
+  from: '2006-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/IEC 23026

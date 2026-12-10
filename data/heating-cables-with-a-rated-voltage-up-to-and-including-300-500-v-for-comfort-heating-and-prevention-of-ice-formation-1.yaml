@@ -1,0 +1,60 @@
+---
+id: IEC608002021A12026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heating cables with a rated voltage up to and including 300/500 V for comfort
+    heating and prevention of ice formation
+  type: title-main
+- language: en
+  script: Latn
+  content: Heating cables with a rated voltage up to and including 300/500 V for comfort
+    heating and prevention of ice formation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/heating-cables-with-a-rated-voltage-up-to-and-including-300-500-v-for-comfort-heating-and-prevention-of-ice-formation-1
+docidentifier:
+- content: IEC 60800:2021+A1:2026
+  type: BSI
+  primary: true
+docnumber: '60800'
+date:
+- type: published
+  from: '2026-06-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: 2021+A1
+      content: IEC 60800

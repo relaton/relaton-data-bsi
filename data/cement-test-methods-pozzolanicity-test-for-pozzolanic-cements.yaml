@@ -1,0 +1,66 @@
+---
+id: ISO8632008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cement
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Pozzolanicity test for pozzolanic cements
+  type: title-part
+- language: en
+  script: Latn
+  content: Cement - Test methods - Pozzolanicity test for pozzolanic cements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cement-test-methods-pozzolanicity-test-for-pozzolanic-cements
+docidentifier:
+- content: ISO 863:2008
+  type: BSI
+  primary: true
+docnumber: '863'
+date:
+- type: published
+  from: '2008-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 863

@@ -1,0 +1,62 @@
+---
+id: ISOTR128022010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nanotechnologies. Model taxonomic framework for use in developing vocabularies.
+    Core concepts
+  type: title-main
+- language: en
+  script: Latn
+  content: Nanotechnologies. Model taxonomic framework for use in developing vocabularies.
+    Core concepts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nanotechnologies-model-taxonomic-framework-for-use-in-developing-vocabularies-core-concepts-1
+docidentifier:
+- content: ISO/TR 12802:2010
+  type: BSI
+  primary: true
+docnumber: '12802'
+date:
+- type: published
+  from: '2010-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.07
+    text: Natural and applied sciences (Vocabularies)
+  - code: '07.030'
+    text: Physics. Chemistry
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO/TR 12802

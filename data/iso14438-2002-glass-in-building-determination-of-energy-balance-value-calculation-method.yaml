@@ -1,0 +1,62 @@
+---
+id: ISO144382002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14438 : 2002 Glass in building- Determination of energy balance value-
+    Calculation method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO14438 : 2002 Glass in building- Determination of energy balance value-
+    Calculation method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14438-2002-glass-in-building-determination-of-energy-balance-value-calculation-method
+docidentifier:
+- content: ISO 14438:2002
+  type: BSI
+  primary: true
+docnumber: '14438'
+date:
+- type: published
+  from: '2002-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.040.20
+    text: Glass in building
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 14438

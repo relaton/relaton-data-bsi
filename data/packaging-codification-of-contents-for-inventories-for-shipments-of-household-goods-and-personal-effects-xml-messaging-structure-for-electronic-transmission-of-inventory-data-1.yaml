@@ -1,0 +1,65 @@
+---
+id: ISOTS1745122017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging. Codification of contents for inventories for shipments of household
+    goods and personal effects.
+  type: title-intro
+- language: en
+  script: Latn
+  content: XML messaging structure for electronic transmission of inventory data
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging. Codification of contents for inventories for shipments of household
+    goods and personal effects. - XML messaging structure for electronic transmission
+    of inventory data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-codification-of-contents-for-inventories-for-shipments-of-household-goods-and-personal-effects-xml-messaging-structure-for-electronic-transmission-of-inventory-data-1
+docidentifier:
+- content: ISO/TS 17451-2:2017
+  type: BSI
+  primary: true
+docnumber: '17451'
+date:
+- type: published
+  from: '2017-08-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO/TS 17451-2

@@ -1,0 +1,79 @@
+---
+id: BSEN28881995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification and approval of welding procedures for metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Approval by a pre-production welding test
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification and approval of welding procedures for metallic materials
+    - Approval by a pre-production welding test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-and-approval-of-welding-procedures-for-metallic-materials-approval-by-a-pre-production-welding-test
+docidentifier:
+- content: BS EN 288-8:1995
+  type: BSI
+  primary: true
+docnumber: '288'
+date:
+- type: published
+  from: '1995-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS EN 288-8

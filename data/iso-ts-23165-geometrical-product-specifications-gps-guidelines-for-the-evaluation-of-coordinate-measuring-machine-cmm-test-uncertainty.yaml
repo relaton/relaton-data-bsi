@@ -1,0 +1,64 @@
+---
+id: ISOTS231652006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TS 23165 Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for the evaluation of coordinate measuring machine (CMM) test
+    uncertainty
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO/TS 23165 Geometrical product specifications (GPS) - Guidelines for
+    the evaluation of coordinate measuring machine (CMM) test uncertainty
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-ts-23165-geometrical-product-specifications-gps-guidelines-for-the-evaluation-of-coordinate-measuring-machine-cmm-test-uncertainty
+docidentifier:
+- content: ISO/TS 23165:2006
+  type: BSI
+  primary: true
+docnumber: '23165'
+date:
+- type: published
+  from: '2006-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/TS 23165

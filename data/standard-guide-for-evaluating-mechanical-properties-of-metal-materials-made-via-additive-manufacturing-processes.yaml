@@ -1,0 +1,61 @@
+---
+id: ASTMF312214
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Evaluating Mechanical Properties of Metal Materials
+    Made via Additive Manufacturing Processes
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Evaluating Mechanical Properties of Metal Materials
+    Made via Additive Manufacturing Processes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-evaluating-mechanical-properties-of-metal-materials-made-via-additive-manufacturing-processes
+docidentifier:
+- content: ASTM F3122 - 14
+  type: BSI
+  primary: true
+docnumber: '3122'
+date:
+- type: published
+  from: '2014-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3122 - 14

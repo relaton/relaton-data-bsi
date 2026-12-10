@@ -1,0 +1,66 @@
+---
+id: ISO1377512015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermoplastic tubing and hoses for automotive use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Non-fuel applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermoplastic tubing and hoses for automotive use - Non-fuel applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermoplastic-tubing-and-hoses-for-automotive-use-non-fuel-applications-3
+docidentifier:
+- content: ISO 13775-1:2015
+  type: BSI
+  primary: true
+docnumber: '13775'
+date:
+- type: published
+  from: '2015-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.01
+    text: Road vehicle systems in general
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  - code: 83.140.40
+    text: Hoses
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 13775-1

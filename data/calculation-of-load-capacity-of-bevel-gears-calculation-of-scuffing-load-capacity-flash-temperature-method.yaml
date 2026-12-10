@@ -1,0 +1,79 @@
+---
+id: PDISOTS10300202021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Calculation of load capacity of bevel gears
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation of scuffing load capacity. Flash temperature method
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation of load capacity of bevel gears - Calculation of scuffing load
+    capacity. Flash temperature method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/calculation-of-load-capacity-of-bevel-gears-calculation-of-scuffing-load-capacity-flash-temperature-method
+docidentifier:
+- content: PD ISO/TS 10300-20:2021
+  type: BSI
+  primary: true
+docnumber: '10300'
+date:
+- type: published
+  from: '2021-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD ISO/TS 10300-20

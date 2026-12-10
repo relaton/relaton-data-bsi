@@ -1,0 +1,82 @@
+---
+id: 2430463636DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 34505 Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test scenarios for automated driving systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Scenario evaluation and test case generation
+  type: title-part
+- language: en
+  script: Latn
+  content: BS ISO 34505 Road vehicles - Test scenarios for automated driving systems
+    - Scenario evaluation and test case generation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-34505-road-vehicles-test-scenarios-for-automated-driving-systems-scenario-evaluation-and-test-case-generation
+docidentifier:
+- content: 24/30463636 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-06-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      content: 24/30463636 DC

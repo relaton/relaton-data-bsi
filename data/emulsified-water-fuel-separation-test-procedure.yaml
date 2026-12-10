@@ -1,0 +1,58 @@
+---
+id: SAEJ1488_2024112024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Emulsified Water/Fuel Separation Test Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Emulsified Water/Fuel Separation Test Procedure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/emulsified-water-fuel-separation-test-procedure
+docidentifier:
+- content: SAE J1488_202411:2024
+  type: BSI
+  primary: true
+docnumber: '1488'
+date:
+- type: published
+  from: '2024-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J1488_202411

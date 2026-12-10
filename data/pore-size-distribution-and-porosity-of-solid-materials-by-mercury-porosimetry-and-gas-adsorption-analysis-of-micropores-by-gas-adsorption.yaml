@@ -1,0 +1,80 @@
+---
+id: BSISO1590132007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pore size distribution and porosity of solid materials by mercury porosimetry
+    and gas adsorption
+  type: title-intro
+- language: en
+  script: Latn
+  content: Analysis of micropores by gas adsorption
+  type: title-main
+- language: en
+  script: Latn
+  content: Pore size distribution and porosity of solid materials by mercury porosimetry
+    and gas adsorption - Analysis of micropores by gas adsorption
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pore-size-distribution-and-porosity-of-solid-materials-by-mercury-porosimetry-and-gas-adsorption-analysis-of-micropores-by-gas-adsorption
+docidentifier:
+- content: BS ISO 15901-3:2007
+  type: BSI
+  primary: true
+docnumber: '15901'
+date:
+- type: published
+  from: '2007-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: BS ISO 15901-3

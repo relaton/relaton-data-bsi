@@ -1,0 +1,78 @@
+---
+id: BSEN134862002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Temperature recorders and thermometers for the transport, storage and distribution
+    of chilled, frozen, deep-frozen/quick-frozen food and ice cream. Periodic verification
+  type: title-main
+- language: en
+  script: Latn
+  content: Temperature recorders and thermometers for the transport, storage and distribution
+    of chilled, frozen, deep-frozen/quick-frozen food and ice cream. Periodic verification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/temperature-recorders-and-thermometers-for-the-transport-storage-and-distribution-of-chilled-frozen-deep-frozen-quick-frozen-food-and-ice-cream-periodic-verification
+docidentifier:
+- content: BS EN 13486:2002
+  type: BSI
+  primary: true
+docnumber: '13486'
+date:
+- type: published
+  from: '2002-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  - code: '67.260'
+    text: Plants and equipment for the food industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 13486

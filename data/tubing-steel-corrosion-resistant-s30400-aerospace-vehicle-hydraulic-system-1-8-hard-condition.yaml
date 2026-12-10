@@ -1,0 +1,60 @@
+---
+id: SAEAMST6845B2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tubing, Steel, Corrosion-Resistant (S30400), Aerospace Vehicle Hydraulic
+    System 1/8 Hard Condition
+  type: title-main
+- language: en
+  script: Latn
+  content: Tubing, Steel, Corrosion-Resistant (S30400), Aerospace Vehicle Hydraulic
+    System 1/8 Hard Condition
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tubing-steel-corrosion-resistant-s30400-aerospace-vehicle-hydraulic-system-1-8-hard-condition
+docidentifier:
+- content: SAE AMS T6845B:2013
+  type: BSI
+  primary: true
+docnumber: '6845'
+date:
+- type: published
+  from: '2013-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AMS T6845B

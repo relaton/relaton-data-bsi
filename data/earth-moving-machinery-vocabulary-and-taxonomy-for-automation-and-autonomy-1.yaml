@@ -1,0 +1,60 @@
+---
+id: ISO73342025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Earth-moving machinery. Vocabulary and taxonomy for automation and autonomy
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth-moving machinery. Vocabulary and taxonomy for automation and autonomy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/earth-moving-machinery-vocabulary-and-taxonomy-for-automation-and-autonomy-1
+docidentifier:
+- content: ISO 7334:2025
+  type: BSI
+  primary: true
+docnumber: '7334'
+date:
+- type: published
+  from: '2025-03-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.53
+    text: Materials handling equipment (Vocabularies)
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 7334

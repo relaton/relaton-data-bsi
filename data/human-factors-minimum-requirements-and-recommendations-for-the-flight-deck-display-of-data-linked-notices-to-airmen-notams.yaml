@@ -1,0 +1,62 @@
+---
+id: SAEARP64672014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Human Factors Minimum Requirements And Recommendations For The Flight Deck
+    Display Of Data Linked Notices To Airmen (Notams)
+  type: title-main
+- language: en
+  script: Latn
+  content: Human Factors Minimum Requirements And Recommendations For The Flight Deck
+    Display Of Data Linked Notices To Airmen (Notams)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/human-factors-minimum-requirements-and-recommendations-for-the-flight-deck-display-of-data-linked-notices-to-airmen-notams
+docidentifier:
+- content: SAE ARP 6467:2014
+  type: BSI
+  primary: true
+docnumber: '6467'
+date:
+- type: published
+  from: '2014-02-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '49.095'
+    text: Passenger and cabin equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE ARP 6467

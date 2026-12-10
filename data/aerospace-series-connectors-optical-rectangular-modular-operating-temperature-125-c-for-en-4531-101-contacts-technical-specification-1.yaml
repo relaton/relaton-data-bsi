@@ -1,0 +1,80 @@
+---
+id: BSEN47010012013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Connectors, optical, rectangular, modular, operating
+    temperature 125°C, for EN 4531-101 contacts
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Connectors, optical, rectangular, modular, operating
+    temperature 125°C, for EN 4531-101 contacts - Technical specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-connectors-optical-rectangular-modular-operating-temperature-125-c-for-en-4531-101-contacts-technical-specification-1
+docidentifier:
+- content: BS EN 4701-001:2013
+  type: BSI
+  primary: true
+docnumber: '4701'
+date:
+- type: published
+  from: '2013-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: BS EN 4701-001

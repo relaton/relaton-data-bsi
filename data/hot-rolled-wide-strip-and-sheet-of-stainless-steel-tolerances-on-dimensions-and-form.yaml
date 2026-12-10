@@ -1,0 +1,62 @@
+---
+id: ISO94442002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hot rolled wide strip and sheet of stainless steel. Tolerances on dimensions
+    and form
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot rolled wide strip and sheet of stainless steel. Tolerances on dimensions
+    and form
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hot-rolled-wide-strip-and-sheet-of-stainless-steel-tolerances-on-dimensions-and-form
+docidentifier:
+- content: ISO 9444:2002
+  type: BSI
+  primary: true
+docnumber: '9444'
+date:
+- type: published
+  from: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.20
+    text: Stainless steels
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 9444

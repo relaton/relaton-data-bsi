@@ -1,0 +1,69 @@
+---
+id: ISO1036042000Cor12002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 10360-4 Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Acceptance test and reverification test for coordinate measuring machines
+    (CMM)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 04: CMMs used in a scanning mode'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 10360-4 Geometrical product specifications (GPS) - Acceptance test
+    and reverification test for coordinate measuring machines (CMM) - Part 04: CMMs
+    used in a scanning mode'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-10360-4-geometrical-product-specifications-gps-acceptance-test-and-reverification-test-for-coordinate-measuring-machines-cmm-part-04-cmms-used-in-a-scanning-mode-1
+docidentifier:
+- content: ISO 10360-4:2000/Cor 1:2002
+  type: BSI
+  primary: true
+docnumber: '10360'
+date:
+- type: published
+  from: '2002-11-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - project_number:
+      origyr: 2000/Cor 1
+      content: ISO 10360-4

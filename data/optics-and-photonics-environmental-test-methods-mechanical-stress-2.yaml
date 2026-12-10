@@ -1,0 +1,62 @@
+---
+id: ISO902232022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optics and photonics. Environmental test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical stress
+  type: title-main
+- language: en
+  script: Latn
+  content: Optics and photonics. Environmental test methods - Mechanical stress
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optics-and-photonics-environmental-test-methods-mechanical-stress-2
+docidentifier:
+- content: ISO 9022-3:2022
+  type: BSI
+  primary: true
+docnumber: '9022'
+date:
+- type: published
+  from: '2022-04-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 9022-3

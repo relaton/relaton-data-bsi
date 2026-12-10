@@ -1,0 +1,59 @@
+---
+id: ASTMC155012a
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Flexural Toughness of Fiber Reinforced Concrete
+    (Using Centrally Loaded Round Panel)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Flexural Toughness of Fiber Reinforced Concrete
+    (Using Centrally Loaded Round Panel)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-flexural-toughness-of-fiber-reinforced-concrete-using-centrally-loaded-round-panel-2
+docidentifier:
+- content: ASTM C1550 - 12a
+  type: BSI
+  primary: true
+docnumber: '1550'
+date:
+- type: published
+  from: '2012-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.40
+    text: Products in fibre-reinforced cement
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1550 - 12a

@@ -1,0 +1,64 @@
+---
+id: ISOTS162812008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TS 16281 Rolling bearings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods for calculating the modified reference rating life for universally
+    loaded bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO/TS 16281 Rolling bearings - Methods for calculating the modified reference
+    rating life for universally loaded bearings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-ts-16281-rolling-bearings-methods-for-calculating-the-modified-reference-rating-life-for-universally-loaded-bearings
+docidentifier:
+- content: ISO/TS 16281:2008
+  type: BSI
+  primary: true
+docnumber: '16281'
+date:
+- type: published
+  from: '2008-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/TS 16281

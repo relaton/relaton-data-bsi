@@ -1,0 +1,60 @@
+---
+id: ISO144282005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14428 : 2005 Carbonaceous materials for the production of aluminium.
+    Cold and tepid ramming pastes. Determination of expansion/shrinkage during baking'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO14428 : 2005 Carbonaceous materials for the production of aluminium.
+    Cold and tepid ramming pastes. Determination of expansion/shrinkage during baking'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14428-2005-carbonaceous-materials-for-the-production-of-aluminium-cold-and-tepid-ramming-pastes-determination-of-expansion-shrinkage-during-baking
+docidentifier:
+- content: ISO 14428:2005
+  type: BSI
+  primary: true
+docnumber: '14428'
+date:
+- type: published
+  from: '2004-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.10
+    text: Materials for aluminium production
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 14428

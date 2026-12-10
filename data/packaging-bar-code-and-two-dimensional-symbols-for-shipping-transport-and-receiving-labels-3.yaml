@@ -1,0 +1,62 @@
+---
+id: ISO153942017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging. Bar code and two-dimensional symbols for shipping, transport
+    and receiving labels
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging. Bar code and two-dimensional symbols for shipping, transport
+    and receiving labels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-bar-code-and-two-dimensional-symbols-for-shipping-transport-and-receiving-labels-3
+docidentifier:
+- content: ISO 15394:2017
+  type: BSI
+  primary: true
+docnumber: '15394'
+date:
+- type: published
+  from: '2017-11-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 15394

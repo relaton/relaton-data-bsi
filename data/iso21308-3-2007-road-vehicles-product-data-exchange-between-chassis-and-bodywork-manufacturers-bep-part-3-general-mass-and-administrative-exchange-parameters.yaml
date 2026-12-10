@@ -1,0 +1,68 @@
+---
+id: ISO2130832007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO21308-3 : 2007 Road vehicles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product data exchange between chassis and bodywork manufacturers (BEP)
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 3 : General, mass and administrative exchange parameters"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO21308-3 : 2007 Road vehicles - Product data exchange between chassis
+    and bodywork manufacturers (BEP) - - Part 3 : General, mass and administrative
+    exchange parameters'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso21308-3-2007-road-vehicles-product-data-exchange-between-chassis-and-bodywork-manufacturers-bep-part-3-general-mass-and-administrative-exchange-parameters
+docidentifier:
+- content: ISO 21308-3:2007
+  type: BSI
+  primary: true
+docnumber: '21308'
+date:
+- type: published
+  from: '2007-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.080.01
+    text: Commercial vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 21308-3

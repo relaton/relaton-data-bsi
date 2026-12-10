@@ -1,0 +1,67 @@
+---
+id: ISO189182000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Standard ISO 18918 Photography
+  type: title-intro
+- language: en
+  script: Latn
+  content: Processed photographic plates
+  type: title-main
+- language: en
+  script: Latn
+  content: Storage practices
+  type: title-part
+- language: en
+  script: Latn
+  content: International Standard ISO 18918 Photography - Processed photographic plates
+    - Storage practices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-standard-iso-18918-photography-processed-photographic-plates-storage-practices
+docidentifier:
+- content: ISO 18918:2000
+  type: BSI
+  primary: true
+docnumber: '18918'
+date:
+- type: published
+  from: '2000-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 18918

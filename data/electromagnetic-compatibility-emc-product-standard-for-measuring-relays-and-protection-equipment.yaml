@@ -1,0 +1,78 @@
+---
+id: BSEN502632000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC). Product standard for measuring relays
+    and protection equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC). Product standard for measuring relays
+    and protection equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electromagnetic-compatibility-emc-product-standard-for-measuring-relays-and-protection-equipment
+docidentifier:
+- content: BS EN 50263:2000
+  type: BSI
+  primary: true
+docnumber: '50263'
+date:
+- type: published
+  from: '2000-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.70
+    text: Relays
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS EN 50263

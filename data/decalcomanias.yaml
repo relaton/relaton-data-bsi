@@ -1,0 +1,58 @@
+---
+id: SAEAMS7290H2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Decalcomanias
+  type: title-main
+- language: en
+  script: Latn
+  content: Decalcomanias
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/decalcomanias
+docidentifier:
+- content: SAE AMS 7290H:2013
+  type: BSI
+  primary: true
+docnumber: '7290'
+date:
+- type: published
+  from: '2013-07-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AMS 7290H

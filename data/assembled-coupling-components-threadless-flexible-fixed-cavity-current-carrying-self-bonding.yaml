@@ -1,0 +1,60 @@
+---
+id: SAEAS58322013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assembled Coupling Components, Threadless-Flexible, Fixed Cavity, Current
+    Carrying, Self Bonding
+  type: title-main
+- language: en
+  script: Latn
+  content: Assembled Coupling Components, Threadless-Flexible, Fixed Cavity, Current
+    Carrying, Self Bonding
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/assembled-coupling-components-threadless-flexible-fixed-cavity-current-carrying-self-bonding
+docidentifier:
+- content: SAE AS 5832:2013
+  type: BSI
+  primary: true
+docnumber: '5832'
+date:
+- type: published
+  from: '2013-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AS 5832

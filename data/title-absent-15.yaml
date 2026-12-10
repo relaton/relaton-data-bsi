@@ -1,0 +1,58 @@
+---
+id: ISOIEC1449632004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Title Absent
+  type: title-main
+- language: en
+  script: Latn
+  content: Title Absent
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/title-absent-15
+docidentifier:
+- content: ISO/IEC 14496-3:2004
+  type: BSI
+  primary: true
+docnumber: '14496'
+date:
+- type: published
+  from: '2001-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - project_number:
+      origyr: 2004 Ed 2
+      content: ISO/IEC 14496-3

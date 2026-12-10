@@ -1,0 +1,76 @@
+---
+id: BSENIEC608561993
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for pre-recorded optical reflective videodisk system "Laser
+    vision" 50 Hz/625 lines. PAL
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for pre-recorded optical reflective videodisk system "Laser
+    vision" 50 Hz/625 lines. PAL
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-pre-recorded-optical-reflective-videodisk-system-laser-vision-50-hz-625-lines-pal
+docidentifier:
+- content: BS EN IEC 60856:1993
+  type: BSI
+  primary: true
+docnumber: '60856'
+date:
+- type: published
+  from: '1993-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: BS EN 60856

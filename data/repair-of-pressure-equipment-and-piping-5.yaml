@@ -1,0 +1,58 @@
+---
+id: ASMEPCC22015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Repair of Pressure Equipment and Piping
+  type: title-main
+- language: en
+  script: Latn
+  content: Repair of Pressure Equipment and Piping
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/repair-of-pressure-equipment-and-piping-5
+docidentifier:
+- content: ASME PCC-2:2015
+  type: BSI
+  primary: true
+docnumber: '2'
+date:
+- type: published
+  from: '2015-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ASME PCC-2

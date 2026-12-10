@@ -1,0 +1,67 @@
+---
+id: SAEAMS4305A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extruded Profiles (7449-T79511) 8.1Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.8Cu
+  type: title-main
+- language: en
+  script: Latn
+  content: 2.2Mg -- 0.16Zr Solution Heat Treated, Stress Relieved, And Overaged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extruded Profiles (7449-T79511) 8.1Zn - 1.8Cu - 2.2Mg -
+    0.16Zr Solution Heat Treated, Stress Relieved, And Overaged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-extruded-profiles-7449-t79511-8-1zn-1-8cu-2-2mg-0-16zr-solution-heat-treated-stress-relieved-and-overaged
+docidentifier:
+- content: SAE AMS 4305A:2023
+  type: BSI
+  primary: true
+docnumber: '4305'
+date:
+- type: published
+  from: '2023-03-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 4305A

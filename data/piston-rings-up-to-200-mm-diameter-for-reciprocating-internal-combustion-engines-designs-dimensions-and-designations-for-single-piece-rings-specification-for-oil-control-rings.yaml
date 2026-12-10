@@ -1,0 +1,81 @@
+---
+id: BS5341741992
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Piston rings up to 200 mm diameter for reciprocating internal combustion
+    engines. Designs, dimensions and designations for single piece rings.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for oil control rings
+  type: title-main
+- language: en
+  script: Latn
+  content: Piston rings up to 200 mm diameter for reciprocating internal combustion
+    engines. Designs, dimensions and designations for single piece rings. - Specification
+    for oil control rings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/piston-rings-up-to-200-mm-diameter-for-reciprocating-internal-combustion-engines-designs-dimensions-and-designations-for-single-piece-rings-specification-for-oil-control-rings
+docidentifier:
+- content: BS 5341-7.4:1992
+  type: BSI
+  primary: true
+docnumber: '5341'
+date:
+- type: published
+  from: '1992-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: BS 5341-7.4

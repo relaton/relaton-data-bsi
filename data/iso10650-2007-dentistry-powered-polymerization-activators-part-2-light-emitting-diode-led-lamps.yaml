@@ -1,0 +1,67 @@
+---
+id: ISO1065022007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10650 : 2007 Dentistry'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Powered polymerization activators
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Light-emitting diode (LED) lamps'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO10650 : 2007 Dentistry - Powered polymerization activators - Part 2:
+    Light-emitting diode (LED) lamps'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10650-2007-dentistry-powered-polymerization-activators-part-2-light-emitting-diode-led-lamps
+docidentifier:
+- content: ISO 10650-2:2007
+  type: BSI
+  primary: true
+docnumber: '10650'
+date:
+- type: published
+  from: '2007-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.20
+    text: Dental equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 10650-2

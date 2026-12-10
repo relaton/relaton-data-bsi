@@ -1,0 +1,58 @@
+---
+id: SAEAIR40901990
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Igniter Ceramic Arc Resistance Tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Igniter Ceramic Arc Resistance Tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/igniter-ceramic-arc-resistance-tests
+docidentifier:
+- content: SAE AIR 4090:1990
+  type: BSI
+  primary: true
+docnumber: '4090'
+date:
+- type: published
+  from: '1990-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1990'
+      content: SAE AIR 4090

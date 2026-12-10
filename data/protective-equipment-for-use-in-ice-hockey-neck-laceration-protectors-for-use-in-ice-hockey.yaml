@@ -1,0 +1,65 @@
+---
+id: ISO1025652026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protective equipment for use in ice hockey
+  type: title-intro
+- language: en
+  script: Latn
+  content: Neck laceration protectors for use in ice hockey
+  type: title-main
+- language: en
+  script: Latn
+  content: Protective equipment for use in ice hockey - Neck laceration protectors
+    for use in ice hockey
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/protective-equipment-for-use-in-ice-hockey-neck-laceration-protectors-for-use-in-ice-hockey
+docidentifier:
+- content: ISO 10256-5:2026
+  type: BSI
+  primary: true
+docnumber: '10256'
+date:
+- type: published
+  from: '2026-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.20
+    text: Head protective equipment
+  - code: 97.220.20
+    text: Winter sports equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 10256-5

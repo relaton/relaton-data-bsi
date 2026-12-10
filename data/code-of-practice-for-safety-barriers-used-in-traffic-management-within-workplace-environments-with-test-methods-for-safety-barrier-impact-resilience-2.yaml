@@ -1,0 +1,76 @@
+---
+id: PAS132017French
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Code of practice for safety barriers used in traffic management within
+    workplace environments with test methods for safety barrier impact resilience
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for safety barriers used in traffic management within
+    workplace environments with test methods for safety barrier impact resilience
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/code-of-practice-for-safety-barriers-used-in-traffic-management-within-workplace-environments-with-test-methods-for-safety-barrier-impact-resilience-2
+docidentifier:
+- content: PAS 13:2017 (French)
+  type: BSI
+  primary: true
+docnumber: '13'
+date:
+- type: published
+  from: '2018-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 91.140.01
+    text: Installations in buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2017 (French)
+      content: PAS 13

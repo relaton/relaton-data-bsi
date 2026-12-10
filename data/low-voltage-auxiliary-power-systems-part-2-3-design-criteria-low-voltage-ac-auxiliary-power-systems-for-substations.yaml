@@ -1,0 +1,85 @@
+---
+id: PDIECTS63346232025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage auxiliary power systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-3: Design criteria'
+  type: title-main
+- language: en
+  script: Latn
+  content: Low-voltage AC auxiliary power systems for substations
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage auxiliary power systems - Part 2-3: Design criteria - Low-voltage
+    AC auxiliary power systems for substations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/low-voltage-auxiliary-power-systems-part-2-3-design-criteria-low-voltage-ac-auxiliary-power-systems-for-substations
+docidentifier:
+- content: PD IEC TS 63346-2-3:2025
+  type: BSI
+  primary: true
+docnumber: '63346'
+date:
+- type: published
+  from: '2025-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: PD IEC TS 63346-2-3

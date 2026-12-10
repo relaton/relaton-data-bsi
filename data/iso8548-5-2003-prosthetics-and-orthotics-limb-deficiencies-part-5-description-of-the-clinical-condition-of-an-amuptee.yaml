@@ -1,0 +1,67 @@
+---
+id: ISO854852003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8548-5 : 2003 Prosthetics and orthotics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Limb deficiencies
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Description of the clinical condition of an amuptee'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO8548-5 : 2003 Prosthetics and orthotics - Limb deficiencies - Part
+    5: Description of the clinical condition of an amuptee'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8548-5-2003-prosthetics-and-orthotics-limb-deficiencies-part-5-description-of-the-clinical-condition-of-an-amuptee
+docidentifier:
+- content: ISO 8548-5:2003
+  type: BSI
+  primary: true
+docnumber: '8548'
+date:
+- type: published
+  from: '2003-07-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 8548-5

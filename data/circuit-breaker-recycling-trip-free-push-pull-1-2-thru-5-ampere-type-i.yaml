@@ -1,0 +1,60 @@
+---
+id: SAEAS22074A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Circuit Breaker, Recycling, Trip-Free, Push-Pull, 1/2 Thru 5 Ampere, Type
+    I
+  type: title-main
+- language: en
+  script: Latn
+  content: Circuit Breaker, Recycling, Trip-Free, Push-Pull, 1/2 Thru 5 Ampere, Type
+    I
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/circuit-breaker-recycling-trip-free-push-pull-1-2-thru-5-ampere-type-i
+docidentifier:
+- content: SAE AS 22074A:2014
+  type: BSI
+  primary: true
+docnumber: '22074'
+date:
+- type: published
+  from: '2014-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 22074A

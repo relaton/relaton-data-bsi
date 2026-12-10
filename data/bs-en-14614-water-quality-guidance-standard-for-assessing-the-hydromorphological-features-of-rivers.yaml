@@ -1,0 +1,77 @@
+---
+id: 1830368696DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 14614. Water quality. Guidance standard for assessing the hydromorphological
+    features of rivers
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 14614. Water quality. Guidance standard for assessing the hydromorphological
+    features of rivers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-14614-water-quality-guidance-standard-for-assessing-the-hydromorphological-features-of-rivers
+docidentifier:
+- content: 18/30368696 DC
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2018-09-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      content: 18/30368696 DC

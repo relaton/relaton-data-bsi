@@ -1,0 +1,59 @@
+---
+id: ASTMD499125
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Leakage Testing of Empty Rigid Containers by Vacuum
+    Method
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Leakage Testing of Empty Rigid Containers by Vacuum
+    Method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-leakage-testing-of-empty-rigid-containers-by-vacuum-method-3
+docidentifier:
+- content: ASTM D4991 - 25
+  type: BSI
+  primary: true
+docnumber: '4991'
+date:
+- type: published
+  from: '2025-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.160'
+    text: Vacuum technology
+  structuredidentifier:
+  - project_number:
+      content: ASTM D4991 - 25

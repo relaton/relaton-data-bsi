@@ -1,0 +1,88 @@
+---
+id: 2430469105DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 50124-1:2017/prA1 Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Insulation coordination
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Basic requirements -- Clearances and creepage distances for all
+    electrical and electronic equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 50124-1:2017/prA1 Railway applications - Insulation coordination
+    - Part 1: Basic requirements - Clearances and creepage distances for all electrical
+    and electronic equipment'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-50124-1-2017-pra1-railway-applications-insulation-coordination-part-1-basic-requirements-clearances-and-creepage-distances-for-all-electrical-and-electronic-equipment
+docidentifier:
+- content: 24/30469105 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-06-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - project_number:
+      content: 24/30469105 DC

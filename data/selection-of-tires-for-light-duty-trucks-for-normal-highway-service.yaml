@@ -1,0 +1,60 @@
+---
+id: SAEJ127_1969091969
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Selection Of Tires For Light Duty Trucks For Normal Highway Service
+  type: title-main
+- language: en
+  script: Latn
+  content: Selection Of Tires For Light Duty Trucks For Normal Highway Service
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/selection-of-tires-for-light-duty-trucks-for-normal-highway-service
+docidentifier:
+- content: SAE J127_196909:1969
+  type: BSI
+  primary: true
+docnumber: '127'
+date:
+- type: published
+  from: '1969-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1969'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '1969'
+      content: SAE J127_196909

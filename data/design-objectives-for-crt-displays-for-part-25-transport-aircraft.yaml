@@ -1,0 +1,58 @@
+---
+id: SAEARP18742008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design Objectives For Crt Displays For Part 25 (Transport) Aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Design Objectives For Crt Displays For Part 25 (Transport) Aircraft
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/design-objectives-for-crt-displays-for-part-25-transport-aircraft
+docidentifier:
+- content: SAE ARP 1874:2008
+  type: BSI
+  primary: true
+docnumber: '1874'
+date:
+- type: published
+  from: '2008-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: SAE ARP 1874

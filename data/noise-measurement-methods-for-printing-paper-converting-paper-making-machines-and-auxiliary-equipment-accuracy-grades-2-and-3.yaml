@@ -1,0 +1,80 @@
+---
+id: BSEN130232003A12010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Noise measurement methods for printing, paper converting, paper making
+    machines and auxiliary equipment. Accuracy grades 2 and 3
+  type: title-main
+- language: en
+  script: Latn
+  content: Noise measurement methods for printing, paper converting, paper making
+    machines and auxiliary equipment. Accuracy grades 2 and 3
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/noise-measurement-methods-for-printing-paper-converting-paper-making-machines-and-auxiliary-equipment-accuracy-grades-2-and-3
+docidentifier:
+- content: BS EN 13023:2003+A1:2010
+  type: BSI
+  primary: true
+docnumber: '13023'
+date:
+- type: published
+  from: '2003-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: 37.100.10
+    text: Reproduction equipment
+  - code: '85.100'
+    text: Equipment for the paper industry
+  structuredidentifier:
+  - project_number:
+      origyr: 2003+A1
+      content: BS EN 13023

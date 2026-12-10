@@ -1,0 +1,60 @@
+---
+id: SAEAMS3262A2011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sealing Compound, Silicone Rubber, Two-Part, Electrically Conductive And
+    Corrosion Resistant (Nonchromated) For Use From -67 To 500 °F (-55 To 260 °C)
+  type: title-main
+- language: en
+  script: Latn
+  content: Sealing Compound, Silicone Rubber, Two-Part, Electrically Conductive And
+    Corrosion Resistant (Nonchromated) For Use From -67 To 500 °F (-55 To 260 °C)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sealing-compound-silicone-rubber-two-part-electrically-conductive-and-corrosion-resistant-nonchromated-for-use-from-67-to-500-f-55-to-260-c
+docidentifier:
+- content: SAE AMS 3262A:2011
+  type: BSI
+  primary: true
+docnumber: '3262'
+date:
+- type: published
+  from: '2011-09-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE AMS 3262A

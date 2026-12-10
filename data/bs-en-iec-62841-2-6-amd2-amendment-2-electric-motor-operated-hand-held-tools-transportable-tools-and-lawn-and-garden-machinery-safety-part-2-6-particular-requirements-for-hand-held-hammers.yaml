@@ -1,0 +1,80 @@
+---
+id: 2630564430DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 62841-2-6/AMD2 Amendment 2. Electric motor-operated hand-held
+    tools, transportable tools and lawn and garden machinery. Safety.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-6: Particular requirements for hand-held hammers'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS EN IEC 62841-2-6/AMD2 Amendment 2. Electric motor-operated hand-held
+    tools, transportable tools and lawn and garden machinery. Safety. - Part 2-6:
+    Particular requirements for hand-held hammers'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-62841-2-6-amd2-amendment-2-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-2-6-particular-requirements-for-hand-held-hammers
+docidentifier:
+- content: 26/30564430 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-05-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.20
+    text: Electric tools
+  structuredidentifier:
+  - project_number:
+      content: 26/30564430 DC

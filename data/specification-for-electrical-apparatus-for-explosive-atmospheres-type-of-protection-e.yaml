@@ -1,0 +1,79 @@
+---
+id: BS468341973
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for electrical apparatus for explosive atmospheres
+  type: title-intro
+- language: en
+  script: Latn
+  content: Type of protection 'e'
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for electrical apparatus for explosive atmospheres - Type
+    of protection 'e'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-electrical-apparatus-for-explosive-atmospheres-type-of-protection-e
+docidentifier:
+- content: BS 4683-4:1973
+  type: BSI
+  primary: true
+docnumber: '4683'
+date:
+- type: published
+  from: '1973-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1973'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '1973'
+      content: BS 4683-4

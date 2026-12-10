@@ -1,0 +1,76 @@
+---
+id: BSEN149582006A12009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Food processing machinery. Machinery for grinding and processing flour
+    and semolina. Safety and hygiene requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Food processing machinery. Machinery for grinding and processing flour
+    and semolina. Safety and hygiene requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/food-processing-machinery-machinery-for-grinding-and-processing-flour-and-semolina-safety-and-hygiene-requirements
+docidentifier:
+- content: BS EN 14958:2006+A1:2009
+  type: BSI
+  primary: true
+docnumber: '14958'
+date:
+- type: published
+  from: '2006-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.260'
+    text: Plants and equipment for the food industry
+  structuredidentifier:
+  - project_number:
+      origyr: 2006+A1
+      content: BS EN 14958

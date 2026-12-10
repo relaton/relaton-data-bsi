@@ -1,0 +1,60 @@
+---
+id: SAEAMS1371A2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Compound, Rust Remover, Solid/Powder Aircraft And Aerospace Components,
+    Immersion Tank Method
+  type: title-main
+- language: en
+  script: Latn
+  content: Compound, Rust Remover, Solid/Powder Aircraft And Aerospace Components,
+    Immersion Tank Method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/compound-rust-remover-solid-powder-aircraft-and-aerospace-components-immersion-tank-method
+docidentifier:
+- content: SAE AMS 1371A:2024
+  type: BSI
+  primary: true
+docnumber: '1371'
+date:
+- type: published
+  from: '2024-06-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 1371A

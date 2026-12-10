@@ -1,0 +1,86 @@
+---
+id: BSEN50152322016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications. Fixed installations. Particular requirements for
+    a.c. switchgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement, control and protection devices for specific use in a.c. traction
+    systems. Current transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications. Fixed installations. Particular requirements for
+    a.c. switchgear - Measurement, control and protection devices for specific use
+    in a.c. traction systems. Current transformers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/railway-applications-fixed-installations-particular-requirements-for-a-c-switchgear-measurement-control-and-protection-devices-for-specific-use-in-a-c-traction-systems-current-transformers
+docidentifier:
+- content: BS EN 50152-3-2:2016
+  type: BSI
+  primary: true
+docnumber: '50152'
+date:
+- type: published
+  from: '2016-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  - code: '29.180'
+    text: Transformers. Reactors
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: BS EN 50152-3-2

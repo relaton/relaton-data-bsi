@@ -1,0 +1,85 @@
+---
+id: BS595581990
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics pipework (thermoplastics materials)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for the installation of thermoplastics pipes and associated
+    fittings for use in domestic hot and cold water services and heating systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics pipework (thermoplastics materials) - Specification for the installation
+    of thermoplastics pipes and associated fittings for use in domestic hot and cold
+    water services and heating systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-pipework-thermoplastics-materials-specification-for-the-installation-of-thermoplastics-pipes-and-associated-fittings-for-use-in-domestic-hot-and-cold-water-services-and-heating-systems
+docidentifier:
+- content: BS 5955-8:1990
+  type: BSI
+  primary: true
+docnumber: '5955'
+date:
+- type: published
+  from: '1990-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  - code: 91.140.10
+    text: Central heating systems
+  - code: 91.140.60
+    text: Water supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1990'
+      content: BS 5955-8

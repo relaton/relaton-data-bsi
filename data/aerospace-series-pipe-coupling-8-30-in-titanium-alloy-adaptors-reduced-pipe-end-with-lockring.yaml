@@ -1,0 +1,76 @@
+---
+id: BSEN32482001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Pipe coupling 8°30' in titanium alloy. Adaptors, reduced
+    pipe end, with lockring
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Pipe coupling 8°30' in titanium alloy. Adaptors, reduced
+    pipe end, with lockring
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-pipe-coupling-8-30-in-titanium-alloy-adaptors-reduced-pipe-end-with-lockring
+docidentifier:
+- content: BS EN 3248:2001
+  type: BSI
+  primary: true
+docnumber: '3248'
+date:
+- type: published
+  from: '2001-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS EN 3248

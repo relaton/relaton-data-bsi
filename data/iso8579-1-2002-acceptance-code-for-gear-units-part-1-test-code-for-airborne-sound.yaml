@@ -1,0 +1,65 @@
+---
+id: ISO857912002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8579-1 : 2002 Acceptance code for gear units-'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Test code for airborne sound'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8579-1 : 2002 Acceptance code for gear units- - Part 1: Test code for
+    airborne sound'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8579-1-2002-acceptance-code-for-gear-units-part-1-test-code-for-airborne-sound
+docidentifier:
+- content: ISO 8579-1:2002
+  type: BSI
+  primary: true
+docnumber: '8579'
+date:
+- type: published
+  from: '2002-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 8579-1

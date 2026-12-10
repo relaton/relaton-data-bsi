@@ -1,0 +1,87 @@
+---
+id: BS7888421998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: LV and MV accessories for power cables with rated voltage from 0.6/1 kV
+    (U<sub>m</sub>=1.2 kV) up to and including 20.8/36 kV (U<sub>m</sub>=42 kV)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test requirements for MV accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Accessories for cables with impregnated…
+  type: title-part
+- language: en
+  script: Latn
+  content: LV and MV accessories for power cables with rated voltage from 0.6/1 kV
+    (U<sub>m</sub>=1.2 kV) up to and including 20.8/36 kV (U<sub>m</sub>=42 kV) -
+    Test requirements for MV accessories - Accessories for cables with impregnated…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lv-and-mv-accessories-for-power-cables-with-rated-voltage-from-0-6-1-kv-i-u-i-sub-m-sub-1-2-kv-up-to-and-including-20-8-36-kv-i-u-i-sub-m-sub-42-kv-test-requirements-for-mv-accessories-accessories-for-cables-with-impregnated
+docidentifier:
+- content: BS 7888-4.2:1998
+  type: BSI
+  primary: true
+docnumber: '7888'
+date:
+- type: published
+  from: '1998-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  - code: 29.120.20
+    text: Connecting devices
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS 7888-4.2

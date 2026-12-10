@@ -1,0 +1,67 @@
+---
+id: SAEAMS4330E2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Plate (2297-T87) 2.8Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.5Li
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.30Mn -- 0.12Zr Solution Heat Treated, Stretched, And Artificially Aged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Plate (2297-T87) 2.8Cu - 1.5Li - 0.30Mn - 0.12Zr Solution
+    Heat Treated, Stretched, And Artificially Aged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-plate-2297-t87-2-8cu-1-5li-0-30mn-0-12zr-solution-heat-treated-stretched-and-artificially-aged
+docidentifier:
+- content: SAE AMS 4330E:2022
+  type: BSI
+  primary: true
+docnumber: '4330'
+date:
+- type: published
+  from: '2022-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4330E

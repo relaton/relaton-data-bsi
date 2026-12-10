@@ -1,0 +1,69 @@
+---
+id: ISO135342000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13534 Petroleum and natural gas industries
+  type: title-intro
+- language: en
+  script: Latn
+  content: Production and drilling equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection, maintenance, repair and remanufacture of hoisting equipment
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 13534 Petroleum and natural gas industries - Production and drilling
+    equipment - Inspection, maintenance, repair and remanufacture of hoisting equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13534-petroleum-and-natural-gas-industries-production-and-drilling-equipment-inspection-maintenance-repair-and-remanufacture-of-hoisting-equipment
+docidentifier:
+- content: ISO 13534:2000
+  type: BSI
+  primary: true
+docnumber: '13534'
+date:
+- type: published
+  from: '2000-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 13534

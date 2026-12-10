@@ -1,0 +1,60 @@
+---
+id: ISO77642006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO7764 : 2006 Iron ores. Preparation of predried test samples for chemical
+    analysis'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO7764 : 2006 Iron ores. Preparation of predried test samples for chemical
+    analysis'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7764-2006-iron-ores-preparation-of-predried-test-samples-for-chemical-analysis
+docidentifier:
+- content: ISO 7764:2006
+  type: BSI
+  primary: true
+docnumber: '7764'
+date:
+- type: published
+  from: '2006-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.060.10
+    text: Iron ores
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 7764

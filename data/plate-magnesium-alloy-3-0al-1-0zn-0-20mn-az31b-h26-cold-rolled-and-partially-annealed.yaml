@@ -1,0 +1,67 @@
+---
+id: SAEAMS4376H2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plate, Magnesium Alloy 3.0Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.0Zn
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.20Mn (Az31B-H26) Cold Rolled And Partially Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Plate, Magnesium Alloy 3.0Al - 1.0Zn - 0.20Mn (Az31B-H26) Cold Rolled And
+    Partially Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plate-magnesium-alloy-3-0al-1-0zn-0-20mn-az31b-h26-cold-rolled-and-partially-annealed
+docidentifier:
+- content: SAE AMS 4376H:2018
+  type: BSI
+  primary: true
+docnumber: '4376'
+date:
+- type: published
+  from: '2018-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 4376H

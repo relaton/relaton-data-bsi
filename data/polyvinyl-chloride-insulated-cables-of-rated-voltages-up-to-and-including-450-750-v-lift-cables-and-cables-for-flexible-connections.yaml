@@ -1,0 +1,64 @@
+---
+id: IEC6022762001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Polyvinyl chloride insulated cables of rated voltages up to and including
+    450/750 V
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lift cables and cables for flexible connections
+  type: title-main
+- language: en
+  script: Latn
+  content: Polyvinyl chloride insulated cables of rated voltages up to and including
+    450/750 V - Lift cables and cables for flexible connections
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/polyvinyl-chloride-insulated-cables-of-rated-voltages-up-to-and-including-450-750-v-lift-cables-and-cables-for-flexible-connections
+docidentifier:
+- content: IEC 60227-6:2001
+  type: BSI
+  primary: true
+docnumber: '60227'
+date:
+- type: published
+  from: '2001-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC 60227-6

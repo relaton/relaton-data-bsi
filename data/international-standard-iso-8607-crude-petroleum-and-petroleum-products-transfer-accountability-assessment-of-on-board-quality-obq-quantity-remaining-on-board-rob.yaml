@@ -1,0 +1,68 @@
+---
+id: ISO86971999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Standard ISO 8607 Crude petroleum and petroleum products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transfer accountability
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment of on board quality (OBQ) & quantity remaining on board (ROB)
+  type: title-part
+- language: en
+  script: Latn
+  content: International Standard ISO 8607 Crude petroleum and petroleum products
+    - Transfer accountability - Assessment of on board quality (OBQ) & quantity remaining
+    on board (ROB)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-standard-iso-8607-crude-petroleum-and-petroleum-products-transfer-accountability-assessment-of-on-board-quality-obq-quantity-remaining-on-board-rob
+docidentifier:
+- content: ISO 8697:1999
+  type: BSI
+  primary: true
+docnumber: '8697'
+date:
+- type: published
+  from: '1999-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.30
+    text: Volumetric equipment and measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 8697

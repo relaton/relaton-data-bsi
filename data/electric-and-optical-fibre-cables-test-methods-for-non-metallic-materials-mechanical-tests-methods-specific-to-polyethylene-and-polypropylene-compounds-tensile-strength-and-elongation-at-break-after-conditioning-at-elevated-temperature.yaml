@@ -1,0 +1,85 @@
+---
+id: BSEN608115122012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric and optical fibre cables. Test methods for non-metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical tests. Methods specific to polyethylene and polypropylene compounds.
+    Tensile strength and elongation at break after conditioning at elevated temperature
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric and optical fibre cables. Test methods for non-metallic materials
+    - Mechanical tests. Methods specific to polyethylene and polypropylene compounds.
+    Tensile strength and elongation at break after conditioning at elevated temperature
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electric-and-optical-fibre-cables-test-methods-for-non-metallic-materials-mechanical-tests-methods-specific-to-polyethylene-and-polypropylene-compounds-tensile-strength-and-elongation-at-break-after-conditioning-at-elevated-temperature
+docidentifier:
+- content: BS EN 60811-512:2012
+  type: BSI
+  primary: true
+docnumber: '60811'
+date:
+- type: published
+  from: '2012-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  - code: 29.035.01
+    text: Insulating materials in general
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS EN 60811-512

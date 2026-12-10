@@ -1,0 +1,61 @@
+---
+id: ASTMD4851072015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for Coated and Laminated Fabrics for Architectural
+    Use
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for Coated and Laminated Fabrics for Architectural
+    Use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-methods-for-coated-and-laminated-fabrics-for-architectural-use-2
+docidentifier:
+- content: ASTM D4851 - 07(2015)
+  type: BSI
+  primary: true
+docnumber: '4851'
+date:
+- type: published
+  from: '2015-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  - code: 59.080.40
+    text: Coated fabrics
+  structuredidentifier:
+  - project_number:
+      content: ASTM D4851 - 07(2015)

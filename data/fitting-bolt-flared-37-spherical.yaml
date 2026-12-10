@@ -1,0 +1,58 @@
+---
+id: SAEAS6075B2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting, Bolt, Flared, 37° Spherical
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting, Bolt, Flared, 37° Spherical
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-bolt-flared-37-spherical
+docidentifier:
+- content: SAE AS 6075B:2020
+  type: BSI
+  primary: true
+docnumber: '6075'
+date:
+- type: published
+  from: '2020-03-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 6075B

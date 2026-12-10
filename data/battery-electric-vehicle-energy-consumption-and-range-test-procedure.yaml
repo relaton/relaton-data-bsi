@@ -1,0 +1,62 @@
+---
+id: SAEJ1634_2021042021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Battery Electric Vehicle Energy Consumption And Range Test Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Battery Electric Vehicle Energy Consumption And Range Test Procedure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/battery-electric-vehicle-energy-consumption-and-range-test-procedure
+docidentifier:
+- content: SAE J1634_202104:2021
+  type: BSI
+  primary: true
+docnumber: '1634'
+date:
+- type: published
+  from: '2021-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '43.120'
+    text: Electric road vehicles
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J1634_202104

@@ -1,0 +1,80 @@
+---
+id: DDENV4180151992
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information systems interconnection. Relaying the connectionless-mode network
+    service
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profile RA51.51 (M-IT-02 R/21)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information systems interconnection. Relaying the connectionless-mode network
+    service - Profile RA51.51 (M-IT-02 R/21)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-systems-interconnection-relaying-the-connectionless-mode-network-service-profile-ra51-51-m-it-02-r-21
+docidentifier:
+- content: DD ENV 41801-5:1992
+  type: BSI
+  primary: true
+docnumber: '41801'
+date:
+- type: published
+  from: '1992-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 35.100.30
+    text: Network layer
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: DD ENV 41801-5

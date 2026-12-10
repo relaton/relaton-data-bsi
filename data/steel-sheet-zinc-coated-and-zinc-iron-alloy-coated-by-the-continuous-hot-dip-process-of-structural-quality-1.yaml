@@ -1,0 +1,60 @@
+---
+id: ISO49982023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel sheet, zinc‐coated and zinc‐iron alloy‐coated by the continuous hot‐dip
+    process, of structural quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel sheet, zinc‐coated and zinc‐iron alloy‐coated by the continuous hot‐dip
+    process, of structural quality
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-sheet-zinc-coated-and-zinc-iron-alloy-coated-by-the-continuous-hot-dip-process-of-structural-quality-1
+docidentifier:
+- content: ISO 4998:2023
+  type: BSI
+  primary: true
+docnumber: '4998'
+date:
+- type: published
+  from: '2023-02-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 4998

@@ -1,0 +1,76 @@
+---
+id: BSENISO35212000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Unsaturated polyester and epoxy resins. Determination of overall
+    volume shrinkage
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Unsaturated polyester and epoxy resins. Determination of overall
+    volume shrinkage
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-unsaturated-polyester-and-epoxy-resins-determination-of-overall-volume-shrinkage
+docidentifier:
+- content: BS EN ISO 3521:2000
+  type: BSI
+  primary: true
+docnumber: '3521'
+date:
+- type: published
+  from: '1997-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS EN ISO 3521

@@ -1,0 +1,76 @@
+---
+id: BSEN6371995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics piping systems. Glass-reinforced plastics components. Determination
+    of the amounts of constituents using the gravimetric method
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics piping systems. Glass-reinforced plastics components. Determination
+    of the amounts of constituents using the gravimetric method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-piping-systems-glass-reinforced-plastics-components-determination-of-the-amounts-of-constituents-using-the-gravimetric-method
+docidentifier:
+- content: BS EN 637:1995
+  type: BSI
+  primary: true
+docnumber: '637'
+date:
+- type: published
+  from: '1995-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS EN 637

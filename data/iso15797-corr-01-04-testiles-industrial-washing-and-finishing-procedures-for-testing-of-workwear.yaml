@@ -1,0 +1,63 @@
+---
+id: ISO157972002Cor12004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO15797 CORR (01/04) Testiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Industrial washing and finishing procedures for testing of workwear
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO15797 CORR (01/04) Testiles - Industrial washing and finishing procedures
+    for testing of workwear
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15797-corr-01-04-testiles-industrial-washing-and-finishing-procedures-for-testing-of-workwear
+docidentifier:
+- content: ISO 15797:2002/Cor 1:2004
+  type: BSI
+  primary: true
+docnumber: '15797'
+date:
+- type: published
+  from: '2004-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2002/Cor 1
+      content: ISO 15797

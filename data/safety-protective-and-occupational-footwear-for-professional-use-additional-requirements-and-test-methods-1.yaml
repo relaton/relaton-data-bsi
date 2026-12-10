@@ -1,0 +1,63 @@
+---
+id: ISO878252000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety, protective and occupational footwear for professional use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Additional requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety, protective and occupational footwear for professional use - Additional
+    requirements and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-protective-and-occupational-footwear-for-professional-use-additional-requirements-and-test-methods-1
+docidentifier:
+- content: ISO 8782-5:2000
+  type: BSI
+  primary: true
+docnumber: '8782'
+date:
+- type: published
+  from: '2000-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.50
+    text: Leg and foot protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 8782-5

@@ -1,0 +1,80 @@
+---
+id: BS86202016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low level work platform with one working platform with side protection
+    for use by one person with a maximum working platform height no greater than 2.5
+    m. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Low level work platform with one working platform with side protection
+    for use by one person with a maximum working platform height no greater than 2.5
+    m. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/low-level-work-platform-with-one-working-platform-with-side-protection-for-use-by-one-person-with-a-maximum-working-platform-height-no-greater-than-2-5-m-specification
+docidentifier:
+- content: BS 8620:2016
+  type: BSI
+  primary: true
+docnumber: '8620'
+date:
+- type: published
+  from: '2017-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: BS 8620

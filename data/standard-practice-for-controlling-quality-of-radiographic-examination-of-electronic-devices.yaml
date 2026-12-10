@@ -1,0 +1,59 @@
+---
+id: ASTME80116
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Controlling Quality of Radiographic Examination of
+    Electronic Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Controlling Quality of Radiographic Examination of
+    Electronic Devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-controlling-quality-of-radiographic-examination-of-electronic-devices
+docidentifier:
+- content: ASTM E801 - 16
+  type: BSI
+  primary: true
+docnumber: '801'
+date:
+- type: published
+  from: '2016-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      content: ASTM E801 - 16

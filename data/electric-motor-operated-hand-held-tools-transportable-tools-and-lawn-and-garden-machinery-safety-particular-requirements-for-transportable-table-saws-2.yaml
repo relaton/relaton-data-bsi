@@ -1,0 +1,64 @@
+---
+id: IEC62841312014AMD22025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric motor-operated hand-held tools, transportable tools and lawn and
+    garden machinery. Safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements for transportable table saws
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric motor-operated hand-held tools, transportable tools and lawn and
+    garden machinery. Safety - Particular requirements for transportable table saws
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-transportable-table-saws-2
+docidentifier:
+- content: IEC 62841-3-1:2014/AMD2:2025
+  type: BSI
+  primary: true
+docnumber: '62841'
+date:
+- type: published
+  from: '2025-11-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.20
+    text: Electric tools
+  structuredidentifier:
+  - project_number:
+      origyr: 2014/AMD2
+      content: IEC 62841-3-1

@@ -1,0 +1,63 @@
+---
+id: ISO2952004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO295 : 2004 Plastics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Compression moulding of test specimens of thermosetting materials
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO295 : 2004 Plastics - Compression moulding of test specimens of thermosetting
+    materials'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso295-2004-plastics-compression-moulding-of-test-specimens-of-thermosetting-materials
+docidentifier:
+- content: ISO 295:2004
+  type: BSI
+  primary: true
+docnumber: '295'
+date:
+- type: published
+  from: '2004-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 295

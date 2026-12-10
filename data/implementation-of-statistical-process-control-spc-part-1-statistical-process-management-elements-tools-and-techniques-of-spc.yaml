@@ -1,0 +1,63 @@
+---
+id: ISO1146212026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Implementation of statistical process control (SPC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: Statistical process management. Elements, tools and techniques of SPC"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Implementation of statistical process control (SPC) — - Part 1: Statistical
+    process management. Elements, tools and techniques of SPC'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/implementation-of-statistical-process-control-spc-part-1-statistical-process-management-elements-tools-and-techniques-of-spc
+docidentifier:
+- content: ISO 11462-1:2026
+  type: BSI
+  primary: true
+docnumber: '11462'
+date:
+- type: published
+  from: '2026-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 11462-1

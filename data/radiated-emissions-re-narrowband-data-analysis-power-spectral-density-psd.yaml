@@ -1,0 +1,60 @@
+---
+id: SAEJ2556_2014082014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiated Emissions (Re) Narrowband Data Analysis
+  type: title-intro
+- language: en
+  script: Latn
+  content: Power Spectral Density (Psd)
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiated Emissions (Re) Narrowband Data Analysis - Power Spectral Density
+    (Psd)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radiated-emissions-re-narrowband-data-analysis-power-spectral-density-psd
+docidentifier:
+- content: SAE J2556_201408:2014
+  type: BSI
+  primary: true
+docnumber: '2556'
+date:
+- type: published
+  from: '2014-08-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE J2556_201408

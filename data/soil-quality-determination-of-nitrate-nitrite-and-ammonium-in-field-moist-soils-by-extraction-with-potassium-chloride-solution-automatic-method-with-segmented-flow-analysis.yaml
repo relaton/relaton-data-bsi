@@ -1,0 +1,65 @@
+---
+id: ISO1425622005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Determination of nitrate, nitrite and ammonium in field moist
+    soils by extraction with potassium chloride solution
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic method with segmented flow analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Determination of nitrate, nitrite and ammonium in field moist
+    soils by extraction with potassium chloride solution - Automatic method with segmented
+    flow analysis
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-determination-of-nitrate-nitrite-and-ammonium-in-field-moist-soils-by-extraction-with-potassium-chloride-solution-automatic-method-with-segmented-flow-analysis
+docidentifier:
+- content: ISO 14256-2:2005
+  type: BSI
+  primary: true
+docnumber: '14256'
+date:
+- type: published
+  from: '2005-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 14256-2

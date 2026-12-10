@@ -1,0 +1,78 @@
+---
+id: 2230440249DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 13001-3-1. Cranes. General design
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 3-1. Limit states and proof competence of steel structure
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 13001-3-1. Cranes. General design - Part 3-1. Limit states and proof
+    competence of steel structure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-13001-3-1-cranes-general-design-part-3-1-limit-states-and-proof-competence-of-steel-structure
+docidentifier:
+- content: 22/30440249 DC
+  type: BSI
+  primary: true
+docnumber: '22'
+date:
+- type: published
+  from: '2022-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+  - project_number:
+      content: 22/30440249 DC

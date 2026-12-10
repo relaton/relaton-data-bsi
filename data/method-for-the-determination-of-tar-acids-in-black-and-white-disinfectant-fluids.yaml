@@ -1,0 +1,78 @@
+---
+id: BS32651960
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method for the determination of tar acids in black and white disinfectant
+    fluids
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for the determination of tar acids in black and white disinfectant
+    fluids
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/method-for-the-determination-of-tar-acids-in-black-and-white-disinfectant-fluids
+docidentifier:
+- content: BS 3265:1960
+  type: BSI
+  primary: true
+docnumber: '3265'
+date:
+- type: published
+  from: '1960-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1960'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.080.20
+    text: Disinfectants and antiseptics
+  - code: 71.100.35
+    text: Chemicals for industrial and domestic disinfection purposes
+  structuredidentifier:
+  - project_number:
+      origyr: '1960'
+      content: BS 3265

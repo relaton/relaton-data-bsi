@@ -1,0 +1,70 @@
+---
+id: ISO105C122004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO105
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'C12 : 2004 Textiles'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Tests for colour fastness -- - Part C12 : Colour fastness to industrial
+    laundering'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO105 - C12 : 2004 Textiles - Tests for colour fastness - - Part C12
+    : Colour fastness to industrial laundering'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso105-c12-2004-textiles-tests-for-colour-fastness-part-c12-colour-fastness-to-industrial-laundering
+docidentifier:
+- content: ISO 105-C12:2004
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '2004-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  - code: '97.060'
+    text: Laundry appliances
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 105-C12

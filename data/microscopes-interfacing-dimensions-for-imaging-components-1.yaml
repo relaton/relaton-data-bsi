@@ -1,0 +1,58 @@
+---
+id: ISO93452019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microscopes. Interfacing dimensions for imaging components
+  type: title-main
+- language: en
+  script: Latn
+  content: Microscopes. Interfacing dimensions for imaging components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microscopes-interfacing-dimensions-for-imaging-components-1
+docidentifier:
+- content: ISO 9345:2019
+  type: BSI
+  primary: true
+docnumber: '9345'
+date:
+- type: published
+  from: '2019-03-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 9345

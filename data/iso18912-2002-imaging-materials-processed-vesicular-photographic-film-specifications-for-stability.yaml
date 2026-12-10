@@ -1,0 +1,67 @@
+---
+id: ISO189122002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO18912 : 2002 Imaging materials'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Processed vesicular photographic film
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for stability
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO18912 : 2002 Imaging materials - Processed vesicular photographic film
+    - Specifications for stability'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso18912-2002-imaging-materials-processed-vesicular-photographic-film-specifications-for-stability
+docidentifier:
+- content: ISO 18912:2002
+  type: BSI
+  primary: true
+docnumber: '18912'
+date:
+- type: published
+  from: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 18912

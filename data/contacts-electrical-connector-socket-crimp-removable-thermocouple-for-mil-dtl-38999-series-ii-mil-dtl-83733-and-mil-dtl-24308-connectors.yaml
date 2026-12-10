@@ -1,0 +1,60 @@
+---
+id: SAEAS3902989B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Contacts, Electrical Connector, Socket, Crimp Removable (Thermocouple For
+    Mil-Dtl-38999 Series Ii, Mil-Dtl-83733, And Mil-Dtl-24308 Connectors)
+  type: title-main
+- language: en
+  script: Latn
+  content: Contacts, Electrical Connector, Socket, Crimp Removable (Thermocouple For
+    Mil-Dtl-38999 Series Ii, Mil-Dtl-83733, And Mil-Dtl-24308 Connectors)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/contacts-electrical-connector-socket-crimp-removable-thermocouple-for-mil-dtl-38999-series-ii-mil-dtl-83733-and-mil-dtl-24308-connectors
+docidentifier:
+- content: SAE AS 39029/89B:2024
+  type: BSI
+  primary: true
+docnumber: '39029'
+date:
+- type: published
+  from: '2024-01-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 39029/89B

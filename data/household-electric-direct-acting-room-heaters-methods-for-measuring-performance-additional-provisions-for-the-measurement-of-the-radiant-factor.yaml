@@ -1,0 +1,79 @@
+---
+id: BSENIEC6067522021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household electric direct-acting room heaters. Methods for measuring performance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Additional provisions for the measurement of the radiant factor
+  type: title-main
+- language: en
+  script: Latn
+  content: Household electric direct-acting room heaters. Methods for measuring performance
+    - Additional provisions for the measurement of the radiant factor
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/household-electric-direct-acting-room-heaters-methods-for-measuring-performance-additional-provisions-for-the-measurement-of-the-radiant-factor
+docidentifier:
+- content: BS EN IEC 60675-2:2021
+  type: BSI
+  primary: true
+docnumber: '60675'
+date:
+- type: published
+  from: '2021-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.100.10
+    text: Electric heaters
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS EN IEC 60675-2

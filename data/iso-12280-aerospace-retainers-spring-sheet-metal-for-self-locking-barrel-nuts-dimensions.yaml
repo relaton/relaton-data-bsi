@@ -1,0 +1,67 @@
+---
+id: ISO122801999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 12280 Aerospace
+  type: title-intro
+- language: en
+  script: Latn
+  content: Retainers,spring, sheet metal, for self-locking barrel nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 12280 Aerospace - Retainers,spring, sheet metal, for self-locking barrel
+    nuts - Dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-12280-aerospace-retainers-spring-sheet-metal-for-self-locking-barrel-nuts-dimensions
+docidentifier:
+- content: ISO 12280:1999
+  type: BSI
+  primary: true
+docnumber: '12280'
+date:
+- type: published
+  from: '1999-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 12280

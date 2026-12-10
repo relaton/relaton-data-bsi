@@ -1,0 +1,74 @@
+---
+id: BS85772012BSISO222222005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Financial Advice and Planning Package (BS 8577:2012 + BS ISO 22222:2005)
+  type: title-main
+- language: en
+  script: Latn
+  content: Financial Advice and Planning Package (BS 8577:2012 + BS ISO 22222:2005)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/financial-advice-and-planning-package-bs-8577-2012-bs-iso-22222-2005
+docidentifier:
+- content: BS 8577:2012 + BS ISO 22222:2005
+  type: BSI
+  primary: true
+docnumber: '8577'
+date:
+- type: published
+  from: '2012-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+  - project_number:
+      origyr: 2012 + BS ISO 22222
+      content: BS 8577

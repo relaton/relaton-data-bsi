@@ -1,0 +1,58 @@
+---
+id: SAEAMS3056C2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lubricant, Instrument Bearing, Petroleum Base Viscosity 35
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricant, Instrument Bearing, Petroleum Base Viscosity 35
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lubricant-instrument-bearing-petroleum-base-viscosity-35
+docidentifier:
+- content: SAE AMS 3056C:2017
+  type: BSI
+  primary: true
+docnumber: '3056'
+date:
+- type: published
+  from: '2017-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 3056C

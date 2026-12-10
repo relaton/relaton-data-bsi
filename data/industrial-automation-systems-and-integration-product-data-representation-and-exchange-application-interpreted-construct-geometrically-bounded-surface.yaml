@@ -1,0 +1,64 @@
+---
+id: ISO103035072001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Product data representation
+    and exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Application Interpreted Construct: Geometrically bounded surface'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial automation systems and integration. Product data representation
+    and exchange - Application Interpreted Construct: Geometrically bounded surface'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-product-data-representation-and-exchange-application-interpreted-construct-geometrically-bounded-surface
+docidentifier:
+- content: ISO 10303-507:2001
+  type: BSI
+  primary: true
+docnumber: '10303'
+date:
+- type: published
+  from: '2001-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 10303-507

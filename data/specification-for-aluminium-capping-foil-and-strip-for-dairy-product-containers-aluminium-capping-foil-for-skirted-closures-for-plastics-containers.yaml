@@ -1,0 +1,79 @@
+---
+id: BS331321968
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for aluminium capping foil and strip for dairy product containers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Aluminium capping foil for skirted closures for plastics containers
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for aluminium capping foil and strip for dairy product containers
+    - Aluminium capping foil for skirted closures for plastics containers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-aluminium-capping-foil-and-strip-for-dairy-product-containers-aluminium-capping-foil-for-skirted-closures-for-plastics-containers
+docidentifier:
+- content: BS 3313-2:1968
+  type: BSI
+  primary: true
+docnumber: '3313'
+date:
+- type: published
+  from: '1968-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1968'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.040'
+    text: Packaging materials and accessories
+  structuredidentifier:
+  - project_number:
+      origyr: '1968'
+      content: BS 3313-2

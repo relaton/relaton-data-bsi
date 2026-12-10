@@ -1,0 +1,67 @@
+---
+id: ISO35822000AMD12007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3582 : 2007 Flexible cellular polymeric materials'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Laboratory assessment of horizontal burning characteristics of small specimens
+    subjected to a small flame
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO3582 : 2007 Flexible cellular polymeric materials - Laboratory assessment
+    of horizontal burning characteristics of small specimens subjected to a small
+    flame'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3582-2007-flexible-cellular-polymeric-materials-laboratory-assessment-of-horizontal-burning-characteristics-of-small-specimens-subjected-to-a-small-flame
+docidentifier:
+- content: ISO 3582:2000/AMD 1:2007
+  type: BSI
+  primary: true
+docnumber: '3582'
+date:
+- type: published
+  from: '2007-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '83.100'
+    text: Cellular materials
+  structuredidentifier:
+  - project_number:
+      origyr: 2000/AMD 1
+      content: ISO 3582

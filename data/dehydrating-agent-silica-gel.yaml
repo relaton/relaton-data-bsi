@@ -1,0 +1,58 @@
+---
+id: SAEAMS3420G2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dehydrating Agent Silica Gel
+  type: title-main
+- language: en
+  script: Latn
+  content: Dehydrating Agent Silica Gel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dehydrating-agent-silica-gel
+docidentifier:
+- content: SAE AMS 3420G:2016
+  type: BSI
+  primary: true
+docnumber: '3420'
+date:
+- type: published
+  from: '2016-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3420G

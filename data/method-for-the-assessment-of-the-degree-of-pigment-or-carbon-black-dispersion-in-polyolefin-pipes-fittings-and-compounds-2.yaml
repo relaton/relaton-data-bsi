@@ -1,0 +1,62 @@
+---
+id: ISO185532025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method for the assessment of the degree of pigment or carbon black dispersion
+    in polyolefin pipes, fittings and compounds
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for the assessment of the degree of pigment or carbon black dispersion
+    in polyolefin pipes, fittings and compounds
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/method-for-the-assessment-of-the-degree-of-pigment-or-carbon-black-dispersion-in-polyolefin-pipes-fittings-and-compounds-2
+docidentifier:
+- content: ISO 18553:2025
+  type: BSI
+  primary: true
+docnumber: '18553'
+date:
+- type: published
+  from: '2025-03-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 18553

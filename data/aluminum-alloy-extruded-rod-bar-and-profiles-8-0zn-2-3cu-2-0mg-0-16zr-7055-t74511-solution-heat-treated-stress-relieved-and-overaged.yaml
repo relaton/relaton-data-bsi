@@ -1,0 +1,65 @@
+---
+id: SAEAMS4324C2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extruded Rod, Bar And Profiles, 8.0Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.3Cu
+  type: title-main
+- language: en
+  script: Latn
+  content: 2.0Mg -- 0.16Zr (7055-T74511), Solution Heat Treated, Stress-Relieved,
+    And Overaged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extruded Rod, Bar And Profiles, 8.0Zn - 2.3Cu - 2.0Mg -
+    0.16Zr (7055-T74511), Solution Heat Treated, Stress-Relieved, And Overaged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-extruded-rod-bar-and-profiles-8-0zn-2-3cu-2-0mg-0-16zr-7055-t74511-solution-heat-treated-stress-relieved-and-overaged
+docidentifier:
+- content: SAE AMS 4324C:2025
+  type: BSI
+  primary: true
+docnumber: '4324'
+date:
+- type: published
+  from: '2025-01-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 4324C

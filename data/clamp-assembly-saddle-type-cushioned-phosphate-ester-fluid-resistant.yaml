@@ -1,0 +1,58 @@
+---
+id: SAEAS854492A2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clamp Assembly, Saddle Type, Cushioned, Phosphate Ester Fluid Resistant
+  type: title-main
+- language: en
+  script: Latn
+  content: Clamp Assembly, Saddle Type, Cushioned, Phosphate Ester Fluid Resistant
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/clamp-assembly-saddle-type-cushioned-phosphate-ester-fluid-resistant
+docidentifier:
+- content: SAE AS 85449/2A:2020
+  type: BSI
+  primary: true
+docnumber: '85449'
+date:
+- type: published
+  from: '2020-04-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 85449/2A

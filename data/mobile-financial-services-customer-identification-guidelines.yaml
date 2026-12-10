@@ -1,0 +1,58 @@
+---
+id: ISO51582023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mobile financial services. Customer identification guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Mobile financial services. Customer identification guidelines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mobile-financial-services-customer-identification-guidelines
+docidentifier:
+- content: ISO 5158:2023
+  type: BSI
+  primary: true
+docnumber: '5158'
+date:
+- type: published
+  from: '2023-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 5158

@@ -1,0 +1,69 @@
+---
+id: IEC603644412001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Protection for safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Section 41: Protection against elecric shock'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical installations of buildings - Protection for safety - Section
+    41: Protection against elecric shock'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-installations-of-buildings-protection-for-safety-section-41-protection-against-elecric-shock
+docidentifier:
+- content: IEC 60364-4-41:2001
+  type: BSI
+  primary: true
+docnumber: '60364'
+date:
+- type: published
+  from: '2001-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC 60364-4-41

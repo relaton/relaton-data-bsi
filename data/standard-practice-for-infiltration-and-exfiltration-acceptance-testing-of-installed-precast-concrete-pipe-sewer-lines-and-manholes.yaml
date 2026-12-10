@@ -1,0 +1,59 @@
+---
+id: ASTMC96924
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Infiltration and Exfiltration Acceptance Testing
+    of Installed Precast Concrete Pipe Sewer Lines and Manholes
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Infiltration and Exfiltration Acceptance Testing
+    of Installed Precast Concrete Pipe Sewer Lines and Manholes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-infiltration-and-exfiltration-acceptance-testing-of-installed-precast-concrete-pipe-sewer-lines-and-manholes
+docidentifier:
+- content: ASTM C969 - 24
+  type: BSI
+  primary: true
+docnumber: '969'
+date:
+- type: published
+  from: '2024-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.50
+    text: Pipes and fittings of other materials
+  structuredidentifier:
+  - project_number:
+      content: ASTM C969 - 24

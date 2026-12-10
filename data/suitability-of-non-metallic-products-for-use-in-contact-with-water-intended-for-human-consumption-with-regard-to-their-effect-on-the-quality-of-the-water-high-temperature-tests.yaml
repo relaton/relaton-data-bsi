@@ -1,0 +1,81 @@
+---
+id: BS692032000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Suitability of non-metallic products for use in contact with water intended
+    for human consumption with regard to their effect on the quality of the water
+  type: title-intro
+- language: en
+  script: Latn
+  content: High temperature tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Suitability of non-metallic products for use in contact with water intended
+    for human consumption with regard to their effect on the quality of the water
+    - High temperature tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/suitability-of-non-metallic-products-for-use-in-contact-with-water-intended-for-human-consumption-with-regard-to-their-effect-on-the-quality-of-the-water-high-temperature-tests
+docidentifier:
+- content: BS 6920-3:2000
+  type: BSI
+  primary: true
+docnumber: '6920'
+date:
+- type: published
+  from: '2000-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.20
+    text: Drinking water
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS 6920-3

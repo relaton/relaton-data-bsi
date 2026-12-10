@@ -1,0 +1,58 @@
+---
+id: SAEGEIAHB8592006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Implementation Guide For Data Management
+  type: title-main
+- language: en
+  script: Latn
+  content: Implementation Guide For Data Management
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/implementation-guide-for-data-management
+docidentifier:
+- content: SAE GEIAHB859:2006
+  type: BSI
+  primary: true
+docnumber: '859'
+date:
+- type: published
+  from: '2006-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: SAE GEIAHB859

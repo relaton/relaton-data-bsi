@@ -1,0 +1,80 @@
+---
+id: BSENIEC6101021202018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular safety requirements for machinery aspects of equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use - Particular safety requirements for machinery aspects of equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-requirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-particular-safety-requirements-for-machinery-aspects-of-equipment
+docidentifier:
+- content: BS EN IEC 61010-2-120:2018
+  type: BSI
+  primary: true
+docnumber: '61010'
+date:
+- type: published
+  from: '2018-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: BS EN IEC 61010-2-120

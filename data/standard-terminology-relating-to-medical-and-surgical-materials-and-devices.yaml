@@ -1,0 +1,61 @@
+---
+id: ASTMF280910
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Terminology Relating to Medical and Surgical Materials and Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Terminology Relating to Medical and Surgical Materials and Devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-terminology-relating-to-medical-and-surgical-materials-and-devices
+docidentifier:
+- content: ASTM F2809 - 10
+  type: BSI
+  primary: true
+docnumber: '2809'
+date:
+- type: published
+  from: '2010-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.11
+    text: Health care technology (Vocabularies)
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2809 - 10

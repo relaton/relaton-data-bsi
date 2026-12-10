@@ -1,0 +1,63 @@
+---
+id: CWA1408852001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: European electronic commerce for hospital procurement (ECHOP)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technology that still needs to be standardized
+  type: title-main
+- language: en
+  script: Latn
+  content: European electronic commerce for hospital procurement (ECHOP) - Technology
+    that still needs to be standardized
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/european-electronic-commerce-for-hospital-procurement-echop-technology-that-still-needs-to-be-standardized
+docidentifier:
+- content: CWA 14088-5:2001
+  type: BSI
+  primary: true
+docnumber: '14088'
+date:
+- type: published
+  from: '2001-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: CWA 14088-5

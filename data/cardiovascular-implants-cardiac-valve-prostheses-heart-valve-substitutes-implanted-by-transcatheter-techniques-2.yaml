@@ -1,0 +1,63 @@
+---
+id: ISO584032021Amd12025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cardiovascular implants. Cardiac valve prostheses
+  type: title-intro
+- language: en
+  script: Latn
+  content: Heart valve substitutes implanted by transcatheter techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Cardiovascular implants. Cardiac valve prostheses - Heart valve substitutes
+    implanted by transcatheter techniques
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cardiovascular-implants-cardiac-valve-prostheses-heart-valve-substitutes-implanted-by-transcatheter-techniques-2
+docidentifier:
+- content: ISO 5840-3:2021/Amd 1:2025
+  type: BSI
+  primary: true
+docnumber: '5840'
+date:
+- type: published
+  from: '2025-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: 2021/Amd 1
+      content: ISO 5840-3

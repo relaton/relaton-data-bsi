@@ -1,0 +1,65 @@
+---
+id: IECTR615922003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC/TR61592 : 2003 Household electrical appliances'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for consumer panel testing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC/TR61592 : 2003 Household electrical appliances - Guidelines for consumer
+    panel testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-tr61592-2003-household-electrical-appliances-guidelines-for-consumer-panel-testing
+docidentifier:
+- content: IEC TR 61592:2003
+  type: BSI
+  primary: true
+docnumber: '61592'
+date:
+- type: published
+  from: '2003-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.020'
+    text: Home economics in general
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: IEC TR 61592

@@ -1,0 +1,81 @@
+---
+id: BS7533102004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pavements constructed with clay, natural stone or concrete pavers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide for the structural design of trafficked pavements constructed of
+    natural stone setts
+  type: title-main
+- language: en
+  script: Latn
+  content: Pavements constructed with clay, natural stone or concrete pavers - Guide
+    for the structural design of trafficked pavements constructed of natural stone
+    setts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pavements-constructed-with-clay-natural-stone-or-concrete-pavers-guide-for-the-structural-design-of-trafficked-pavements-constructed-of-natural-stone-setts
+docidentifier:
+- content: BS 7533-10:2004
+  type: BSI
+  primary: true
+docnumber: '7533'
+date:
+- type: published
+  from: '2004-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 93.080.20
+    text: Road construction materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS 7533-10

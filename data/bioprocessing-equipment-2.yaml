@@ -1,0 +1,57 @@
+---
+id: ASMEBPE2022ERRATA0623
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bioprocessing Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Bioprocessing Equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bioprocessing-equipment-2
+docidentifier:
+- content: ASME BPE-2022 ERRATA (06/23)
+  type: BSI
+  primary: true
+docnumber: '2022'
+date:
+- type: published
+  from: '2023-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME BPE-2022 ERRATA (06/23)

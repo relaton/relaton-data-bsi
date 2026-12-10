@@ -1,0 +1,60 @@
+---
+id: ISO83752017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Timber structures. Glued laminated timber. Test methods for determination
+    of physical and mechanical properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Timber structures. Glued laminated timber. Test methods for determination
+    of physical and mechanical properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/timber-structures-glued-laminated-timber-test-methods-for-determination-of-physical-and-mechanical-properties
+docidentifier:
+- content: ISO 8375:2017
+  type: BSI
+  primary: true
+docnumber: '8375'
+date:
+- type: published
+  from: '2017-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.20
+    text: Timber structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 8375

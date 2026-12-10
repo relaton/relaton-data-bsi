@@ -1,0 +1,58 @@
+---
+id: ISO158002003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Characterization of soil with respect to human exposure
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Characterization of soil with respect to human exposure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-characterization-of-soil-with-respect-to-human-exposure-1
+docidentifier:
+- content: ISO 15800:2003
+  type: BSI
+  primary: true
+docnumber: '15800'
+date:
+- type: published
+  from: '2003-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.99
+    text: Other standards related to soil quality
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 15800

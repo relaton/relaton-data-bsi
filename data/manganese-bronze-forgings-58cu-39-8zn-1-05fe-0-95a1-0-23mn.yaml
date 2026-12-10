@@ -1,0 +1,66 @@
+---
+id: SAEAMS4619D1988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manganese Bronze Forgings 58Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 39.8Zn
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.05Fe -- 0.95A1 -- 0.23Mn
+  type: title-part
+- language: en
+  script: Latn
+  content: Manganese Bronze Forgings 58Cu - 39.8Zn - 1.05Fe - 0.95A1 - 0.23Mn
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/manganese-bronze-forgings-58cu-39-8zn-1-05fe-0-95a1-0-23mn
+docidentifier:
+- content: SAE AMS 4619D:1988
+  type: BSI
+  primary: true
+docnumber: '4619'
+date:
+- type: published
+  from: '1988-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.85
+    text: Iron and steel forgings
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: SAE AMS 4619D

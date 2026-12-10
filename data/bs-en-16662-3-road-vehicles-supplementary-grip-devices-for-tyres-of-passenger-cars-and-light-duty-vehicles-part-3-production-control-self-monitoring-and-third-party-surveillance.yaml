@@ -1,0 +1,80 @@
+---
+id: 2330478325DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 16662-3. Road vehicles. Supplementary grip devices for tyres of passenger
+    cars and light duty vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 3. Production control (self monitoring) and third-party surveillance
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 16662-3. Road vehicles. Supplementary grip devices for tyres of passenger
+    cars and light duty vehicles - Part 3. Production control (self monitoring) and
+    third-party surveillance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-16662-3-road-vehicles-supplementary-grip-devices-for-tyres-of-passenger-cars-and-light-duty-vehicles-part-3-production-control-self-monitoring-and-third-party-surveillance
+docidentifier:
+- content: 23/30478325 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-08-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - project_number:
+      content: 23/30478325 DC

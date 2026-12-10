@@ -1,0 +1,66 @@
+---
+id: ISO1849512016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Commercial freight. Automotive visibility
+    in the distribution supply chain
+  type: title-intro
+- language: en
+  script: Latn
+  content: Architecture and data definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Commercial freight. Automotive visibility
+    in the distribution supply chain - Architecture and data definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-commercial-freight-automotive-visibility-in-the-distribution-supply-chain-architecture-and-data-definitions-1
+docidentifier:
+- content: ISO 18495-1:2016
+  type: BSI
+  primary: true
+docnumber: '18495'
+date:
+- type: published
+  from: '2016-09-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 18495-1

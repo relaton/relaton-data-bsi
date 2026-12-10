@@ -1,0 +1,60 @@
+---
+id: SAEAS90347C2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable Assembly, External Electric Power, Aircraft 28 Volt Dc, Operating
+    Power
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable Assembly, External Electric Power, Aircraft 28 Volt Dc, Operating
+    Power
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cable-assembly-external-electric-power-aircraft-28-volt-dc-operating-power
+docidentifier:
+- content: SAE AS 90347C:2023
+  type: BSI
+  primary: true
+docnumber: '90347'
+date:
+- type: published
+  from: '2023-09-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 90347C

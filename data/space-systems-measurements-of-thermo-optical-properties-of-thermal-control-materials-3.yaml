@@ -1,0 +1,63 @@
+---
+id: ISO163782022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurements of thermo-optical properties of thermal control materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Space systems - Measurements of thermo-optical properties of thermal control
+    materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-systems-measurements-of-thermo-optical-properties-of-thermal-control-materials-3
+docidentifier:
+- content: ISO 16378:2022
+  type: BSI
+  primary: true
+docnumber: '16378'
+date:
+- type: published
+  from: '2022-09-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 16378

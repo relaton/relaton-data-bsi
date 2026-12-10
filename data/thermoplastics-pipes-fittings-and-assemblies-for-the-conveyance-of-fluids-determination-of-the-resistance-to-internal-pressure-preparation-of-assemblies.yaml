@@ -1,0 +1,82 @@
+---
+id: BSENISO116742007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermoplastics pipes, fittings and assemblies for the conveyance of fluids.
+    Determination of the resistance to internal pressure
+  type: title-intro
+- language: en
+  script: Latn
+  content: Preparation of assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermoplastics pipes, fittings and assemblies for the conveyance of fluids.
+    Determination of the resistance to internal pressure - Preparation of assemblies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermoplastics-pipes-fittings-and-assemblies-for-the-conveyance-of-fluids-determination-of-the-resistance-to-internal-pressure-preparation-of-assemblies
+docidentifier:
+- content: BS EN ISO 1167-4:2007
+  type: BSI
+  primary: true
+docnumber: '1167'
+date:
+- type: published
+  from: '2008-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: BS EN ISO 1167-4

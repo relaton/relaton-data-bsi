@@ -1,0 +1,86 @@
+---
+id: BSEN6133445122002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Distribution automation using distribution line carrier systems. Data communication
+    protocols
+  type: title-intro
+- language: en
+  script: Latn
+  content: System management using profile 61334-5-1. Management Information Base
+    (MIB)
+  type: title-main
+- language: en
+  script: Latn
+  content: Distribution automation using distribution line carrier systems. Data communication
+    protocols - System management using profile 61334-5-1. Management Information
+    Base (MIB)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/distribution-automation-using-distribution-line-carrier-systems-data-communication-protocols-system-management-using-profile-61334-5-1-management-information-base-mib
+docidentifier:
+- content: BS EN 61334-4-512:2002
+  type: BSI
+  primary: true
+docnumber: '61334'
+date:
+- type: published
+  from: '2002-04-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 61334-4-512

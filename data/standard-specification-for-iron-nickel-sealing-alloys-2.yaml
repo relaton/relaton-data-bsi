@@ -1,0 +1,57 @@
+---
+id: ASTMF30962009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Iron-Nickel Sealing Alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Iron-Nickel Sealing Alloys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-iron-nickel-sealing-alloys-2
+docidentifier:
+- content: ASTM F30 - 96(2009)
+  type: BSI
+  primary: true
+docnumber: '30'
+date:
+- type: published
+  from: '2009-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.40
+    text: Nickel, chromium and their alloys
+  structuredidentifier:
+  - project_number:
+      content: ASTM F30 - 96(2009)

@@ -1,0 +1,69 @@
+---
+id: ISO212142006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 21214 Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Continuous air interface, long and medium range (CALM)
+  type: title-main
+- language: en
+  script: Latn
+  content: Infra-red systems
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 21214 Intelligent transport systems - Continuous air interface, long
+    and medium range (CALM) - Infra-red systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-21214-intelligent-transport-systems-continuous-air-interface-long-and-medium-range-calm-infra-red-systems
+docidentifier:
+- content: ISO 21214:2006
+  type: BSI
+  primary: true
+docnumber: '21214'
+date:
+- type: published
+  from: '2006-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 21214

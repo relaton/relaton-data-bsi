@@ -1,0 +1,68 @@
+---
+id: ISO89882006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8988 Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Phenolic resins
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of hexamethylenetetramine content -- Kjeldahl method, perchloric
+    acid method and hydrochloric acid method
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 8988 Plastics - Phenolic resins - Determination of hexamethylenetetramine
+    content - Kjeldahl method, perchloric acid method and hydrochloric acid method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8988-plastics-phenolic-resins-determination-of-hexamethylenetetramine-content-kjeldahl-method-perchloric-acid-method-and-hydrochloric-acid-method
+docidentifier:
+- content: ISO 8988:2006
+  type: BSI
+  primary: true
+docnumber: '8988'
+date:
+- type: published
+  from: '2006-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 8988

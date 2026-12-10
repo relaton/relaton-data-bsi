@@ -1,0 +1,67 @@
+---
+id: SAEAMS6925D2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy Bars, Forgings And Forging Stock 13V
+  type: title-intro
+- language: en
+  script: Latn
+  content: 11Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 3Al Solution Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Titanium Alloy Bars, Forgings And Forging Stock 13V - 11Cr - 3Al Solution
+    Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-bars-forgings-and-forging-stock-13v-11cr-3al-solution-heat-treated
+docidentifier:
+- content: SAE AMS 6925D:2022
+  type: BSI
+  primary: true
+docnumber: '6925'
+date:
+- type: published
+  from: '2022-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.50
+    text: Titanium and titanium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 6925D

@@ -1,0 +1,65 @@
+---
+id: ISO1399022006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13990-2 : 2006 Textile machinery and accessories . Yarn feeders and
+    yarn control for knitting machines'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Connecting dimensions for yarn feeders and yarn control devices'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO13990-2 : 2006 Textile machinery and accessories . Yarn feeders and
+    yarn control for knitting machines - Part 2: Connecting dimensions for yarn feeders
+    and yarn control devices'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13990-2-2006-textile-machinery-and-accessories-yarn-feeders-and-yarn-control-for-knitting-machines-part-2-connecting-dimensions-for-yarn-feeders-and-yarn-control-devices
+docidentifier:
+- content: ISO 13990-2:2006
+  type: BSI
+  primary: true
+docnumber: '13990'
+date:
+- type: published
+  from: '2006-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.40
+    text: Knitting machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 13990-2

@@ -1,0 +1,65 @@
+---
+id: ISO92411612016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidance on visual user-interface elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction - Guidance on visual user-interface
+    elements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ergonomics-of-human-system-interaction-guidance-on-visual-user-interface-elements-1
+docidentifier:
+- content: ISO 9241-161:2016
+  type: BSI
+  primary: true
+docnumber: '9241'
+date:
+- type: published
+  from: '2016-02-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 9241-161

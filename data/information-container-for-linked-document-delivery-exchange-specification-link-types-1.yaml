@@ -1,0 +1,65 @@
+---
+id: ISO2159722020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information container for linked document delivery. Exchange specification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Link types
+  type: title-main
+- language: en
+  script: Latn
+  content: Information container for linked document delivery. Exchange specification
+    - Link types
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-container-for-linked-document-delivery-exchange-specification-link-types-1
+docidentifier:
+- content: ISO 21597-2:2020
+  type: BSI
+  primary: true
+docnumber: '21597'
+date:
+- type: published
+  from: '2020-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 21597-2

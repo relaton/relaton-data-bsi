@@ -1,0 +1,65 @@
+---
+id: ISOTR22400102018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automation systems and integration. Key performance indicators (KPIs) for
+    manufacturing operations management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Operational sequence description of data acquisition
+  type: title-main
+- language: en
+  script: Latn
+  content: Automation systems and integration. Key performance indicators (KPIs) for
+    manufacturing operations management - Operational sequence description of data
+    acquisition
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automation-systems-and-integration-key-performance-indicators-kpis-for-manufacturing-operations-management-operational-sequence-description-of-data-acquisition-1
+docidentifier:
+- content: ISO/TR 22400-10:2018
+  type: BSI
+  primary: true
+docnumber: '22400'
+date:
+- type: published
+  from: '2018-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO/TR 22400-10

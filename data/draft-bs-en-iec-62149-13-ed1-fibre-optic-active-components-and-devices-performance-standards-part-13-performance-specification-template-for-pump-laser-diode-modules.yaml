@@ -1,0 +1,80 @@
+---
+id: 2530544416DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN IEC 62149-13 ED1 Fibre optic active components and devices
+    – Performance Standards
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 13: Performance specification template for pump laser diode modules'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Draft BS EN IEC 62149-13 ED1 Fibre optic active components and devices
+    – Performance Standards - Part 13: Performance specification template for pump
+    laser diode modules'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-iec-62149-13-ed1-fibre-optic-active-components-and-devices-performance-standards-part-13-performance-specification-template-for-pump-laser-diode-modules
+docidentifier:
+- content: 25/30544416 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - project_number:
+      content: 25/30544416 DC

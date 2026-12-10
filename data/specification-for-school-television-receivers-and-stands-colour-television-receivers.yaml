@@ -1,0 +1,79 @@
+---
+id: BS4958SupplementNo11976
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for school television receivers and stands.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Colour television receivers
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for school television receivers and stands. - Colour television
+    receivers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-school-television-receivers-and-stands-colour-television-receivers
+docidentifier:
+- content: BS 4958:Supplement No. 1:1976
+  type: BSI
+  primary: true
+docnumber: '4958'
+date:
+- type: published
+  from: '1976-10-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.160.25
+    text: Television receivers
+  structuredidentifier:
+  - project_number:
+      origyr: Supplement No. 1
+      content: BS 4958

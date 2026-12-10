@@ -1,0 +1,76 @@
+---
+id: DDCENTS156062009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Foodstuffs. Determination of acesulfame-K, aspartame, neohesperidine-dihydrochalcone
+    and saccharin. High performance liquid chromatographic method
+  type: title-main
+- language: en
+  script: Latn
+  content: Foodstuffs. Determination of acesulfame-K, aspartame, neohesperidine-dihydrochalcone
+    and saccharin. High performance liquid chromatographic method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/foodstuffs-determination-of-acesulfame-k-aspartame-neohesperidine-dihydrochalcone-and-saccharin-high-performance-liquid-chromatographic-method
+docidentifier:
+- content: DD CEN/TS 15606:2009
+  type: BSI
+  primary: true
+docnumber: '15606'
+date:
+- type: published
+  from: '2009-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: DD CEN/TS 15606

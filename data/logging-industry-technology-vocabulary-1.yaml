@@ -1,0 +1,60 @@
+---
+id: ISO89652022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Logging industry. Technology. Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Logging industry. Technology. Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/logging-industry-technology-vocabulary-1
+docidentifier:
+- content: ISO 8965:2022
+  type: BSI
+  primary: true
+docnumber: '8965'
+date:
+- type: published
+  from: '2022-07-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.79
+    text: Wood technology (Vocabularies)
+  - code: '79.020'
+    text: Wood technology processes
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 8965

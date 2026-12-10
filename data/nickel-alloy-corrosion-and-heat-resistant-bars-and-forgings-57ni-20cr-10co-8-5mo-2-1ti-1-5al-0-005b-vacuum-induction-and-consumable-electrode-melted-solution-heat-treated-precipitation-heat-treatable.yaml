@@ -1,0 +1,69 @@
+---
+id: SAEAMS5915B2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion- and Heat-Resistant, Bars and Forgings, 57Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 20Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 10Co -- 8.5Mo -- 2.1Ti -- 1.5Al -- 0.005B, Vacuum Induction and Consumable
+    Electrode Melted, Solution Heat Treated, Precipitation Heat Treatable
+  type: title-part
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion- and Heat-Resistant, Bars and Forgings, 57Ni -
+    20Cr - 10Co - 8.5Mo - 2.1Ti - 1.5Al - 0.005B, Vacuum Induction and Consumable
+    Electrode Melted, Solution Heat Treated, Precipitation Heat Treatable
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-alloy-corrosion-and-heat-resistant-bars-and-forgings-57ni-20cr-10co-8-5mo-2-1ti-1-5al-0-005b-vacuum-induction-and-consumable-electrode-melted-solution-heat-treated-precipitation-heat-treatable
+docidentifier:
+- content: SAE AMS5915B:2022
+  type: BSI
+  primary: true
+docnumber: '5915'
+date:
+- type: published
+  from: '2022-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.15
+    text: Non-ferrous alloys in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS5915B

@@ -1,0 +1,61 @@
+---
+id: ASTME54122
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Agencies Engaged in System Analysis and Compliance
+    Assurance for Manufactured Building
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Agencies Engaged in System Analysis and Compliance
+    Assurance for Manufactured Building
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-agencies-engaged-in-system-analysis-and-compliance-assurance-for-manufactured-building
+docidentifier:
+- content: ASTM E541 - 22
+  type: BSI
+  primary: true
+docnumber: '541'
+date:
+- type: published
+  from: '2022-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  - code: 91.010.99
+    text: Other aspects
+  structuredidentifier:
+  - project_number:
+      content: ASTM E541 - 22

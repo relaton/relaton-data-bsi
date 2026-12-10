@@ -1,0 +1,62 @@
+---
+id: SAEJ3262_2023122023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Active Safety Systems Sensor Calibration Terms And Definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Active Safety Systems Sensor Calibration Terms And Definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/active-safety-systems-sensor-calibration-terms-and-definitions
+docidentifier:
+- content: SAE J3262_202312:2023
+  type: BSI
+  primary: true
+docnumber: '3262'
+date:
+- type: published
+  from: '2023-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: '43.020'
+    text: Road vehicles in general
+  - code: 43.040.01
+    text: Road vehicle systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J3262_202312

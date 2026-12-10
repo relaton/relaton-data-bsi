@@ -1,0 +1,82 @@
+---
+id: BSEN600682471993
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental testing. Test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mounting of components, equipment and other articles for dynamic tests
+    including shock (Ea), bump (Eb), vibration (Fc and Fd) and steady-state acceleration
+    (Ga) and guidance
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental testing. Test methods - Mounting of components, equipment
+    and other articles for dynamic tests including shock (Ea), bump (Eb), vibration
+    (Fc and Fd) and steady-state acceleration (Ga) and guidance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/environmental-testing-test-methods-mounting-of-components-equipment-and-other-articles-for-dynamic-tests-including-shock-ea-bump-eb-vibration-fc-and-fd-and-steady-state-acceleration-ga-and-guidance
+docidentifier:
+- content: BS EN 60068-2-47:1993
+  type: BSI
+  primary: true
+docnumber: '60068'
+date:
+- type: published
+  from: '1983-04-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: BS EN 60068-2-47

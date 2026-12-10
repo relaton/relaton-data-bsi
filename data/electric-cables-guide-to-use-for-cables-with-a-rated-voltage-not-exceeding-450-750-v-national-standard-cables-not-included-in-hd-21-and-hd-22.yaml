@@ -1,0 +1,80 @@
+---
+id: BS754032005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric cables. Guide to use for cables with a rated voltage not exceeding
+    450/750 V
+  type: title-intro
+- language: en
+  script: Latn
+  content: National standard cables not included in HD 21 and HD 22
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric cables. Guide to use for cables with a rated voltage not exceeding
+    450/750 V - National standard cables not included in HD 21 and HD 22
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electric-cables-guide-to-use-for-cables-with-a-rated-voltage-not-exceeding-450-750-v-national-standard-cables-not-included-in-hd-21-and-hd-22
+docidentifier:
+- content: BS 7540-3:2005
+  type: BSI
+  primary: true
+docnumber: '7540'
+date:
+- type: published
+  from: '2005-07-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS 7540-3

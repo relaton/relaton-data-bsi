@@ -1,0 +1,62 @@
+---
+id: ISO119321996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Activity measurements of solid materials considered for recycling, re-use
+    or disposal as non-radioactive waste
+  type: title-main
+- language: en
+  script: Latn
+  content: Activity measurements of solid materials considered for recycling, re-use
+    or disposal as non-radioactive waste
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/activity-measurements-of-solid-materials-considered-for-recycling-re-use-or-disposal-as-non-radioactive-waste
+docidentifier:
+- content: ISO 11932:1996
+  type: BSI
+  primary: true
+docnumber: '11932'
+date:
+- type: published
+  from: '1996-12-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.10
+    text: Solid wastes
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: ISO 11932

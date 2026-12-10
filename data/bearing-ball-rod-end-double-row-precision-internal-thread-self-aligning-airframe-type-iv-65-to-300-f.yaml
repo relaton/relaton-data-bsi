@@ -1,0 +1,60 @@
+---
+id: SAEAS21153F2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bearing, Ball, Rod End, Double Row, Precision, Internal Thread, Self-Aligning,
+    Airframe, Type Iv, -65 To 300 °F
+  type: title-main
+- language: en
+  script: Latn
+  content: Bearing, Ball, Rod End, Double Row, Precision, Internal Thread, Self-Aligning,
+    Airframe, Type Iv, -65 To 300 °F
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bearing-ball-rod-end-double-row-precision-internal-thread-self-aligning-airframe-type-iv-65-to-300-f
+docidentifier:
+- content: SAE AS 21153F:2024
+  type: BSI
+  primary: true
+docnumber: '21153'
+date:
+- type: published
+  from: '2024-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 21153F

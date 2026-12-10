@@ -1,0 +1,79 @@
+---
+id: PDISOTR1788132018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles. Determination of certain flame retardants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Chlorinated paraffin flame retardants
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles. Determination of certain flame retardants - Chlorinated paraffin
+    flame retardants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-determination-of-certain-flame-retardants-chlorinated-paraffin-flame-retardants
+docidentifier:
+- content: PD ISO/TR 17881-3:2018
+  type: BSI
+  primary: true
+docnumber: '17881'
+date:
+- type: published
+  from: '2018-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: PD ISO/TR 17881-3

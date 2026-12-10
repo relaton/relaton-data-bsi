@@ -1,0 +1,60 @@
+---
+id: SAEJ1461_2014042014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manual Slack Adjuster Test Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Manual Slack Adjuster Test Procedure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/manual-slack-adjuster-test-procedure
+docidentifier:
+- content: SAE J1461_201404:2014
+  type: BSI
+  primary: true
+docnumber: '1461'
+date:
+- type: published
+  from: '2014-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE J1461_201404

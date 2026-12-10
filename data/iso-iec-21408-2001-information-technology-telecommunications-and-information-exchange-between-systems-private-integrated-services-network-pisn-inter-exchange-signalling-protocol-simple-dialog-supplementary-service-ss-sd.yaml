@@ -1,0 +1,69 @@
+---
+id: ISOIEC214082001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC 21408 : 2001 Information technology -Telecommunications and information
+    exchange between systems- Private Integrated Services Network (PISN)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Inter-Exchange Signalling Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Simple Dialog Supplementary Service (SS-SD)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC 21408 : 2001 Information technology -Telecommunications and information
+    exchange between systems- Private Integrated Services Network (PISN) - Inter-Exchange
+    Signalling Protocol - Simple Dialog Supplementary Service (SS-SD)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-21408-2001-information-technology-telecommunications-and-information-exchange-between-systems-private-integrated-services-network-pisn-inter-exchange-signalling-protocol-simple-dialog-supplementary-service-ss-sd
+docidentifier:
+- content: ISO/IEC 21408:2001
+  type: BSI
+  primary: true
+docnumber: '21408'
+date:
+- type: published
+  from: '2001-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.040.35
+    text: Telephone networks
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO/IEC 21408

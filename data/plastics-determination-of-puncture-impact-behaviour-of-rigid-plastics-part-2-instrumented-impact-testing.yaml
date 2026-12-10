@@ -1,0 +1,63 @@
+---
+id: ISO660322023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Determination of puncture impact behaviour of rigid plastics.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Instrumented impact testing'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plastics. Determination of puncture impact behaviour of rigid plastics.
+    - Part 2: Instrumented impact testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-determination-of-puncture-impact-behaviour-of-rigid-plastics-part-2-instrumented-impact-testing
+docidentifier:
+- content: ISO 6603-2:2023
+  type: BSI
+  primary: true
+docnumber: '6603'
+date:
+- type: published
+  from: '2023-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 6603-2

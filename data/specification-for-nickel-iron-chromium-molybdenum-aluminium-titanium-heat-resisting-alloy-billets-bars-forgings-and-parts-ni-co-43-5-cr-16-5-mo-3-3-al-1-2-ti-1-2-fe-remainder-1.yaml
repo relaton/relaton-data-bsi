@@ -1,0 +1,78 @@
+---
+id: BSHR551980
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for nickel-iron-chromium-molybdenum-aluminium-titanium heat-resisting
+    alloy billets, bars, forgings and parts (Ni/Co 43.5, Cr 16.5, Mo 3.3, Al 1.2,
+    Ti 1.2, Fe remainder)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for nickel-iron-chromium-molybdenum-aluminium-titanium heat-resisting
+    alloy billets, bars, forgings and parts (Ni/Co 43.5, Cr 16.5, Mo 3.3, Al 1.2,
+    Ti 1.2, Fe remainder)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-nickel-iron-chromium-molybdenum-aluminium-titanium-heat-resisting-alloy-billets-bars-forgings-and-parts-ni-co-43-5-cr-16-5-mo-3-3-al-1-2-ti-1-2-fe-remainder-1
+docidentifier:
+- content: BS HR 55:1980
+  type: BSI
+  primary: true
+docnumber: '55'
+date:
+- type: published
+  from: '1980-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1980'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '1980'
+      content: BS HR 55

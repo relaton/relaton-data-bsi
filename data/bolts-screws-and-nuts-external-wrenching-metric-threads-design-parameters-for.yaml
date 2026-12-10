@@ -1,0 +1,67 @@
+---
+id: SAEMA1518C2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolts, Screws, And Nuts
+  type: title-intro
+- language: en
+  script: Latn
+  content: External Wrenching, Metric Threads
+  type: title-main
+- language: en
+  script: Latn
+  content: Design Parameters For
+  type: title-part
+- language: en
+  script: Latn
+  content: Bolts, Screws, And Nuts - External Wrenching, Metric Threads - Design Parameters
+    For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolts-screws-and-nuts-external-wrenching-metric-threads-design-parameters-for
+docidentifier:
+- content: SAE MA 1518C:2019
+  type: BSI
+  primary: true
+docnumber: '1518'
+date:
+- type: published
+  from: '2003-06-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE MA 1518C

@@ -1,0 +1,60 @@
+---
+id: SAEARP69922024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Evaluation Of Thermal Stability And Corrosivity Of Aviation Lubricants
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation Of Thermal Stability And Corrosivity Of Aviation Lubricants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/evaluation-of-thermal-stability-and-corrosivity-of-aviation-lubricants
+docidentifier:
+- content: SAE ARP 6992:2024
+  type: BSI
+  primary: true
+docnumber: '6992'
+date:
+- type: published
+  from: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE ARP 6992

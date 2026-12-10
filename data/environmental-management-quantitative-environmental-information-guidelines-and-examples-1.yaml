@@ -1,0 +1,76 @@
+---
+id: PDISOTS140332012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental management. Quantitative environmental information. Guidelines
+    and examples
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental management. Quantitative environmental information. Guidelines
+    and examples
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/environmental-management-quantitative-environmental-information-guidelines-and-examples-1
+docidentifier:
+- content: PD ISO/TS 14033:2012
+  type: BSI
+  primary: true
+docnumber: '14033'
+date:
+- type: published
+  from: '2012-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.020.10
+    text: Environmental management
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: PD ISO/TS 14033

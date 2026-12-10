@@ -1,0 +1,68 @@
+---
+id: ISO8041642005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC80416-4 : 2005 Basic principles for graphical symbols for use on
+    equipment'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4: Supplementary guidelines for the adaptation of graphical symbols
+    for use on screens and displays (icons)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC80416-4 : 2005 Basic principles for graphical symbols for use on
+    equipment - Part 4: Supplementary guidelines for the adaptation of graphical symbols
+    for use on screens and displays (icons)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec80416-4-2005-basic-principles-for-graphical-symbols-for-use-on-equipment-part-4-supplementary-guidelines-for-the-adaptation-of-graphical-symbols-for-use-on-screens-and-displays-icons
+docidentifier:
+- content: ISO 80416-4:2005
+  type: BSI
+  primary: true
+docnumber: '80416'
+date:
+- type: published
+  from: '2005-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 80416-4

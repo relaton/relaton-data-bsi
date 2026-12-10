@@ -1,0 +1,67 @@
+---
+id: ISOIEC1169412000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 11694-1 Identification cards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Optical memory cards and devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Linear recording method -- Physical characteristics
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/IEC 11694-1 Identification cards - Optical memory cards and devices
+    - Linear recording method - Physical characteristics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-11694-1-identification-cards-optical-memory-cards-and-devices-linear-recording-method-physical-characteristics
+docidentifier:
+- content: ISO/IEC 11694-1:2000
+  type: BSI
+  primary: true
+docnumber: '11694'
+date:
+- type: published
+  from: '2000-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO/IEC 11694-1

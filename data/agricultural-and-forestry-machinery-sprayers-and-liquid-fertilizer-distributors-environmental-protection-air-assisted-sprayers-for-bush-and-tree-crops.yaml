@@ -1,0 +1,82 @@
+---
+id: BSEN1276132001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Agricultural and forestry machinery. Sprayers and liquid fertilizer distributors.
+    Environmental protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Air-assisted sprayers for bush and tree crops
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural and forestry machinery. Sprayers and liquid fertilizer distributors.
+    Environmental protection - Air-assisted sprayers for bush and tree crops
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/agricultural-and-forestry-machinery-sprayers-and-liquid-fertilizer-distributors-environmental-protection-air-assisted-sprayers-for-bush-and-tree-crops
+docidentifier:
+- content: BS EN 12761-3:2001
+  type: BSI
+  primary: true
+docnumber: '12761'
+date:
+- type: published
+  from: '2001-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.25
+    text: Equipment for storage, preparation and distribution of fertilizers
+  - code: 65.060.40
+    text: Plant care equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS EN 12761-3

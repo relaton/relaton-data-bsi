@@ -1,0 +1,62 @@
+---
+id: IEC620802001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC62080 : 2001 EDTN1 Sound signalling devices for household and similar
+    purposes'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC62080 : 2001 EDTN1 Sound signalling devices for household and similar
+    purposes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec62080-2001-edtn1-sound-signalling-devices-for-household-and-similar-purposes
+docidentifier:
+- content: IEC 62080:2001
+  type: BSI
+  primary: true
+docnumber: '62080'
+date:
+- type: published
+  from: '2001-06-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.01
+    text: Electrical accessories in general
+  - code: 29.120.99
+    text: Other electrical accessories
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC 62080

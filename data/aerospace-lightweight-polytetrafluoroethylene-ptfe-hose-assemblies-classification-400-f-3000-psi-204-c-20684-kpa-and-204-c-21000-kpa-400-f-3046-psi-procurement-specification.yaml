@@ -1,0 +1,80 @@
+---
+id: BSISO89132006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Lightweight polytetrafluoroethylene (PTFE) hose assemblies,
+    classification 400°F/3000 psi (204°C/20684 kPa) and 204°C/21000 kPa (400°F/3046
+    psi). Procurement specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Lightweight polytetrafluoroethylene (PTFE) hose assemblies,
+    classification 400°F/3000 psi (204°C/20684 kPa) and 204°C/21000 kPa (400°F/3046
+    psi). Procurement specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-lightweight-polytetrafluoroethylene-ptfe-hose-assemblies-classification-400-f-3000-psi-204-c-20684-kpa-and-204-c-21000-kpa-400-f-3046-psi-procurement-specification
+docidentifier:
+- content: BS ISO 8913:2006
+  type: BSI
+  primary: true
+docnumber: '8913'
+date:
+- type: published
+  from: '2007-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  - code: 83.140.40
+    text: Hoses
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: BS ISO 8913

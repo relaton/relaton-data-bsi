@@ -1,0 +1,82 @@
+---
+id: 2430504604DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 63524 Artificial Intelligence enabled Medical Devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Computer assisted analysis software for pulmonary images
+  type: title-main
+- language: en
+  script: Latn
+  content: Algorithm performance test methods
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN IEC 63524 Artificial Intelligence enabled Medical Devices - Computer
+    assisted analysis software for pulmonary images - Algorithm performance test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-63524-artificial-intelligence-enabled-medical-devices-computer-assisted-analysis-software-for-pulmonary-images-algorithm-performance-test-methods-236
+docidentifier:
+- content: 24/30504604 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-11-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.55
+    text: Diagnostic equipment
+  structuredidentifier:
+  - project_number:
+      content: 24/30504604 DC

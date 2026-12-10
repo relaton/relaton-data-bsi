@@ -1,0 +1,60 @@
+---
+id: ISO86821987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Apples. Storage in controlled atmospheres
+  type: title-main
+- language: en
+  script: Latn
+  content: Apples. Storage in controlled atmospheres
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/apples-storage-in-controlled-atmospheres
+docidentifier:
+- content: ISO 8682:1987
+  type: BSI
+  primary: true
+docnumber: '8682'
+date:
+- type: published
+  from: '1987-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.080.10
+    text: Fruits and derived products
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 8682

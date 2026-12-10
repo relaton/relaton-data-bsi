@@ -1,0 +1,73 @@
+---
+id: ISOIEC154291999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 15429 Information Technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Telecommunications and Information Exchange Between Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: PISN -- Inter-exchange signalling protocol -- Wireless terminal location
+    registration supplementary services
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/IEC 15429 Information Technology - Telecommunications and Information
+    Exchange Between Systems - PISN - Inter-exchange signalling protocol - Wireless
+    terminal location registration supplementary services
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-15429-information-technology-telecommunications-and-information-exchange-between-systems-pisn-inter-exchange-signalling-protocol-wireless-terminal-location-registration-supplementary-services
+docidentifier:
+- content: ISO/IEC 15429:1999
+  type: BSI
+  primary: true
+docnumber: '15429'
+date:
+- type: published
+  from: '1999-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.040.35
+    text: Telephone networks
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/IEC 15429

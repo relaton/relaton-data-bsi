@@ -1,0 +1,82 @@
+---
+id: 2630516715DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 10245-5 Cranes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Limiting and indicating devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Bridge and gantry cranes'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 10245-5 Cranes — Limiting and indicating devices - Part 5: Bridge
+    and gantry cranes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-10245-5-cranes-limiting-and-indicating-devices-part-5-bridge-and-gantry-cranes
+docidentifier:
+- content: 26/30516715 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+  - project_number:
+      content: 26/30516715 DC

@@ -1,0 +1,62 @@
+---
+id: ISO70962000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 7096 Earth-moving machinery-Laboratory evaluation of operator seat
+    vibration
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 7096 Earth-moving machinery-Laboratory evaluation of operator seat
+    vibration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-7096-earth-moving-machinery-laboratory-evaluation-of-operator-seat-vibration
+docidentifier:
+- content: ISO 7096:2000
+  type: BSI
+  primary: true
+docnumber: '7096'
+date:
+- type: published
+  from: '2000-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 7096

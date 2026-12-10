@@ -1,0 +1,64 @@
+---
+id: IEC6089822016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical accessories. Circuit-breakers for overcurrent protection for
+    household and similar installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Circuit-breakers for AC and DC operation
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical accessories. Circuit-breakers for overcurrent protection for
+    household and similar installations - Circuit-breakers for AC and DC operation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-accessories-circuit-breakers-for-overcurrent-protection-for-household-and-similar-installations-circuit-breakers-for-ac-and-dc-operation
+docidentifier:
+- content: IEC 60898-2:2016
+  type: BSI
+  primary: true
+docnumber: '60898'
+date:
+- type: published
+  from: '2016-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: IEC 60898-2

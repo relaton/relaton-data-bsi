@@ -1,0 +1,63 @@
+---
+id: ISO1446922007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Compressed natural gas (CNG) refuelling connector
+  type: title-intro
+- language: en
+  script: Latn
+  content: 20 MPa (200 bar) connector, size 2
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Compressed natural gas (CNG) refuelling connector - 20 MPa
+    (200 bar) connector, size 2
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-compressed-natural-gas-cng-refuelling-connector-20-mpa-200-bar-connector-size-2
+docidentifier:
+- content: ISO 14469-2:2007
+  type: BSI
+  primary: true
+docnumber: '14469'
+date:
+- type: published
+  from: '2007-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 14469-2

@@ -1,0 +1,61 @@
+---
+id: ASTMF3524F3524M23
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Polyamide-12 (PA12) Line Pipe
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Polyamide-12 (PA12) Line Pipe
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-polyamide-12-pa12-line-pipe-1
+docidentifier:
+- content: ASTM F3524/F3524M - 23
+  type: BSI
+  primary: true
+docnumber: '3524'
+date:
+- type: published
+  from: '2023-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.45
+    text: Plastics fittings
+  - code: '83.080'
+    text: Plastics
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3524/F3524M - 23

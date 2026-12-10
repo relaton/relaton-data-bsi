@@ -1,0 +1,64 @@
+---
+id: ISO1331832004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13318-3 : 2004 Determination of particle size distribution by centrifugal
+    liquid sedimentation methods'
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 3: Centrifugal X-ray method"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO13318-3 : 2004 Determination of particle size distribution by centrifugal
+    liquid sedimentation methods - - Part 3: Centrifugal X-ray method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13318-3-2004-determination-of-particle-size-distribution-by-centrifugal-liquid-sedimentation-methods-part-3-centrifugal-x-ray-method
+docidentifier:
+- content: ISO 13318-3:2004
+  type: BSI
+  primary: true
+docnumber: '13318'
+date:
+- type: published
+  from: '2004-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 13318-3

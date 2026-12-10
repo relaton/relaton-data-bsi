@@ -1,0 +1,62 @@
+---
+id: SAEJ1317_2013022013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical Propulsion Rotating Equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Off-Road Dumper
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical Propulsion Rotating Equipment - Off-Road Dumper
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-propulsion-rotating-equipment-off-road-dumper
+docidentifier:
+- content: SAE J1317_201302:2013
+  type: BSI
+  primary: true
+docnumber: '1317'
+date:
+- type: published
+  from: '2013-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE J1317_201302

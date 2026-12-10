@@ -1,0 +1,70 @@
+---
+id: ISO806622001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8066-2 : 2001 Rubber and plastics hoses and hose assemblies for automotive
+    air conditioning'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Refrigerant 134a'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO8066-2 : 2001 Rubber and plastics hoses and hose assemblies for automotive
+    air conditioning - Specification - Part 2: Refrigerant 134a'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8066-2-2001-rubber-and-plastics-hoses-and-hose-assemblies-for-automotive-air-conditioning-specification-part-2-refrigerant-134a
+docidentifier:
+- content: ISO 8066-2:2001
+  type: BSI
+  primary: true
+docnumber: '8066'
+date:
+- type: published
+  from: '2001-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  - code: 83.140.40
+    text: Hoses
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 8066-2

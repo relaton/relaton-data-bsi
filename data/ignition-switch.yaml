@@ -1,0 +1,55 @@
+---
+id: SAEJ259_1971061971
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ignition Switch
+  type: title-main
+- language: en
+  script: Latn
+  content: Ignition Switch
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ignition-switch
+docidentifier:
+- content: SAE J259_197106:1971
+  type: BSI
+  primary: true
+docnumber: '259'
+date:
+- type: published
+  from: '1971-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1971'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1971'
+      content: SAE J259_197106

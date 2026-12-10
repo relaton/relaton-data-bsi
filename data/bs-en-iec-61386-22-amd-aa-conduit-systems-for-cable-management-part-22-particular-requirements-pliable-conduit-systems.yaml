@@ -1,0 +1,80 @@
+---
+id: 2030420981DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 61386-22 AMD AA. Conduit Systems for cable management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 22. Particular requirements. Pliable conduit systems
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 61386-22 AMD AA. Conduit Systems for cable management - Part
+    22. Particular requirements. Pliable conduit systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-61386-22-amd-aa-conduit-systems-for-cable-management-part-22-particular-requirements-pliable-conduit-systems
+docidentifier:
+- content: 20/30420981 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.10
+    text: Conduits for electrical purposes
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - project_number:
+      content: 20/30420981 DC

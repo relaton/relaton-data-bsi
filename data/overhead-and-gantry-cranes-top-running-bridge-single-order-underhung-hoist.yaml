@@ -1,0 +1,60 @@
+---
+id: ASMEB30172003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Overhead and gantry cranes (Top running bridge, single order, underhung
+    hoist)
+  type: title-main
+- language: en
+  script: Latn
+  content: Overhead and gantry cranes (Top running bridge, single order, underhung
+    hoist)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/overhead-and-gantry-cranes-top-running-bridge-single-order-underhung-hoist
+docidentifier:
+- content: ASME B30.17:2003
+  type: BSI
+  primary: true
+docnumber: '30'
+date:
+- type: published
+  from: '2003-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ASME B30.17

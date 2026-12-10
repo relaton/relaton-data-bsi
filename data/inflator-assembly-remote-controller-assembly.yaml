@@ -1,0 +1,58 @@
+---
+id: SAEAS853522A2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Inflator Assembly Remote Controller Assembly
+  type: title-main
+- language: en
+  script: Latn
+  content: Inflator Assembly Remote Controller Assembly
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/inflator-assembly-remote-controller-assembly
+docidentifier:
+- content: SAE AS 85352/2A:2013
+  type: BSI
+  primary: true
+docnumber: '85352'
+date:
+- type: published
+  from: '2013-10-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AS 85352/2A

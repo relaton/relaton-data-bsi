@@ -1,0 +1,58 @@
+---
+id: SAEJ1946_2016012016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Companion Flanges, Type A (External Pilot) And Type S (Internal Pilot)
+  type: title-main
+- language: en
+  script: Latn
+  content: Companion Flanges, Type A (External Pilot) And Type S (Internal Pilot)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/companion-flanges-type-a-external-pilot-and-type-s-internal-pilot
+docidentifier:
+- content: SAE J1946_201601:2016
+  type: BSI
+  primary: true
+docnumber: '1946'
+date:
+- type: published
+  from: '1991-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE J1946_201601

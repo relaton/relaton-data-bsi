@@ -1,0 +1,67 @@
+---
+id: ISO316011998Amd12000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 3160-1:1998 AMD1 Watch-cases and accessories
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gold alloy coverings
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 1. General requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 3160-1:1998 AMD1 Watch-cases and accessories - Gold alloy coverings
+    - Part 1. General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-3160-1-1998-amd1-watch-cases-and-accessories-gold-alloy-coverings-part-1-general-requirements
+docidentifier:
+- content: ISO 3160-1:1998/Amd 1:2000
+  type: BSI
+  primary: true
+docnumber: '3160'
+date:
+- type: published
+  from: '2000-02-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 39.040.10
+    text: Watches
+  structuredidentifier:
+  - project_number:
+      origyr: 1998/Amd 1
+      content: ISO 3160-1

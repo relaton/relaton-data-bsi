@@ -1,0 +1,60 @@
+---
+id: ISO221882004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Monitoring for inadvertent movement and illicit trafficking of radioactive
+    material
+  type: title-main
+- language: en
+  script: Latn
+  content: Monitoring for inadvertent movement and illicit trafficking of radioactive
+    material
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/monitoring-for-inadvertent-movement-and-illicit-trafficking-of-radioactive-material
+docidentifier:
+- content: ISO 22188:2004
+  type: BSI
+  primary: true
+docnumber: '22188'
+date:
+- type: published
+  from: '2004-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 22188

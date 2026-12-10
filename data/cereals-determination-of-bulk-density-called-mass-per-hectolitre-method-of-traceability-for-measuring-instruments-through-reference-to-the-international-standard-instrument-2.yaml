@@ -1,0 +1,65 @@
+---
+id: ISO797122019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cereals. Determination of bulk density, called mass per hectolitre
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method of traceability for measuring instruments through reference to the
+    international standard instrument
+  type: title-main
+- language: en
+  script: Latn
+  content: Cereals. Determination of bulk density, called mass per hectolitre - Method
+    of traceability for measuring instruments through reference to the international
+    standard instrument
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cereals-determination-of-bulk-density-called-mass-per-hectolitre-method-of-traceability-for-measuring-instruments-through-reference-to-the-international-standard-instrument-2
+docidentifier:
+- content: ISO 7971-2:2019
+  type: BSI
+  primary: true
+docnumber: '7971'
+date:
+- type: published
+  from: '2019-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 7971-2

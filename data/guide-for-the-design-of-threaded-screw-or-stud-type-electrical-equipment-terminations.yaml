@@ -1,0 +1,60 @@
+---
+id: SAEAIR38D2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide For The Design Of Threaded Screw Or Stud Type Electrical Equipment
+    Terminations
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide For The Design Of Threaded Screw Or Stud Type Electrical Equipment
+    Terminations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guide-for-the-design-of-threaded-screw-or-stud-type-electrical-equipment-terminations
+docidentifier:
+- content: SAE AIR 38D:2023
+  type: BSI
+  primary: true
+docnumber: '38'
+date:
+- type: published
+  from: '2023-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AIR 38D

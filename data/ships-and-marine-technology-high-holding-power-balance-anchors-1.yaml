@@ -1,0 +1,58 @@
+---
+id: ISO240612021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ships and marine technology. High holding power balance anchors
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology. High holding power balance anchors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ships-and-marine-technology-high-holding-power-balance-anchors-1
+docidentifier:
+- content: ISO 24061:2021
+  type: BSI
+  primary: true
+docnumber: '24061'
+date:
+- type: published
+  from: '2021-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.50
+    text: Deck equipment and installations
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 24061

@@ -1,0 +1,57 @@
+---
+id: ASMEB5111964
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Spindle Noses and Adjustable Adaptors for Multiple Spindle Drilling Heads
+  type: title-main
+- language: en
+  script: Latn
+  content: Spindle Noses and Adjustable Adaptors for Multiple Spindle Drilling Heads
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/spindle-noses-and-adjustable-adaptors-for-multiple-spindle-drilling-heads
+docidentifier:
+- content: ASME B5.11-1964
+  type: BSI
+  primary: true
+docnumber: '5'
+date:
+- type: published
+  from: '1964-06-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1964'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B5.11-1964

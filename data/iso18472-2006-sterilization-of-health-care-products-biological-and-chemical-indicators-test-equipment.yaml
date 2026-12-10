@@ -1,0 +1,67 @@
+---
+id: ISO184722006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO18472 : 2006 Sterilization of health care products'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Biological and chemical indicators
+  type: title-main
+- language: en
+  script: Latn
+  content: Test equipment
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO18472 : 2006 Sterilization of health care products - Biological and
+    chemical indicators - Test equipment'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso18472-2006-sterilization-of-health-care-products-biological-and-chemical-indicators-test-equipment
+docidentifier:
+- content: ISO 18472:2006
+  type: BSI
+  primary: true
+docnumber: '18472'
+date:
+- type: published
+  from: '2006-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 18472

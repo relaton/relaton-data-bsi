@@ -1,0 +1,62 @@
+---
+id: ISO2416622022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Snap-on bottles for metering pumps
+  type: title-intro
+- language: en
+  script: Latn
+  content: Moulded glass
+  type: title-main
+- language: en
+  script: Latn
+  content: Snap-on bottles for metering pumps - Moulded glass
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/snap-on-bottles-for-metering-pumps-moulded-glass-1
+docidentifier:
+- content: ISO 24166-2:2022
+  type: BSI
+  primary: true
+docnumber: '24166'
+date:
+- type: published
+  from: '2022-08-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.120.99
+    text: Other standards related to pharmaceutics
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 24166-2

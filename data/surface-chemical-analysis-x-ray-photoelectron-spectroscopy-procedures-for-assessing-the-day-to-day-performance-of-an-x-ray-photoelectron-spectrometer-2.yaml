@@ -1,0 +1,60 @@
+---
+id: ISO161292018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface chemical analysis. X-ray photoelectron spectroscopy. Procedures
+    for assessing the day-to-day performance of an X-ray photoelectron spectrometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface chemical analysis. X-ray photoelectron spectroscopy. Procedures
+    for assessing the day-to-day performance of an X-ray photoelectron spectrometer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-chemical-analysis-x-ray-photoelectron-spectroscopy-procedures-for-assessing-the-day-to-day-performance-of-an-x-ray-photoelectron-spectrometer-2
+docidentifier:
+- content: ISO 16129:2018
+  type: BSI
+  primary: true
+docnumber: '16129'
+date:
+- type: published
+  from: '2018-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 16129

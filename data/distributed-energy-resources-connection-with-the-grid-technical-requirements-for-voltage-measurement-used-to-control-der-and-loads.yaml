@@ -1,0 +1,82 @@
+---
+id: PDIECTS62786422026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Distributed energy resources connection with the grid
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical requirements for voltage measurement used to control DER and
+    loads
+  type: title-main
+- language: en
+  script: Latn
+  content: Distributed energy resources connection with the grid - Technical requirements
+    for voltage measurement used to control DER and loads
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/distributed-energy-resources-connection-with-the-grid-technical-requirements-for-voltage-measurement-used-to-control-der-and-loads
+docidentifier:
+- content: PD IEC TS 62786-42:2026
+  type: BSI
+  primary: true
+docnumber: '62786'
+date:
+- type: published
+  from: '2026-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: PD IEC TS 62786-42

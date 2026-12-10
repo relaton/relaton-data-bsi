@@ -1,0 +1,64 @@
+---
+id: IEC60404112004AMD12024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Amendment 1. Magnetic materials.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-1: Classification. Surface insulations of electrical steel strip,
+    sheet and laminations'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Amendment 1. Magnetic materials. - Part 1-1: Classification. Surface insulations
+    of electrical steel strip, sheet and laminations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/amendment-1-magnetic-materials-part-1-1-classification-surface-insulations-of-electrical-steel-strip-sheet-and-laminations
+docidentifier:
+- content: IEC 60404-1-1:2004/AMD1:2024
+  type: BSI
+  primary: true
+docnumber: '60404'
+date:
+- type: published
+  from: '2024-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.030'
+    text: Magnetic materials
+  structuredidentifier:
+  - project_number:
+      origyr: 2004/AMD1
+      content: IEC 60404-1-1

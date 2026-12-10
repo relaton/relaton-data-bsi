@@ -1,0 +1,58 @@
+---
+id: SAEJ2069_2019102019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recovery Attachment Points For Passenger Cars, Vans, And Light Trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Recovery Attachment Points For Passenger Cars, Vans, And Light Trucks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/recovery-attachment-points-for-passenger-cars-vans-and-light-trucks
+docidentifier:
+- content: SAE J2069_201910:2019
+  type: BSI
+  primary: true
+docnumber: '2069'
+date:
+- type: published
+  from: '1993-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE J2069_201910

@@ -1,0 +1,62 @@
+---
+id: ISO855912017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Size designation of clothes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Anthropometric definitions for body measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Size designation of clothes - Anthropometric definitions for body measurement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/size-designation-of-clothes-anthropometric-definitions-for-body-measurement-1
+docidentifier:
+- content: ISO 8559-1:2017
+  type: BSI
+  primary: true
+docnumber: '8559'
+date:
+- type: published
+  from: '2017-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 8559-1

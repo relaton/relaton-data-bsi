@@ -1,0 +1,60 @@
+---
+id: ASMEB2921M1996R03
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 700 Class Welded Steel & Cast Chains, Attachments, And Sprockets For Water
+    And Sewage Treatment Plants
+  type: title-main
+- language: en
+  script: Latn
+  content: 700 Class Welded Steel & Cast Chains, Attachments, And Sprockets For Water
+    And Sewage Treatment Plants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/700-class-welded-steel-cast-chains-attachments-and-sprockets-for-water-and-sewage-treatment-plants
+docidentifier:
+- content: ASME B29.21M:1996 (R03)
+  type: BSI
+  primary: true
+docnumber: '29'
+date:
+- type: published
+  from: '1996-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 1996 (R03)
+      content: ASME B29.21M

@@ -1,0 +1,58 @@
+---
+id: SAEJ2669_2006012006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Voltage Regulators For Automotive-Type Generators
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage Regulators For Automotive-Type Generators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/voltage-regulators-for-automotive-type-generators
+docidentifier:
+- content: SAE J2669_200601:2006
+  type: BSI
+  primary: true
+docnumber: '2669'
+date:
+- type: published
+  from: '2006-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: SAE J2669_200601

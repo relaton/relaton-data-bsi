@@ -1,0 +1,64 @@
+---
+id: ISO2101812008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO21018-1 : 2008 Hydraulic fluid power. Monitoring the level of particulate
+    contamination of the fluid'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1. General Principles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO21018-1 : 2008 Hydraulic fluid power. Monitoring the level of particulate
+    contamination of the fluid - Part 1. General Principles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso21018-1-2008-hydraulic-fluid-power-monitoring-the-level-of-particulate-contamination-of-the-fluid-part-1-general-principles
+docidentifier:
+- content: ISO 21018-1:2008
+  type: BSI
+  primary: true
+docnumber: '21018'
+date:
+- type: published
+  from: '2008-04-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 21018-1

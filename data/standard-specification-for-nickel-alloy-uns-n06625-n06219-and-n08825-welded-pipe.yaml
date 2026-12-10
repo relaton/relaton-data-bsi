@@ -1,0 +1,59 @@
+---
+id: ASTMB70517
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Nickel-Alloy (UNS N06625, N06219 and N08825)
+    Welded Pipe
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Nickel-Alloy (UNS N06625, N06219 and N08825)
+    Welded Pipe
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-nickel-alloy-uns-n06625-n06219-and-n08825-welded-pipe
+docidentifier:
+- content: ASTM B705 - 17
+  type: BSI
+  primary: true
+docnumber: '705'
+date:
+- type: published
+  from: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.40
+    text: Nickel, chromium and their alloys
+  structuredidentifier:
+  - project_number:
+      content: ASTM B705 - 17

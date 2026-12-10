@@ -1,0 +1,81 @@
+---
+id: 2030414427DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS IEC 63182-5. Magnetic powder cores. Guidelines on dimensions and the
+    limits of surface irregularities
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 5. Cylinder-cores
+  type: title-main
+- language: en
+  script: Latn
+  content: BS IEC 63182-5. Magnetic powder cores. Guidelines on dimensions and the
+    limits of surface irregularities - Part 5. Cylinder-cores
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iec-63182-5-magnetic-powder-cores-guidelines-on-dimensions-and-the-limits-of-surface-irregularities-part-5-cylinder-cores
+docidentifier:
+- content: 20/30414427 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-06-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  - code: 77.140.40
+    text: Steels with special magnetic properties
+  structuredidentifier:
+  - project_number:
+      content: 20/30414427 DC

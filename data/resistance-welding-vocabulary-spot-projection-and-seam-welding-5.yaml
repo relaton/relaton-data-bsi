@@ -1,0 +1,64 @@
+---
+id: ISO1767712019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Resistance welding. Vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spot, projection and seam welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Resistance welding. Vocabulary - Spot, projection and seam welding
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/resistance-welding-vocabulary-spot-projection-and-seam-welding-5
+docidentifier:
+- content: ISO 17677-1:2019
+  type: BSI
+  primary: true
+docnumber: '17677'
+date:
+- type: published
+  from: '2019-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 17677-1

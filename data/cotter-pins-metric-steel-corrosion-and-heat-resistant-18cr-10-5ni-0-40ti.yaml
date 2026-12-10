@@ -1,0 +1,64 @@
+---
+id: SAEMAM72111980
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cotter Pins, Metric, Steel, Corrosion And Heat Resistant 18Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 10.5Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.40Ti
+  type: title-part
+- language: en
+  script: Latn
+  content: Cotter Pins, Metric, Steel, Corrosion And Heat Resistant 18Cr - 10.5Ni
+    - 0.40Ti
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cotter-pins-metric-steel-corrosion-and-heat-resistant-18cr-10-5ni-0-40ti
+docidentifier:
+- content: SAE MA M7211:1980
+  type: BSI
+  primary: true
+docnumber: '7211'
+date:
+- type: published
+  from: '1980-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1980'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1980'
+      content: SAE MA M7211

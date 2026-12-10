@@ -1,0 +1,80 @@
+---
+id: BS278210Method1008D1996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of testing plastics. Glass reinforced plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of apparent interlaminar shear strength on rods made of roving-reinforced
+    resins
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of testing plastics. Glass reinforced plastics - Determination
+    of apparent interlaminar shear strength on rods made of roving-reinforced resins
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-testing-plastics-glass-reinforced-plastics-determination-of-apparent-interlaminar-shear-strength-on-rods-made-of-roving-reinforced-resins
+docidentifier:
+- content: BS 2782-10:Method 1008D:1996
+  type: BSI
+  primary: true
+docnumber: '2782'
+date:
+- type: published
+  from: '1996-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+  - project_number:
+      origyr: Method 1008D
+      content: BS 2782-10

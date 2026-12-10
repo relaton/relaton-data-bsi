@@ -1,0 +1,58 @@
+---
+id: ISO67092022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard representation of geographic point location by coordinates
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard representation of geographic point location by coordinates
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-representation-of-geographic-point-location-by-coordinates-1
+docidentifier:
+- content: ISO 6709:2022
+  type: BSI
+  primary: true
+docnumber: '6709'
+date:
+- type: published
+  from: '2022-09-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 6709

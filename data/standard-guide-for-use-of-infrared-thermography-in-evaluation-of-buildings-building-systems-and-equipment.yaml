@@ -1,0 +1,61 @@
+---
+id: ASTME321626
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Use of Infrared Thermography in Evaluation of Buildings,
+    Building Systems, and Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Use of Infrared Thermography in Evaluation of Buildings,
+    Building Systems, and Equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-use-of-infrared-thermography-in-evaluation-of-buildings-building-systems-and-equipment
+docidentifier:
+- content: ASTM E3216 - 26
+  type: BSI
+  primary: true
+docnumber: '3216'
+date:
+- type: published
+  from: '2026-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.040.20
+    text: Buildings and installations for processing and storage of agricultural produce
+  - code: '91.060'
+    text: Elements of buildings
+  structuredidentifier:
+  - project_number:
+      content: ASTM E3216 - 26

@@ -1,0 +1,60 @@
+---
+id: SAEARP5535B2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Observers For Laser Safety In The Navigable Airspace
+  type: title-main
+- language: en
+  script: Latn
+  content: Observers For Laser Safety In The Navigable Airspace
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/observers-for-laser-safety-in-the-navigable-airspace
+docidentifier:
+- content: SAE ARP 5535B:2025
+  type: BSI
+  primary: true
+docnumber: '5535'
+date:
+- type: published
+  from: '2025-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE ARP 5535B

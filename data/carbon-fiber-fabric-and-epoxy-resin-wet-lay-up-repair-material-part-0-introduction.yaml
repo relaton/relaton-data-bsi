@@ -1,0 +1,63 @@
+---
+id: SAEAMS2980B2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Carbon Fiber Fabric And Epoxy Resin Wet Lay-Up Repair Material Part 0
+  type: title-intro
+- language: en
+  script: Latn
+  content: Introduction
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbon Fiber Fabric And Epoxy Resin Wet Lay-Up Repair Material Part 0 -
+    Introduction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/carbon-fiber-fabric-and-epoxy-resin-wet-lay-up-repair-material-part-0-introduction
+docidentifier:
+- content: SAE AMS 2980B:2021
+  type: BSI
+  primary: true
+docnumber: '2980'
+date:
+- type: published
+  from: '2021-09-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.50
+    text: Adhesives
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 2980B

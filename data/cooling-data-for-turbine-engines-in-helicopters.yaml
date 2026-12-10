@@ -1,0 +1,58 @@
+---
+id: SAEARP996A2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cooling Data For Turbine Engines In Helicopters
+  type: title-main
+- language: en
+  script: Latn
+  content: Cooling Data For Turbine Engines In Helicopters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cooling-data-for-turbine-engines-in-helicopters
+docidentifier:
+- content: SAE ARP 996A:2025
+  type: BSI
+  primary: true
+docnumber: '996'
+date:
+- type: published
+  from: '2025-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE ARP 996A

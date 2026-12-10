@@ -1,0 +1,63 @@
+---
+id: ISO2247762026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Testing of geotechnical structures
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Load testing of soil nails and rock bolts"
+  type: title-main
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Testing of geotechnical structures
+    — - Load testing of soil nails and rock bolts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geotechnical-investigation-and-testing-testing-of-geotechnical-structures-load-testing-of-soil-nails-and-rock-bolts
+docidentifier:
+- content: ISO 22477-6:2026
+  type: BSI
+  primary: true
+docnumber: '22477'
+date:
+- type: published
+  from: '2026-03-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 22477-6

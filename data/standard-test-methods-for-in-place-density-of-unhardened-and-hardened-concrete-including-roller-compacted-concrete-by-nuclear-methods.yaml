@@ -1,0 +1,59 @@
+---
+id: ASTMC1040C1040M16A
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for In-Place Density of Unhardened and Hardened Concrete,
+    Including Roller Compacted Concrete, By Nuclear Methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for In-Place Density of Unhardened and Hardened Concrete,
+    Including Roller Compacted Concrete, By Nuclear Methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-methods-for-in-place-density-of-unhardened-and-hardened-concrete-including-roller-compacted-concrete-by-nuclear-methods
+docidentifier:
+- content: ASTM C1040/C1040M - 16A
+  type: BSI
+  primary: true
+docnumber: '1040'
+date:
+- type: published
+  from: '2016-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1040/C1040M - 16A

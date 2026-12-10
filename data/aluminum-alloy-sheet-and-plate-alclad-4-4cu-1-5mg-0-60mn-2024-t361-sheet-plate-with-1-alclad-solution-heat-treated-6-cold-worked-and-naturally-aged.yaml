@@ -1,0 +1,69 @@
+---
+id: SAEAMS4194E2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Sheet And Plate, Alclad 4.4Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.5Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.60Mn (2024 -T361 Sheet/Plate With 1½% Alclad) Solution Heat Treated,
+    6% Cold Worked And Naturally Aged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Sheet And Plate, Alclad 4.4Cu - 1.5Mg - 0.60Mn (2024 -T361
+    Sheet/Plate With 1½% Alclad) Solution Heat Treated, 6% Cold Worked And Naturally
+    Aged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-sheet-and-plate-alclad-4-4cu-1-5mg-0-60mn-2024-t361-sheet-plate-with-1-alclad-solution-heat-treated-6-cold-worked-and-naturally-aged
+docidentifier:
+- content: SAE AMS 4194E:2018
+  type: BSI
+  primary: true
+docnumber: '4194'
+date:
+- type: published
+  from: '2018-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 4194E

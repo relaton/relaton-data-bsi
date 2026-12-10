@@ -1,0 +1,59 @@
+---
+id: ASTME179520
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Non-Reinforced Liquid Coating Encapsulation
+    Products for Leaded Paint in Buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Non-Reinforced Liquid Coating Encapsulation
+    Products for Leaded Paint in Buildings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-non-reinforced-liquid-coating-encapsulation-products-for-leaded-paint-in-buildings-3
+docidentifier:
+- content: ASTM E1795 - 20
+  type: BSI
+  primary: true
+docnumber: '1795'
+date:
+- type: published
+  from: '2020-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      content: ASTM E1795 - 20

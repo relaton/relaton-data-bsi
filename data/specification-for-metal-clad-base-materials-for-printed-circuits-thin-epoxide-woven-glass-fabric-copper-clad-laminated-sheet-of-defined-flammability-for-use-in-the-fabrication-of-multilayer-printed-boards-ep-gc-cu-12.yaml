@@ -1,0 +1,81 @@
+---
+id: BS4584121977
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for metal-clad base materials for printed circuits
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Thin epoxide woven glass fabric copper-clad laminated sheet of defined
+    flammability for use in the fabrication of multilayer printed boards: EP-GC-Cu-12'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Specification for metal-clad base materials for printed circuits - Thin
+    epoxide woven glass fabric copper-clad laminated sheet of defined flammability
+    for use in the fabrication of multilayer printed boards: EP-GC-Cu-12'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-metal-clad-base-materials-for-printed-circuits-thin-epoxide-woven-glass-fabric-copper-clad-laminated-sheet-of-defined-flammability-for-use-in-the-fabrication-of-multilayer-printed-boards-ep-gc-cu-12
+docidentifier:
+- content: BS 4584-12:1977
+  type: BSI
+  primary: true
+docnumber: '4584'
+date:
+- type: published
+  from: '1977-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1977'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - project_number:
+      origyr: '1977'
+      content: BS 4584-12

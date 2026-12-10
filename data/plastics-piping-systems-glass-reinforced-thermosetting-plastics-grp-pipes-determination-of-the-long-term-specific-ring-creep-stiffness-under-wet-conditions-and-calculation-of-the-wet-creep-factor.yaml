@@ -1,0 +1,62 @@
+---
+id: ISO104682003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics piping systems. Glass-reinforced thermosetting plastics (GRP)
+    pipes. Determination of the long-term specific ring creep stiffness under wet
+    conditions and calculation of the wet creep factor
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics piping systems. Glass-reinforced thermosetting plastics (GRP)
+    pipes. Determination of the long-term specific ring creep stiffness under wet
+    conditions and calculation of the wet creep factor
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-piping-systems-glass-reinforced-thermosetting-plastics-grp-pipes-determination-of-the-long-term-specific-ring-creep-stiffness-under-wet-conditions-and-calculation-of-the-wet-creep-factor
+docidentifier:
+- content: ISO 10468:2003
+  type: BSI
+  primary: true
+docnumber: '10468'
+date:
+- type: published
+  from: '2003-11-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 10468

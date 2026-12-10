@@ -1,0 +1,58 @@
+---
+id: SAEJ1241_2024042024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fuel And Lubricant Tanks For Motorcycles
+  type: title-main
+- language: en
+  script: Latn
+  content: Fuel And Lubricant Tanks For Motorcycles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fuel-and-lubricant-tanks-for-motorcycles
+docidentifier:
+- content: SAE J1241_202404:2024
+  type: BSI
+  primary: true
+docnumber: '1241'
+date:
+- type: published
+  from: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J1241_202404

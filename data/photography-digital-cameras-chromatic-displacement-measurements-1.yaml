@@ -1,0 +1,58 @@
+---
+id: ISO190842015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photography. Digital cameras. Chromatic displacement measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: Photography. Digital cameras. Chromatic displacement measurements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/photography-digital-cameras-chromatic-displacement-measurements-1
+docidentifier:
+- content: ISO 19084:2015
+  type: BSI
+  primary: true
+docnumber: '19084'
+date:
+- type: published
+  from: '2015-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 19084

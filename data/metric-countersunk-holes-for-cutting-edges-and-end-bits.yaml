@@ -1,0 +1,60 @@
+---
+id: SAEJ1580_2011102011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metric Countersunk Holes For Cutting Edges And End Bits
+  type: title-main
+- language: en
+  script: Latn
+  content: Metric Countersunk Holes For Cutting Edges And End Bits
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/metric-countersunk-holes-for-cutting-edges-and-end-bits
+docidentifier:
+- content: SAE J1580_201110:2011
+  type: BSI
+  primary: true
+docnumber: '1580'
+date:
+- type: published
+  from: '2011-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J1580_201110

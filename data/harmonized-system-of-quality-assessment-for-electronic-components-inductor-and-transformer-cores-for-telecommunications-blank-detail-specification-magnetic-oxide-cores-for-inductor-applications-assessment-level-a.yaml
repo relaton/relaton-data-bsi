@@ -1,0 +1,82 @@
+---
+id: BS992501011984
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Harmonized system of quality assessment for electronic components. Inductor
+    and transformer cores for telecommunications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Blank detail specification: magnetic oxide cores for inductor applications.
+    Assessment level A'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Harmonized system of quality assessment for electronic components. Inductor
+    and transformer cores for telecommunications - Blank detail specification: magnetic
+    oxide cores for inductor applications. Assessment level A'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/harmonized-system-of-quality-assessment-for-electronic-components-inductor-and-transformer-cores-for-telecommunications-blank-detail-specification-magnetic-oxide-cores-for-inductor-applications-assessment-level-a
+docidentifier:
+- content: BS 9925-01.01:1984
+  type: BSI
+  primary: true
+docnumber: '9925'
+date:
+- type: published
+  from: '1984-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+  - project_number:
+      origyr: '1984'
+      content: BS 9925-01.01

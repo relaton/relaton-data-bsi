@@ -1,0 +1,60 @@
+---
+id: ISO90392008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9039 : 2008 Optics and photonics. Quality evaluation of optical systems.
+    Determination of distortion'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9039 : 2008 Optics and photonics. Quality evaluation of optical systems.
+    Determination of distortion'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9039-2008-optics-and-photonics-quality-evaluation-of-optical-systems-determination-of-distortion
+docidentifier:
+- content: ISO 9039:2008
+  type: BSI
+  primary: true
+docnumber: '9039'
+date:
+- type: published
+  from: '2008-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 9039

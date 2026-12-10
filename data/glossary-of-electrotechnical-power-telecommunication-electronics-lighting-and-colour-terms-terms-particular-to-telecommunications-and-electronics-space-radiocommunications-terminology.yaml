@@ -1,0 +1,83 @@
+---
+id: BS47273Group111983
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glossary of electrotechnical, power, telecommunication, electronics, lighting
+    and colour terms. Terms particular to telecommunications and electronics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Space radiocommunications terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of electrotechnical, power, telecommunication, electronics, lighting
+    and colour terms. Terms particular to telecommunications and electronics - Space
+    radiocommunications terminology
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-space-radiocommunications-terminology
+docidentifier:
+- content: BS 4727-3:Group 11:1983
+  type: BSI
+  primary: true
+docnumber: '4727'
+date:
+- type: published
+  from: '1983-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.33
+    text: Telecommunications. Audio and video engineering (Vocabularies)
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - project_number:
+      origyr: Group 11
+      content: BS 4727-3

@@ -1,0 +1,58 @@
+---
+id: ASMEB181096R00
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Track Bolts And Nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Track Bolts And Nuts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/track-bolts-and-nuts-1
+docidentifier:
+- content: ASME B18.10:96(R00)
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '1996-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 96(R00)
+      content: ASME B18.10

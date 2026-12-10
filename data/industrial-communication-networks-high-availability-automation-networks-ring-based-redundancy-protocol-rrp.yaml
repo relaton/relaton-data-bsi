@@ -1,0 +1,87 @@
+---
+id: BSEN6243972012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks. High availability automation networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ring-based Redundancy Protocol (RRP)
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial communication networks. High availability automation networks
+    - Ring-based Redundancy Protocol (RRP)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-communication-networks-high-availability-automation-networks-ring-based-redundancy-protocol-rrp
+docidentifier:
+- content: BS EN 62439-7:2012
+  type: BSI
+  primary: true
+docnumber: '62439'
+date:
+- type: published
+  from: '2012-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.040.01
+    text: Information coding in general
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS EN 62439-7

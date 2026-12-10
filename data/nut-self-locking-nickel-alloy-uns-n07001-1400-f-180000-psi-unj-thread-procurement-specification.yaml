@@ -1,0 +1,60 @@
+---
+id: SAEAS5878B2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut, Self-Locking, Nickel Alloy, Uns N07001, 1400 °F, 180000 Psi, Unj Thread
+    Procurement Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut, Self-Locking, Nickel Alloy, Uns N07001, 1400 °F, 180000 Psi, Unj Thread
+    Procurement Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-self-locking-nickel-alloy-uns-n07001-1400-f-180000-psi-unj-thread-procurement-specification
+docidentifier:
+- content: SAE AS 5878B:2025
+  type: BSI
+  primary: true
+docnumber: '5878'
+date:
+- type: published
+  from: '2025-02-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AS 5878B

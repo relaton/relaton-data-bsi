@@ -1,0 +1,60 @@
+---
+id: SAEAS90182021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace ? Customer Identified Major Quality Management System Nonconformity
+    Other Party Collaborative Corrective Action Process
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace ? Customer Identified Major Quality Management System Nonconformity
+    Other Party Collaborative Corrective Action Process
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-customer-identified-major-quality-management-system-nonconformity-other-party-collaborative-corrective-action-process
+docidentifier:
+- content: SAE AS 9018:2021
+  type: BSI
+  primary: true
+docnumber: '9018'
+date:
+- type: published
+  from: '2021-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 9018

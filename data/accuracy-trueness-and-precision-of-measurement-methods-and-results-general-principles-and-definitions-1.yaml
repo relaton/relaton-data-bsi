@@ -1,0 +1,85 @@
+---
+id: BSISO572512023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Accuracy (trueness and precision) of measurement methods and results
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles and definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Accuracy (trueness and precision) of measurement methods and results -
+    General principles and definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/accuracy-trueness-and-precision-of-measurement-methods-and-results-general-principles-and-definitions-1
+docidentifier:
+- content: BS ISO 5725-1:2023
+  type: BSI
+  primary: true
+docnumber: '5725'
+date:
+- type: published
+  from: '2023-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.17
+    text: Metrology and measurement. Physical phenomena (Vocabularies)
+  - code: 01.040.19
+    text: Testing (Vocabularies)
+  - code: '17.020'
+    text: Metrology and measurement in general
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS ISO 5725-1

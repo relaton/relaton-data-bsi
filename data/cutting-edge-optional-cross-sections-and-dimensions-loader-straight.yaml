@@ -1,0 +1,62 @@
+---
+id: SAEJ1581_2011102011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cutting Edge
+  type: title-intro
+- language: en
+  script: Latn
+  content: Optional Cross-Sections And Dimensions Loader Straight
+  type: title-main
+- language: en
+  script: Latn
+  content: Cutting Edge - Optional Cross-Sections And Dimensions Loader Straight
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cutting-edge-optional-cross-sections-and-dimensions-loader-straight
+docidentifier:
+- content: SAE J1581_201110:2011
+  type: BSI
+  primary: true
+docnumber: '1581'
+date:
+- type: published
+  from: '2011-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J1581_201110

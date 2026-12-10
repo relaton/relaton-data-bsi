@@ -1,0 +1,76 @@
+---
+id: BS41161971
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for steel roller chains, chainwheels and attachments for
+    conveyors
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for steel roller chains, chainwheels and attachments for
+    conveyors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-steel-roller-chains-chainwheels-and-attachments-for-conveyors
+docidentifier:
+- content: BS 4116:1971
+  type: BSI
+  primary: true
+docnumber: '4116'
+date:
+- type: published
+  from: '1971-09-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1971'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.040.20
+    text: Components for conveyors
+  structuredidentifier:
+  - project_number:
+      origyr: '1971'
+      content: BS 4116

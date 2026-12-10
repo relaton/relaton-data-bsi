@@ -1,0 +1,67 @@
+---
+id: ISO1604922005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'International Standard ISO16049-2 : 2005 Air cargo equipment'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Restraint straps
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 2: Utilization guidelines and lashing calculations"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'International Standard ISO16049-2 : 2005 Air cargo equipment - Restraint
+    straps - - Part 2: Utilization guidelines and lashing calculations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-standard-iso16049-2-2005-air-cargo-equipment-restraint-straps-part-2-utilization-guidelines-and-lashing-calculations
+docidentifier:
+- content: ISO 16049-2:2005
+  type: BSI
+  primary: true
+docnumber: '16049'
+date:
+- type: published
+  from: '2005-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.120'
+    text: Cargo equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 16049-2

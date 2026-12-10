@@ -1,0 +1,62 @@
+---
+id: SAEMA4812A2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insert
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thin Wall, Metric Short And Long Hole Preparation For
+  type: title-main
+- language: en
+  script: Latn
+  content: Insert - Thin Wall, Metric Short And Long Hole Preparation For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/insert-thin-wall-metric-short-and-long-hole-preparation-for
+docidentifier:
+- content: SAE MA 4812A:2019
+  type: BSI
+  primary: true
+docnumber: '4812'
+date:
+- type: published
+  from: '2019-03-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE MA 4812A

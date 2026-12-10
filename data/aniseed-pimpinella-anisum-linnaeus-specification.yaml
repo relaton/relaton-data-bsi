@@ -1,0 +1,60 @@
+---
+id: ISO73861984
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aniseed (Pimpinella anisum Linnaeus). Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Aniseed (Pimpinella anisum Linnaeus). Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aniseed-pimpinella-anisum-linnaeus-specification
+docidentifier:
+- content: ISO 7386:1984
+  type: BSI
+  primary: true
+docnumber: '7386'
+date:
+- type: published
+  from: '1984-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1984'
+      content: ISO 7386

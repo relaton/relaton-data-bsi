@@ -1,0 +1,64 @@
+---
+id: ISO2073032021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Vehicle interface for electronic Periodic Technical Inspection
+    (ePTI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Vehicle interface for electronic Periodic Technical Inspection
+    (ePTI) - Data definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-vehicle-interface-for-electronic-periodic-technical-inspection-epti-data-definitions-1
+docidentifier:
+- content: ISO 20730-3:2021
+  type: BSI
+  primary: true
+docnumber: '20730'
+date:
+- type: published
+  from: '2021-10-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 20730-3

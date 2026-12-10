@@ -1,0 +1,55 @@
+---
+id: SAEJ282_1971121971
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automotive Gasoline Performance And Information System
+  type: title-main
+- language: en
+  script: Latn
+  content: Automotive Gasoline Performance And Information System
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automotive-gasoline-performance-and-information-system
+docidentifier:
+- content: SAE J282_197112:1971
+  type: BSI
+  primary: true
+docnumber: '282'
+date:
+- type: published
+  from: '1971-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1971'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1971'
+      content: SAE J282_197112

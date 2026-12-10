@@ -1,0 +1,64 @@
+---
+id: ISO125072025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Paper and pulp. Deinkability test for printed paper product mixtures containing
+    woodfree printed paper
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper and pulp. Deinkability test for printed paper product mixtures containing
+    woodfree printed paper
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/paper-and-pulp-deinkability-test-for-printed-paper-product-mixtures-containing-woodfree-printed-paper
+docidentifier:
+- content: ISO 12507:2025
+  type: BSI
+  primary: true
+docnumber: '12507'
+date:
+- type: published
+  from: '2025-02-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.040'
+    text: Pulps
+  - code: '85.060'
+    text: Paper and board
+  - code: 85.080.01
+    text: Paper products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 12507

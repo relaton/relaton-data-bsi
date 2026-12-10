@@ -1,0 +1,66 @@
+---
+id: SAEAMS4319D2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Rolled Or Cold Finished, Bars And Rods, 12.2Si
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.0Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.90Cu -- 0.90Ni (4032-T651), Solution Heat Treated, Stress Relieved, Artificially
+    Aged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Rolled Or Cold Finished, Bars And Rods, 12.2Si - 1.0Mg
+    - 0.90Cu - 0.90Ni (4032-T651), Solution Heat Treated, Stress Relieved, Artificially
+    Aged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-rolled-or-cold-finished-bars-and-rods-12-2si-1-0mg-0-90cu-0-90ni-4032-t651-solution-heat-treated-stress-relieved-artificially-aged
+docidentifier:
+- content: SAE AMS 4319D:2025
+  type: BSI
+  primary: true
+docnumber: '4319'
+date:
+- type: published
+  from: '2025-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 4319D

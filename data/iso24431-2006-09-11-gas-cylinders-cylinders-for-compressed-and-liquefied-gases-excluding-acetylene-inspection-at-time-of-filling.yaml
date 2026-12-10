@@ -1,0 +1,67 @@
+---
+id: ISO244312006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO24431 : 2006-09-11,, Gas cylinders'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cylinders for compressed and Liquefied gases (excluding acetylene)
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection at time of filling
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO24431 : 2006-09-11,, Gas cylinders - Cylinders for compressed and Liquefied
+    gases (excluding acetylene) - Inspection at time of filling'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso24431-2006-09-11-gas-cylinders-cylinders-for-compressed-and-liquefied-gases-excluding-acetylene-inspection-at-time-of-filling
+docidentifier:
+- content: ISO 24431:2006
+  type: BSI
+  primary: true
+docnumber: '24431'
+date:
+- type: published
+  from: '2006-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 24431

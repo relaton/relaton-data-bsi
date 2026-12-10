@@ -1,0 +1,59 @@
+---
+id: ASTMD5896962012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Carbohydrate Distribution of Cellulosic Materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Carbohydrate Distribution of Cellulosic Materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-carbohydrate-distribution-of-cellulosic-materials
+docidentifier:
+- content: ASTM D5896 - 96(2012)
+  type: BSI
+  primary: true
+docnumber: '5896'
+date:
+- type: published
+  from: '2012-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.50
+    text: Physicochemical methods of analysis
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5896 - 96(2012)

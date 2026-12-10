@@ -1,0 +1,79 @@
+---
+id: 1830378229DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS IEC 60364-7-720. Low-Voltage Electrical Instllation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 7-720. Requirements for special installations or locations. DC power
+    supply system in the data centre
+  type: title-main
+- language: en
+  script: Latn
+  content: BS IEC 60364-7-720. Low-Voltage Electrical Instllation - Part 7-720. Requirements
+    for special installations or locations. DC power supply system in the data centre
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iec-60364-7-720-low-voltage-electrical-instllation-part-7-720-requirements-for-special-installations-or-locations-dc-power-supply-system-in-the-data-centre
+docidentifier:
+- content: 18/30378229 DC
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2018-09-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.01
+    text: Installations in buildings in general
+  structuredidentifier:
+  - project_number:
+      content: 18/30378229 DC

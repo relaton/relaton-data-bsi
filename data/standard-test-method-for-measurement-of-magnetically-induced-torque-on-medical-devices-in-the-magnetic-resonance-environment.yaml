@@ -1,0 +1,59 @@
+---
+id: ASTMF221317
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Measurement of Magnetically Induced Torque on
+    Medical Devices in the Magnetic Resonance Environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Measurement of Magnetically Induced Torque on
+    Medical Devices in the Magnetic Resonance Environment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-measurement-of-magnetically-induced-torque-on-medical-devices-in-the-magnetic-resonance-environment
+docidentifier:
+- content: ASTM F2213 - 17
+  type: BSI
+  primary: true
+docnumber: '2213'
+date:
+- type: published
+  from: '2017-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2213 - 17

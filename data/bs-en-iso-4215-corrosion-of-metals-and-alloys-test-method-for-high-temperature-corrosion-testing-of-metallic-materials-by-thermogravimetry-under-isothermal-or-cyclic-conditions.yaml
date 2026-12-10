@@ -1,0 +1,77 @@
+---
+id: 2130411253DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 4215. Corrosion of metals and alloys. Test method for high-temperature
+    corrosion testing of metallic materials by thermogravimetry under isothermal or
+    cyclic conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 4215. Corrosion of metals and alloys. Test method for high-temperature
+    corrosion testing of metallic materials by thermogravimetry under isothermal or
+    cyclic conditions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-4215-corrosion-of-metals-and-alloys-test-method-for-high-temperature-corrosion-testing-of-metallic-materials-by-thermogravimetry-under-isothermal-or-cyclic-conditions
+docidentifier:
+- content: 21/30411253 DC
+  type: BSI
+  primary: true
+docnumber: '21'
+date:
+- type: published
+  from: '2021-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+  - project_number:
+      content: 21/30411253 DC

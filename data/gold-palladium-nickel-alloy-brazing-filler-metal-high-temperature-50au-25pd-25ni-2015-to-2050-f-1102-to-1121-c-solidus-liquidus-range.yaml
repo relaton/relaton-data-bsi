@@ -1,0 +1,69 @@
+---
+id: SAEAMS4784H2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gold-Palladium-Nickel Alloy, Brazing Filler Metal, High Temperature 50Au
+  type: title-intro
+- language: en
+  script: Latn
+  content: 25Pd
+  type: title-main
+- language: en
+  script: Latn
+  content: 25Ni 2015 To 2050 °F (1102 To 1121 °C) Solidus-Liquidus Range
+  type: title-part
+- language: en
+  script: Latn
+  content: Gold-Palladium-Nickel Alloy, Brazing Filler Metal, High Temperature 50Au
+    - 25Pd - 25Ni 2015 To 2050 °F (1102 To 1121 °C) Solidus-Liquidus Range
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gold-palladium-nickel-alloy-brazing-filler-metal-high-temperature-50au-25pd-25ni-2015-to-2050-f-1102-to-1121-c-solidus-liquidus-range
+docidentifier:
+- content: SAE AMS 4784H:2024
+  type: BSI
+  primary: true
+docnumber: '4784'
+date:
+- type: published
+  from: '2024-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4784H

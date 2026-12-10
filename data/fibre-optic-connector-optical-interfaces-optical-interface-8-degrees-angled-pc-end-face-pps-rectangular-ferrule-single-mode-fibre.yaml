@@ -1,0 +1,64 @@
+---
+id: IECPAS617553312007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic connector optical interfaces
+  type: title-intro
+- language: en
+  script: Latn
+  content: Optical interface. 8 degrees angled PC end-face PPS rectangular ferrule,
+    single mode fibre
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre optic connector optical interfaces - Optical interface. 8 degrees
+    angled PC end-face PPS rectangular ferrule, single mode fibre
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fibre-optic-connector-optical-interfaces-optical-interface-8-degrees-angled-pc-end-face-pps-rectangular-ferrule-single-mode-fibre
+docidentifier:
+- content: IEC PAS 61755-3-31:2007
+  type: BSI
+  primary: true
+docnumber: '61755'
+date:
+- type: published
+  from: '2007-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC PAS 61755-3-31

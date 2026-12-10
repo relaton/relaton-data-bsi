@@ -1,0 +1,67 @@
+---
+id: ISO1108422006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 11084-2 Graphic technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Register systems for photographic materials, foils and paper
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Register pin systems for plate making'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 11084-2 Graphic technology - Register systems for photographic materials,
+    foils and paper - Part 2: Register pin systems for plate making'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-11084-2-graphic-technology-register-systems-for-photographic-materials-foils-and-paper-part-2-register-pin-systems-for-plate-making
+docidentifier:
+- content: ISO 11084-2:2006
+  type: BSI
+  primary: true
+docnumber: '11084'
+date:
+- type: published
+  from: '2006-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.100.20
+    text: Materials for graphic technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 11084-2

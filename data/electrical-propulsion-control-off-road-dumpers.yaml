@@ -1,0 +1,62 @@
+---
+id: SAEJ1299_2013022013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical Propulsion Control
+  type: title-intro
+- language: en
+  script: Latn
+  content: Off-Road Dumpers
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical Propulsion Control - Off-Road Dumpers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-propulsion-control-off-road-dumpers
+docidentifier:
+- content: SAE J1299_201302:2013
+  type: BSI
+  primary: true
+docnumber: '1299'
+date:
+- type: published
+  from: '2013-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE J1299_201302

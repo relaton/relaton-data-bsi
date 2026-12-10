@@ -1,0 +1,81 @@
+---
+id: BS152311967
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glossary of terms used in automatic controlling and regulating systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Process and kinetic control
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of terms used in automatic controlling and regulating systems
+    - Process and kinetic control
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glossary-of-terms-used-in-automatic-controlling-and-regulating-systems-process-and-kinetic-control
+docidentifier:
+- content: BS 1523-1:1967
+  type: BSI
+  primary: true
+docnumber: '1523'
+date:
+- type: published
+  from: '1967-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1967'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1967'
+      content: BS 1523-1

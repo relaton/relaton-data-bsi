@@ -1,0 +1,60 @@
+---
+id: ISO163922017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tyres. Electrical resistance. Test method for measuring electrical resistance
+    of tyres on a test rig
+  type: title-main
+- language: en
+  script: Latn
+  content: Tyres. Electrical resistance. Test method for measuring electrical resistance
+    of tyres on a test rig
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tyres-electrical-resistance-test-method-for-measuring-electrical-resistance-of-tyres-on-a-test-rig-2
+docidentifier:
+- content: ISO 16392:2017
+  type: BSI
+  primary: true
+docnumber: '16392'
+date:
+- type: published
+  from: '2017-05-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.01
+    text: Tyres in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 16392

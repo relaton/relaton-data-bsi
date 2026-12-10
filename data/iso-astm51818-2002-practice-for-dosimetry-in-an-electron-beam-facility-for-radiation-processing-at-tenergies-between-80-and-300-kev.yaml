@@ -1,0 +1,60 @@
+---
+id: ISOASTM518182002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/ASTM51818 : 2002 Practice for dosimetry in an electron beam facility
+    for radiation processing at tenergies between 80 and 300 KeV'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/ASTM51818 : 2002 Practice for dosimetry in an electron beam facility
+    for radiation processing at tenergies between 80 and 300 KeV'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-astm51818-2002-practice-for-dosimetry-in-an-electron-beam-facility-for-radiation-processing-at-tenergies-between-80-and-300-kev
+docidentifier:
+- content: ISO/ASTM 51818:2002
+  type: BSI
+  primary: true
+docnumber: '51818'
+date:
+- type: published
+  from: '2002-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO/ASTM 51818

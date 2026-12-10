@@ -1,0 +1,79 @@
+---
+id: BSAU504631991
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tyres and wheels. Rim profiles and dimensions. Motorcycle rims.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for code designated series (diameter codes 4 to 12) rims
+  type: title-main
+- language: en
+  script: Latn
+  content: Tyres and wheels. Rim profiles and dimensions. Motorcycle rims. - Specification
+    for code designated series (diameter codes 4 to 12) rims
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tyres-and-wheels-rim-profiles-and-dimensions-motorcycle-rims-specification-for-code-designated-series-diameter-codes-4-to-12-rims
+docidentifier:
+- content: BS AU 50-4.6.3:1991
+  type: BSI
+  primary: true
+docnumber: '50'
+date:
+- type: published
+  from: '1992-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: BS AU 50-4.6.3

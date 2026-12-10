@@ -1,0 +1,62 @@
+---
+id: ISO179942014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Requirements for the comparison of the relative recovery
+    of microorganisms by two quantitative methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Requirements for the comparison of the relative recovery
+    of microorganisms by two quantitative methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-requirements-for-the-comparison-of-the-relative-recovery-of-microorganisms-by-two-quantitative-methods-1
+docidentifier:
+- content: ISO 17994:2014
+  type: BSI
+  primary: true
+docnumber: '17994'
+date:
+- type: published
+  from: '2014-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 17994

@@ -1,0 +1,60 @@
+---
+id: SAEAS6026A2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Control Unit, Pressure Generating, Manually Operated, Aircraft Hydraulic
+    Brake System
+  type: title-main
+- language: en
+  script: Latn
+  content: Control Unit, Pressure Generating, Manually Operated, Aircraft Hydraulic
+    Brake System
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/control-unit-pressure-generating-manually-operated-aircraft-hydraulic-brake-system
+docidentifier:
+- content: SAE AS 6026A:2013
+  type: BSI
+  primary: true
+docnumber: '6026'
+date:
+- type: published
+  from: '2013-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AS 6026A

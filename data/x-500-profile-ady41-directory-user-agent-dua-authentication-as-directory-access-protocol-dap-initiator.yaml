@@ -1,0 +1,60 @@
+---
+id: CWA138822000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: X.500 profile ADY41. Directory user agent (DUA) authentication as directory
+    access protocol (DAP) initiator
+  type: title-main
+- language: en
+  script: Latn
+  content: X.500 profile ADY41. Directory user agent (DUA) authentication as directory
+    access protocol (DAP) initiator
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/x-500-profile-ady41-directory-user-agent-dua-authentication-as-directory-access-protocol-dap-initiator
+docidentifier:
+- content: CWA 13882:2000
+  type: BSI
+  primary: true
+docnumber: '13882'
+date:
+- type: published
+  from: '2000-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: CWA 13882

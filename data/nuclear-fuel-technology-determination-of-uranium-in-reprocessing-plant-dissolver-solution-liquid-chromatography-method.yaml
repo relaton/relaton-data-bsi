@@ -1,0 +1,60 @@
+---
+id: ISO109812004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear fuel technology. Determination of uranium in reprocessing-plant
+    dissolver solution. Liquid chromatography method
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear fuel technology. Determination of uranium in reprocessing-plant
+    dissolver solution. Liquid chromatography method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-fuel-technology-determination-of-uranium-in-reprocessing-plant-dissolver-solution-liquid-chromatography-method
+docidentifier:
+- content: ISO 10981:2004
+  type: BSI
+  primary: true
+docnumber: '10981'
+date:
+- type: published
+  from: '2004-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 10981

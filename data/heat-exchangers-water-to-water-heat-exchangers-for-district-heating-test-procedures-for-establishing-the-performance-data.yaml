@@ -1,0 +1,76 @@
+---
+id: BSEN11481999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heat exchangers. Water-to-water heat exchangers for district heating. Test
+    procedures for establishing the performance data
+  type: title-main
+- language: en
+  script: Latn
+  content: Heat exchangers. Water-to-water heat exchangers for district heating. Test
+    procedures for establishing the performance data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/heat-exchangers-water-to-water-heat-exchangers-for-district-heating-test-procedures-for-establishing-the-performance-data
+docidentifier:
+- content: BS EN 1148:1999
+  type: BSI
+  primary: true
+docnumber: '1148'
+date:
+- type: published
+  from: '1999-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.10
+    text: Central heating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS EN 1148

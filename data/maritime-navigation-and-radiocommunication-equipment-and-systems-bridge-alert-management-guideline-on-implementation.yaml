@@ -1,0 +1,82 @@
+---
+id: PDIECPAS629232022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems. Bridge
+    alert management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guideline on implementation
+  type: title-main
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems. Bridge
+    alert management - Guideline on implementation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/maritime-navigation-and-radiocommunication-equipment-and-systems-bridge-alert-management-guideline-on-implementation
+docidentifier:
+- content: PD IEC PAS 62923:2022
+  type: BSI
+  primary: true
+docnumber: '62923'
+date:
+- type: published
+  from: '2022-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '47.020'
+    text: Shipbuilding and marine structures in general
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: PD IEC/PAS 62923

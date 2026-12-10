@@ -1,0 +1,67 @@
+---
+id: ISO851412000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8514-1 Micrographics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Alphanumeric Computer Output Microforms
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Quality Control -- Part 1: Characteristics of Test Slide and Test Data'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 8514-1 Micrographics - Alphanumeric Computer Output Microforms - Quality
+    Control - Part 1: Characteristics of Test Slide and Test Data'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8514-1-micrographics-alphanumeric-computer-output-microforms-quality-control-part-1-characteristics-of-test-slide-and-test-data
+docidentifier:
+- content: ISO 8514-1:2000
+  type: BSI
+  primary: true
+docnumber: '8514'
+date:
+- type: published
+  from: '2000-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 8514-1

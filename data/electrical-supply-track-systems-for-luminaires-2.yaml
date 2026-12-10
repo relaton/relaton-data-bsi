@@ -1,0 +1,76 @@
+---
+id: BSENIEC605702003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical supply track systems for luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical supply track systems for luminaires
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-supply-track-systems-for-luminaires-2
+docidentifier:
+- content: BS EN IEC 60570:2003
+  type: BSI
+  primary: true
+docnumber: '60570'
+date:
+- type: published
+  from: '2003-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.20
+    text: Connecting devices
+  - code: 29.140.40
+    text: Luminaires
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN 60570

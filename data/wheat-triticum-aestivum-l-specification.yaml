@@ -1,0 +1,74 @@
+---
+id: BSISO79702000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wheat (Triticum aestivum L.). Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Wheat (Triticum aestivum L.). Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wheat-triticum-aestivum-l-specification
+docidentifier:
+- content: BS ISO 7970:2000
+  type: BSI
+  primary: true
+docnumber: '7970'
+date:
+- type: published
+  from: '2000-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS ISO 7970

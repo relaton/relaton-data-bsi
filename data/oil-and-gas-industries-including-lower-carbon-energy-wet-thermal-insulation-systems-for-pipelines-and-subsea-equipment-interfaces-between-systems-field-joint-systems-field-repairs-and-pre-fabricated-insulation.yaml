@@ -1,0 +1,68 @@
+---
+id: ISO1273632023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Oil and gas industries including lower carbon energy. Wet thermal insulation
+    systems for pipelines and subsea equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interfaces between systems, field joint systems, field repairs and pre-fabricated
+    insulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil and gas industries including lower carbon energy. Wet thermal insulation
+    systems for pipelines and subsea equipment - Interfaces between systems, field
+    joint systems, field repairs and pre-fabricated insulation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/oil-and-gas-industries-including-lower-carbon-energy-wet-thermal-insulation-systems-for-pipelines-and-subsea-equipment-interfaces-between-systems-field-joint-systems-field-repairs-and-pre-fabricated-insulation
+docidentifier:
+- content: ISO 12736-3:2023
+  type: BSI
+  primary: true
+docnumber: '12736'
+date:
+- type: published
+  from: '2023-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 12736-3

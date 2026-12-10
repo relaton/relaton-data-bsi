@@ -1,0 +1,83 @@
+---
+id: BSENIEC60966332023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio frequency and coaxial cable assemblies
+  type: title-intro
+- language: en
+  script: Latn
+  content: Detail specification for semi-flexible cable assemblies (Jumper). Frequency
+    range up to 18 GHz, Type 50‑141 semi-flexible coaxial cable
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio frequency and coaxial cable assemblies - Detail specification for
+    semi-flexible cable assemblies (Jumper). Frequency range up to 18 GHz, Type 50‑141
+    semi-flexible coaxial cable
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radio-frequency-and-coaxial-cable-assemblies-detail-specification-for-semi-flexible-cable-assemblies-jumper-frequency-range-up-to-18-ghz-type-50-141-semi-flexible-coaxial-cable-1
+docidentifier:
+- content: BS EN IEC 60966-3-3:2023
+  type: BSI
+  primary: true
+docnumber: '60966'
+date:
+- type: published
+  from: '2023-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.120.01
+    text: Components and accessories in general
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS EN IEC 60966-3-3

@@ -1,0 +1,62 @@
+---
+id: ISOPAS233072024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Healthcare organization management. Pandemic response. Guidance for managing
+    infected patients with respiratory infectious disease
+  type: title-main
+- language: en
+  script: Latn
+  content: Healthcare organization management. Pandemic response. Guidance for managing
+    infected patients with respiratory infectious disease
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/healthcare-organization-management-pandemic-response-guidance-for-managing-infected-patients-with-respiratory-infectious-disease
+docidentifier:
+- content: ISO/PAS 23307:2024
+  type: BSI
+  primary: true
+docnumber: '23307'
+date:
+- type: published
+  from: '2024-08-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '11.020'
+    text: Medical sciences and health care facilities in general
+  - code: 11.020.01
+    text: Quality and environmental management in health care
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/PAS 23307

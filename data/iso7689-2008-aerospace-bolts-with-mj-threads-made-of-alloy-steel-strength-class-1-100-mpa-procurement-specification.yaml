@@ -1,0 +1,60 @@
+---
+id: ISO76892008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO7689 : 2008 Aerospace. Bolts, with MJ threads, made of alloy steel,
+    strength class 1 100 MPa. Procurement specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO7689 : 2008 Aerospace. Bolts, with MJ threads, made of alloy steel,
+    strength class 1 100 MPa. Procurement specification'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7689-2008-aerospace-bolts-with-mj-threads-made-of-alloy-steel-strength-class-1-100-mpa-procurement-specification
+docidentifier:
+- content: ISO 7689:2008
+  type: BSI
+  primary: true
+docnumber: '7689'
+date:
+- type: published
+  from: '2008-09-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 7689

@@ -1,0 +1,63 @@
+---
+id: ISO727022024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber. Analysis by pyrolytic gas-chromatographic method
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of styrene/butadiene/isoprene ratio
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber. Analysis by pyrolytic gas-chromatographic method - Determination
+    of styrene/butadiene/isoprene ratio
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-analysis-by-pyrolytic-gas-chromatographic-method-determination-of-styrene-butadiene-isoprene-ratio-1
+docidentifier:
+- content: ISO 7270-2:2024
+  type: BSI
+  primary: true
+docnumber: '7270'
+date:
+- type: published
+  from: '2024-05-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 7270-2

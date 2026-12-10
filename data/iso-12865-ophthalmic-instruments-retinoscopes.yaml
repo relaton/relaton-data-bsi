@@ -1,0 +1,62 @@
+---
+id: ISO128652006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 12865 Ophthalmic instruments
+  type: title-intro
+- language: en
+  script: Latn
+  content: Retinoscopes
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 12865 Ophthalmic instruments - Retinoscopes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-12865-ophthalmic-instruments-retinoscopes
+docidentifier:
+- content: ISO 12865:2006
+  type: BSI
+  primary: true
+docnumber: '12865'
+date:
+- type: published
+  from: '2006-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 12865

@@ -1,0 +1,63 @@
+---
+id: SAEMA4029A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ring, Retaining
+  type: title-intro
+- language: en
+  script: Latn
+  content: Internal, Beveled, Tapered, Type Ii, Class 1, Ams 5520, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Ring, Retaining - Internal, Beveled, Tapered, Type Ii, Class 1, Ams 5520,
+    Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ring-retaining-internal-beveled-tapered-type-ii-class-1-ams-5520-metric
+docidentifier:
+- content: SAE MA 4029A:2018
+  type: BSI
+  primary: true
+docnumber: '4029'
+date:
+- type: published
+  from: '2018-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE MA 4029A

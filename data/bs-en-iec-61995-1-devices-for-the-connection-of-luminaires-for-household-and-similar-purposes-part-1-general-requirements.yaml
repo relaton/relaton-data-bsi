@@ -1,0 +1,83 @@
+---
+id: 2330452016DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 61995-1. Devices for the connection of luminaires for household
+    and similar purposes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1. General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 61995-1. Devices for the connection of luminaires for household
+    and similar purposes - Part 1. General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-61995-1-devices-for-the-connection-of-luminaires-for-household-and-similar-purposes-part-1-general-requirements
+docidentifier:
+- content: 23/30452016 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-01-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.20
+    text: Connecting devices
+  - code: '29.140'
+    text: Lamps and related equipment
+  - code: 29.140.40
+    text: Luminaires
+  structuredidentifier:
+  - project_number:
+      content: 23/30452016 DC

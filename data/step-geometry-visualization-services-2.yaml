@@ -1,0 +1,60 @@
+---
+id: ISOTS233012023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: STEP geometry visualization services
+  type: title-main
+- language: en
+  script: Latn
+  content: STEP geometry visualization services
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/step-geometry-visualization-services-2
+docidentifier:
+- content: ISO/TS 23301:2023
+  type: BSI
+  primary: true
+docnumber: '23301'
+date:
+- type: published
+  from: '2023-12-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.080.99
+    text: Other services
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/TS 23301

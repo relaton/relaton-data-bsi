@@ -1,0 +1,60 @@
+---
+id: SAEJ1098_2024082024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tonne Kilometer Per Hour Application
+  type: title-main
+- language: en
+  script: Latn
+  content: Tonne Kilometer Per Hour Application
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tonne-kilometer-per-hour-application
+docidentifier:
+- content: SAE J1098_202408:2024
+  type: BSI
+  primary: true
+docnumber: '1098'
+date:
+- type: published
+  from: '2024-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  - code: 83.160.30
+    text: Tyres for agricultural machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J1098_202408

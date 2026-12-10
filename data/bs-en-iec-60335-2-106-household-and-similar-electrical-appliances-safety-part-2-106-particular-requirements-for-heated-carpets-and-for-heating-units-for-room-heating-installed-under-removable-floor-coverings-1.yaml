@@ -1,0 +1,86 @@
+---
+id: 2430501955DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60335-2-106 Household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-106: Particular requirements for heated carpets and for heating
+    units for room heating installed under removable floor coverings'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN IEC 60335-2-106 Household and similar electrical appliances - Safety
+    - Part 2-106: Particular requirements for heated carpets and for heating units
+    for room heating installed under removable floor coverings'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60335-2-106-household-and-similar-electrical-appliances-safety-part-2-106-particular-requirements-for-heated-carpets-and-for-heating-units-for-room-heating-installed-under-removable-floor-coverings-1
+docidentifier:
+- content: 24/30501955 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-11-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  - code: 97.100.10
+    text: Electric heaters
+  structuredidentifier:
+  - project_number:
+      content: 24/30501955 DC

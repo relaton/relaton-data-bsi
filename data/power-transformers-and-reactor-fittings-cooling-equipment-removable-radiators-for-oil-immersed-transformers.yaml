@@ -1,0 +1,79 @@
+---
+id: BSEN5021662002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power transformers and reactor fittings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cooling equipment. Removable radiators for oil-immersed transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Power transformers and reactor fittings - Cooling equipment. Removable
+    radiators for oil-immersed transformers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/power-transformers-and-reactor-fittings-cooling-equipment-removable-radiators-for-oil-immersed-transformers
+docidentifier:
+- content: BS EN 50216-6:2002
+  type: BSI
+  primary: true
+docnumber: '50216'
+date:
+- type: published
+  from: '2002-03-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 50216-6

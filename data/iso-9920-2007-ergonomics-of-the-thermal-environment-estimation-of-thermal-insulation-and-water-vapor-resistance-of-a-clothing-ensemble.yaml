@@ -1,0 +1,66 @@
+---
+id: ISO99202007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 9920:2007 Ergonomics of the thermal environment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Estimation of thermal insulation and water vapor resistance of a clothing
+    ensemble
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 9920:2007 Ergonomics of the thermal environment - Estimation of thermal
+    insulation and water vapor resistance of a clothing ensemble
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-9920-2007-ergonomics-of-the-thermal-environment-estimation-of-thermal-insulation-and-water-vapor-resistance-of-a-clothing-ensemble
+docidentifier:
+- content: ISO 9920:2007
+  type: BSI
+  primary: true
+docnumber: '9920'
+date:
+- type: published
+  from: '2007-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 9920

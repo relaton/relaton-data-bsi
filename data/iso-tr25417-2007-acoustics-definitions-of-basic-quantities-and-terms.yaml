@@ -1,0 +1,62 @@
+---
+id: ISOTR254172007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TR25417 : 2007 Acoustics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Definitions of basic quantities and terms
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TR25417 : 2007 Acoustics - Definitions of basic quantities and terms'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr25417-2007-acoustics-definitions-of-basic-quantities-and-terms
+docidentifier:
+- content: ISO/TR 25417:2007
+  type: BSI
+  primary: true
+docnumber: '25417'
+date:
+- type: published
+  from: '2007-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/TR 25417

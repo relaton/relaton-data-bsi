@@ -1,0 +1,76 @@
+---
+id: BS80071987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Code of practice for design of concrete structures for retaining aqueous
+    liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for design of concrete structures for retaining aqueous
+    liquids
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/code-of-practice-for-design-of-concrete-structures-for-retaining-aqueous-liquids
+docidentifier:
+- content: BS 8007:1987
+  type: BSI
+  primary: true
+docnumber: '8007'
+date:
+- type: published
+  from: '1987-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: BS 8007

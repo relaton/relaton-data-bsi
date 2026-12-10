@@ -1,0 +1,63 @@
+---
+id: SAEAMS7875F2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Powder, Chromium Carbide Plus Nickel-Chromium Alloy 75Cr3C2 + 25 (80Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 20Cr Alloy)
+  type: title-main
+- language: en
+  script: Latn
+  content: Powder, Chromium Carbide Plus Nickel-Chromium Alloy 75Cr3C2 + 25 (80Ni
+    - 20Cr Alloy)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/powder-chromium-carbide-plus-nickel-chromium-alloy-75cr3c2-25-80ni-20cr-alloy
+docidentifier:
+- content: SAE AMS 7875F:2022
+  type: BSI
+  primary: true
+docnumber: '7875'
+date:
+- type: published
+  from: '2022-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 7875F

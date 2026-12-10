@@ -1,0 +1,69 @@
+---
+id: ISOIEC9594102005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC9594-10 : 2006 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Open Systems Interconnection
+  type: title-main
+- language: en
+  script: Latn
+  content: 'The Directory -- - Part 10: Use of systems management for administration
+    of the Directory'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC9594-10 : 2006 Information technology - Open Systems Interconnection
+    - The Directory - - Part 10: Use of systems management for administration of the
+    Directory'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec9594-10-2006-information-technology-open-systems-interconnection-the-directory-part-10-use-of-systems-management-for-administration-of-the-directory
+docidentifier:
+- content: ISO/IEC 9594-10:2005
+  type: BSI
+  primary: true
+docnumber: '9594'
+date:
+- type: published
+  from: '2005-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/IEC 9594-10

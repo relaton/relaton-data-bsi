@@ -1,0 +1,82 @@
+---
+id: PDIECTR6118939142017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test methods for electrical materials, printed boards and other interconnection
+    structures and assemblies
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test method for thermal conductivity of printed circuit boards for high-brightness
+    LEDs. Guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for electrical materials, printed boards and other interconnection
+    structures and assemblies - Test method for thermal conductivity of printed circuit
+    boards for high-brightness LEDs. Guidelines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-methods-for-electrical-materials-printed-boards-and-other-interconnection-structures-and-assemblies-test-method-for-thermal-conductivity-of-printed-circuit-boards-for-high-brightness-leds-guidelines
+docidentifier:
+- content: PD IEC TR 61189-3-914:2017
+  type: BSI
+  primary: true
+docnumber: '61189'
+date:
+- type: published
+  from: '2017-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: PD IEC/TR 61189-3-914

@@ -1,0 +1,62 @@
+---
+id: ISOTR243322025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation. Blockchain and distributed ledger technology
+    (DLT) in relation to authoritative records, records systems and records management
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation. Blockchain and distributed ledger technology
+    (DLT) in relation to authoritative records, records systems and records management
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-documentation-blockchain-and-distributed-ledger-technology-dlt-in-relation-to-authoritative-records-records-systems-and-records-management-2
+docidentifier:
+- content: ISO/TR 24332:2025
+  type: BSI
+  primary: true
+docnumber: '24332'
+date:
+- type: published
+  from: '2025-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO/TR 24332

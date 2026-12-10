@@ -1,0 +1,58 @@
+---
+id: ISO107892011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space systems. Programme management. Information and documentation management
+  type: title-main
+- language: en
+  script: Latn
+  content: Space systems. Programme management. Information and documentation management
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-systems-programme-management-information-and-documentation-management-1
+docidentifier:
+- content: ISO 10789:2011
+  type: BSI
+  primary: true
+docnumber: '10789'
+date:
+- type: published
+  from: '2011-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 10789

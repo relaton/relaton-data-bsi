@@ -1,0 +1,80 @@
+---
+id: BS156021970
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Circular flanges for pipes, valves and fittings (Class designated)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for steel pipe flanges (nominal sizes ½ in to 24 in). Metric
+    dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Circular flanges for pipes, valves and fittings (Class designated) - Specification
+    for steel pipe flanges (nominal sizes ½ in to 24 in). Metric dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/circular-flanges-for-pipes-valves-and-fittings-class-designated-specification-for-steel-pipe-flanges-nominal-sizes-in-to-24-in-metric-dimensions
+docidentifier:
+- content: BS 1560-2:1970
+  type: BSI
+  primary: true
+docnumber: '1560'
+date:
+- type: published
+  from: '1970-11-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1970'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+  - project_number:
+      origyr: '1970'
+      content: BS 1560-2

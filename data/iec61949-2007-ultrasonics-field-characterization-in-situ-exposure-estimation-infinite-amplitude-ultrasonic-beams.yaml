@@ -1,0 +1,67 @@
+---
+id: IECTS619492007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC61949 : 2007 Ultrasonics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Field Characterization
+  type: title-main
+- language: en
+  script: Latn
+  content: In-situ exposure estimation infinite-amplitude ultrasonic beams
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC61949 : 2007 Ultrasonics - Field Characterization - In-situ exposure
+    estimation infinite-amplitude ultrasonic beams'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec61949-2007-ultrasonics-field-characterization-in-situ-exposure-estimation-infinite-amplitude-ultrasonic-beams
+docidentifier:
+- content: IEC TS 61949:2007
+  type: BSI
+  primary: true
+docnumber: '61949'
+date:
+- type: published
+  from: '2007-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC TS 61949

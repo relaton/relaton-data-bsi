@@ -1,0 +1,65 @@
+---
+id: ISO105B061998Amd12002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO105-B06 Amd1 (09/02) Textiles-Tests for colour fastness
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part B06 Colour fastness and ageing to artificial light at high temperatures
+    : Xenon arc fading lamp test'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO105-B06 Amd1 (09/02) Textiles-Tests for colour fastness - Part B06
+    Colour fastness and ageing to artificial light at high temperatures : Xenon arc
+    fading lamp test'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso105-b06-amd1-09-02-textiles-tests-for-colour-fastness-part-b06-colour-fastness-and-ageing-to-artificial-light-at-high-temperatures-xenon-arc-fading-lamp-test
+docidentifier:
+- content: ISO 105-B06:1998/Amd 1:2002
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '2002-09-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: 1998/Amd 1
+      content: ISO 105-B06

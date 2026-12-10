@@ -1,0 +1,80 @@
+---
+id: BSEN178012002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminium and aluminium alloys. Designation of unalloyed and alloyed aluminium
+    ingots for remelting, master alloys and castings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Numerical designation system
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminium and aluminium alloys. Designation of unalloyed and alloyed aluminium
+    ingots for remelting, master alloys and castings - Numerical designation system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminium-and-aluminium-alloys-designation-of-unalloyed-and-alloyed-aluminium-ingots-for-remelting-master-alloys-and-castings-numerical-designation-system
+docidentifier:
+- content: BS EN 1780-1:2002
+  type: BSI
+  primary: true
+docnumber: '1780'
+date:
+- type: published
+  from: '2002-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.10
+    text: Aluminium products
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 1780-1

@@ -1,0 +1,76 @@
+---
+id: PDCLCTR506192014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidance on how to conduct Round Robin Tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance on how to conduct Round Robin Tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidance-on-how-to-conduct-round-robin-tests
+docidentifier:
+- content: PD CLC/TR 50619:2014
+  type: BSI
+  primary: true
+docnumber: '50619'
+date:
+- type: published
+  from: '2014-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: PD CLC/TR 50619

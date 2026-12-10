@@ -1,0 +1,63 @@
+---
+id: ASTMD585018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for (Analytical Procedure) Determining Transmissivity,
+    Storage Coefficient, and Anisotropy Ratio from a Network of Partially Penetrating
+    Wells
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for (Analytical Procedure) Determining Transmissivity,
+    Storage Coefficient, and Anisotropy Ratio from a Network of Partially Penetrating
+    Wells
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-analytical-procedure-determining-transmissivity-storage-coefficient-and-anisotropy-ratio-from-a-network-of-partially-penetrating-wells
+docidentifier:
+- content: ASTM D5850 - 18
+  type: BSI
+  primary: true
+docnumber: '5850'
+date:
+- type: published
+  from: '2018-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.10
+    text: Water of natural resources
+  - code: 73.100.30
+    text: Equipment for drilling and mine excavation
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5850 - 18

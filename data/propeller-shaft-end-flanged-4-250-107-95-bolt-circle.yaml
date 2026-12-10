@@ -1,0 +1,62 @@
+---
+id: SAEAS880A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Propeller Shaft End
+  type: title-intro
+- language: en
+  script: Latn
+  content: Flanged 4.250 (107.95) Bolt Circle
+  type: title-main
+- language: en
+  script: Latn
+  content: Propeller Shaft End - Flanged 4.250 (107.95) Bolt Circle
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/propeller-shaft-end-flanged-4-250-107-95-bolt-circle
+docidentifier:
+- content: SAE AS 880A:2018
+  type: BSI
+  primary: true
+docnumber: '880'
+date:
+- type: published
+  from: '2018-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 880A

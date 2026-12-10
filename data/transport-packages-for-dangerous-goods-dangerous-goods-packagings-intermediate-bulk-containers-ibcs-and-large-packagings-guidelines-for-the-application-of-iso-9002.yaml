@@ -1,0 +1,64 @@
+---
+id: ISO161062020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transport packages for dangerous goods. Dangerous goods packagings, intermediate
+    bulk containers (IBCs) and large packagings. Guidelines for the application of
+    ISO 9001
+  type: title-main
+- language: en
+  script: Latn
+  content: Transport packages for dangerous goods. Dangerous goods packagings, intermediate
+    bulk containers (IBCs) and large packagings. Guidelines for the application of
+    ISO 9001
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/transport-packages-for-dangerous-goods-dangerous-goods-packagings-intermediate-bulk-containers-ibcs-and-large-packagings-guidelines-for-the-application-of-iso-9002
+docidentifier:
+- content: ISO 16106:2020
+  type: BSI
+  primary: true
+docnumber: '16106'
+date:
+- type: published
+  from: '2020-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.300'
+    text: Protection against dangerous goods
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 16106

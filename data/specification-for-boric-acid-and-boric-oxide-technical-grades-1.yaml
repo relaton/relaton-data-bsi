@@ -1,0 +1,74 @@
+---
+id: BS34761962
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for boric acid and boric oxide, technical grades
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for boric acid and boric oxide, technical grades
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-boric-acid-and-boric-oxide-technical-grades-1
+docidentifier:
+- content: BS 3476:1962
+  type: BSI
+  primary: true
+docnumber: '3476'
+date:
+- type: published
+  from: '1962-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1962'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.060.20
+    text: Oxides
+  structuredidentifier:
+  - project_number:
+      origyr: '1962'
+      content: BS 3476

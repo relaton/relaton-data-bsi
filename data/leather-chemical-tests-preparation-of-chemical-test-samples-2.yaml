@@ -1,0 +1,58 @@
+---
+id: ISO40442017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Leather. Chemical tests. Preparation of chemical test samples
+  type: title-main
+- language: en
+  script: Latn
+  content: Leather. Chemical tests. Preparation of chemical test samples
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/leather-chemical-tests-preparation-of-chemical-test-samples-2
+docidentifier:
+- content: ISO 4044:2017
+  type: BSI
+  primary: true
+docnumber: '4044'
+date:
+- type: published
+  from: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.140.30
+    text: Leather and furs
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 4044

@@ -1,0 +1,59 @@
+---
+id: ASTMUOP56505
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acid Number and Naphthenic Acids by Titration
+  type: title-main
+- language: en
+  script: Latn
+  content: Acid Number and Naphthenic Acids by Titration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acid-number-and-naphthenic-acids-by-titration
+docidentifier:
+- content: ASTM UOP565 - 05
+  type: BSI
+  primary: true
+docnumber: '565'
+date:
+- type: published
+  from: '2005-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.060.01
+    text: Inorganic chemicals in general
+  - code: 71.080.01
+    text: Organic chemicals in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM UOP565 - 05

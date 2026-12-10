@@ -1,0 +1,58 @@
+---
+id: SAEAMS3619E2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Resin, Polyimide, Laminating High Temperature Resistant, 315 °C (599 °F)
+  type: title-main
+- language: en
+  script: Latn
+  content: Resin, Polyimide, Laminating High Temperature Resistant, 315 °C (599 °F)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/resin-polyimide-laminating-high-temperature-resistant-315-c-599-f
+docidentifier:
+- content: SAE AMS 3619E:2016
+  type: BSI
+  primary: true
+docnumber: '3619'
+date:
+- type: published
+  from: '2016-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3619E

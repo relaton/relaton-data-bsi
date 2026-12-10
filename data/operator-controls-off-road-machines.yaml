@@ -1,0 +1,66 @@
+---
+id: SAEJ1814_2020052020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Operator Controls
+  type: title-intro
+- language: en
+  script: Latn
+  content: Off-Road Machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Operator Controls - Off-Road Machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/operator-controls-off-road-machines
+docidentifier:
+- content: SAE J1814_202005:2020
+  type: BSI
+  primary: true
+docnumber: '1814'
+date:
+- type: published
+  from: '1993-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  - code: 43.040.30
+    text: Indicating and control devices
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J1814_202005

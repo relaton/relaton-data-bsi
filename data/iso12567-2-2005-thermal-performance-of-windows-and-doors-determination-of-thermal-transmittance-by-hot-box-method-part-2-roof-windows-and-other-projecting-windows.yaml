@@ -1,0 +1,70 @@
+---
+id: ISO1256722005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO12567-2 : 2005 Thermal performance of windows and doors'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of thermal transmittance by hot box method
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Roof windows and other projecting windows'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO12567-2 : 2005 Thermal performance of windows and doors - Determination
+    of thermal transmittance by hot box method - Part 2: Roof windows and other projecting
+    windows'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso12567-2-2005-thermal-performance-of-windows-and-doors-determination-of-thermal-transmittance-by-hot-box-method-part-2-roof-windows-and-other-projecting-windows
+docidentifier:
+- content: ISO 12567-2:2005
+  type: BSI
+  primary: true
+docnumber: '12567'
+date:
+- type: published
+  from: '2005-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.060.50
+    text: Doors and windows
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 12567-2

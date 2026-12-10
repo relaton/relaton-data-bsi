@@ -1,0 +1,64 @@
+---
+id: ISO2004112022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tritium and carbon-14 activity in gaseous effluents and gas discharges
+    of nuclear installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Sampling of tritium and carbon-14'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Tritium and carbon-14 activity in gaseous effluents and gas discharges
+    of nuclear installations - Part 1: Sampling of tritium and carbon-14'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tritium-and-carbon-14-activity-in-gaseous-effluents-and-gas-discharges-of-nuclear-installations-part-1-sampling-of-tritium-and-carbon-14
+docidentifier:
+- content: ISO 20041-1:2022
+  type: BSI
+  primary: true
+docnumber: '20041'
+date:
+- type: published
+  from: '2022-07-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 20041-1

@@ -1,0 +1,62 @@
+---
+id: SAEJ3213_2023062023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Brake Dynamometer Squeal Noise Test Procedure For Commercial Vehicles With
+    Air Brakes
+  type: title-main
+- language: en
+  script: Latn
+  content: Brake Dynamometer Squeal Noise Test Procedure For Commercial Vehicles With
+    Air Brakes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/brake-dynamometer-squeal-noise-test-procedure-for-commercial-vehicles-with-air-brakes
+docidentifier:
+- content: SAE J3213_202306:2023
+  type: BSI
+  primary: true
+docnumber: '3213'
+date:
+- type: published
+  from: '2023-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J3213_202306

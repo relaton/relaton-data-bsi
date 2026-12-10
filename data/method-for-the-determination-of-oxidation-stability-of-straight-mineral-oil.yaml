@@ -1,0 +1,73 @@
+---
+id: BS53011976
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method for the determination of oxidation stability of straight mineral
+    oil
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for the determination of oxidation stability of straight mineral
+    oil
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/method-for-the-determination-of-oxidation-stability-of-straight-mineral-oil
+docidentifier:
+- content: BS 5301:1976
+  type: BSI
+  primary: true
+docnumber: '5301'
+date:
+- type: published
+  from: '1976-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: BS 5301

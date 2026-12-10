@@ -1,0 +1,65 @@
+---
+id: IEC6009522009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lead-acid starter batteries
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Dimensions of batteries and dimensions and marking of terminals'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Lead-acid starter batteries - Part 2: Dimensions of batteries and dimensions
+    and marking of terminals'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lead-acid-starter-batteries-part-2-dimensions-of-batteries-and-dimensions-and-marking-of-terminals
+docidentifier:
+- content: IEC 60095-2:2009
+  type: BSI
+  primary: true
+docnumber: '60095'
+date:
+- type: published
+  from: '2009-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: IEC 60095-2

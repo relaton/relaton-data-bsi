@@ -1,0 +1,79 @@
+---
+id: BS395851986
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal insulating materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for bonded man-made mineral fibre slabs
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal insulating materials - Specification for bonded man-made mineral
+    fibre slabs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermal-insulating-materials-specification-for-bonded-man-made-mineral-fibre-slabs
+docidentifier:
+- content: BS 3958-5:1986
+  type: BSI
+  primary: true
+docnumber: '3958'
+date:
+- type: published
+  from: '1986-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: BS 3958-5

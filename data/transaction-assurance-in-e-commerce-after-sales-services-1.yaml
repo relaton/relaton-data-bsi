@@ -1,0 +1,58 @@
+---
+id: ISOTR321232024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transaction assurance in E-commerce. After-sales services
+  type: title-main
+- language: en
+  script: Latn
+  content: Transaction assurance in E-commerce. After-sales services
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/transaction-assurance-in-e-commerce-after-sales-services-1
+docidentifier:
+- content: ISO/TR 32123:2024
+  type: BSI
+  primary: true
+docnumber: '32123'
+date:
+- type: published
+  from: '2024-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/TR 32123

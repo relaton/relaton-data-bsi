@@ -1,0 +1,64 @@
+---
+id: SAEMA3399A2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clamp
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tube Support, Spring Clips and PTFE Cushion, Procurement Specification
+    For
+  type: title-main
+- language: en
+  script: Latn
+  content: Clamp - Tube Support, Spring Clips and PTFE Cushion, Procurement Specification
+    For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/clamp-tube-support-spring-clips-and-ptfe-cushion-procurement-specification-for
+docidentifier:
+- content: SAE MA 3399A:2024
+  type: BSI
+  primary: true
+docnumber: '3399'
+date:
+- type: published
+  from: '2024-04-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE MA 3399A

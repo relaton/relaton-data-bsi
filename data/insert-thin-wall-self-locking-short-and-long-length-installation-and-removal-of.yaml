@@ -1,0 +1,64 @@
+---
+id: SAEAS3507C2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insert
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thin Wall, Self-Locking Short And Long Length Installation And Removal
+    Of
+  type: title-main
+- language: en
+  script: Latn
+  content: Insert - Thin Wall, Self-Locking Short And Long Length Installation And
+    Removal Of
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/insert-thin-wall-self-locking-short-and-long-length-installation-and-removal-of
+docidentifier:
+- content: SAE AS 3507C:2019
+  type: BSI
+  primary: true
+docnumber: '3507'
+date:
+- type: published
+  from: '2019-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 3507C

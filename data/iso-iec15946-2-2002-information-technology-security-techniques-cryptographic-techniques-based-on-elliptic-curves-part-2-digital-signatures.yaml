@@ -1,0 +1,69 @@
+---
+id: ISOIEC1594622002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC15946-2 : 2002 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Cryptographic techniques based on elliptic curves -- Part 2:Digital Signatures
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC15946-2 : 2002 Information technology - Security techniques - Cryptographic
+    techniques based on elliptic curves - Part 2:Digital Signatures'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec15946-2-2002-information-technology-security-techniques-cryptographic-techniques-based-on-elliptic-curves-part-2-digital-signatures
+docidentifier:
+- content: ISO/IEC 15946-2:2002
+  type: BSI
+  primary: true
+docnumber: '15946'
+date:
+- type: published
+  from: '2002-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO/IEC 15946-2

@@ -1,0 +1,67 @@
+---
+id: ISO167082006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16708 : 2006 Petroleum and natural gas industries'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pipeline transportation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability-based limit state methods
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO16708 : 2006 Petroleum and natural gas industries - Pipeline transportation
+    systems - Reliability-based limit state methods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16708-2006-petroleum-and-natural-gas-industries-pipeline-transportation-systems-reliability-based-limit-state-methods
+docidentifier:
+- content: ISO 16708:2006
+  type: BSI
+  primary: true
+docnumber: '16708'
+date:
+- type: published
+  from: '2006-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 16708

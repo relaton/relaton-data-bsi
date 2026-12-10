@@ -1,0 +1,67 @@
+---
+id: ISO1221512000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 12215-1 Small craft hull construction
+  type: title-intro
+- language: en
+  script: Latn
+  content: Scantlings
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Materials: thermosetting resins, glass fibre reinforcement,reference laminate"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 12215-1 Small craft hull construction - Scantlings - - Materials:
+    thermosetting resins, glass fibre reinforcement,reference laminate'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-12215-1-small-craft-hull-construction-scantlings-materials-thermosetting-resins-glass-fibre-reinforcement-reference-laminate
+docidentifier:
+- content: ISO 12215-1:2000
+  type: BSI
+  primary: true
+docnumber: '12215'
+date:
+- type: published
+  from: '2000-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 12215-1

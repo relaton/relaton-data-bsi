@@ -1,0 +1,64 @@
+---
+id: ISO15531312004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Industrial manufacturing
+    management data.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Resource information model
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Industrial manufacturing
+    management data. - Resource information model
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-industrial-manufacturing-management-data-resource-information-model
+docidentifier:
+- content: ISO 15531-31:2004
+  type: BSI
+  primary: true
+docnumber: '15531'
+date:
+- type: published
+  from: '2004-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 15531-31

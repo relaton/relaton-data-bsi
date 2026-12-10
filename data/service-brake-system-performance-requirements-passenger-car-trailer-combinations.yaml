@@ -1,0 +1,64 @@
+---
+id: SAEJ135_2013042013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Service Brake System Performance Requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Passenger Car-Trailer Combinations
+  type: title-main
+- language: en
+  script: Latn
+  content: Service Brake System Performance Requirements - Passenger Car-Trailer Combinations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/service-brake-system-performance-requirements-passenger-car-trailer-combinations
+docidentifier:
+- content: SAE J135_201304:2013
+  type: BSI
+  primary: true
+docnumber: '135'
+date:
+- type: published
+  from: '2013-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  - code: '43.100'
+    text: Passenger cars. Caravans and light trailers
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE J135_201304

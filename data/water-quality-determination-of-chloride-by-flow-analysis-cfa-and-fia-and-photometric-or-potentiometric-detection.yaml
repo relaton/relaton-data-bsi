@@ -1,0 +1,76 @@
+---
+id: BSENISO156822001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Determination of chloride by flow analysis (CFA and FIA)
+    and photometric or potentiometric detection
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Determination of chloride by flow analysis (CFA and FIA)
+    and photometric or potentiometric detection
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-chloride-by-flow-analysis-cfa-and-fia-and-photometric-or-potentiometric-detection
+docidentifier:
+- content: BS EN ISO 15682:2001
+  type: BSI
+  primary: true
+docnumber: '15682'
+date:
+- type: published
+  from: '2000-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS EN ISO 15682

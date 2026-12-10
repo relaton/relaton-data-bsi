@@ -1,0 +1,90 @@
+---
+id: 2530540492DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 60364-4-44 Amd.1 Ed.3.0 Amendment 1
+  type: title-intro
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-44: Protection for safety -- Protection against voltage disturbances
+    and electromagnetic disturbances, Clause 443'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Draft BS EN 60364-4-44 Amd.1 Ed.3.0 Amendment 1 - Low-voltage electrical
+    installations - Part 4-44: Protection for safety - Protection against voltage
+    disturbances and electromagnetic disturbances, Clause 443'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-60364-4-44-amd-1-ed-3-0-amendment-1-low-voltage-electrical-installations-part-4-44-protection-for-safety-protection-against-voltage-disturbances-and-electromagnetic-disturbances-clause-443
+docidentifier:
+- content: 25/30540492 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2026-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      content: 25/30540492 DC

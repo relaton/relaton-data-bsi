@@ -1,0 +1,67 @@
+---
+id: IEC61084222017A12024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable trunking systems and cable ducting systems for electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements. Cable trunking systems and cable ducting systems
+    intended for mounting underfloor, flushfloor, or onfloor
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable trunking systems and cable ducting systems for electrical installations
+    - Particular requirements. Cable trunking systems and cable ducting systems intended
+    for mounting underfloor, flushfloor, or onfloor
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cable-trunking-systems-and-cable-ducting-systems-for-electrical-installations-particular-requirements-cable-trunking-systems-and-cable-ducting-systems-intended-for-mounting-underfloor-flushfloor-or-onfloor-1
+docidentifier:
+- content: IEC 61084-2-2:2017+A1:2024
+  type: BSI
+  primary: true
+docnumber: '61084'
+date:
+- type: published
+  from: '2024-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  - code: 29.120.10
+    text: Conduits for electrical purposes
+  structuredidentifier:
+  - project_number:
+      origyr: 2017+A1
+      content: IEC 61084-2-2

@@ -1,0 +1,63 @@
+---
+id: ISO2191922021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Physical device control. Interfaces for automated machine tending
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety and control interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Physical device control. Interfaces for automated machine tending - Safety
+    and control interface
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/physical-device-control-interfaces-for-automated-machine-tending-safety-and-control-interface-1
+docidentifier:
+- content: ISO 21919-2:2021
+  type: BSI
+  primary: true
+docnumber: '21919'
+date:
+- type: published
+  from: '2021-06-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 21919-2

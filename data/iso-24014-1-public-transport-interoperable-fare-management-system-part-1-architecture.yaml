@@ -1,0 +1,69 @@
+---
+id: ISO2401412007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 24014-1 Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperable fare management system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Architecture'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 24014-1 Public transport - Interoperable fare management system -
+    Part 1: Architecture'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-24014-1-public-transport-interoperable-fare-management-system-part-1-architecture
+docidentifier:
+- content: ISO 24014-1:2007
+  type: BSI
+  primary: true
+docnumber: '24014'
+date:
+- type: published
+  from: '2007-06-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 24014-1

@@ -1,0 +1,81 @@
+---
+id: BS82262004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terminal markings for electrical machinery and apparatus
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lead colours for rotating electrical machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminal markings for electrical machinery and apparatus - Lead colours
+    for rotating electrical machinery
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/terminal-markings-for-electrical-machinery-and-apparatus-lead-colours-for-rotating-electrical-machinery
+docidentifier:
+- content: BS 822-6:2004
+  type: BSI
+  primary: true
+docnumber: '822'
+date:
+- type: published
+  from: '2004-04-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.070'
+    text: Colour coding
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS 822-6

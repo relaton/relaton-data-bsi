@@ -1,0 +1,57 @@
+---
+id: ASMEB89172009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Performance Standard for Steel Measuring Tapes
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance Standard for Steel Measuring Tapes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/performance-standard-for-steel-measuring-tapes
+docidentifier:
+- content: ASME B89.1.7-2009
+  type: BSI
+  primary: true
+docnumber: '89'
+date:
+- type: published
+  from: '2009-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B89.1.7-2009

@@ -1,0 +1,59 @@
+---
+id: ASTMD907152023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Terminology of Adhesives
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Terminology of Adhesives
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-terminology-of-adhesives-1
+docidentifier:
+- content: ASTM D907 - 15(2023)
+  type: BSI
+  primary: true
+docnumber: '907'
+date:
+- type: published
+  from: '2023-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.83
+    text: Rubber and plastics industries (Vocabularies)
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+  - project_number:
+      content: ASTM D907 - 15(2023)

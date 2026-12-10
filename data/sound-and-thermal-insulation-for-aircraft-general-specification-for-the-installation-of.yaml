@@ -1,0 +1,60 @@
+---
+id: SAEAS6144A2011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sound And Thermal Insulation For Aircraft, General Specification For The
+    Installation Of
+  type: title-main
+- language: en
+  script: Latn
+  content: Sound And Thermal Insulation For Aircraft, General Specification For The
+    Installation Of
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sound-and-thermal-insulation-for-aircraft-general-specification-for-the-installation-of
+docidentifier:
+- content: SAE AS 6144A:2011
+  type: BSI
+  primary: true
+docnumber: '6144'
+date:
+- type: published
+  from: '2011-10-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE AS 6144A

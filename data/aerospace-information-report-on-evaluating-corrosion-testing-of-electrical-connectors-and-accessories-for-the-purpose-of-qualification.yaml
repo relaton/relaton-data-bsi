@@ -1,0 +1,60 @@
+---
+id: SAEAIR4789B2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace Information Report On Evaluating Corrosion Testing Of Electrical
+    Connectors And Accessories For The Purpose Of Qualification
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace Information Report On Evaluating Corrosion Testing Of Electrical
+    Connectors And Accessories For The Purpose Of Qualification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-information-report-on-evaluating-corrosion-testing-of-electrical-connectors-and-accessories-for-the-purpose-of-qualification
+docidentifier:
+- content: SAE AIR 4789B:2021
+  type: BSI
+  primary: true
+docnumber: '4789'
+date:
+- type: published
+  from: '2021-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AIR 4789B

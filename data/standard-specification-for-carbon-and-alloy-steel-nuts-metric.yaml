@@ -1,0 +1,59 @@
+---
+id: ASTMA563M072013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Carbon and Alloy Steel Nuts (Metric)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Carbon and Alloy Steel Nuts (Metric)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-carbon-and-alloy-steel-nuts-metric
+docidentifier:
+- content: ASTM A563M - 07(2013)
+  type: BSI
+  primary: true
+docnumber: '563'
+date:
+- type: published
+  from: '2013-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      content: ASTM A563M - 07(2013)

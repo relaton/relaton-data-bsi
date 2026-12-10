@@ -1,0 +1,80 @@
+---
+id: 1930357467DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS IEC 62899-201-2. Printed electronics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 201-2. Materials. Evaluation method of stretchable substrates
+  type: title-main
+- language: en
+  script: Latn
+  content: BS IEC 62899-201-2. Printed electronics - Part 201-2. Materials. Evaluation
+    method of stretchable substrates
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iec-62899-201-2-printed-electronics-part-201-2-materials-evaluation-method-of-stretchable-substrates
+docidentifier:
+- content: 19/30357467 DC
+  type: BSI
+  primary: true
+docnumber: '19'
+date:
+- type: published
+  from: '2019-05-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.035.01
+    text: Insulating materials in general
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - project_number:
+      content: 19/30357467 DC

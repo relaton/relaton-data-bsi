@@ -1,0 +1,76 @@
+---
+id: PAS2022019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sharing economy. Operation of an online platform. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Sharing economy. Operation of an online platform. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sharing-economy-operation-of-an-online-platform-specification
+docidentifier:
+- content: PAS 202:2019
+  type: BSI
+  primary: true
+docnumber: '202'
+date:
+- type: published
+  from: '2019-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 03.080.01
+    text: Services in general
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: PAS 202

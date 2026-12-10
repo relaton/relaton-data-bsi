@@ -1,0 +1,78 @@
+---
+id: BSEN504652015A12019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas appliances. Combined heat and power appliance of nominal heat input
+    inferior or equal to 70 kW
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas appliances. Combined heat and power appliance of nominal heat input
+    inferior or equal to 70 kW
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-appliances-combined-heat-and-power-appliance-of-nominal-heat-input-inferior-or-equal-to-70-kw
+docidentifier:
+- content: BS EN 50465:2015+A1:2019
+  type: BSI
+  primary: true
+docnumber: '50465'
+date:
+- type: published
+  from: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  - code: 97.100.20
+    text: Gas heaters
+  structuredidentifier:
+  - project_number:
+      origyr: 2015+A1
+      content: BS EN 50465

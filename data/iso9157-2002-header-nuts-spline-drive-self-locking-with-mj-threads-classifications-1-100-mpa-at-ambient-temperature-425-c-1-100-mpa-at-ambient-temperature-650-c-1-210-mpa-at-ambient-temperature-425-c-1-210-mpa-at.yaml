@@ -1,0 +1,62 @@
+---
+id: ISO91572002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Aerospace. Nuts, spline-drive, selflocking, with MJ threads, classifications:
+    1 100 MPa (at ambient temperature)/425 °C, 1 100 MPa (at ambient temperature)/650
+    °C, 1 210 MPa (at ambient temperature)/425 °C, 1 210 MPa (at ambient…'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Aerospace. Nuts, spline-drive, selflocking, with MJ threads, classifications:
+    1 100 MPa (at ambient temperature)/425 °C, 1 100 MPa (at ambient temperature)/650
+    °C, 1 210 MPa (at ambient temperature)/425 °C, 1 210 MPa (at ambient…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9157-2002-header-nuts-spline-drive-self-locking-with-mj-threads-classifications-1-100-mpa-at-ambient-temperature-425-c-1-100-mpa-at-ambient-temperature-650-c-1-210-mpa-at-ambient-temperature-425-c-1-210-mpa-at
+docidentifier:
+- content: ISO 9157:2002
+  type: BSI
+  primary: true
+docnumber: '9157'
+date:
+- type: published
+  from: '2002-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 9157

@@ -1,0 +1,65 @@
+---
+id: ISO107901999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 10790 Measurement of fluid flow in closed conduits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidance to the selection, installation and use of Coriolis meters (mass
+    flow, density and volume flow measurements)
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 10790 Measurement of fluid flow in closed conduits - Guidance to the
+    selection, installation and use of Coriolis meters (mass flow, density and volume
+    flow measurements)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-10790-measurement-of-fluid-flow-in-closed-conduits-guidance-to-the-selection-installation-and-use-of-coriolis-meters-mass-flow-density-and-volume-flow-measurements
+docidentifier:
+- content: ISO 10790:1999
+  type: BSI
+  primary: true
+docnumber: '10790'
+date:
+- type: published
+  from: '1999-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 10790

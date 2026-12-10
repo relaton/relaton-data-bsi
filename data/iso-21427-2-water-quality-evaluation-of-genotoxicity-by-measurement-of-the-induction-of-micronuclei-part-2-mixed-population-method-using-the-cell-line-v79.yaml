@@ -1,0 +1,65 @@
+---
+id: ISO2142722006COR12009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 21427-2 Water quality. Evaluation of genotoxicity by measurement of
+    the induction of micronuclei
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2. Mixed population method using the cell line V79
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 21427-2 Water quality. Evaluation of genotoxicity by measurement of
+    the induction of micronuclei - Part 2. Mixed population method using the cell
+    line V79
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-21427-2-water-quality-evaluation-of-genotoxicity-by-measurement-of-the-induction-of-micronuclei-part-2-mixed-population-method-using-the-cell-line-v79
+docidentifier:
+- content: ISO 21427-2:2006/COR 1:2009
+  type: BSI
+  primary: true
+docnumber: '21427'
+date:
+- type: published
+  from: '2009-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: 2006/COR 1
+      content: ISO 21427-2

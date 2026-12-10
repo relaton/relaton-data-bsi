@@ -1,0 +1,67 @@
+---
+id: ISOTS21219102016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Traffic and travel information (TTI) via
+    transport protocol experts group, generation 2 (TPEG2)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conditional access information (TPEG2-CAI)
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Traffic and travel information (TTI) via
+    transport protocol experts group, generation 2 (TPEG2) - Conditional access information
+    (TPEG2-CAI)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-traffic-and-travel-information-tti-via-transport-protocol-experts-group-generation-2-tpeg2-conditional-access-information-tpeg2-cai-2
+docidentifier:
+- content: ISO/TS 21219-10:2016
+  type: BSI
+  primary: true
+docnumber: '21219'
+date:
+- type: published
+  from: '2016-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO/TS 21219-10

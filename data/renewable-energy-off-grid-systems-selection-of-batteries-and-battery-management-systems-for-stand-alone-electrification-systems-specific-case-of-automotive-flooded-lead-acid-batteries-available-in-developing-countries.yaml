@@ -1,0 +1,88 @@
+---
+id: PDIECTS622573412026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Renewable energy off-grid systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Selection of batteries and battery management systems for stand alone electrification
+    systems. Specific case of automotive flooded lead-acid batteries available in
+    developing countries
+  type: title-main
+- language: en
+  script: Latn
+  content: Renewable energy off-grid systems - Selection of batteries and battery
+    management systems for stand alone electrification systems. Specific case of automotive
+    flooded lead-acid batteries available in developing countries
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/renewable-energy-off-grid-systems-selection-of-batteries-and-battery-management-systems-for-stand-alone-electrification-systems-specific-case-of-automotive-flooded-lead-acid-batteries-available-in-developing-countries
+docidentifier:
+- content: PD IEC TS 62257-341:2026
+  type: BSI
+  primary: true
+docnumber: '62257'
+date:
+- type: published
+  from: '2026-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '27.160'
+    text: Solar energy engineering
+  - code: '27.180'
+    text: Wind turbine energy systems
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: PD IEC TS 62257-341

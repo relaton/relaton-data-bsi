@@ -1,0 +1,83 @@
+---
+id: BSISOIEC24730212012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Real time locating systems (RTLS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Direct Sequence Spread Spectrum (DSSS) 2,4 GHz air interface protocol:
+    Transmitters operating with a single spread code and employing a DBPSK data encoding
+    and BPSK spreading scheme'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Real time locating systems (RTLS) - Direct Sequence
+    Spread Spectrum (DSSS) 2,4 GHz air interface protocol: Transmitters operating
+    with a single spread code and employing a DBPSK data encoding and BPSK spreading
+    scheme'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-real-time-locating-systems-rtls-direct-sequence-spread-spectrum-dsss-2-4-ghz-air-interface-protocol-transmitters-operating-with-a-single-spread-code-and-employing-a-dbpsk-data-encoding-and-bpsk-spreading-scheme
+docidentifier:
+- content: BS ISO/IEC 24730-21:2012
+  type: BSI
+  primary: true
+docnumber: '24730'
+date:
+- type: published
+  from: '2012-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS ISO/IEC 24730-21

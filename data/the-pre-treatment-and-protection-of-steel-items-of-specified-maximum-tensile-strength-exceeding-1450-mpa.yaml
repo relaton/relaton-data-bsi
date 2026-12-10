@@ -1,0 +1,62 @@
+---
+id: SAEAMS03_4A2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Pre-Treatment and Protection of Steel Items of Specified Maximum Tensile
+    Strength Exceeding 1450 MPa
+  type: title-main
+- language: en
+  script: Latn
+  content: The Pre-Treatment and Protection of Steel Items of Specified Maximum Tensile
+    Strength Exceeding 1450 MPa
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/the-pre-treatment-and-protection-of-steel-items-of-specified-maximum-tensile-strength-exceeding-1450-mpa
+docidentifier:
+- content: SAE AMS 03_4A:2017
+  type: BSI
+  primary: true
+docnumber: '03'
+date:
+- type: published
+  from: '2017-03-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.10
+    text: Surface preparation
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 03_4A

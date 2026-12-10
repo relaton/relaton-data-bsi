@@ -1,0 +1,66 @@
+---
+id: ISOIECTR1979532007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IECTR19795-3 : 2007 Information technology. Biometric performance
+    testing and reporting'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 3. Modality-specific testing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IECTR19795-3 : 2007 Information technology. Biometric performance
+    testing and reporting - Part 3. Modality-specific testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iectr19795-3-2007-information-technology-biometric-performance-testing-and-reporting-part-3-modality-specific-testing
+docidentifier:
+- content: ISO/IEC TR 19795-3:2007
+  type: BSI
+  primary: true
+docnumber: '19795'
+date:
+- type: published
+  from: '2007-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/IEC TR 19795-3

@@ -1,0 +1,64 @@
+---
+id: ISO1229722018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rolling bearings. Cylindrical rollers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Boundary dimensions, geometrical product specifications (GPS) and tolerance
+    values for ceramic rollers
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings. Cylindrical rollers - Boundary dimensions, geometrical
+    product specifications (GPS) and tolerance values for ceramic rollers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rolling-bearings-cylindrical-rollers-boundary-dimensions-geometrical-product-specifications-gps-and-tolerance-values-for-ceramic-rollers-1
+docidentifier:
+- content: ISO 12297-2:2018
+  type: BSI
+  primary: true
+docnumber: '12297'
+date:
+- type: published
+  from: '2018-03-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 12297-2

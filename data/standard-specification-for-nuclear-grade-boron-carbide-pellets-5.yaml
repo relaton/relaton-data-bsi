@@ -1,0 +1,59 @@
+---
+id: ASTMC75124
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Nuclear-Grade Boron Carbide Pellets
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Nuclear-Grade Boron Carbide Pellets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-nuclear-grade-boron-carbide-pellets-5
+docidentifier:
+- content: ASTM C751 - 24
+  type: BSI
+  primary: true
+docnumber: '751'
+date:
+- type: published
+  from: '2024-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+  - project_number:
+      content: ASTM C751 - 24

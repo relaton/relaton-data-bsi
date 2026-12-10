@@ -1,0 +1,69 @@
+---
+id: ISOTR1169611999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO TR 11696-1 Reaction to fire tests
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide to use of reaction to fire test results
+  type: title-main
+- language: en
+  script: Latn
+  content: Application of test results to predict fire performance of internal linings
+    and other building products
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO TR 11696-1 Reaction to fire tests - Guide to use of reaction to fire
+    test results - Application of test results to predict fire performance of internal
+    linings and other building products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr-11696-1-reaction-to-fire-tests-guide-to-use-of-reaction-to-fire-test-results-application-of-test-results-to-predict-fire-performance-of-internal-linings-and-other-building-products
+docidentifier:
+- content: ISO/TR 11696-1:1999
+  type: BSI
+  primary: true
+docnumber: '11696'
+date:
+- type: published
+  from: '1999-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/TR 11696-1

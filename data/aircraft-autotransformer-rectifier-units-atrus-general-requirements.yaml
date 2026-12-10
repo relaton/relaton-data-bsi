@@ -1,0 +1,58 @@
+---
+id: ISO240712022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft. Autotransformer Rectifier Units (ATRUs). General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft. Autotransformer Rectifier Units (ATRUs). General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-autotransformer-rectifier-units-atrus-general-requirements
+docidentifier:
+- content: ISO 24071:2022
+  type: BSI
+  primary: true
+docnumber: '24071'
+date:
+- type: published
+  from: '2022-08-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 24071

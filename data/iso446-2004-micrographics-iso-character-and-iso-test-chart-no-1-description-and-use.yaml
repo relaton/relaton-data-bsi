@@ -1,0 +1,67 @@
+---
+id: ISO4462004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO446 : 2004 Micrographics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: ISO character and ISO test chart No 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Description and use
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO446 : 2004 Micrographics - ISO character and ISO test chart No 1 -
+    Description and use'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso446-2004-micrographics-iso-character-and-iso-test-chart-no-1-description-and-use
+docidentifier:
+- content: ISO 446:2004
+  type: BSI
+  primary: true
+docnumber: '446'
+date:
+- type: published
+  from: '2004-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 446

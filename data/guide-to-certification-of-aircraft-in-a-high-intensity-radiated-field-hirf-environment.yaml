@@ -1,0 +1,60 @@
+---
+id: SAEARP5583A2010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide To Certification Of Aircraft In A High-Intensity Radiated Field (Hirf)
+    Environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide To Certification Of Aircraft In A High-Intensity Radiated Field (Hirf)
+    Environment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guide-to-certification-of-aircraft-in-a-high-intensity-radiated-field-hirf-environment
+docidentifier:
+- content: SAE ARP 5583A:2010
+  type: BSI
+  primary: true
+docnumber: '5583'
+date:
+- type: published
+  from: '2010-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: SAE ARP 5583A

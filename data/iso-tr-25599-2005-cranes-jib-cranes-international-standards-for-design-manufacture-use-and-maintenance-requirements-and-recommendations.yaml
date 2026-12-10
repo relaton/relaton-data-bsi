@@ -1,0 +1,64 @@
+---
+id: ISOTR255992005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TR 25599 : 2005 Cranes-Jib cranes'
+  type: title-intro
+- language: en
+  script: Latn
+  content: International standards for design, manufacture, use and maintenance requirements
+    and recommendations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TR 25599 : 2005 Cranes-Jib cranes - International standards for design,
+    manufacture, use and maintenance requirements and recommendations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr-25599-2005-cranes-jib-cranes-international-standards-for-design-manufacture-use-and-maintenance-requirements-and-recommendations
+docidentifier:
+- content: ISO/TR 25599:2005
+  type: BSI
+  primary: true
+docnumber: '25599'
+date:
+- type: published
+  from: '2005-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/TR 25599

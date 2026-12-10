@@ -1,0 +1,58 @@
+---
+id: SAEARP680C2005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Universal Turnover Build-Up Stand Series For Propulsion Units And/Or Components
+  type: title-main
+- language: en
+  script: Latn
+  content: Universal Turnover Build-Up Stand Series For Propulsion Units And/Or Components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/universal-turnover-build-up-stand-series-for-propulsion-units-and-or-components
+docidentifier:
+- content: SAE ARP 680C:2005
+  type: BSI
+  primary: true
+docnumber: '680'
+date:
+- type: published
+  from: '2005-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: SAE ARP 680C

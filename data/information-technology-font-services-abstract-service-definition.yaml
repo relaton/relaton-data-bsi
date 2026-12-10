@@ -1,0 +1,58 @@
+---
+id: ISOIECTR154132001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Font services. Abstract Service Definition
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Font services. Abstract Service Definition
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-font-services-abstract-service-definition
+docidentifier:
+- content: ISO/IEC TR 15413:2001
+  type: BSI
+  primary: true
+docnumber: '15413'
+date:
+- type: published
+  from: '2001-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO/IEC TR 15413

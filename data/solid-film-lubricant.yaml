@@ -1,0 +1,58 @@
+---
+id: SAEAS6449C2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid Film Lubricant
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid Film Lubricant
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/solid-film-lubricant
+docidentifier:
+- content: SAE AS 6449C:2017
+  type: BSI
+  primary: true
+docnumber: '6449'
+date:
+- type: published
+  from: '2017-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS 6449C

@@ -1,0 +1,78 @@
+---
+id: BSHR61972
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for nickel-chromium-iron-molybdenum-cobalt-tungsten heat-resisting
+    alloy billets, bars, forgings and parts (nickel base, Cr 21.7, Fe 18.5, Mo 9,
+    Co 1.5, W 0.6)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for nickel-chromium-iron-molybdenum-cobalt-tungsten heat-resisting
+    alloy billets, bars, forgings and parts (nickel base, Cr 21.7, Fe 18.5, Mo 9,
+    Co 1.5, W 0.6)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-nickel-chromium-iron-molybdenum-cobalt-tungsten-heat-resisting-alloy-billets-bars-forgings-and-parts-nickel-base-cr-21-7-fe-18-5-mo-9-co-1-5-w-0-7
+docidentifier:
+- content: BS HR 6:1972
+  type: BSI
+  primary: true
+docnumber: '6'
+date:
+- type: published
+  from: '1972-10-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1972'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1972'
+      content: BS HR 6

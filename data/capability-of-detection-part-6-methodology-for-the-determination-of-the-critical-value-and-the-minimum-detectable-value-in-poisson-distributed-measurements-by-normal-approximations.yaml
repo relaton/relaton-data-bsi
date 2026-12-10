@@ -1,0 +1,66 @@
+---
+id: ISO1184362025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Capability of detection
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 6: Methodology for the determination of the critical value and the minimum detectable value in Poisson distributed measurements by normal approximations"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Capability of detection — - Part 6: Methodology for the determination
+    of the critical value and the minimum detectable value in Poisson distributed
+    measurements by normal approximations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/capability-of-detection-part-6-methodology-for-the-determination-of-the-critical-value-and-the-minimum-detectable-value-in-poisson-distributed-measurements-by-normal-approximations
+docidentifier:
+- content: ISO 11843-6:2025
+  type: BSI
+  primary: true
+docnumber: '11843'
+date:
+- type: published
+  from: '2025-10-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 11843-6

@@ -1,0 +1,58 @@
+---
+id: SAEAS6302A2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transmitter, Pressure, Fuel, 0-600 Psi
+  type: title-main
+- language: en
+  script: Latn
+  content: Transmitter, Pressure, Fuel, 0-600 Psi
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/transmitter-pressure-fuel-0-600-psi
+docidentifier:
+- content: SAE AS 6302A:2016
+  type: BSI
+  primary: true
+docnumber: '6302'
+date:
+- type: published
+  from: '2016-10-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AS 6302A

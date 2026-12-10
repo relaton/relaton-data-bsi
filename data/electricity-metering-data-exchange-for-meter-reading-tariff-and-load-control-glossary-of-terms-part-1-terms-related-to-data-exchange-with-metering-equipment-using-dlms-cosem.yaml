@@ -1,0 +1,67 @@
+---
+id: IECTR6205112004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering. Data exchange for meter reading, tariff and load
+    control. Glossary of terms
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Terms related to data exchange with metering equipment using DLMS/COSEM'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electricity metering. Data exchange for meter reading, tariff and load
+    control. Glossary of terms - Part 1: Terms related to data exchange with metering
+    equipment using DLMS/COSEM'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electricity-metering-data-exchange-for-meter-reading-tariff-and-load-control-glossary-of-terms-part-1-terms-related-to-data-exchange-with-metering-equipment-using-dlms-cosem
+docidentifier:
+- content: IEC TR 62051-1:2004
+  type: BSI
+  primary: true
+docnumber: '62051'
+date:
+- type: published
+  from: '2004-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: IEC TR 62051-1

@@ -1,0 +1,79 @@
+---
+id: 2130440313DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 15493 AMD11. Plastics piping systems for industrial applications.
+    Acrylonitrile-butadiene-styrene (ABS), unplasticized poly(vinyl chloride) (PVC-U)
+    and chlorinated poly(vinyl chloride) (PVC-C). Specifications for components and
+    the…
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 15493 AMD11. Plastics piping systems for industrial applications.
+    Acrylonitrile-butadiene-styrene (ABS), unplasticized poly(vinyl chloride) (PVC-U)
+    and chlorinated poly(vinyl chloride) (PVC-C). Specifications for components and
+    the…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-15493-amd11-plastics-piping-systems-for-industrial-applications-acrylonitrile-butadiene-styrene-abs-unplasticized-polyvinyl-chloride-pvc-u-and-chlorinated-polyvinyl-chloride-pvc-c-specifications-for-components-and-the
+docidentifier:
+- content: 21/30440313 DC
+  type: BSI
+  primary: true
+docnumber: '21'
+date:
+- type: published
+  from: '2021-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.01
+    text: Pipeline components and pipelines in general
+  structuredidentifier:
+  - project_number:
+      content: 21/30440313 DC

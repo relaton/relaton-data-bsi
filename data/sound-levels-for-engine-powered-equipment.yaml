@@ -1,0 +1,58 @@
+---
+id: SAEJ952A_1969011969
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sound Levels For Engine Powered Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Sound Levels For Engine Powered Equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sound-levels-for-engine-powered-equipment
+docidentifier:
+- content: SAE J952A_196901:1969
+  type: BSI
+  primary: true
+docnumber: '952'
+date:
+- type: published
+  from: '1992-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '1969'
+      content: SAE J952A_196901

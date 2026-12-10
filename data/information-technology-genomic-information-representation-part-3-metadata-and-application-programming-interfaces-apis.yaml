@@ -1,0 +1,63 @@
+---
+id: ISOIEC2309232022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Genomic information representation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Metadata and application programming interfaces (APIs)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Genomic information representation - Part 3: Metadata
+    and application programming interfaces (APIs)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-genomic-information-representation-part-3-metadata-and-application-programming-interfaces-apis
+docidentifier:
+- content: ISO/IEC 23092-3:2022
+  type: BSI
+  primary: true
+docnumber: '23092'
+date:
+- type: published
+  from: '2022-10-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.99
+    text: Other standards related to information coding
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO/IEC 23092-3

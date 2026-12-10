@@ -1,0 +1,83 @@
+---
+id: 2630503318DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 17846 Welding and allied processes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Health and safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Wordless product safety labels for equipment and consumables used in arc
+    welding and cutting
+  type: title-part
+- language: en
+  script: Latn
+  content: BS ISO 17846 Welding and allied processes — Health and safety — Wordless
+    product safety labels for equipment and consumables used in arc welding and cutting
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-17846-welding-and-allied-processes-health-and-safety-wordless-product-safety-labels-for-equipment-and-consumables-used-in-arc-welding-and-cutting
+docidentifier:
+- content: 26/30503318 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+  - project_number:
+      content: 26/30503318 DC

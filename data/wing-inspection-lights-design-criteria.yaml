@@ -1,0 +1,62 @@
+---
+id: SAEARP4087D2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wing Inspection Lights
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design Criteria
+  type: title-main
+- language: en
+  script: Latn
+  content: Wing Inspection Lights - Design Criteria
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wing-inspection-lights-design-criteria
+docidentifier:
+- content: SAE ARP 4087D:2023
+  type: BSI
+  primary: true
+docnumber: '4087'
+date:
+- type: published
+  from: '2023-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE ARP 4087D

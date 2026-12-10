@@ -1,0 +1,74 @@
+---
+id: DD381974
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recommendations for cast materials for use in the pump industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Recommendations for cast materials for use in the pump industry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/recommendations-for-cast-materials-for-use-in-the-pump-industry
+docidentifier:
+- content: DD 38:1974
+  type: BSI
+  primary: true
+docnumber: '38'
+date:
+- type: published
+  from: '1974-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1974'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.40
+    text: Metal fittings
+  structuredidentifier:
+  - project_number:
+      origyr: '1974'
+      content: DD 38

@@ -1,0 +1,69 @@
+---
+id: SAEAMS5808D2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion- And Heat-Resistant, Welding Wire 19Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 13Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 2.5Mo High Ferrite Grade, Trace Element Controlled
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Corrosion- And Heat-Resistant, Welding Wire 19Cr - 13Ni - 2.5Mo
+    High Ferrite Grade, Trace Element Controlled
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-and-heat-resistant-welding-wire-19cr-13ni-2-5mo-high-ferrite-grade-trace-element-controlled
+docidentifier:
+- content: SAE AMS 5808D:2022
+  type: BSI
+  primary: true
+docnumber: '5808'
+date:
+- type: published
+  from: '2022-11-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 5808D

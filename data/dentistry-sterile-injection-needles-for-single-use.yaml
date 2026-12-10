@@ -1,0 +1,76 @@
+---
+id: BSENISO78852010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry. Sterile injection needles for single use
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry. Sterile injection needles for single use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dentistry-sterile-injection-needles-for-single-use
+docidentifier:
+- content: BS EN ISO 7885:2010
+  type: BSI
+  primary: true
+docnumber: '7885'
+date:
+- type: published
+  from: '2010-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.25
+    text: Syringes, needles and catheters
+  - code: 11.060.20
+    text: Dental equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN ISO 7885

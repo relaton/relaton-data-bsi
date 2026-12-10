@@ -1,0 +1,60 @@
+---
+id: ISO163872014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Effects of contaminants on Enchytraeidae (Enchytraeus sp.).
+    Determination of effects on reproduction
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Effects of contaminants on Enchytraeidae (Enchytraeus sp.).
+    Determination of effects on reproduction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-effects-of-contaminants-on-enchytraeidae-enchytraeus-sp-determination-of-effects-on-reproduction-3
+docidentifier:
+- content: ISO 16387:2014
+  type: BSI
+  primary: true
+docnumber: '16387'
+date:
+- type: published
+  from: '2014-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.30
+    text: Biological properties of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 16387

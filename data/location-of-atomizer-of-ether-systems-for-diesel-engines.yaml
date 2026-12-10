@@ -1,0 +1,58 @@
+---
+id: SAEJ2079_2011102011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Location Of Atomizer Of Ether Systems For Diesel Engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Location Of Atomizer Of Ether Systems For Diesel Engines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/location-of-atomizer-of-ether-systems-for-diesel-engines
+docidentifier:
+- content: SAE J2079_201110:2011
+  type: BSI
+  primary: true
+docnumber: '2079'
+date:
+- type: published
+  from: '1992-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J2079_201110

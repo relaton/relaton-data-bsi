@@ -1,0 +1,62 @@
+---
+id: ISO100062003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10006 : 2003 Quality management systems- Guidelines for quality management
+    in projects'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO10006 : 2003 Quality management systems- Guidelines for quality management
+    in projects'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10006-2003-quality-management-systems-guidelines-for-quality-management-in-projects
+docidentifier:
+- content: ISO 10006:2003
+  type: BSI
+  primary: true
+docnumber: '10006'
+date:
+- type: published
+  from: '2003-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 10006

@@ -1,0 +1,55 @@
+---
+id: SAEJ446_1984061984
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Preferred Thicknesses For Uncoated Flat Metals (Thru 12 Mm)
+  type: title-main
+- language: en
+  script: Latn
+  content: Preferred Thicknesses For Uncoated Flat Metals (Thru 12 Mm)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/preferred-thicknesses-for-uncoated-flat-metals-thru-12-mm
+docidentifier:
+- content: SAE J446_198406:1984
+  type: BSI
+  primary: true
+docnumber: '446'
+date:
+- type: published
+  from: '1984-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1984'
+      content: SAE J446_198406

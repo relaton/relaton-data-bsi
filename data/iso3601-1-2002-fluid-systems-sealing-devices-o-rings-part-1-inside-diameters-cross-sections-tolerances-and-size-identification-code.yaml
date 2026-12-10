@@ -1,0 +1,66 @@
+---
+id: ISO360112002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3601-1 : 2002 Fluid systems- Sealing devices- O-rings'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Inside diameters, cross-sections tolerances and size identification
+    code'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO3601-1 : 2002 Fluid systems- Sealing devices- O-rings - Part 1: Inside
+    diameters, cross-sections tolerances and size identification code'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3601-1-2002-fluid-systems-sealing-devices-o-rings-part-1-inside-diameters-cross-sections-tolerances-and-size-identification-code
+docidentifier:
+- content: ISO 3601-1:2002
+  type: BSI
+  primary: true
+docnumber: '3601'
+date:
+- type: published
+  from: '2002-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  - code: 83.140.50
+    text: Seals
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 3601-1

@@ -1,0 +1,62 @@
+---
+id: ISO274672009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear criticality safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Analysis of a postulated criticality accident
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear criticality safety - Analysis of a postulated criticality accident
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-criticality-safety-analysis-of-a-postulated-criticality-accident-1
+docidentifier:
+- content: ISO 27467:2009
+  type: BSI
+  primary: true
+docnumber: '27467'
+date:
+- type: published
+  from: '2009-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 27467

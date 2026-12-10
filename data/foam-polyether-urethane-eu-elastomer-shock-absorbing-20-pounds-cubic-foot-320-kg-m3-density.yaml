@@ -1,0 +1,60 @@
+---
+id: SAEAMS35683B2011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Foam, Polyether Urethane (Eu) Elastomer, Shock Absorbing 20 Pounds/Cubic
+    Foot (320 Kg/M3) Density
+  type: title-main
+- language: en
+  script: Latn
+  content: Foam, Polyether Urethane (Eu) Elastomer, Shock Absorbing 20 Pounds/Cubic
+    Foot (320 Kg/M3) Density
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/foam-polyether-urethane-eu-elastomer-shock-absorbing-20-pounds-cubic-foot-320-kg-m3-density
+docidentifier:
+- content: SAE AMS 3568/3B:2011
+  type: BSI
+  primary: true
+docnumber: '3568'
+date:
+- type: published
+  from: '2011-08-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE AMS 3568/3B

@@ -1,0 +1,78 @@
+---
+id: 2130423913DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 13631-6. Explosives for civil uses. High explosives
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 6. Determination of resistance to hydrostatic pressure
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 13631-6. Explosives for civil uses. High explosives - Part 6. Determination
+    of resistance to hydrostatic pressure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-13631-6-explosives-for-civil-uses-high-explosives-part-6-determination-of-resistance-to-hydrostatic-pressure
+docidentifier:
+- content: 21/30423913 DC
+  type: BSI
+  primary: true
+docnumber: '21'
+date:
+- type: published
+  from: '2021-04-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+  - project_number:
+      content: 21/30423913 DC

@@ -1,0 +1,60 @@
+---
+id: IEC604122007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear instrumentation. Scintillation detectors nomenclature (identification).
+    Standard dimensions of scintillators
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear instrumentation. Scintillation detectors nomenclature (identification).
+    Standard dimensions of scintillators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-instrumentation-scintillation-detectors-nomenclature-identification-standard-dimensions-of-scintillators
+docidentifier:
+- content: IEC 60412:2007
+  type: BSI
+  primary: true
+docnumber: '60412'
+date:
+- type: published
+  from: '2007-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.01
+    text: Nuclear energy in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC 60412

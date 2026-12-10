@@ -1,0 +1,64 @@
+---
+id: ISOTR115832012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of wet gas flow by means of pressure differential devices inserted
+    in circular cross-section conduits
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles and requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of wet gas flow by means of pressure differential devices inserted
+    in circular cross-section conduits - General principles and requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-wet-gas-flow-by-means-of-pressure-differential-devices-inserted-in-circular-cross-section-conduits-general-principles-and-requirements
+docidentifier:
+- content: ISO/TR 11583:2012
+  type: BSI
+  primary: true
+docnumber: '11583'
+date:
+- type: published
+  from: '2012-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO/TR 11583

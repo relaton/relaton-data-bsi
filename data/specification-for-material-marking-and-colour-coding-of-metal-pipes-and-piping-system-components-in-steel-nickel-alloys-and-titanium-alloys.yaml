@@ -1,0 +1,82 @@
+---
+id: BS53831976
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for material marking and colour coding of metal pipes and
+    piping system components in steel, nickel alloys and titanium alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for material marking and colour coding of metal pipes and
+    piping system components in steel, nickel alloys and titanium alloys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-material-marking-and-colour-coding-of-metal-pipes-and-piping-system-components-in-steel-nickel-alloys-and-titanium-alloys
+docidentifier:
+- content: BS 5383:1976
+  type: BSI
+  primary: true
+docnumber: '5383'
+date:
+- type: published
+  from: '1976-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.070'
+    text: Colour coding
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  - code: 77.150.40
+    text: Nickel and chromium products
+  - code: 77.150.50
+    text: Titanium products
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: BS 5383

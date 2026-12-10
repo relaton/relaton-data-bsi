@@ -1,0 +1,67 @@
+---
+id: ISOIEC1800042008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 18000-4 Information technology. Radio frequency identification
+    for item management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 4. Parameters for air interface communications at 2,45 GHz
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO/IEC 18000-4 Information technology. Radio frequency identification
+    for item management - Part 4. Parameters for air interface communications at 2,45
+    GHz
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-18000-4-information-technology-radio-frequency-identification-for-item-management-part-4-parameters-for-air-interface-communications-at-2-45-ghz
+docidentifier:
+- content: ISO/IEC 18000-4:2008
+  type: BSI
+  primary: true
+docnumber: '18000'
+date:
+- type: published
+  from: '2008-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/IEC 18000-4

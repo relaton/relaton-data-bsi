@@ -1,0 +1,83 @@
+---
+id: BSEN605122212010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment. Tests and measurements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Capacitance tests. Test 22a. Capacitance
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment. Tests and measurements - Capacitance
+    tests. Test 22a. Capacitance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connectors-for-electronic-equipment-tests-and-measurements-capacitance-tests-test-22a-capacitance
+docidentifier:
+- content: BS EN 60512-22-1:2010
+  type: BSI
+  primary: true
+docnumber: '60512'
+date:
+- type: published
+  from: '2010-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  - code: 29.120.10
+    text: Conduits for electrical purposes
+  - code: 31.220.01
+    text: Electromechanical components in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN 60512-22-1

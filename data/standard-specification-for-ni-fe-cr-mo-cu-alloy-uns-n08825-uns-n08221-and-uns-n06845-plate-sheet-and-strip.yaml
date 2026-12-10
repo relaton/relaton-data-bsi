@@ -1,0 +1,59 @@
+---
+id: ASTMB42411
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Ni-Fe-Cr-Mo-Cu Alloy (UNS N08825, UNS N08221,
+    and UNS N06845) Plate, Sheet, and Strip
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Ni-Fe-Cr-Mo-Cu Alloy (UNS N08825, UNS N08221,
+    and UNS N06845) Plate, Sheet, and Strip
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-ni-fe-cr-mo-cu-alloy-uns-n08825-uns-n08221-and-uns-n06845-plate-sheet-and-strip
+docidentifier:
+- content: ASTM B424 - 11
+  type: BSI
+  primary: true
+docnumber: '424'
+date:
+- type: published
+  from: '2011-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.40
+    text: Nickel and chromium products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B424 - 11

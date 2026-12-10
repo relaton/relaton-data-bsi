@@ -1,0 +1,88 @@
+---
+id: BSEN93001002018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. LOTAR. Long Term Archiving and Retrieval of digital technical
+    product documentation such as 3D, CAD and PDM data
+  type: title-intro
+- language: en
+  script: Latn
+  content: Common concepts for Long term archiving and retrieval of CAD 3D mechanical
+    information
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. LOTAR. Long Term Archiving and Retrieval of digital technical
+    product documentation such as 3D, CAD and PDM data - Common concepts for Long
+    term archiving and retrieval of CAD 3D mechanical information
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-lotar-long-term-archiving-and-retrieval-of-digital-technical-product-documentation-such-as-3d-cad-and-pdm-data-common-concepts-for-long-term-archiving-and-retrieval-of-cad-3d-mechanical-information
+docidentifier:
+- content: BS EN 9300-100:2018
+  type: BSI
+  primary: true
+docnumber: '9300'
+date:
+- type: published
+  from: '2018-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 35.240.10
+    text: Computer-aided design (CAD)
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: BS EN 9300-100

@@ -1,0 +1,60 @@
+---
+id: ASMEB18822000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Taper Pins, Dowel Pins, Straight Pins, Grooved Pins, and Spring Pins (In
+    ch Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Taper Pins, Dowel Pins, Straight Pins, Grooved Pins, and Spring Pins (In
+    ch Series)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/taper-pins-dowel-pins-straight-pins-grooved-pins-and-spring-pins-in-ch-series
+docidentifier:
+- content: ASME B18.8.2:2000
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2001-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ASME B18.8.2

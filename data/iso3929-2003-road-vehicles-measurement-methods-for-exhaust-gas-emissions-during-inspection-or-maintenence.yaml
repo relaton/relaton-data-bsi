@@ -1,0 +1,64 @@
+---
+id: ISO39292003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3929 : 2003 Road vehicles- Measurement methods for exhaust gas emissions
+    during inspection or maintenence'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO3929 : 2003 Road vehicles- Measurement methods for exhaust gas emissions
+    during inspection or maintenence'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3929-2003-road-vehicles-measurement-methods-for-exhaust-gas-emissions-during-inspection-or-maintenence
+docidentifier:
+- content: ISO 3929:2003
+  type: BSI
+  primary: true
+docnumber: '3929'
+date:
+- type: published
+  from: '2003-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  - code: 43.060.20
+    text: Pressure charging and air/exhaust gas ducting systems
+  - code: 45.060.20
+    text: Trailing stock
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 3929

@@ -1,0 +1,67 @@
+---
+id: ISO156482004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15648 : 2004 Butter'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the salt content
+  type: title-main
+- language: en
+  script: Latn
+  content: Potentiometric method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15648 : 2004 Butter - Determination of the salt content - Potentiometric
+    method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15648-2004-butter-determination-of-the-salt-content-potentiometric-method
+docidentifier:
+- content: ISO 15648:2004
+  type: BSI
+  primary: true
+docnumber: '15648'
+date:
+- type: published
+  from: '2004-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.20
+    text: Butter
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 15648

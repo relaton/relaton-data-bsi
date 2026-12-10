@@ -1,0 +1,59 @@
+---
+id: ASTMF168007a2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Determining Circuit Resistance of a Membrane Switch
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Determining Circuit Resistance of a Membrane Switch
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-determining-circuit-resistance-of-a-membrane-switch
+docidentifier:
+- content: ASTM F1680 - 07a(2014)
+  type: BSI
+  primary: true
+docnumber: '1680'
+date:
+- type: published
+  from: '2014-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 31.220.20
+    text: Switches
+  structuredidentifier:
+  - project_number:
+      content: ASTM F1680 - 07a(2014)

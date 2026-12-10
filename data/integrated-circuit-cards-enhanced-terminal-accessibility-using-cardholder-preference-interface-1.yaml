@@ -1,0 +1,60 @@
+---
+id: ISOIEC129052011Cor12013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuit cards. Enhanced terminal accessibility using cardholder
+    preference interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Integrated circuit cards. Enhanced terminal accessibility using cardholder
+    preference interface
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/integrated-circuit-cards-enhanced-terminal-accessibility-using-cardholder-preference-interface-1
+docidentifier:
+- content: ISO/IEC 12905:2011/Cor 1:2013
+  type: BSI
+  primary: true
+docnumber: '12905'
+date:
+- type: published
+  from: '2013-07-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: 2011/Cor 1
+      content: ISO/IEC 12905

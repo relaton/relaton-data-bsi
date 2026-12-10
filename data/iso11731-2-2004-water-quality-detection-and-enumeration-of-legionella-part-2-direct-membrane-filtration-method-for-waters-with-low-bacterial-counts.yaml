@@ -1,0 +1,68 @@
+---
+id: ISO1173122004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11731-2 : 2004 Water quality'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Detection and enumeration of Legionella-
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Direct membrane filtration method for waters with low bacterial
+    counts'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO11731-2 : 2004 Water quality - Detection and enumeration of Legionella-
+    - Part 2: Direct membrane filtration method for waters with low bacterial counts'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11731-2-2004-water-quality-detection-and-enumeration-of-legionella-part-2-direct-membrane-filtration-method-for-waters-with-low-bacterial-counts
+docidentifier:
+- content: ISO 11731-2:2004
+  type: BSI
+  primary: true
+docnumber: '11731'
+date:
+- type: published
+  from: '2004-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 11731-2

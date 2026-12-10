@@ -1,0 +1,82 @@
+---
+id: BSISO1664912018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbiology of the food chain. Horizontal method for the enumeration of
+    beta-glucuronidase-positive Escherichia coli
+  type: title-intro
+- language: en
+  script: Latn
+  content: Colony-count technique at 44 ° C using membranes and 5-bromo-4-chloro-3-indolyl
+    beta-D-glucuronide
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbiology of the food chain. Horizontal method for the enumeration of
+    beta-glucuronidase-positive Escherichia coli - Colony-count technique at 44 °
+    C using membranes and 5-bromo-4-chloro-3-indolyl beta-D-glucuronide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microbiology-of-the-food-chain-horizontal-method-for-the-enumeration-of-beta-glucuronidase-positive-i-escherichia-i-i-coli-i-colony-count-technique-at-44-c-using-membranes-and-5-bromo-4-chloro-3-indolyl-beta-d-glucuronide
+docidentifier:
+- content: BS ISO 16649-1:2018
+  type: BSI
+  primary: true
+docnumber: '16649'
+date:
+- type: published
+  from: '2018-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: BS ISO 16649-1

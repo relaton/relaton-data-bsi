@@ -1,0 +1,67 @@
+---
+id: ISO144221999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14422 Carbonaceous materials for use in the production of aluminium
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cold-ramming pastes
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of sampling
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 14422 Carbonaceous materials for use in the production of aluminium
+    - Cold-ramming pastes - Methods of sampling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14422-carbonaceous-materials-for-use-in-the-production-of-aluminium-cold-ramming-pastes-methods-of-sampling
+docidentifier:
+- content: ISO 14422:1999
+  type: BSI
+  primary: true
+docnumber: '14422'
+date:
+- type: published
+  from: '1999-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.10
+    text: Materials for aluminium production
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 14422

@@ -1,0 +1,80 @@
+---
+id: PDISOTR23092005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test code for machine tools
+  type: title-intro
+- language: en
+  script: Latn
+  content: Estimation of measurement uncertainty for machine tool tests according
+    to series ISO 230, basic equations
+  type: title-main
+- language: en
+  script: Latn
+  content: Test code for machine tools - Estimation of measurement uncertainty for
+    machine tool tests according to series ISO 230, basic equations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-code-for-machine-tools-estimation-of-measurement-uncertainty-for-machine-tool-tests-according-to-series-iso-230-basic-equations
+docidentifier:
+- content: PD ISO/TR 230-9:2005
+  type: BSI
+  primary: true
+docnumber: '230'
+date:
+- type: published
+  from: '2005-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 25.080.01
+    text: Machine tools in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: PD ISO/TR 230-9

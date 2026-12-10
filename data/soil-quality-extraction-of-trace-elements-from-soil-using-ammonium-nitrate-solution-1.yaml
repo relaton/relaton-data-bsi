@@ -1,0 +1,60 @@
+---
+id: ISO197302008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Extraction of trace elements from soil using ammonium nitrate
+    solution
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Extraction of trace elements from soil using ammonium nitrate
+    solution
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-extraction-of-trace-elements-from-soil-using-ammonium-nitrate-solution-1
+docidentifier:
+- content: ISO 19730:2008
+  type: BSI
+  primary: true
+docnumber: '19730'
+date:
+- type: published
+  from: '2008-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 19730

@@ -1,0 +1,74 @@
+---
+id: BSEN143592006A12010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas-loaded accumulators for fluid power applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas-loaded accumulators for fluid power applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-loaded-accumulators-for-fluid-power-applications-1
+docidentifier:
+- content: BS EN 14359:2006+A1:2010
+  type: BSI
+  primary: true
+docnumber: '14359'
+date:
+- type: published
+  from: '2006-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - project_number:
+      origyr: 2006+A1
+      content: BS EN 14359

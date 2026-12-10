@@ -1,0 +1,67 @@
+---
+id: ISO102112007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10211 : 2007 Thermal bridges in building construction'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Heat flows and surface temperatures
+  type: title-main
+- language: en
+  script: Latn
+  content: Detailed calculations
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO10211 : 2007 Thermal bridges in building construction - Heat flows
+    and surface temperatures - Detailed calculations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10211-2007-thermal-bridges-in-building-construction-heat-flows-and-surface-temperatures-detailed-calculations
+docidentifier:
+- content: ISO 10211:2007
+  type: BSI
+  primary: true
+docnumber: '10211'
+date:
+- type: published
+  from: '2007-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 10211

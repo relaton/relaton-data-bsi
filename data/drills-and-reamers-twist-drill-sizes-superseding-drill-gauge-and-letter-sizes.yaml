@@ -1,0 +1,76 @@
+---
+id: BS328A1963
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Drills and reamers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Twist drill sizes superseding drill gauge and letter sizes
+  type: title-main
+- language: en
+  script: Latn
+  content: Drills and reamers - Twist drill sizes superseding drill gauge and letter
+    sizes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/drills-and-reamers-twist-drill-sizes-superseding-drill-gauge-and-letter-sizes
+docidentifier:
+- content: BS 328A:1963
+  type: BSI
+  primary: true
+docnumber: '328'
+date:
+- type: published
+  from: '1963-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1963'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1963'
+      content: BS 328A

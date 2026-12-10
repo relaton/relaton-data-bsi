@@ -1,0 +1,63 @@
+---
+id: ISO660812024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Active and intelligent packaging
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements and specifications of active packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Active and intelligent packaging - General requirements and specifications
+    of active packaging
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/active-and-intelligent-packaging-general-requirements-and-specifications-of-active-packaging-1
+docidentifier:
+- content: ISO 6608-1:2024
+  type: BSI
+  primary: true
+docnumber: '6608'
+date:
+- type: published
+  from: '2024-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 6608-1

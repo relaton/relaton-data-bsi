@@ -1,0 +1,60 @@
+---
+id: ISO86072003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Artificial insemination of animals- Frozen semen of breeding bulls- Enumeration
+    of living aerobic microorganisms
+  type: title-main
+- language: en
+  script: Latn
+  content: Artificial insemination of animals- Frozen semen of breeding bulls- Enumeration
+    of living aerobic microorganisms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/artificial-insemination-of-animals-frozen-semen-of-breeding-bulls-enumeration-of-living-aerobic-microorganisms
+docidentifier:
+- content: ISO 8607:2003
+  type: BSI
+  primary: true
+docnumber: '8607'
+date:
+- type: published
+  from: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.020.30
+    text: Animal husbandry and breeding
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 8607

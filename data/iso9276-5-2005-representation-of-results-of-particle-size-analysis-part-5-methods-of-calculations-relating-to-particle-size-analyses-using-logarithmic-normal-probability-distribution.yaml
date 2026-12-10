@@ -1,0 +1,65 @@
+---
+id: ISO927652005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9276-5 : 2005 Representation of results of particle size analysis'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5: Methods of calculations relating to particle size analyses using
+    logarithmic normal probability distribution.'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9276-5 : 2005 Representation of results of particle size analysis -
+    Part 5: Methods of calculations relating to particle size analyses using logarithmic
+    normal probability distribution.'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9276-5-2005-representation-of-results-of-particle-size-analysis-part-5-methods-of-calculations-relating-to-particle-size-analyses-using-logarithmic-normal-probability-distribution
+docidentifier:
+- content: ISO 9276-5:2005
+  type: BSI
+  primary: true
+docnumber: '9276'
+date:
+- type: published
+  from: '2005-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 9276-5

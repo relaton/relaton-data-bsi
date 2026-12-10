@@ -1,0 +1,59 @@
+---
+id: ASTMC531182023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Linear Shrinkage and Coefficient of Thermal Expansion
+    of Chemical-Resistant Mortars, Grouts, Monolithic Surfacings, and Polymer Concretes
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Linear Shrinkage and Coefficient of Thermal Expansion
+    of Chemical-Resistant Mortars, Grouts, Monolithic Surfacings, and Polymer Concretes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-linear-shrinkage-and-coefficient-of-thermal-expansion-of-chemical-resistant-mortars-grouts-monolithic-surfacings-and-polymer-concretes-1
+docidentifier:
+- content: ASTM C531 - 18(2023)
+  type: BSI
+  primary: true
+docnumber: '531'
+date:
+- type: published
+  from: '2023-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+  - project_number:
+      content: ASTM C531 - 18(2023)

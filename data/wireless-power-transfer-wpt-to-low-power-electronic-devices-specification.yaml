@@ -1,0 +1,74 @@
+---
+id: BSIFlex3131v10202607
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wireless power transfer (WPT) to low-power electronic devices. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Wireless power transfer (WPT) to low-power electronic devices. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wireless-power-transfer-wpt-to-low-power-electronic-devices-specification
+docidentifier:
+- content: BSI Flex 3131 v1.0:2026-07
+  type: BSI
+  primary: true
+docnumber: '3131'
+date:
+- type: published
+  from: '2026-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: flex-standard
+  flavor: bsi
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  structuredidentifier:
+  - project_number:
+      origyr: 2026-07
+      content: BSI Flex 3131 v1.0

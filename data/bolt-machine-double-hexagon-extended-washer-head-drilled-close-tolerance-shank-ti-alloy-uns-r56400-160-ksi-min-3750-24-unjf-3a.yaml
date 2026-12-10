@@ -1,0 +1,60 @@
+---
+id: SAEAS3159B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Machine-Double Hexagon Extended Washer Head, Drilled, Close Tolerance
+    Shank, Ti Alloy, Uns R56400, 160 Ksi Min .3750-24, Unjf-3A
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Machine-Double Hexagon Extended Washer Head, Drilled, Close Tolerance
+    Shank, Ti Alloy, Uns R56400, 160 Ksi Min .3750-24, Unjf-3A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-machine-double-hexagon-extended-washer-head-drilled-close-tolerance-shank-ti-alloy-uns-r56400-160-ksi-min-3750-24-unjf-3a
+docidentifier:
+- content: SAE AS 3159B:2023
+  type: BSI
+  primary: true
+docnumber: '3159'
+date:
+- type: published
+  from: '2023-05-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 3159B

@@ -1,0 +1,60 @@
+---
+id: SAEAMS37981C2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Webbing, Low Modulus Aramid 9/16 (14) Wide, 500 (2224) Breaking Strength
+    Herringbone Twill, Resin Treated
+  type: title-main
+- language: en
+  script: Latn
+  content: Webbing, Low Modulus Aramid 9/16 (14) Wide, 500 (2224) Breaking Strength
+    Herringbone Twill, Resin Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/webbing-low-modulus-aramid-9-16-14-wide-500-2224-breaking-strength-herringbone-twill-resin-treated
+docidentifier:
+- content: SAE AMS 3798/1C:2015
+  type: BSI
+  primary: true
+docnumber: '3798'
+date:
+- type: published
+  from: '2015-04-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AMS 3798/1C

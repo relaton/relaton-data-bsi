@@ -1,0 +1,60 @@
+---
+id: SAEAS9311B2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stud, Shouldered, Stepped, Hex, Wrenching, Drilled, Steel, Uns G878400,
+    Cad, Plated, 125 Ksi Min, .2500-28 Unf-3A X .3125-24 Unf-3A
+  type: title-main
+- language: en
+  script: Latn
+  content: Stud, Shouldered, Stepped, Hex, Wrenching, Drilled, Steel, Uns G878400,
+    Cad, Plated, 125 Ksi Min, .2500-28 Unf-3A X .3125-24 Unf-3A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stud-shouldered-stepped-hex-wrenching-drilled-steel-uns-g878400-cad-plated-125-ksi-min-2500-28-unf-3a-x-3125-24-unf-3a
+docidentifier:
+- content: SAE AS 9311B:2014
+  type: BSI
+  primary: true
+docnumber: '9311'
+date:
+- type: published
+  from: '2014-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 9311B

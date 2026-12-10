@@ -1,0 +1,64 @@
+---
+id: ISO826712005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8267-1 : 2005 Aircraft. Interface requirements for tow bar attachment
+    requirements'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Main line aircraft'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8267-1 : 2005 Aircraft. Interface requirements for tow bar attachment
+    requirements - Part 1: Main line aircraft'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8267-1-2005-aircraft-interface-requirements-for-tow-bar-attachment-requirements-part-1-main-line-aircraft
+docidentifier:
+- content: ISO 8267-1:2005
+  type: BSI
+  primary: true
+docnumber: '8267'
+date:
+- type: published
+  from: '2005-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 8267-1

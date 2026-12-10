@@ -1,0 +1,60 @@
+---
+id: SAEAS1607A1992
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Valve, Starter Control, Pneumatic, Aircraft Engine General Specification
+    For
+  type: title-main
+- language: en
+  script: Latn
+  content: Valve, Starter Control, Pneumatic, Aircraft Engine General Specification
+    For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/valve-starter-control-pneumatic-aircraft-engine-general-specification-for
+docidentifier:
+- content: SAE AS 1607A:1992
+  type: BSI
+  primary: true
+docnumber: '1607'
+date:
+- type: published
+  from: '1992-05-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: SAE AS 1607A

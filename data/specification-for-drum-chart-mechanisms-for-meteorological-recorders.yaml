@@ -1,0 +1,76 @@
+---
+id: BS38831965
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for drum chart mechanisms for meteorological recorders
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for drum chart mechanisms for meteorological recorders
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-drum-chart-mechanisms-for-meteorological-recorders
+docidentifier:
+- content: BS 3883:1965
+  type: BSI
+  primary: true
+docnumber: '3883'
+date:
+- type: published
+  from: '1965-04-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1965'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1965'
+      content: BS 3883

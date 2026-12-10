@@ -1,0 +1,59 @@
+---
+id: ASTME1282112016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Specifying the Chemical Compositions and Selecting Sampling
+    Practices and Quantitative Analysis Methods for Metals, Ores, and Related Materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Specifying the Chemical Compositions and Selecting Sampling
+    Practices and Quantitative Analysis Methods for Metals, Ores, and Related Materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-specifying-the-chemical-compositions-and-selecting-sampling-practices-and-quantitative-analysis-methods-for-metals-ores-and-related-materials
+docidentifier:
+- content: ASTM E1282 - 11(2016)
+  type: BSI
+  primary: true
+docnumber: '1282'
+date:
+- type: published
+  from: '2016-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+  - project_number:
+      content: ASTM E1282 - 11(2016)

@@ -1,0 +1,66 @@
+---
+id: ISO1854152018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Standardized access to automotive repair and maintenance
+    information (RMI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Heavy duty specific provision
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Standardized access to automotive repair and maintenance
+    information (RMI) - Heavy duty specific provision
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-standardized-access-to-automotive-repair-and-maintenance-information-rmi-heavy-duty-specific-provision-1
+docidentifier:
+- content: ISO 18541-5:2018
+  type: BSI
+  primary: true
+docnumber: '18541'
+date:
+- type: published
+  from: '2018-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 18541-5

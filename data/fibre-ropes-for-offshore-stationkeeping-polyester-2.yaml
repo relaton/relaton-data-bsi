@@ -1,0 +1,62 @@
+---
+id: ISO1869222019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre ropes for offshore stationkeeping
+  type: title-intro
+- language: en
+  script: Latn
+  content: Polyester
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre ropes for offshore stationkeeping - Polyester
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fibre-ropes-for-offshore-stationkeeping-polyester-2
+docidentifier:
+- content: ISO 18692-2:2019
+  type: BSI
+  primary: true
+docnumber: '18692'
+date:
+- type: published
+  from: '2019-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.50
+    text: Ropes
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 18692-2

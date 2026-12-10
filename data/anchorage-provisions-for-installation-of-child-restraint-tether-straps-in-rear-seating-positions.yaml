@@ -1,0 +1,62 @@
+---
+id: SAEJ1369_2012082012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Anchorage Provisions For Installation Of Child Restraint Tether Straps
+    In Rear Seating Positions
+  type: title-main
+- language: en
+  script: Latn
+  content: Anchorage Provisions For Installation Of Child Restraint Tether Straps
+    In Rear Seating Positions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/anchorage-provisions-for-installation-of-child-restraint-tether-straps-in-rear-seating-positions
+docidentifier:
+- content: SAE J1369_201208:2012
+  type: BSI
+  primary: true
+docnumber: '1369'
+date:
+- type: published
+  from: '2012-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.80
+    text: Crash protection and restraint systems
+  - code: '97.190'
+    text: Equipment for children
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE J1369_201208

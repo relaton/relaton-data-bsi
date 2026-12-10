@@ -1,0 +1,69 @@
+---
+id: ISOTR1114632004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 11146-3 Lasers and laser-related equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for laser beam widths, divergence angle and beam propagation
+    factor
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Intrinsic and geometrical laser beam classification, propagation and details of test methods"
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 11146-3 Lasers and laser-related equipment - Test methods for laser
+    beam widths, divergence angle and beam propagation factor - - Intrinsic and geometrical
+    laser beam classification, propagation and details of test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-11146-3-lasers-and-laser-related-equipment-test-methods-for-laser-beam-widths-divergence-angle-and-beam-propagation-factor-intrinsic-and-geometrical-laser-beam-classification-propagation-and-details-of-test-methods
+docidentifier:
+- content: ISO/TR 11146-3:2004
+  type: BSI
+  primary: true
+docnumber: '11146'
+date:
+- type: published
+  from: '2004-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/TR 11146-3

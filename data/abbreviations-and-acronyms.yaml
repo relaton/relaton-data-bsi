@@ -1,0 +1,58 @@
+---
+id: ASMEY1438Addenda2002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ABBREVIATIONS AND ACRONYMS
+  type: title-main
+- language: en
+  script: Latn
+  content: ABBREVIATIONS AND ACRONYMS
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/abbreviations-and-acronyms
+docidentifier:
+- content: ASME Y14.38 Addenda:2002
+  type: BSI
+  primary: true
+docnumber: '14'
+date:
+- type: published
+  from: '2003-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ASME Y14.38 Addenda

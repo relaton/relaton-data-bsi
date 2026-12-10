@@ -1,0 +1,67 @@
+---
+id: ISO115432000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 11543 Modified starch
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of hydroxypropyl content
+  type: title-main
+- language: en
+  script: Latn
+  content: Method using proton nuclear magnetic resonance (NMR) spectrometry
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 11543 Modified starch - Determination of hydroxypropyl content - Method
+    using proton nuclear magnetic resonance (NMR) spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-11543-modified-starch-determination-of-hydroxypropyl-content-method-using-proton-nuclear-magnetic-resonance-nmr-spectrometry
+docidentifier:
+- content: ISO 11543:2000
+  type: BSI
+  primary: true
+docnumber: '11543'
+date:
+- type: published
+  from: '2000-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.180.20
+    text: Starch and derived products
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 11543

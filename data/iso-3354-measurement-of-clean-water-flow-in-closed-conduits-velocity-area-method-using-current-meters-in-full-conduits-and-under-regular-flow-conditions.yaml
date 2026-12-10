@@ -1,0 +1,64 @@
+---
+id: ISO33542008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 3354 Measurement of clean water flow in closed conduits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Velocity-area method using current-meters in full conduits and under regular
+    flow conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 3354 Measurement of clean water flow in closed conduits - Velocity-area
+    method using current-meters in full conduits and under regular flow conditions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-3354-measurement-of-clean-water-flow-in-closed-conduits-velocity-area-method-using-current-meters-in-full-conduits-and-under-regular-flow-conditions
+docidentifier:
+- content: ISO 3354:2008
+  type: BSI
+  primary: true
+docnumber: '3354'
+date:
+- type: published
+  from: '2008-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 3354

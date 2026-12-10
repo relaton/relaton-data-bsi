@@ -1,0 +1,66 @@
+---
+id: ISO619412007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO6194-1 : 2007 Rotary shaft lip-type seals incorporating elastomeric
+    sealing elements'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Nominal dimensions and tolerances'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO6194-1 : 2007 Rotary shaft lip-type seals incorporating elastomeric
+    sealing elements - Part 1: Nominal dimensions and tolerances'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso6194-1-2007-rotary-shaft-lip-type-seals-incorporating-elastomeric-sealing-elements-part-1-nominal-dimensions-and-tolerances
+docidentifier:
+- content: ISO 6194-1:2007
+  type: BSI
+  primary: true
+docnumber: '6194'
+date:
+- type: published
+  from: '2007-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  - code: 83.140.50
+    text: Seals
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 6194-1

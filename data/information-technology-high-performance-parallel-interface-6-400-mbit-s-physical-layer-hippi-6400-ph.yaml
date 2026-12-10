@@ -1,0 +1,65 @@
+---
+id: ISOIEC11518102001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. High-Performance Parallel Interface
+  type: title-intro
+- language: en
+  script: Latn
+  content: 6 400 Mbit/s Physical Layer (HIPPI-6400-PH)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. High-Performance Parallel Interface - 6 400 Mbit/s
+    Physical Layer (HIPPI-6400-PH)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-high-performance-parallel-interface-6-400-mbit-s-physical-layer-hippi-6400-ph
+docidentifier:
+- content: ISO/IEC 11518-10:2001
+  type: BSI
+  primary: true
+docnumber: '11518'
+date:
+- type: published
+  from: '2001-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.40
+    text: Hydrological properties of soils
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2001 Ed 1
+      content: ISO/IEC 11518-10

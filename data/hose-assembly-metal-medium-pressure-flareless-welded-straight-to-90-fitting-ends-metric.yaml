@@ -1,0 +1,62 @@
+---
+id: SAEMA2103A2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose Assembly, Metal, Medium Pressure, Flareless, Welded, Straight To 90°
+    Fitting Ends, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose Assembly, Metal, Medium Pressure, Flareless, Welded, Straight To 90°
+    Fitting Ends, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-assembly-metal-medium-pressure-flareless-welded-straight-to-90-fitting-ends-metric
+docidentifier:
+- content: SAE MA 2103A:2015
+  type: BSI
+  primary: true
+docnumber: '2103'
+date:
+- type: published
+  from: '1991-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 2103A

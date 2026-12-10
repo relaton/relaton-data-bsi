@@ -1,0 +1,67 @@
+---
+id: ISO259712006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO2597-1 : 2006 Iron ores'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of total iron content
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Titrimetric method after tin(II) chloride reduction'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO2597-1 : 2006 Iron ores - Determination of total iron content - Part
+    1: Titrimetric method after tin(II) chloride reduction'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso2597-1-2006-iron-ores-determination-of-total-iron-content-part-1-titrimetric-method-after-tinii-chloride-reduction
+docidentifier:
+- content: ISO 2597-1:2006
+  type: BSI
+  primary: true
+docnumber: '2597'
+date:
+- type: published
+  from: '2006-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.060.10
+    text: Iron ores
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 2597-1

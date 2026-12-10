@@ -1,0 +1,62 @@
+---
+id: ISO178852015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics piping systems. Mechanical fittings for pressure piping systems.
+    Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics piping systems. Mechanical fittings for pressure piping systems.
+    Specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-piping-systems-mechanical-fittings-for-pressure-piping-systems-specifications-3
+docidentifier:
+- content: ISO 17885:2015
+  type: BSI
+  primary: true
+docnumber: '17885'
+date:
+- type: published
+  from: '2015-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.45
+    text: Plastics fittings
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 17885

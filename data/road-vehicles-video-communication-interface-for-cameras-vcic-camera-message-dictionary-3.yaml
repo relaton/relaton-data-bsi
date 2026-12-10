@@ -1,0 +1,63 @@
+---
+id: ISO1721532014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Video communication interface for cameras (VCIC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Camera message dictionary
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Video communication interface for cameras (VCIC) - Camera
+    message dictionary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-video-communication-interface-for-cameras-vcic-camera-message-dictionary-3
+docidentifier:
+- content: ISO 17215-3:2014
+  type: BSI
+  primary: true
+docnumber: '17215'
+date:
+- type: published
+  from: '2014-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 17215-3

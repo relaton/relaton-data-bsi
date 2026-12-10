@@ -1,0 +1,60 @@
+---
+id: ISO113502012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Determination of the genotoxicity of water and waste water.
+    Salmonella/microsome fluctuation test (Ames fluctuation test)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Determination of the genotoxicity of water and waste water.
+    Salmonella/microsome fluctuation test (Ames fluctuation test)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-the-genotoxicity-of-water-and-waste-water-salmonella-microsome-fluctuation-test-ames-fluctuation-test-2
+docidentifier:
+- content: ISO 11350:2012
+  type: BSI
+  primary: true
+docnumber: '11350'
+date:
+- type: published
+  from: '2012-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 11350

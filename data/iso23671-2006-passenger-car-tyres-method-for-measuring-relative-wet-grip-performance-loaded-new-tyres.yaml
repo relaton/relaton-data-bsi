@@ -1,0 +1,67 @@
+---
+id: ISO236712006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO23671 : 2006 Passenger car tyres'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for measuring relative wet grip performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Loaded new tyres
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO23671 : 2006 Passenger car tyres - Method for measuring relative wet
+    grip performance - Loaded new tyres'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso23671-2006-passenger-car-tyres-method-for-measuring-relative-wet-grip-performance-loaded-new-tyres
+docidentifier:
+- content: ISO 23671:2006
+  type: BSI
+  primary: true
+docnumber: '23671'
+date:
+- type: published
+  from: '2006-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 23671

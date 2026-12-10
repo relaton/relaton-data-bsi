@@ -1,0 +1,63 @@
+---
+id: ISO9022222012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optics and photonics. Environmental test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Combined cold, dry heat or temperature change with bump or random vibration
+  type: title-main
+- language: en
+  script: Latn
+  content: Optics and photonics. Environmental test methods - Combined cold, dry heat
+    or temperature change with bump or random vibration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optics-and-photonics-environmental-test-methods-combined-cold-dry-heat-or-temperature-change-with-bump-or-random-vibration-1
+docidentifier:
+- content: ISO 9022-22:2012
+  type: BSI
+  primary: true
+docnumber: '9022'
+date:
+- type: published
+  from: '2012-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 9022-22

@@ -1,0 +1,60 @@
+---
+id: SAEAMS7711B2011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Sheet And Strip, Flat-Rolled, Electrical, Non-Oriented 2.65 (Si+Al)
+    Type 47S188 Or Type 64S213, Semi-Processed
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel Sheet And Strip, Flat-Rolled, Electrical, Non-Oriented 2.65 (Si+Al)
+    Type 47S188 Or Type 64S213, Semi-Processed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-sheet-and-strip-flat-rolled-electrical-non-oriented-2-65-si-al-type-47s188-or-type-64s213-semi-processed
+docidentifier:
+- content: SAE AMS 7711B:2011
+  type: BSI
+  primary: true
+docnumber: '7711'
+date:
+- type: published
+  from: '2011-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE AMS 7711B

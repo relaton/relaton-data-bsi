@@ -1,0 +1,62 @@
+---
+id: ISO6382008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO638 : 2008 Paper, board and pulps. Determination of dry matter content.
+    Oven-drying method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO638 : 2008 Paper, board and pulps. Determination of dry matter content.
+    Oven-drying method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso638-2008-paper-board-and-pulps-determination-of-dry-matter-content-oven-drying-method
+docidentifier:
+- content: ISO 638:2008
+  type: BSI
+  primary: true
+docnumber: '638'
+date:
+- type: published
+  from: '2008-09-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.040'
+    text: Pulps
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 638

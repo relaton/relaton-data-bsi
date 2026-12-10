@@ -1,0 +1,76 @@
+---
+id: BSISO187662014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber, vulcanized or thermoplastic. Low temperature testing. General introduction
+    and guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber, vulcanized or thermoplastic. Low temperature testing. General introduction
+    and guide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-vulcanized-or-thermoplastic-low-temperature-testing-general-introduction-and-guide
+docidentifier:
+- content: BS ISO 18766:2014
+  type: BSI
+  primary: true
+docnumber: '18766'
+date:
+- type: published
+  from: '2014-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS ISO 18766

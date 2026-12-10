@@ -1,0 +1,86 @@
+---
+id: BSEN93001212023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. LOTAR. LOng Term Archiving and Retrieval of digital technical
+    product documentation such as 3D CAD and PDM data
+  type: title-intro
+- language: en
+  script: Latn
+  content: Semantic representation of CAD 3D Explicit Geometry with Product and Manufacturing
+    Information
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. LOTAR. LOng Term Archiving and Retrieval of digital technical
+    product documentation such as 3D CAD and PDM data - Semantic representation of
+    CAD 3D Explicit Geometry with Product and Manufacturing Information
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-lotar-long-term-archiving-and-retrieval-of-digital-technical-product-documentation-such-as-3d-cad-and-pdm-data-semantic-representation-of-cad-3d-explicit-geometry-with-product-and-manufacturing-information
+docidentifier:
+- content: BS EN 9300-121:2023
+  type: BSI
+  primary: true
+docnumber: '9300'
+date:
+- type: published
+  from: '2024-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS EN 9300-121

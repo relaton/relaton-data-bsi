@@ -1,0 +1,74 @@
+---
+id: BSEN144242004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose fittings with screwed ferrules
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose fittings with screwed ferrules
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-fittings-with-screwed-ferrules-1
+docidentifier:
+- content: BS EN 14424:2004
+  type: BSI
+  primary: true
+docnumber: '14424'
+date:
+- type: published
+  from: '2005-09-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.70
+    text: Hoses and hose assemblies
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS EN 14424

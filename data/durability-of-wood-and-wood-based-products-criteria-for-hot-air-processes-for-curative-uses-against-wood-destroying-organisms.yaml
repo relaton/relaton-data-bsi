@@ -1,0 +1,76 @@
+---
+id: PDCENTR150032012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Durability of wood and wood-based products. Criteria for hot air processes
+    for curative uses against wood destroying organisms
+  type: title-main
+- language: en
+  script: Latn
+  content: Durability of wood and wood-based products. Criteria for hot air processes
+    for curative uses against wood destroying organisms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/durability-of-wood-and-wood-based-products-criteria-for-hot-air-processes-for-curative-uses-against-wood-destroying-organisms
+docidentifier:
+- content: PD CEN/TR 15003:2012
+  type: BSI
+  primary: true
+docnumber: '15003'
+date:
+- type: published
+  from: '2012-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: PD CEN/TR 15003

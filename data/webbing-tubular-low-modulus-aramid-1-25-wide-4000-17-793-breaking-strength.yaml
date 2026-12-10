@@ -1,0 +1,60 @@
+---
+id: SAEAMS37993D2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Webbing, Tubular, Low Modulus Aramid 1 (25) Wide, 4000 (17 793) Breaking
+    Strength
+  type: title-main
+- language: en
+  script: Latn
+  content: Webbing, Tubular, Low Modulus Aramid 1 (25) Wide, 4000 (17 793) Breaking
+    Strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/webbing-tubular-low-modulus-aramid-1-25-wide-4000-17-793-breaking-strength
+docidentifier:
+- content: SAE AMS 3799/3D:2018
+  type: BSI
+  primary: true
+docnumber: '3799'
+date:
+- type: published
+  from: '2018-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 3799/3D

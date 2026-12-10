@@ -1,0 +1,64 @@
+---
+id: ISO1845112015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pigments, dyestuffs and extenders. Terminology
+  type: title-intro
+- language: en
+  script: Latn
+  content: General terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Pigments, dyestuffs and extenders. Terminology - General terms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pigments-dyestuffs-and-extenders-terminology-general-terms-3
+docidentifier:
+- content: ISO 18451-1:2015
+  type: BSI
+  primary: true
+docnumber: '18451'
+date:
+- type: published
+  from: '2015-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.87
+    text: Paint and colour industries (Vocabularies)
+  - code: 87.060.10
+    text: Pigments and extenders
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 18451-1

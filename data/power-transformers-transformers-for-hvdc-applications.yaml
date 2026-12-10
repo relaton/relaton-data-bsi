@@ -1,0 +1,62 @@
+---
+id: IECIEEE60076571292017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power transformers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transformers for HVDC applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Power transformers - Transformers for HVDC applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/power-transformers-transformers-for-hvdc-applications
+docidentifier:
+- content: IEC/IEEE 60076-57:129:2017
+  type: BSI
+  primary: true
+docnumber: '60076'
+date:
+- type: published
+  from: '2017-11-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - project_number:
+      origyr: '129'
+      content: IEC/IEEE 60076-57

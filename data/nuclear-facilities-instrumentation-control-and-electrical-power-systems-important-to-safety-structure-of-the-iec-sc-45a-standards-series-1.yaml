@@ -1,0 +1,83 @@
+---
+id: PDIECTR634002025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear facilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation, control and electrical power systems important to safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Structure of the IEC SC 45A standards series
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear facilities - Instrumentation, control and electrical power systems
+    important to safety - Structure of the IEC SC 45A standards series
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-facilities-instrumentation-control-and-electrical-power-systems-important-to-safety-structure-of-the-iec-sc-45a-standards-series-1
+docidentifier:
+- content: PD IEC TR 63400:2025
+  type: BSI
+  primary: true
+docnumber: '63400'
+date:
+- type: published
+  from: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: PD IEC TR 63400

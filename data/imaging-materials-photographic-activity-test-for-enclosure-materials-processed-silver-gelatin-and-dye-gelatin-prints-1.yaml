@@ -1,0 +1,60 @@
+---
+id: ISO189162025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Imaging materials. Photographic activity test for enclosure materials.
+    Processed silver‐gelatin and dye‐ gelatin prints
+  type: title-main
+- language: en
+  script: Latn
+  content: Imaging materials. Photographic activity test for enclosure materials.
+    Processed silver‐gelatin and dye‐ gelatin prints
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/imaging-materials-photographic-activity-test-for-enclosure-materials-processed-silver-gelatin-and-dye-gelatin-prints-1
+docidentifier:
+- content: ISO 18916:2025
+  type: BSI
+  primary: true
+docnumber: '18916'
+date:
+- type: published
+  from: '2025-03-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 18916

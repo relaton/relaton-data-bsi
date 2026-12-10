@@ -1,0 +1,67 @@
+---
+id: ISOTS1823472013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Traffic and travel information via transport
+    protocol experts group, generation 1 (TPEG1) binary data format
+  type: title-intro
+- language: en
+  script: Latn
+  content: Parking information (TPEG1-PKI)
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Traffic and travel information via transport
+    protocol experts group, generation 1 (TPEG1) binary data format - Parking information
+    (TPEG1-PKI)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-traffic-and-travel-information-via-transport-protocol-experts-group-generation-1-tpeg1-binary-data-format-parking-information-tpeg1-pki-1
+docidentifier:
+- content: ISO/TS 18234-7:2013
+  type: BSI
+  primary: true
+docnumber: '18234'
+date:
+- type: published
+  from: '2013-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO/TS 18234-7

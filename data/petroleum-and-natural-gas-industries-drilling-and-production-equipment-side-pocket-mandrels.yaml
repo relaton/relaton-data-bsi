@@ -1,0 +1,79 @@
+---
+id: BSENISO1707812004A12010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries. Drilling and production equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Side-pocket mandrels
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries. Drilling and production equipment
+    - Side-pocket mandrels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-and-natural-gas-industries-drilling-and-production-equipment-side-pocket-mandrels
+docidentifier:
+- content: BS EN ISO 17078-1:2004+A1:2010
+  type: BSI
+  primary: true
+docnumber: '17078'
+date:
+- type: published
+  from: '2005-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2004+A1
+      content: BS EN ISO 17078-1

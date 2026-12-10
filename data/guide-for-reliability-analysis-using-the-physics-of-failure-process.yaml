@@ -1,0 +1,58 @@
+---
+id: SAEJ2816_2018042018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide For Reliability Analysis Using The Physics-Of-Failure Process
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide For Reliability Analysis Using The Physics-Of-Failure Process
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guide-for-reliability-analysis-using-the-physics-of-failure-process
+docidentifier:
+- content: SAE J2816_201804:2018
+  type: BSI
+  primary: true
+docnumber: '2816'
+date:
+- type: published
+  from: '2018-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE J2816_201804

@@ -1,0 +1,60 @@
+---
+id: ISO132122014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ophthalmic optics. Contact lens care products. Guidelines for determination
+    of shelf-life
+  type: title-main
+- language: en
+  script: Latn
+  content: Ophthalmic optics. Contact lens care products. Guidelines for determination
+    of shelf-life
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ophthalmic-optics-contact-lens-care-products-guidelines-for-determination-of-shelf-life-2
+docidentifier:
+- content: ISO 13212:2014
+  type: BSI
+  primary: true
+docnumber: '13212'
+date:
+- type: published
+  from: '2014-08-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 13212

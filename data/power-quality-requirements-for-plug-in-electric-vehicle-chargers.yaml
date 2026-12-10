@@ -1,0 +1,58 @@
+---
+id: SAEJ28941_2025042025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power Quality Requirements For Plug-In Electric Vehicle Chargers
+  type: title-main
+- language: en
+  script: Latn
+  content: Power Quality Requirements For Plug-In Electric Vehicle Chargers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/power-quality-requirements-for-plug-in-electric-vehicle-chargers
+docidentifier:
+- content: SAE J2894/1_202504:2025
+  type: BSI
+  primary: true
+docnumber: '2894'
+date:
+- type: published
+  from: '2011-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE J2894/1_202504

@@ -1,0 +1,64 @@
+---
+id: ISO2523922011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Friction stir welding. Aluminium
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design of weld joints
+  type: title-main
+- language: en
+  script: Latn
+  content: Friction stir welding. Aluminium - Design of weld joints
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/friction-stir-welding-aluminium-design-of-weld-joints-3
+docidentifier:
+- content: ISO 25239-2:2011
+  type: BSI
+  primary: true
+docnumber: '25239'
+date:
+- type: published
+  from: '2011-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.10
+    text: Welding processes
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 25239-2

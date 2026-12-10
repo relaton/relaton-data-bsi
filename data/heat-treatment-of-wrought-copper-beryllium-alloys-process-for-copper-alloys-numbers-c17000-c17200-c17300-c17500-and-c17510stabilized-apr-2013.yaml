@@ -1,0 +1,60 @@
+---
+id: SAEAMSH7199A2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Heat Treatment of Wrought Copper-Beryllium Alloys, Process for (Copper
+    Alloys: Numbers C17000, C17200, C17300, C17500, and C17510)(STABILIZED Apr 2013).'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Heat Treatment of Wrought Copper-Beryllium Alloys, Process for (Copper
+    Alloys: Numbers C17000, C17200, C17300, C17500, and C17510)(STABILIZED Apr 2013).'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/heat-treatment-of-wrought-copper-beryllium-alloys-process-for-copper-alloys-numbers-c17000-c17200-c17300-c17500-and-c17510stabilized-apr-2013
+docidentifier:
+- content: SAE AMS-H-7199A:2013
+  type: BSI
+  primary: true
+docnumber: '7199'
+date:
+- type: published
+  from: '2013-04-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.15
+    text: Non-ferrous alloys in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AMS-H-7199A

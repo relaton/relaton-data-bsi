@@ -1,0 +1,58 @@
+---
+id: SAEARP60732021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Webbing Service Life For Occupant Restraints
+  type: title-main
+- language: en
+  script: Latn
+  content: Webbing Service Life For Occupant Restraints
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/webbing-service-life-for-occupant-restraints
+docidentifier:
+- content: SAE ARP 6073:2021
+  type: BSI
+  primary: true
+docnumber: '6073'
+date:
+- type: published
+  from: '2021-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.01
+    text: Fasteners in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE ARP 6073

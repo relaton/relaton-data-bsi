@@ -1,0 +1,66 @@
+---
+id: ISO584391988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. List of equivalent terms
+  type: title-intro
+- language: en
+  script: Latn
+  content: Aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. List of equivalent terms - Aircraft
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-list-of-equivalent-terms-aircraft
+docidentifier:
+- content: ISO 5843-9:1988
+  type: BSI
+  primary: true
+docnumber: '5843'
+date:
+- type: published
+  from: '1988-03-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.49
+    text: Aircraft and space vehicle engineering (Vocabularies)
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: ISO 5843-9

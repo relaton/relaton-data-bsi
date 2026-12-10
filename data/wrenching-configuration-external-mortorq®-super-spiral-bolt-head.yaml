@@ -1,0 +1,58 @@
+---
+id: SAEAS63152022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wrenching Configuration External Mortorq® Super Spiral Bolt Head
+  type: title-main
+- language: en
+  script: Latn
+  content: Wrenching Configuration External Mortorq® Super Spiral Bolt Head
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wrenching-configuration-external-mortorq®-super-spiral-bolt-head
+docidentifier:
+- content: SAE AS 6315:2022
+  type: BSI
+  primary: true
+docnumber: '6315'
+date:
+- type: published
+  from: '2022-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 6315

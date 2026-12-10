@@ -1,0 +1,74 @@
+---
+id: BSISO167812021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space systems. Simulation requirements for control system
+  type: title-main
+- language: en
+  script: Latn
+  content: Space systems. Simulation requirements for control system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-systems-simulation-requirements-for-control-system-1
+docidentifier:
+- content: BS ISO 16781:2021
+  type: BSI
+  primary: true
+docnumber: '16781'
+date:
+- type: published
+  from: '2021-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS ISO 16781

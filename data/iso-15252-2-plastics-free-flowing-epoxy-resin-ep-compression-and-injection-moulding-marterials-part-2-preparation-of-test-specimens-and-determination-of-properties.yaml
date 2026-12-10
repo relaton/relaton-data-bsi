@@ -1,0 +1,68 @@
+---
+id: ISO1525221999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 15252-2 Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Free-flowing epoxy-resin (EP) compression- and injection- moulding marterials
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Preparation of test specimens and determination of properties'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 15252-2 Plastics - Free-flowing epoxy-resin (EP) compression- and
+    injection- moulding marterials - Part 2: Preparation of test specimens and determination
+    of properties'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-15252-2-plastics-free-flowing-epoxy-resin-ep-compression-and-injection-moulding-marterials-part-2-preparation-of-test-specimens-and-determination-of-properties
+docidentifier:
+- content: ISO 15252-2:1999
+  type: BSI
+  primary: true
+docnumber: '15252'
+date:
+- type: published
+  from: '1999-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 15252-2

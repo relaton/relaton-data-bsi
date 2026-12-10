@@ -1,0 +1,76 @@
+---
+id: BSEN163402014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety and control devices for burners and appliances burning gaseous or
+    liquid fuels. Combustion product sensing devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety and control devices for burners and appliances burning gaseous or
+    liquid fuels. Combustion product sensing devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-and-control-devices-for-burners-and-appliances-burning-gaseous-or-liquid-fuels-combustion-product-sensing-devices
+docidentifier:
+- content: BS EN 16340:2014
+  type: BSI
+  primary: true
+docnumber: '16340'
+date:
+- type: published
+  from: '2014-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.20
+    text: Gas fuel burners
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS EN 16340

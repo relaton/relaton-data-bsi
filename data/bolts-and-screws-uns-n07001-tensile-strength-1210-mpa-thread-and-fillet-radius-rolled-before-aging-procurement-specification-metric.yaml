@@ -1,0 +1,60 @@
+---
+id: SAEMA3378D2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolts And Screws, Uns N07001 Tensile Strength 1210 Mpa, Thread And Fillet
+    Radius Rolled Before Aging, Procurement Specification, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolts And Screws, Uns N07001 Tensile Strength 1210 Mpa, Thread And Fillet
+    Radius Rolled Before Aging, Procurement Specification, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolts-and-screws-uns-n07001-tensile-strength-1210-mpa-thread-and-fillet-radius-rolled-before-aging-procurement-specification-metric
+docidentifier:
+- content: SAE MA 3378D:2018
+  type: BSI
+  primary: true
+docnumber: '3378'
+date:
+- type: published
+  from: '2021-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE MA 3378D

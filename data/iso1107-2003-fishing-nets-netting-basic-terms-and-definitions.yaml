@@ -1,0 +1,70 @@
+---
+id: ISO11072003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO1107 : 2003 Fishing nets'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Netting
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic terms and definitions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO1107 : 2003 Fishing nets - Netting - Basic terms and definitions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso1107-2003-fishing-nets-netting-basic-terms-and-definitions
+docidentifier:
+- content: ISO 1107:2003
+  type: BSI
+  primary: true
+docnumber: '1107'
+date:
+- type: published
+  from: '2003-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.65
+    text: Agriculture (Vocabularies)
+  - code: '65.140'
+    text: Beekeeping
+  - code: '65.150'
+    text: Fishing and fish breeding
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 1107

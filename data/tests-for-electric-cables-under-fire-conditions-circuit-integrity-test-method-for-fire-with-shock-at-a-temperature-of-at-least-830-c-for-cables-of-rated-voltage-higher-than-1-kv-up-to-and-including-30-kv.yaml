@@ -1,0 +1,67 @@
+---
+id: IEC6033142024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tests for electric cables under fire conditions. Circuit integrity
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test method for fire with shock at a temperature of at least 830 °C for
+    cables of rated voltage higher than 1 kV up to and including 30 kV
+  type: title-main
+- language: en
+  script: Latn
+  content: Tests for electric cables under fire conditions. Circuit integrity - Test
+    method for fire with shock at a temperature of at least 830 °C for cables of rated
+    voltage higher than 1 kV up to and including 30 kV
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tests-for-electric-cables-under-fire-conditions-circuit-integrity-test-method-for-fire-with-shock-at-a-temperature-of-at-least-830-c-for-cables-of-rated-voltage-higher-than-1-kv-up-to-and-including-30-kv
+docidentifier:
+- content: IEC 60331-4:2024
+  type: BSI
+  primary: true
+docnumber: '60331'
+date:
+- type: published
+  from: '2024-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: IEC 60331-4

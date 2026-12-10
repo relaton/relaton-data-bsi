@@ -1,0 +1,64 @@
+---
+id: SAEJ1647_2015052015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastic Materials And Coatings For Use In Or On Optical Parts Such As Lenses
+    And Reflectors Of High-Intensity Discharge Forward Lighting Devices Used In Motor
+    Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastic Materials And Coatings For Use In Or On Optical Parts Such As Lenses
+    And Reflectors Of High-Intensity Discharge Forward Lighting Devices Used In Motor
+    Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastic-materials-and-coatings-for-use-in-or-on-optical-parts-such-as-lenses-and-reflectors-of-high-intensity-discharge-forward-lighting-devices-used-in-motor-vehicles
+docidentifier:
+- content: SAE J1647_201505:2015
+  type: BSI
+  primary: true
+docnumber: '1647'
+date:
+- type: published
+  from: '2015-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE J1647_201505

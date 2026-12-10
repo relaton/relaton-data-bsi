@@ -1,0 +1,63 @@
+---
+id: ASMEB30142025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Side Boom Tractors
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety Standard for Cableways, Cranes, Derricks, Hoists, Hooks, Jacks,
+    and Slings
+  type: title-main
+- language: en
+  script: Latn
+  content: Side Boom Tractors - Safety Standard for Cableways, Cranes, Derricks, Hoists,
+    Hooks, Jacks, and Slings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/side-boom-tractors-safety-standard-for-cableways-cranes-derricks-hoists-hooks-jacks-and-slings-1
+docidentifier:
+- content: ASME B30.14-2025
+  type: BSI
+  primary: true
+docnumber: '30'
+date:
+- type: published
+  from: '2025-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B30.14-2025

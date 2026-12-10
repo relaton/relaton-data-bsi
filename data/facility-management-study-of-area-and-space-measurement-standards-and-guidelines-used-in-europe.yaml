@@ -1,0 +1,79 @@
+---
+id: PDCENTR1522192025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Facility Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Study of area and space measurement standards and guidelines used in Europe
+  type: title-main
+- language: en
+  script: Latn
+  content: Facility Management - Study of area and space measurement standards and
+    guidelines used in Europe
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/facility-management-study-of-area-and-space-measurement-standards-and-guidelines-used-in-europe
+docidentifier:
+- content: PD CEN/TR 15221-9:2025
+  type: BSI
+  primary: true
+docnumber: '15221'
+date:
+- type: published
+  from: '2025-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.080.10
+    text: Maintenance services. Facilities management
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: PD CEN/TR 15221-9

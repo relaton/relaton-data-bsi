@@ -1,0 +1,64 @@
+---
+id: ISO454852020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of test for full-flow lubricating oil filters for internal combustion
+    engines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test for cold start simulation and hydraulic pulse durability
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of test for full-flow lubricating oil filters for internal combustion
+    engines - Test for cold start simulation and hydraulic pulse durability
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-test-for-full-flow-lubricating-oil-filters-for-internal-combustion-engines-test-for-cold-start-simulation-and-hydraulic-pulse-durability-2
+docidentifier:
+- content: ISO 4548-5:2020
+  type: BSI
+  primary: true
+docnumber: '4548'
+date:
+- type: published
+  from: '2020-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 4548-5

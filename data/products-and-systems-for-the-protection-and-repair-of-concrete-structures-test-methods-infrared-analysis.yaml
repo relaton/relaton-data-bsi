@@ -1,0 +1,76 @@
+---
+id: BSEN17671999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Products and systems for the protection and repair of concrete structures.
+    Test methods. Infrared analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Products and systems for the protection and repair of concrete structures.
+    Test methods. Infrared analysis
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/products-and-systems-for-the-protection-and-repair-of-concrete-structures-test-methods-infrared-analysis
+docidentifier:
+- content: BS EN 1767:1999
+  type: BSI
+  primary: true
+docnumber: '1767'
+date:
+- type: published
+  from: '1999-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS EN 1767

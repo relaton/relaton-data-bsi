@@ -1,0 +1,67 @@
+---
+id: ISO882072007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8820 Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fuse-links
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Fuse-links with tabs (Type G) with rated voltage of 450 V'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 8820 Road vehicles - Fuse-links - Part 7: Fuse-links with tabs (Type
+    G) with rated voltage of 450 V'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8820-road-vehicles-fuse-links-part-7-fuse-links-with-tabs-type-g-with-rated-voltage-of-450-v
+docidentifier:
+- content: ISO 8820-7:2007
+  type: BSI
+  primary: true
+docnumber: '8820'
+date:
+- type: published
+  from: '2007-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 8820-7

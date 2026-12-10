@@ -1,0 +1,60 @@
+---
+id: SAEJ575_2025052025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Methods And Equipment For Lighting Devices For Use On Vehicles Less
+    Than 2032 Mm In Overall Width
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Methods And Equipment For Lighting Devices For Use On Vehicles Less
+    Than 2032 Mm In Overall Width
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-methods-and-equipment-for-lighting-devices-for-use-on-vehicles-less-than-2032-mm-in-overall-width
+docidentifier:
+- content: SAE J575_202505:2025
+  type: BSI
+  primary: true
+docnumber: '575'
+date:
+- type: published
+  from: '2012-04-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE J575_202505

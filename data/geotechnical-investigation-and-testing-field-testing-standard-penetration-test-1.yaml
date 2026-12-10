@@ -1,0 +1,63 @@
+---
+id: ISO2247632005Amd12011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Field testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standard penetration test
+  type: title-main
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Field testing - Standard penetration
+    test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geotechnical-investigation-and-testing-field-testing-standard-penetration-test-1
+docidentifier:
+- content: ISO 22476-3:2005/Amd 1:2011
+  type: BSI
+  primary: true
+docnumber: '22476'
+date:
+- type: published
+  from: '2011-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - project_number:
+      origyr: 2005/Amd 1
+      content: ISO 22476-3

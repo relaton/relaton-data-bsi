@@ -1,0 +1,63 @@
+---
+id: ISO583232016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Implants for surgery. Metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wrought titanium 6-aluminium 4-vanadium alloy
+  type: title-main
+- language: en
+  script: Latn
+  content: Implants for surgery. Metallic materials - Wrought titanium 6-aluminium
+    4-vanadium alloy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/implants-for-surgery-metallic-materials-wrought-titanium-6-aluminium-4-vanadium-alloy-4
+docidentifier:
+- content: ISO 5832-3:2016
+  type: BSI
+  primary: true
+docnumber: '5832'
+date:
+- type: published
+  from: '2016-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 5832-3

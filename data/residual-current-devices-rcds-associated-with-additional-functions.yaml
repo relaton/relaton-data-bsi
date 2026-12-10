@@ -1,0 +1,58 @@
+---
+id: IECTR627102015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Residual current devices (RCDs) associated with additional function(s)
+  type: title-main
+- language: en
+  script: Latn
+  content: Residual current devices (RCDs) associated with additional function(s)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/residual-current-devices-rcds-associated-with-additional-functions
+docidentifier:
+- content: IEC TR 62710:2015
+  type: BSI
+  primary: true
+docnumber: '62710'
+date:
+- type: published
+  from: '2015-05-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: IEC TR 62710

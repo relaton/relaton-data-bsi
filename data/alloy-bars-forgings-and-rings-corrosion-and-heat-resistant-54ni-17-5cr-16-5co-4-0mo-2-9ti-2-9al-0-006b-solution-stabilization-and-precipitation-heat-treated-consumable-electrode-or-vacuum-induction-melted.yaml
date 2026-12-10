@@ -1,0 +1,69 @@
+---
+id: SAEAMS5751F2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alloy Bars, Forgings, And Rings, Corrosion And Heat Resistant 54Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 17.5Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 16.5Co -- 4.0Mo -- 2.9Ti -- 2.9Al -- 0.006B Solution, Stabilization, And
+    Precipitation Heat Treated Consumable Electrode Or Vacuum Induction Melted
+  type: title-part
+- language: en
+  script: Latn
+  content: Alloy Bars, Forgings, And Rings, Corrosion And Heat Resistant 54Ni - 17.5Cr
+    - 16.5Co - 4.0Mo - 2.9Ti - 2.9Al - 0.006B Solution, Stabilization, And Precipitation
+    Heat Treated Consumable Electrode Or Vacuum Induction Melted
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alloy-bars-forgings-and-rings-corrosion-and-heat-resistant-54ni-17-5cr-16-5co-4-0mo-2-9ti-2-9al-0-006b-solution-stabilization-and-precipitation-heat-treated-consumable-electrode-or-vacuum-induction-melted
+docidentifier:
+- content: SAE AMS 5751F:2017
+  type: BSI
+  primary: true
+docnumber: '5751'
+date:
+- type: published
+  from: '2017-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 5751F

@@ -1,0 +1,67 @@
+---
+id: ISO106952000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 10695 Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of selected organic nitrogen and phosphorus compounds
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas-chromatographic methods
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 10695 Water quality - Determination of selected organic nitrogen and
+    phosphorus compounds - Gas-chromatographic methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-10695-water-quality-determination-of-selected-organic-nitrogen-and-phosphorus-compounds-gas-chromatographic-methods
+docidentifier:
+- content: ISO 10695:2000
+  type: BSI
+  primary: true
+docnumber: '10695'
+date:
+- type: published
+  from: '2000-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 10695

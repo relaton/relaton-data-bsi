@@ -1,0 +1,86 @@
+---
+id: PD651231987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Use of elements of structural fire protection with particular reference
+    to the recommendations given in BS 5588 'Fire precautions in the design and construction
+    of buildings'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide to the fire performance of glass
+  type: title-main
+- language: en
+  script: Latn
+  content: Use of elements of structural fire protection with particular reference
+    to the recommendations given in BS 5588 'Fire precautions in the design and construction
+    of buildings' - Guide to the fire performance of glass
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/use-of-elements-of-structural-fire-protection-with-particular-reference-to-the-recommendations-given-in-bs-5588-fire-precautions-in-the-design-and-construction-of-buildings-guide-to-the-fire-performance-of-glass
+docidentifier:
+- content: PD 6512-3:1987
+  type: BSI
+  primary: true
+docnumber: '6512'
+date:
+- type: published
+  from: '1987-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  - code: 81.040.20
+    text: Glass in building
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: PD 6512-3

@@ -1,0 +1,55 @@
+---
+id: SAEAMS2261M2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tolerances Nickel, Nickel Alloy, And Cobalt Alloy Bars, Rods, And Wire
+  type: title-main
+- language: en
+  script: Latn
+  content: Tolerances Nickel, Nickel Alloy, And Cobalt Alloy Bars, Rods, And Wire
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tolerances-nickel-nickel-alloy-and-cobalt-alloy-bars-rods-and-wire
+docidentifier:
+- content: SAE AMS 2261M:2025
+  type: BSI
+  primary: true
+docnumber: '2261'
+date:
+- type: published
+  from: '2025-02-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 2261M

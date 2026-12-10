@@ -1,0 +1,82 @@
+---
+id: 2530521690DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 50131-3 Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Intrusion and hold-up systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Control and indicating equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 50131-3 Alarm systems - Intrusion and hold-up systems - Part 3:
+    Control and indicating equipment'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-50131-3-alarm-systems-intrusion-and-hold-up-systems-part-3-control-and-indicating-equipment
+docidentifier:
+- content: 25/30521690 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      content: 25/30521690 DC

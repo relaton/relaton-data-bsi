@@ -1,0 +1,76 @@
+---
+id: BSEN46942017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Tie rod with integrated bolts. Assembly code D, E and
+    F
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Tie rod with integrated bolts. Assembly code D, E and
+    F
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-tie-rod-with-integrated-bolts-assembly-code-d-e-and-f
+docidentifier:
+- content: BS EN 4694:2017
+  type: BSI
+  primary: true
+docnumber: '4694'
+date:
+- type: published
+  from: '2017-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS EN 4694

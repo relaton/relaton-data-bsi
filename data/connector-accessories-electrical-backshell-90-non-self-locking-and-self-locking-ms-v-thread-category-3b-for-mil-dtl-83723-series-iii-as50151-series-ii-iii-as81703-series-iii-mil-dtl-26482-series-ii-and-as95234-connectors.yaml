@@ -1,0 +1,62 @@
+---
+id: SAEAS85049146B2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connector Accessories, Electrical Backshell, 90° Non-Self Locking And Self
+    Locking, Ms ?V? Thread, Category 3B (For Mil-Dtl-83723 Series Iii, As50151 Series
+    Ii & Iii, As81703 Series Iii, Mil-Dtl-26482 Series Ii And As95234 Connectors)
+  type: title-main
+- language: en
+  script: Latn
+  content: Connector Accessories, Electrical Backshell, 90° Non-Self Locking And Self
+    Locking, Ms ?V? Thread, Category 3B (For Mil-Dtl-83723 Series Iii, As50151 Series
+    Ii & Iii, As81703 Series Iii, Mil-Dtl-26482 Series Ii And As95234 Connectors)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connector-accessories-electrical-backshell-90-non-self-locking-and-self-locking-ms-v-thread-category-3b-for-mil-dtl-83723-series-iii-as50151-series-ii-iii-as81703-series-iii-mil-dtl-26482-series-ii-and-as95234-connectors
+docidentifier:
+- content: SAE AS 85049/146B:2025
+  type: BSI
+  primary: true
+docnumber: '85049'
+date:
+- type: published
+  from: '2019-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AS 85049/146B

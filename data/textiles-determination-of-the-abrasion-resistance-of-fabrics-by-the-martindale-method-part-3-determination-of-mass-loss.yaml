@@ -1,0 +1,67 @@
+---
+id: ISO1294731998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the abrasion resistance of fabrics by the Martindale method
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Determination of mass loss'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Textiles — Determination of the abrasion resistance of fabrics by the
+    Martindale method - Part 3: Determination of mass loss'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-determination-of-the-abrasion-resistance-of-fabrics-by-the-martindale-method-part-3-determination-of-mass-loss
+docidentifier:
+- content: ISO 12947-3:1998
+  type: BSI
+  primary: true
+docnumber: '12947'
+date:
+- type: published
+  from: '1998-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 12947-3

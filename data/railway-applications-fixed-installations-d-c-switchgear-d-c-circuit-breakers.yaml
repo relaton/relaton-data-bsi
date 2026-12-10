@@ -1,0 +1,67 @@
+---
+id: IEC6199222006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications. Fixed installations. D.C switchgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: D.C. circuit breakers
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications. Fixed installations. D.C switchgear - D.C. circuit
+    breakers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/railway-applications-fixed-installations-d-c-switchgear-d-c-circuit-breakers
+docidentifier:
+- content: IEC 61992-2:2006
+  type: BSI
+  primary: true
+docnumber: '61992'
+date:
+- type: published
+  from: '2006-02-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: IEC 61992-2

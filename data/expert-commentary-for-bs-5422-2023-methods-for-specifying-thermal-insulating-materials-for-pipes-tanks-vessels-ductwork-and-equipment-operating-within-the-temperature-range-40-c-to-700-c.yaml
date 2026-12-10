@@ -1,0 +1,82 @@
+---
+id: BS54222023ExComm
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Expert Commentary for BS 5422:2023. Methods for specifying thermal insulating
+    materials for pipes, tanks, vessels, ductwork and equipment operating within the
+    temperature range -40 °C to +700 °C
+  type: title-main
+- language: en
+  script: Latn
+  content: Expert Commentary for BS 5422:2023. Methods for specifying thermal insulating
+    materials for pipes, tanks, vessels, ductwork and equipment operating within the
+    temperature range -40 °C to +700 °C
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/expert-commentary-for-bs-5422-2023-methods-for-specifying-thermal-insulating-materials-for-pipes-tanks-vessels-ductwork-and-equipment-operating-within-the-temperature-range-40-c-to-700-c
+docidentifier:
+- content: BS 5422:2023 ExComm
+  type: BSI
+  primary: true
+docnumber: '5422'
+date:
+- type: published
+  from: '2023-07-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 23.020.01
+    text: Fluid storage devices in general
+  - code: '27.220'
+    text: Heat recovery. Thermal insulation
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: 2023 ExComm
+      content: BS 5422

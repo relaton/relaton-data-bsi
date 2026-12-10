@@ -1,0 +1,67 @@
+---
+id: ISOIEC1547632006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC15476-3 : 2006 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: CDIF semantic metamodel
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Data definitions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC15476-3 : 2006 Information technology - CDIF semantic metamodel
+    - Part 3: Data definitions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec15476-3-2006-information-technology-cdif-semantic-metamodel-part-3-data-definitions
+docidentifier:
+- content: ISO/IEC 15476-3:2006
+  type: BSI
+  primary: true
+docnumber: '15476'
+date:
+- type: published
+  from: '2006-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/IEC 15476-3

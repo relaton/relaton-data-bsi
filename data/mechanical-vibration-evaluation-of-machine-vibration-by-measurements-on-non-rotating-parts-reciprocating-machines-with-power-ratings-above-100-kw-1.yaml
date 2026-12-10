@@ -1,0 +1,66 @@
+---
+id: ISO1081661995AMD12015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical vibration. Evaluation of machine vibration by measurements on
+    non-rotating parts
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reciprocating machines with power ratings above 100 kW
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration. Evaluation of machine vibration by measurements on
+    non-rotating parts - Reciprocating machines with power ratings above 100 kW
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-vibration-evaluation-of-machine-vibration-by-measurements-on-non-rotating-parts-reciprocating-machines-with-power-ratings-above-100-kw-1
+docidentifier:
+- content: ISO 10816-6:1995/AMD 1:2015
+  type: BSI
+  primary: true
+docnumber: '10816'
+date:
+- type: published
+  from: '2015-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  - code: '21.240'
+    text: Rotary-reciprocating mechanisms and their parts
+  structuredidentifier:
+  - project_number:
+      origyr: 1995/AMD 1
+      content: ISO 10816-6

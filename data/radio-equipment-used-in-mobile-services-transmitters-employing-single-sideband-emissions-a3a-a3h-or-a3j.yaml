@@ -1,0 +1,81 @@
+---
+id: BS616041981
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio equipment used in mobile services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transmitters employing single-sideband emissions (A3A, A3H or A3J)
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio equipment used in mobile services - Transmitters employing single-sideband
+    emissions (A3A, A3H or A3J)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radio-equipment-used-in-mobile-services-transmitters-employing-single-sideband-emissions-a3a-a3h-or-a3j
+docidentifier:
+- content: BS 6160-4:1981
+  type: BSI
+  primary: true
+docnumber: '6160'
+date:
+- type: published
+  from: '1981-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  - code: 33.060.99
+    text: Other equipment for radiocommunications
+  structuredidentifier:
+  - project_number:
+      origyr: '1981'
+      content: BS 6160-4

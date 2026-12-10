@@ -1,0 +1,65 @@
+---
+id: ISO2219752021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fine ceramics (advanced ceramics, advanced technical ceramics). Test method
+    for air-purification performance of semiconducting photocatalytic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Removal of methyl mercaptan
+  type: title-main
+- language: en
+  script: Latn
+  content: Fine ceramics (advanced ceramics, advanced technical ceramics). Test method
+    for air-purification performance of semiconducting photocatalytic materials -
+    Removal of methyl mercaptan
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fine-ceramics-advanced-ceramics-advanced-technical-ceramics-test-method-for-air-purification-performance-of-semiconducting-photocatalytic-materials-removal-of-methyl-mercaptan-2
+docidentifier:
+- content: ISO 22197-5:2021
+  type: BSI
+  primary: true
+docnumber: '22197'
+date:
+- type: published
+  from: '2021-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 22197-5

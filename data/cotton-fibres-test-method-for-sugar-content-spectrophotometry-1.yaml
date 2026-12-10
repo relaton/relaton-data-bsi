@@ -1,0 +1,58 @@
+---
+id: ISO180682014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cotton fibres. Test method for sugar content. Spectrophotometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Cotton fibres. Test method for sugar content. Spectrophotometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cotton-fibres-test-method-for-sugar-content-spectrophotometry-1
+docidentifier:
+- content: ISO 18068:2014
+  type: BSI
+  primary: true
+docnumber: '18068'
+date:
+- type: published
+  from: '2014-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 18068

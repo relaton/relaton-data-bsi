@@ -1,0 +1,66 @@
+---
+id: ISO1940322024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Paints and varnishes. Wettability
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the surface free energy of solid surfaces by measuring
+    the contact angle
+  type: title-main
+- language: en
+  script: Latn
+  content: Paints and varnishes. Wettability - Determination of the surface free energy
+    of solid surfaces by measuring the contact angle
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/paints-and-varnishes-wettability-determination-of-the-surface-free-energy-of-solid-surfaces-by-measuring-the-contact-angle-15
+docidentifier:
+- content: ISO 19403-2:2024
+  type: BSI
+  primary: true
+docnumber: '19403'
+date:
+- type: published
+  from: '2024-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.87
+    text: Paint and colour industries (Vocabularies)
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 19403-2

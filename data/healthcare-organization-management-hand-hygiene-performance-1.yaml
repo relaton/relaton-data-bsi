@@ -1,0 +1,60 @@
+---
+id: ISO234472023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Healthcare organization management. Hand hygiene performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Healthcare organization management. Hand hygiene performance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/healthcare-organization-management-hand-hygiene-performance-1
+docidentifier:
+- content: ISO 23447:2023
+  type: BSI
+  primary: true
+docnumber: '23447'
+date:
+- type: published
+  from: '2023-10-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '11.020'
+    text: Medical sciences and health care facilities in general
+  - code: 11.020.01
+    text: Quality and environmental management in health care
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 23447

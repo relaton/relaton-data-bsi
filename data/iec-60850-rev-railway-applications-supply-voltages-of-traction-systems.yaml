@@ -1,0 +1,68 @@
+---
+id: IEC608502000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 60850-REV Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Supply voltages of traction systems
+  type: title-main
+- language: en
+  script: Latn
+  content: IEC 60850-REV Railway applications - Supply voltages of traction systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-60850-rev-railway-applications-supply-voltages-of-traction-systems
+docidentifier:
+- content: IEC 60850:2000
+  type: BSI
+  primary: true
+docnumber: '60850'
+date:
+- type: published
+  from: '2000-08-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.01
+    text: Electrical accessories in general
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: '45.020'
+    text: Railway engineering in general
+  - code: '45.040'
+    text: Materials and components for railway engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: IEC 60850

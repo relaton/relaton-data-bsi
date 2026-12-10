@@ -1,0 +1,60 @@
+---
+id: SAEAS21150F2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bearing, Ball, Rod End, Double Row, Precision, Solid Shank, Self-Aligning,
+    Airframe, Type I, -65 To 300 °F
+  type: title-main
+- language: en
+  script: Latn
+  content: Bearing, Ball, Rod End, Double Row, Precision, Solid Shank, Self-Aligning,
+    Airframe, Type I, -65 To 300 °F
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bearing-ball-rod-end-double-row-precision-solid-shank-self-aligning-airframe-type-i-65-to-300-f
+docidentifier:
+- content: SAE AS 21150F:2022
+  type: BSI
+  primary: true
+docnumber: '21150'
+date:
+- type: published
+  from: '2022-06-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 21150F

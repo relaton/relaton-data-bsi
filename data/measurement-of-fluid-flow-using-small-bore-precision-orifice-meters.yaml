@@ -1,0 +1,57 @@
+---
+id: ASMEMFC14M2003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow Using Small Bore Precision Orifice Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow Using Small Bore Precision Orifice Meters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-fluid-flow-using-small-bore-precision-orifice-meters
+docidentifier:
+- content: ASME MFC-14M-2003
+  type: BSI
+  primary: true
+docnumber: '14'
+date:
+- type: published
+  from: '2003-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME MFC-14M-2003

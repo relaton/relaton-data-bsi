@@ -1,0 +1,59 @@
+---
+id: ASTME107714
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for Estimating the Depth of Decarburization of Steel
+    Specimens
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for Estimating the Depth of Decarburization of Steel
+    Specimens
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-methods-for-estimating-the-depth-of-decarburization-of-steel-specimens-1
+docidentifier:
+- content: ASTM E1077 - 14
+  type: BSI
+  primary: true
+docnumber: '1077'
+date:
+- type: published
+  from: '2014-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.080.20
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      content: ASTM E1077 - 14

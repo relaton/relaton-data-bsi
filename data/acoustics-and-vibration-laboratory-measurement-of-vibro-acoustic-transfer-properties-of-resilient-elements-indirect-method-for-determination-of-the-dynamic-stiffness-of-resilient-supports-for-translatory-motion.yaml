@@ -1,0 +1,82 @@
+---
+id: BSENISO1084632002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics and vibration. Laboratory measurement of vibro-acoustic transfer
+    properties of resilient elements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Indirect method for determination of the dynamic stiffness of resilient
+    supports for translatory motion
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics and vibration. Laboratory measurement of vibro-acoustic transfer
+    properties of resilient elements - Indirect method for determination of the dynamic
+    stiffness of resilient supports for translatory motion
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acoustics-and-vibration-laboratory-measurement-of-vibro-acoustic-transfer-properties-of-resilient-elements-indirect-method-for-determination-of-the-dynamic-stiffness-of-resilient-supports-for-translatory-motion
+docidentifier:
+- content: BS EN ISO 10846-3:2002
+  type: BSI
+  primary: true
+docnumber: '10846'
+date:
+- type: published
+  from: '2002-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN ISO 10846-3

@@ -1,0 +1,57 @@
+---
+id: APIMPMSCH12112012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Calculation of Static Petroleum Quantities, Part 1. Upright Cylindrical
+    Tanks and Marine Vessels
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation of Static Petroleum Quantities, Part 1. Upright Cylindrical
+    Tanks and Marine Vessels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/calculation-of-static-petroleum-quantities-part-1-upright-cylindrical-tanks-and-marine-vessels
+docidentifier:
+- content: API MPMS CH.12.1.1:2012
+  type: BSI
+  primary: true
+docnumber: '12'
+date:
+- type: published
+  from: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: API MPMS CH.12.1.1

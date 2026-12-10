@@ -1,0 +1,67 @@
+---
+id: SAEAMS5387F2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alloy, Corrosion And Heat Resistant, Investment Castings 60Co
+  type: title-intro
+- language: en
+  script: Latn
+  content: 29Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 4.5W As Cast
+  type: title-part
+- language: en
+  script: Latn
+  content: Alloy, Corrosion And Heat Resistant, Investment Castings 60Co - 29Cr -
+    4.5W As Cast
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alloy-corrosion-and-heat-resistant-investment-castings-60co-29cr-4-5w-as-cast
+docidentifier:
+- content: SAE AMS 5387F:2022
+  type: BSI
+  primary: true
+docnumber: '5387'
+date:
+- type: published
+  from: '2022-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 5387F

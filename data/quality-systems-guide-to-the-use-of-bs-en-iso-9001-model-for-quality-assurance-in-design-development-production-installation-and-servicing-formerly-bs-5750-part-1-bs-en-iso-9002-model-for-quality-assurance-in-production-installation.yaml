@@ -1,0 +1,82 @@
+---
+id: BS575041994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quality systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide to the use of BS EN ISO 9001 'Model for quality assurance in design,
+    development, production, installation and servicing (Formerly BS 5750:Part 1)',
+    BS EN ISO 9002 'Model for quality assurance in production, installation…
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality systems - Guide to the use of BS EN ISO 9001 'Model for quality
+    assurance in design, development, production, installation and servicing (Formerly
+    BS 5750:Part 1)', BS EN ISO 9002 'Model for quality assurance in production, installation…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/quality-systems-guide-to-the-use-of-bs-en-iso-9001-model-for-quality-assurance-in-design-development-production-installation-and-servicing-formerly-bs-5750-part-1-bs-en-iso-9002-model-for-quality-assurance-in-production-installation
+docidentifier:
+- content: BS 5750-4:1994
+  type: BSI
+  primary: true
+docnumber: '5750'
+date:
+- type: published
+  from: '1995-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: BS 5750-4

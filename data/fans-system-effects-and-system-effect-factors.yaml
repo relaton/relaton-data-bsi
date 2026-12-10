@@ -1,0 +1,74 @@
+---
+id: PDISOTR162192020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fans. System effects and system effect factors
+  type: title-main
+- language: en
+  script: Latn
+  content: Fans. System effects and system effect factors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fans-system-effects-and-system-effect-factors
+docidentifier:
+- content: PD ISO/TR 16219:2020
+  type: BSI
+  primary: true
+docnumber: '16219'
+date:
+- type: published
+  from: '2020-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: PD ISO/TR 16219

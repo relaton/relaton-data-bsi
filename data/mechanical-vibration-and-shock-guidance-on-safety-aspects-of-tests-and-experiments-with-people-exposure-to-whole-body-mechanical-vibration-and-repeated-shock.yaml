@@ -1,0 +1,81 @@
+---
+id: BSENISO1309011998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical vibration and shock. Guidance on safety aspects of tests and
+    experiments with people
+  type: title-intro
+- language: en
+  script: Latn
+  content: Exposure to whole-body mechanical vibration and repeated shock
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration and shock. Guidance on safety aspects of tests and
+    experiments with people - Exposure to whole-body mechanical vibration and repeated
+    shock
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-vibration-and-shock-guidance-on-safety-aspects-of-tests-and-experiments-with-people-exposure-to-whole-body-mechanical-vibration-and-repeated-shock
+docidentifier:
+- content: BS EN ISO 13090-1:1998
+  type: BSI
+  primary: true
+docnumber: '13090'
+date:
+- type: published
+  from: '1998-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS EN ISO 13090-1

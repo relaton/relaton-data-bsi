@@ -1,0 +1,63 @@
+---
+id: ISO75892002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO7589 ; 2002 Photography-Illuminants for sensitometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications for daylight incandescent tungsten and printer
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO7589 ; 2002 Photography-Illuminants for sensitometry - Specifications
+    for daylight incandescent tungsten and printer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7589-2002-photography-illuminants-for-sensitometry-specifications-for-daylight-incandescent-tungsten-and-printer
+docidentifier:
+- content: ISO 7589:2002
+  type: BSI
+  primary: true
+docnumber: '7589'
+date:
+- type: published
+  from: '2002-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 7589

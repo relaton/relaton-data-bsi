@@ -1,0 +1,58 @@
+---
+id: SAEAS9467B2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pin, Straight, Headed, .436 Diameter, Cres, Uns S66286
+  type: title-main
+- language: en
+  script: Latn
+  content: Pin, Straight, Headed, .436 Diameter, Cres, Uns S66286
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pin-straight-headed-436-diameter-cres-uns-s66286
+docidentifier:
+- content: SAE AS 9467B:2018
+  type: BSI
+  primary: true
+docnumber: '9467'
+date:
+- type: published
+  from: '2018-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.40
+    text: Pins, nails
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 9467B

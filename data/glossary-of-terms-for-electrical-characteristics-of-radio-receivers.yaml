@@ -1,0 +1,76 @@
+---
+id: BS20651954
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glossary of terms for electrical characteristics of radio receivers
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of terms for electrical characteristics of radio receivers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glossary-of-terms-for-electrical-characteristics-of-radio-receivers
+docidentifier:
+- content: BS 2065:1954
+  type: BSI
+  primary: true
+docnumber: '2065'
+date:
+- type: published
+  from: '1954-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1954'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1954'
+      content: BS 2065

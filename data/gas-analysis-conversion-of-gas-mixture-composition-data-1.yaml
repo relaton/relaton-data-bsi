@@ -1,0 +1,58 @@
+---
+id: ISO149122025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas analysis. Conversion of gas mixture composition data
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas analysis. Conversion of gas mixture composition data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-analysis-conversion-of-gas-mixture-composition-data-1
+docidentifier:
+- content: ISO 14912:2025
+  type: BSI
+  primary: true
+docnumber: '14912'
+date:
+- type: published
+  from: '2025-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 14912

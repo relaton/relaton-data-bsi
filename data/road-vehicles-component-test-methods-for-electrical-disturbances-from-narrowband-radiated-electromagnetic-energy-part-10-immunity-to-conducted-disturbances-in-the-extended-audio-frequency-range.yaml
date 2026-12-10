@@ -1,0 +1,72 @@
+---
+id: ISO11452102009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Component test methods for electrical disturbances from narrowband radiated
+    electromagnetic energy
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Immunity to conducted disturbances in the extended audio frequency
+    range'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Component test methods for electrical disturbances from
+    narrowband radiated electromagnetic energy - Part 10: Immunity to conducted disturbances
+    in the extended audio frequency range'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-component-test-methods-for-electrical-disturbances-from-narrowband-radiated-electromagnetic-energy-part-10-immunity-to-conducted-disturbances-in-the-extended-audio-frequency-range
+docidentifier:
+- content: ISO 11452-10:2009
+  type: BSI
+  primary: true
+docnumber: '11452'
+date:
+- type: published
+  from: '2009-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 11452-10

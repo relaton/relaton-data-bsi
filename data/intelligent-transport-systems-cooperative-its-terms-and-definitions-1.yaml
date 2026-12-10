@@ -1,0 +1,69 @@
+---
+id: ISOTR1746512014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Cooperative ITS
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terms and definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Cooperative ITS - Terms and definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-cooperative-its-terms-and-definitions-1
+docidentifier:
+- content: ISO/TR 17465-1:2014
+  type: BSI
+  primary: true
+docnumber: '17465'
+date:
+- type: published
+  from: '2014-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.03
+    text: Services. Company organization, management and quality. Administration.
+      Transport. Sociology. (Vocabularies)
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/TR 17465-1

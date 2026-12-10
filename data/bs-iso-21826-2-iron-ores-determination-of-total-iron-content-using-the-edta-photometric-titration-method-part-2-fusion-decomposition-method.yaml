@@ -1,0 +1,83 @@
+---
+id: 2630502089DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 21826-2 Iron ores
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of total iron content using the EDTA photometric titration
+    method
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Fusion decomposition method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 21826-2 Iron ores - Determination of total iron content using the
+    EDTA photometric titration method - Part 2: Fusion decomposition method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-21826-2-iron-ores-determination-of-total-iron-content-using-the-edta-photometric-titration-method-part-2-fusion-decomposition-method
+docidentifier:
+- content: 26/30502089 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.060.10
+    text: Iron ores
+  structuredidentifier:
+  - project_number:
+      content: 26/30502089 DC

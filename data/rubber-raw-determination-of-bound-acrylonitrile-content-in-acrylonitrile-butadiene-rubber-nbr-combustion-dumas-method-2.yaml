@@ -1,0 +1,64 @@
+---
+id: ISO2469812018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber, raw. Determination of bound acrylonitrile content in acrylonitrile-butadiene
+    rubber (NBR)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Combustion (Dumas) method
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber, raw. Determination of bound acrylonitrile content in acrylonitrile-butadiene
+    rubber (NBR) - Combustion (Dumas) method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-raw-determination-of-bound-acrylonitrile-content-in-acrylonitrile-butadiene-rubber-nbr-combustion-dumas-method-2
+docidentifier:
+- content: ISO 24698-1:2018
+  type: BSI
+  primary: true
+docnumber: '24698'
+date:
+- type: published
+  from: '2018-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.10
+    text: Latex and raw rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 24698-1

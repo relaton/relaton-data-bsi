@@ -1,0 +1,70 @@
+---
+id: IEC603352362021CMV
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances. Safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements for commercial electric cooking ranges, ovens,
+    hobs and hob elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances. Safety - Particular requirements
+    for commercial electric cooking ranges, ovens, hobs and hob elements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-cooking-ranges-ovens-hobs-and-hob-elements-2
+docidentifier:
+- content: IEC 60335-2-36:2021 CMV
+  type: BSI
+  primary: true
+docnumber: '60335'
+date:
+- type: published
+  from: '2024-08-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  - code: 29.220.99
+    text: Other cells and batteries
+  - code: 97.040.50
+    text: Small kitchen appliances
+  structuredidentifier:
+  - project_number:
+      origyr: 2021 CMV
+      content: IEC 60335-2-36

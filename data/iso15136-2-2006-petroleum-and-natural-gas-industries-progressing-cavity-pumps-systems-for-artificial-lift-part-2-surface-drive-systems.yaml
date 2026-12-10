@@ -1,0 +1,67 @@
+---
+id: ISO1513622006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15136-2 : 2006 Petroleum and natural gas industries'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Progressing cavity pumps systems for artificial lift
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 2: Surface-drive systems"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15136-2 : 2006 Petroleum and natural gas industries - Progressing cavity
+    pumps systems for artificial lift - - Part 2: Surface-drive systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15136-2-2006-petroleum-and-natural-gas-industries-progressing-cavity-pumps-systems-for-artificial-lift-part-2-surface-drive-systems
+docidentifier:
+- content: ISO 15136-2:2006
+  type: BSI
+  primary: true
+docnumber: '15136'
+date:
+- type: published
+  from: '2006-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 15136-2

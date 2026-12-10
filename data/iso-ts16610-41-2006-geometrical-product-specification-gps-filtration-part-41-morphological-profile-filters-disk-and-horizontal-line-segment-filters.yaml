@@ -1,0 +1,64 @@
+---
+id: ISOTS16610412006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TS16610-41 : 2006 Geometrical product specification (GPS). Filtration'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 41. Morphological profile filters. Disk and horizontal line-segment
+    filters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TS16610-41 : 2006 Geometrical product specification (GPS). Filtration
+    - Part 41. Morphological profile filters. Disk and horizontal line-segment filters'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-ts16610-41-2006-geometrical-product-specification-gps-filtration-part-41-morphological-profile-filters-disk-and-horizontal-line-segment-filters
+docidentifier:
+- content: ISO/TS 16610-41:2006
+  type: BSI
+  primary: true
+docnumber: '16610'
+date:
+- type: published
+  from: '2006-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/TS 16610-41

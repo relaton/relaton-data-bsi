@@ -1,0 +1,72 @@
+---
+id: IEC6036477212007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 60364-7-721:2007 Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 7-721: Requirements for special installations or locations"
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations in caravans and motor caravans
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC 60364-7-721:2007 Low-voltage electrical installations - - Part 7-721:
+    Requirements for special installations or locations - Electrical installations
+    in caravans and motor caravans'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-60364-7-721-2007-low-voltage-electrical-installations-part-7-721-requirements-for-special-installations-or-locations-electrical-installations-in-caravans-and-motor-caravans
+docidentifier:
+- content: IEC 60364-7-721:2007
+  type: BSI
+  primary: true
+docnumber: '60364'
+date:
+- type: published
+  from: '2007-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC 60364-7-721

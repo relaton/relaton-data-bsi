@@ -1,0 +1,59 @@
+---
+id: ASTMF85525
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specifications for Temporary Protective Grounds to Be Used on
+    De-energized Electric Power Lines and Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specifications for Temporary Protective Grounds to Be Used on
+    De-energized Electric Power Lines and Equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specifications-for-temporary-protective-grounds-to-be-used-on-de-energized-electric-power-lines-and-equipment-6
+docidentifier:
+- content: ASTM F855 - 25
+  type: BSI
+  primary: true
+docnumber: '855'
+date:
+- type: published
+  from: '2025-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - project_number:
+      content: ASTM F855 - 25

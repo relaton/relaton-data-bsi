@@ -1,0 +1,66 @@
+---
+id: ISO152272000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 15227 Optics and optical instruments
+  type: title-intro
+- language: en
+  script: Latn
+  content: Microscopes
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing of stereomicroscopes
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 15227 Optics and optical instruments - Microscopes - Testing of stereomicroscopes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-15227-optics-and-optical-instruments-microscopes-testing-of-stereomicroscopes
+docidentifier:
+- content: ISO 15227:2000
+  type: BSI
+  primary: true
+docnumber: '15227'
+date:
+- type: published
+  from: '2000-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 15227

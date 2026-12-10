@@ -1,0 +1,83 @@
+---
+id: BSISO2121912023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Traffic and travel information (TTI) via
+    transport protocol experts group, generation 2 (TPEG2)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Introduction, numbering and versions (TPEG2-INV)
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Traffic and travel information (TTI) via
+    transport protocol experts group, generation 2 (TPEG2) - Introduction, numbering
+    and versions (TPEG2-INV)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-traffic-and-travel-information-tti-via-transport-protocol-experts-group-generation-2-tpeg2-introduction-numbering-and-versions-tpeg2-inv-1
+docidentifier:
+- content: BS ISO 21219-1:2023
+  type: BSI
+  primary: true
+docnumber: '21219'
+date:
+- type: published
+  from: '2023-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS ISO 21219-1

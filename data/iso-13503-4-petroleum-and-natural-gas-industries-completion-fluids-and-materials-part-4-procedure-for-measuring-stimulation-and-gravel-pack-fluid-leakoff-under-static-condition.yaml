@@ -1,0 +1,69 @@
+---
+id: ISO1350342006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13503-4 Petroleum and natural gas industries
+  type: title-intro
+- language: en
+  script: Latn
+  content: Completion fluids and materials
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Procedure for measuring stimulation and gravel-pack fluid leakoff
+    under static condition'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 13503-4 Petroleum and natural gas industries - Completion fluids and
+    materials - Part 4: Procedure for measuring stimulation and gravel-pack fluid
+    leakoff under static condition'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13503-4-petroleum-and-natural-gas-industries-completion-fluids-and-materials-part-4-procedure-for-measuring-stimulation-and-gravel-pack-fluid-leakoff-under-static-condition
+docidentifier:
+- content: ISO 13503-4:2006
+  type: BSI
+  primary: true
+docnumber: '13503'
+date:
+- type: published
+  from: '2006-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 13503-4

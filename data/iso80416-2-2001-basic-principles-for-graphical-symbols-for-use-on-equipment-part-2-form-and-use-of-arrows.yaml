@@ -1,0 +1,65 @@
+---
+id: ISO8041622001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO80416-2 : 2001 Basic principles for graphical symbols for use on equipment'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Form and use of arrows'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO80416-2 : 2001 Basic principles for graphical symbols for use on equipment
+    - Part 2: Form and use of arrows'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso80416-2-2001-basic-principles-for-graphical-symbols-for-use-on-equipment-part-2-form-and-use-of-arrows
+docidentifier:
+- content: ISO 80416-2:2001
+  type: BSI
+  primary: true
+docnumber: '80416'
+date:
+- type: published
+  from: '2001-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.01
+    text: Graphical symbols in general
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 80416-2

@@ -1,0 +1,77 @@
+---
+id: 2630575043DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 50769 Product Specific Rules for rotating electrical machines
+    and approach forenvironmental product and material efficiency assessments
+  type: title-main
+- language: en
+  script: Latn
+  content: Draft BS EN 50769 Product Specific Rules for rotating electrical machines
+    and approach forenvironmental product and material efficiency assessments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-50769-product-specific-rules-for-rotating-electrical-machines-and-approach-forenvironmental-product-and-material-efficiency-assessments
+docidentifier:
+- content: 26/30575043 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-11-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.60
+    text: Product life-cycles
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - project_number:
+      content: 26/30575043 DC

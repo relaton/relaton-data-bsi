@@ -1,0 +1,80 @@
+---
+id: 1930386752DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 10360-10. Geometrical product specifications (GPS). Acceptance
+    and reverification tests for coordinate measuring systems (CMS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 10. Laser trackers for measuring point-to-point distances
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 10360-10. Geometrical product specifications (GPS). Acceptance
+    and reverification tests for coordinate measuring systems (CMS) - Part 10. Laser
+    trackers for measuring point-to-point distances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-10360-10-geometrical-product-specifications-gps-acceptance-and-reverification-tests-for-coordinate-measuring-systems-cms-part-10-laser-trackers-for-measuring-point-to-point-distances
+docidentifier:
+- content: 19/30386752 DC
+  type: BSI
+  primary: true
+docnumber: '19'
+date:
+- type: published
+  from: '2019-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - project_number:
+      content: 19/30386752 DC

@@ -1,0 +1,62 @@
+---
+id: SAEARP86162021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Balancing Machine Technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Proper Use And Performance Of Response Checks
+  type: title-main
+- language: en
+  script: Latn
+  content: Balancing Machine Technology - Proper Use And Performance Of Response Checks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/balancing-machine-technology-proper-use-and-performance-of-response-checks
+docidentifier:
+- content: SAE ARP 8616:2021
+  type: BSI
+  primary: true
+docnumber: '8616'
+date:
+- type: published
+  from: '2021-09-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.120.40
+    text: Balancing and balancing machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE ARP 8616

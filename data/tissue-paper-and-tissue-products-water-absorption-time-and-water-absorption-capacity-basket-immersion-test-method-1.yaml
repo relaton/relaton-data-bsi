@@ -1,0 +1,66 @@
+---
+id: ISO1262582010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tissue paper and tissue products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Water-absorption time and water-absorption capacity, basket-immersion test
+    method
+  type: title-main
+- language: en
+  script: Latn
+  content: Tissue paper and tissue products - Water-absorption time and water-absorption
+    capacity, basket-immersion test method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tissue-paper-and-tissue-products-water-absorption-time-and-water-absorption-capacity-basket-immersion-test-method-1
+docidentifier:
+- content: ISO 12625-8:2010
+  type: BSI
+  primary: true
+docnumber: '12625'
+date:
+- type: published
+  from: '2010-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  - code: 85.080.20
+    text: Tissue paper
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 12625-8

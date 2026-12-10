@@ -1,0 +1,69 @@
+---
+id: ISOIEC2918712013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Identification of privacy protection requirements
+    pertaining to learning, education and training (LET)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Framework and reference model
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Identification of privacy protection requirements
+    pertaining to learning, education and training (LET) - Framework and reference
+    model
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-identification-of-privacy-protection-requirements-pertaining-to-learning-education-and-training-let-framework-and-reference-model
+docidentifier:
+- content: ISO/IEC 29187-1:2013
+  type: BSI
+  primary: true
+docnumber: '29187'
+date:
+- type: published
+  from: '2013-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: 35.240.90
+    text: IT applications in education
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO/IEC 29187-1

@@ -1,0 +1,60 @@
+---
+id: ISO31561976
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stranded wire ropes for mine hoisting. Impregnating compounds, lubricants
+    and service dressings. Characteristics and tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Stranded wire ropes for mine hoisting. Impregnating compounds, lubricants
+    and service dressings. Characteristics and tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stranded-wire-ropes-for-mine-hoisting-impregnating-compounds-lubricants-and-service-dressings-characteristics-and-tests
+docidentifier:
+- content: ISO 3156:1976
+  type: BSI
+  primary: true
+docnumber: '3156'
+date:
+- type: published
+  from: '1976-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.100.40
+    text: Haulage and hoisting equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: ISO 3156

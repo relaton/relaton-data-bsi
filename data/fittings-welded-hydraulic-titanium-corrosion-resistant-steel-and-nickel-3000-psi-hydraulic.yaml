@@ -1,0 +1,60 @@
+---
+id: SAEAS1576G2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fittings, Welded, Hydraulic, Titanium, Corrosion-Resistant Steel And Nickel,
+    3000 Psi Hydraulic
+  type: title-main
+- language: en
+  script: Latn
+  content: Fittings, Welded, Hydraulic, Titanium, Corrosion-Resistant Steel And Nickel,
+    3000 Psi Hydraulic
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fittings-welded-hydraulic-titanium-corrosion-resistant-steel-and-nickel-3000-psi-hydraulic
+docidentifier:
+- content: SAE AS 1576G:2024
+  type: BSI
+  primary: true
+docnumber: '1576'
+date:
+- type: published
+  from: '2024-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 1576G

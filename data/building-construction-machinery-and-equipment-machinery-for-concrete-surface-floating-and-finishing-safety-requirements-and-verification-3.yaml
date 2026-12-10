@@ -1,0 +1,66 @@
+---
+id: ISO1310522014Amd12017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building construction machinery and equipment. Machinery for concrete surface
+    floating and finishing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements and verification
+  type: title-main
+- language: en
+  script: Latn
+  content: Building construction machinery and equipment. Machinery for concrete surface
+    floating and finishing - Safety requirements and verification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-construction-machinery-and-equipment-machinery-for-concrete-surface-floating-and-finishing-safety-requirements-and-verification-3
+docidentifier:
+- content: ISO 13105-2:2014/Amd 1:2017
+  type: BSI
+  primary: true
+docnumber: '13105'
+date:
+- type: published
+  from: '2017-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2014/Amd 1
+      content: ISO 13105-2

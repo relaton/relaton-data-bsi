@@ -1,0 +1,57 @@
+---
+id: ANSIAAMIISO134852016R2026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical devices. Quality management systems. Requirements for regulatory
+    purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical devices. Quality management systems. Requirements for regulatory
+    purposes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/medical-devices-quality-management-systems-requirements-for-regulatory-purposes-4
+docidentifier:
+- content: ANSI/AAMI/ISO 13485:2016/(R)2026
+  type: BSI
+  primary: true
+docnumber: '13485'
+date:
+- type: published
+  from: '2017-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: 2016/(R)2026
+      content: ANSI/AAMI/ISO 13485

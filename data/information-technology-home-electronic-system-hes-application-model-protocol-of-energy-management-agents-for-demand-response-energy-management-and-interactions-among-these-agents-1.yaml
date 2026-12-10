@@ -1,0 +1,65 @@
+---
+id: ISOIEC150673312024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Home Electronic System (HES) application model
+  type: title-intro
+- language: en
+  script: Latn
+  content: Protocol of Energy Management Agents for demand response energy management
+    and interactions among these agents
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Home Electronic System (HES) application model
+    - Protocol of Energy Management Agents for demand response energy management and
+    interactions among these agents
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-home-electronic-system-hes-application-model-protocol-of-energy-management-agents-for-demand-response-energy-management-and-interactions-among-these-agents-1
+docidentifier:
+- content: ISO/IEC 15067-3-31:2024
+  type: BSI
+  primary: true
+docnumber: '15067'
+date:
+- type: published
+  from: '2024-03-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/IEC 15067-3-31

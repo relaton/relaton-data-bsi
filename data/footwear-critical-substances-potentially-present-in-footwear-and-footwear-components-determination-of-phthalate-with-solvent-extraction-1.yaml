@@ -1,0 +1,64 @@
+---
+id: ISO1618112021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Footwear. Critical substances potentially present in footwear and footwear
+    components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of phthalate with solvent extraction
+  type: title-main
+- language: en
+  script: Latn
+  content: Footwear. Critical substances potentially present in footwear and footwear
+    components - Determination of phthalate with solvent extraction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/footwear-critical-substances-potentially-present-in-footwear-and-footwear-components-determination-of-phthalate-with-solvent-extraction-1
+docidentifier:
+- content: ISO 16181-1:2021
+  type: BSI
+  primary: true
+docnumber: '16181'
+date:
+- type: published
+  from: '2021-03-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '61.060'
+    text: Footwear
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 16181-1

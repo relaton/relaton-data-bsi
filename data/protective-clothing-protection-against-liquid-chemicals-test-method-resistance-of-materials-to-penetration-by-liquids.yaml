@@ -1,0 +1,76 @@
+---
+id: BSEN3681993
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Protective clothing. Protection against liquid chemicals. Test method:
+    resistance of materials to penetration by liquids'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Protective clothing. Protection against liquid chemicals. Test method:
+    resistance of materials to penetration by liquids'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/protective-clothing-protection-against-liquid-chemicals-test-method-resistance-of-materials-to-penetration-by-liquids
+docidentifier:
+- content: BS EN 368:1993
+  type: BSI
+  primary: true
+docnumber: '368'
+date:
+- type: published
+  from: '1993-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: BS EN 368

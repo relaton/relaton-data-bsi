@@ -1,0 +1,76 @@
+---
+id: BSENISO224342022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas cylinders. Inspection and maintenance of valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas cylinders. Inspection and maintenance of valves
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-cylinders-inspection-and-maintenance-of-valves
+docidentifier:
+- content: BS EN ISO 22434:2022
+  type: BSI
+  primary: true
+docnumber: '22434'
+date:
+- type: published
+  from: '2022-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.35
+    text: Gas cylinders
+  - code: 23.060.01
+    text: Valves in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: BS EN ISO 22434

@@ -1,0 +1,63 @@
+---
+id: ISOIECTR100322003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC TR10032 : 2003 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference Model of Data Management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC TR10032 : 2003 Information technology - Reference Model of Data
+    Management'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-tr10032-2003-information-technology-reference-model-of-data-management
+docidentifier:
+- content: ISO/IEC TR 10032:2003
+  type: BSI
+  primary: true
+docnumber: '10032'
+date:
+- type: published
+  from: '2003-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO/IEC TR 10032

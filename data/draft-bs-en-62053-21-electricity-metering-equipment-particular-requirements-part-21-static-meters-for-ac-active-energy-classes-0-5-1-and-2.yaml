@@ -1,0 +1,78 @@
+---
+id: 2530513342DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 62053-21 Electricity metering equipment. Particular requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 21. Static meters for AC active energy (classes 0,5, 1 and 2)"
+  type: title-main
+- language: en
+  script: Latn
+  content: Draft BS EN 62053-21 Electricity metering equipment. Particular requirements
+    - Part 21. Static meters for AC active energy (classes 0,5, 1 and 2)"
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-62053-21-electricity-metering-equipment-particular-requirements-part-21-static-meters-for-ac-active-energy-classes-0-5-1-and-2
+docidentifier:
+- content: 25/30513342 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - project_number:
+      content: 25/30513342 DC

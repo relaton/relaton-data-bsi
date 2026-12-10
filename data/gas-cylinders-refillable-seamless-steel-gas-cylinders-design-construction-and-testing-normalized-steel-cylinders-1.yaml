@@ -1,0 +1,66 @@
+---
+id: ISO980932000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas cylinders. Refillable seamless steel gas cylinders. Design, construction
+    and testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Normalized steel cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas cylinders. Refillable seamless steel gas cylinders. Design, construction
+    and testing - Normalized steel cylinders
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-cylinders-refillable-seamless-steel-gas-cylinders-design-construction-and-testing-normalized-steel-cylinders-1
+docidentifier:
+- content: ISO 9809-3:2000
+  type: BSI
+  primary: true
+docnumber: '9809'
+date:
+- type: published
+  from: '2000-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  - code: 23.020.35
+    text: Gas cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 9809-3

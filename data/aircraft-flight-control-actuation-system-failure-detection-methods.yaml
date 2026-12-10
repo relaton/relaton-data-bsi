@@ -1,0 +1,58 @@
+---
+id: SAEAIR5273A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft Flight Control Actuation System Failure-Detection Methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft Flight Control Actuation System Failure-Detection Methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-flight-control-actuation-system-failure-detection-methods
+docidentifier:
+- content: SAE AIR 5273A:2022
+  type: BSI
+  primary: true
+docnumber: '5273'
+date:
+- type: published
+  from: '2022-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AIR 5273A

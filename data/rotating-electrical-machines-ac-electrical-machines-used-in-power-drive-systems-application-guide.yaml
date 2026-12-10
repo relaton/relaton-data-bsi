@@ -1,0 +1,63 @@
+---
+id: IECTS60034252014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: AC electrical machines used in power drive systems. Application guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Rotating electrical machines - AC electrical machines used in power drive
+    systems. Application guide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rotating-electrical-machines-ac-electrical-machines-used-in-power-drive-systems-application-guide
+docidentifier:
+- content: IEC TS 60034-25:2014
+  type: BSI
+  primary: true
+docnumber: '60034'
+date:
+- type: published
+  from: '2014-10-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: IEC TS 60034-25

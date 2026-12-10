@@ -1,0 +1,80 @@
+---
+id: BSEN126912018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flexible sheets for waterproofing. Bitumen, plastic and rubber sheets for
+    roof waterproofing. Determination of resistance to impact
+  type: title-main
+- language: en
+  script: Latn
+  content: Flexible sheets for waterproofing. Bitumen, plastic and rubber sheets for
+    roof waterproofing. Determination of resistance to impact
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/flexible-sheets-for-waterproofing-bitumen-plastic-and-rubber-sheets-for-roof-waterproofing-determination-of-resistance-to-impact
+docidentifier:
+- content: BS EN 12691:2018
+  type: BSI
+  primary: true
+docnumber: '12691'
+date:
+- type: published
+  from: '2018-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.140'
+    text: Waxes, bituminous materials and other petroleum products
+  - code: 83.140.10
+    text: Films and sheets
+  - code: 91.100.50
+    text: Binders. Sealing materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: BS EN 12691

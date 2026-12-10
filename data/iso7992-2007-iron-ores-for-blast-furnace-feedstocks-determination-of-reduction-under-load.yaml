@@ -1,0 +1,63 @@
+---
+id: ISO79922007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO7992 : 2007 Iron ores for blast furnace feedstocks'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of reduction under load
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO7992 : 2007 Iron ores for blast furnace feedstocks - Determination
+    of reduction under load'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7992-2007-iron-ores-for-blast-furnace-feedstocks-determination-of-reduction-under-load
+docidentifier:
+- content: ISO 7992:2007
+  type: BSI
+  primary: true
+docnumber: '7992'
+date:
+- type: published
+  from: '2007-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.060.10
+    text: Iron ores
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 7992

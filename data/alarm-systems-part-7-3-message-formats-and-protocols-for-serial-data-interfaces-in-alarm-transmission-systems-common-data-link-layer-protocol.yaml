@@ -1,0 +1,64 @@
+---
+id: IEC60839732001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-3: Message formats and protocols for serial data interfaces in
+    alarm transmission systems. Common data link layer protocol'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Alarm systems - Part 7-3: Message formats and protocols for serial data
+    interfaces in alarm transmission systems. Common data link layer protocol'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alarm-systems-part-7-3-message-formats-and-protocols-for-serial-data-interfaces-in-alarm-transmission-systems-common-data-link-layer-protocol
+docidentifier:
+- content: IEC 60839-7-3:2001
+  type: BSI
+  primary: true
+docnumber: '60839'
+date:
+- type: published
+  from: '2001-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC 60839-7-3

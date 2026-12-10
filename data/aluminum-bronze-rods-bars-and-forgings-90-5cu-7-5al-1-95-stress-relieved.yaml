@@ -1,0 +1,69 @@
+---
+id: SAEAMS4631F2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Bronze Rods, Bars, And Forgings 90.5Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 7.5Al
+  type: title-main
+- language: en
+  script: Latn
+  content: '1.95: Stress Relieved'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aluminum Bronze Rods, Bars, And Forgings 90.5Cu - 7.5Al - 1.95: Stress
+    Relieved'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-bronze-rods-bars-and-forgings-90-5cu-7-5al-1-95-stress-relieved
+docidentifier:
+- content: SAE AMS 4631F:2017
+  type: BSI
+  primary: true
+docnumber: '4631'
+date:
+- type: published
+  from: '2017-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 4631F

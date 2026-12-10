@@ -1,0 +1,79 @@
+---
+id: 2230404757DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 24588. Protective clothing. Personal protective ensembles for use
+    against chemical, biological, radiological and nuclear (CBRN) agents. Classification,
+    performance requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 24588. Protective clothing. Personal protective ensembles for use
+    against chemical, biological, radiological and nuclear (CBRN) agents. Classification,
+    performance requirements and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-24588-protective-clothing-personal-protective-ensembles-for-use-against-chemical-biological-radiological-and-nuclear-cbrn-agents-classification-performance-requirements-and-test-methods
+docidentifier:
+- content: 22/30404757 DC
+  type: BSI
+  primary: true
+docnumber: '22'
+date:
+- type: published
+  from: '2022-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      content: 22/30404757 DC

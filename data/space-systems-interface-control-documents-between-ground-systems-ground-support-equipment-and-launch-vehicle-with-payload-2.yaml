@@ -1,0 +1,60 @@
+---
+id: ISO176892023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space systems. Interface control documents between ground systems, ground
+    support equipment and launch vehicle with payload
+  type: title-main
+- language: en
+  script: Latn
+  content: Space systems. Interface control documents between ground systems, ground
+    support equipment and launch vehicle with payload
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-systems-interface-control-documents-between-ground-systems-ground-support-equipment-and-launch-vehicle-with-payload-2
+docidentifier:
+- content: ISO 17689:2023
+  type: BSI
+  primary: true
+docnumber: '17689'
+date:
+- type: published
+  from: '2023-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 17689

@@ -1,0 +1,60 @@
+---
+id: SAEUSCAR842019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Grain Flow Pattern For Bolts, Screws, And Studs
+  type: title-main
+- language: en
+  script: Latn
+  content: Grain Flow Pattern For Bolts, Screws, And Studs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/grain-flow-pattern-for-bolts-screws-and-studs
+docidentifier:
+- content: SAE USCAR 8-4:2019
+  type: BSI
+  primary: true
+docnumber: '8'
+date:
+- type: published
+  from: '2019-03-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE USCAR 8-4

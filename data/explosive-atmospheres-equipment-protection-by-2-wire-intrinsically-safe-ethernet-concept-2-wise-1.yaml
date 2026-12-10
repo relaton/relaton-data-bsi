@@ -1,0 +1,79 @@
+---
+id: PDCLCIECTS60079472021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment protection by 2-wire intrinsically safe Ethernet concept (2-WISE)
+  type: title-main
+- language: en
+  script: Latn
+  content: Explosive atmospheres - Equipment protection by 2-wire intrinsically safe
+    Ethernet concept (2-WISE)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/explosive-atmospheres-equipment-protection-by-2-wire-intrinsically-safe-ethernet-concept-2-wise-1
+docidentifier:
+- content: PD CLC IEC TS 60079-47:2021
+  type: BSI
+  primary: true
+docnumber: '60079'
+date:
+- type: published
+  from: '2021-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD CLC IEC/TS 60079-47

@@ -1,0 +1,63 @@
+---
+id: ISOTR163861999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TR 16386 Impact of changes in ISO fluid power particle counting
+  type: title-intro
+- language: en
+  script: Latn
+  content: Contamination and test filter standards
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO/TR 16386 Impact of changes in ISO fluid power particle counting - Contamination
+    and test filter standards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr-16386-impact-of-changes-in-iso-fluid-power-particle-counting-contamination-and-test-filter-standards
+docidentifier:
+- content: ISO/TR 16386:1999
+  type: BSI
+  primary: true
+docnumber: '16386'
+date:
+- type: published
+  from: '1999-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/TR 16386

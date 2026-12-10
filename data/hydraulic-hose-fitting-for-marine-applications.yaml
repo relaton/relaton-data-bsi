@@ -1,0 +1,60 @@
+---
+id: SAEJ1475_2014062014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic Hose Fitting For Marine Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic Hose Fitting For Marine Applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-hose-fitting-for-marine-applications
+docidentifier:
+- content: SAE J1475_201406:2014
+  type: BSI
+  primary: true
+docnumber: '1475'
+date:
+- type: published
+  from: '2014-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  - code: 47.020.05
+    text: Materials and components for shipbuilding
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE J1475_201406

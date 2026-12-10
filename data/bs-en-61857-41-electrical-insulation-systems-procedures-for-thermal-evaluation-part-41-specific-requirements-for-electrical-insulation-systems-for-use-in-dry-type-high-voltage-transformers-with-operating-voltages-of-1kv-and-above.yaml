@@ -1,0 +1,80 @@
+---
+id: 1830352700DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 61857-41. Electrical insulation systems. Procedures for thermal evaluation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 41. Specific requirements for electrical insulation systems for use
+    in dry-type high-voltage transformers with operating voltages of 1kV and above
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 61857-41. Electrical insulation systems. Procedures for thermal evaluation
+    - Part 41. Specific requirements for electrical insulation systems for use in
+    dry-type high-voltage transformers with operating voltages of 1kV and above
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-61857-41-electrical-insulation-systems-procedures-for-thermal-evaluation-part-41-specific-requirements-for-electrical-insulation-systems-for-use-in-dry-type-high-voltage-transformers-with-operating-voltages-of-1kv-and-above
+docidentifier:
+- content: 18/30352700 DC
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2018-05-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+  - project_number:
+      content: 18/30352700 DC

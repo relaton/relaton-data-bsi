@@ -1,0 +1,79 @@
+---
+id: BS708741996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Herbs and spices ready for food use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for cloves (whole and ground)
+  type: title-main
+- language: en
+  script: Latn
+  content: Herbs and spices ready for food use - Specification for cloves (whole and
+    ground)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/herbs-and-spices-ready-for-food-use-specification-for-cloves-whole-and-ground-1
+docidentifier:
+- content: BS 7087-4:1996
+  type: BSI
+  primary: true
+docnumber: '7087'
+date:
+- type: published
+  from: '1996-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: BS 7087-4

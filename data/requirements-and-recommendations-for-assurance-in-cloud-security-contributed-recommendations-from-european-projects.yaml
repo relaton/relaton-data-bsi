@@ -1,0 +1,63 @@
+---
+id: CWA1687112015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements and Recommendations for Assurance in Cloud Security
+  type: title-intro
+- language: en
+  script: Latn
+  content: Contributed recommendations from European projects
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements and Recommendations for Assurance in Cloud Security - Contributed
+    recommendations from European projects
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/requirements-and-recommendations-for-assurance-in-cloud-security-contributed-recommendations-from-european-projects
+docidentifier:
+- content: CWA 16871-1:2015
+  type: BSI
+  primary: true
+docnumber: '16871'
+date:
+- type: published
+  from: '2015-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '35.210'
+    text: Cloud computing
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: CWA 16871-1

@@ -1,0 +1,63 @@
+---
+id: ASTMD709120
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Nondestructive Measurement of Dry Film Thickness
+    of Nonmagnetic Coatings Applied to Ferrous Metals and Nonmagnetic, Nonconductive
+    Coatings Applied to Non-Ferrous Metals
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Nondestructive Measurement of Dry Film Thickness
+    of Nonmagnetic Coatings Applied to Ferrous Metals and Nonmagnetic, Nonconductive
+    Coatings Applied to Non-Ferrous Metals
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-nondestructive-measurement-of-dry-film-thickness-of-nonmagnetic-coatings-applied-to-ferrous-metals-and-nonmagnetic-nonconductive-coatings-applied-to-non-ferrous-metals-3
+docidentifier:
+- content: ASTM D7091 - 20
+  type: BSI
+  primary: true
+docnumber: '7091'
+date:
+- type: published
+  from: '2020-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  - code: 25.220.60
+    text: Organic coatings
+  structuredidentifier:
+  - project_number:
+      content: ASTM D7091 - 20

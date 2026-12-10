@@ -1,0 +1,64 @@
+---
+id: ISOIECTR2473122010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Programming languages, their environments and system
+    software interfaces. Extensions to the C library
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dynamic Allocation Functions
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Programming languages, their environments and system
+    software interfaces. Extensions to the C library - Dynamic Allocation Functions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-programming-languages-their-environments-and-system-software-interfaces-extensions-to-the-c-library-dynamic-allocation-functions
+docidentifier:
+- content: ISO/IEC TR 24731-2:2010
+  type: BSI
+  primary: true
+docnumber: '24731'
+date:
+- type: published
+  from: '2010-11-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO/IEC TR 24731-2

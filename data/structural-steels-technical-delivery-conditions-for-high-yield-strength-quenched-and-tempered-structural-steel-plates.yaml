@@ -1,0 +1,64 @@
+---
+id: ISO63042012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Structural steels
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical delivery conditions for high-yield- strength quenched and tempered
+    structural steel plates
+  type: title-main
+- language: en
+  script: Latn
+  content: Structural steels - Technical delivery conditions for high-yield- strength
+    quenched and tempered structural steel plates
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/structural-steels-technical-delivery-conditions-for-high-yield-strength-quenched-and-tempered-structural-steel-plates
+docidentifier:
+- content: ISO 630-4:2012
+  type: BSI
+  primary: true
+docnumber: '630'
+date:
+- type: published
+  from: '2012-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.01
+    text: Iron and steel products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 630-4

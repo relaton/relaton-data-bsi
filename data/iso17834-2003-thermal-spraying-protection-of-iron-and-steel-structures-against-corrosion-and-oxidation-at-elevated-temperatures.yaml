@@ -1,0 +1,64 @@
+---
+id: ISO178342003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO17834 : 2003 Thermal spraying'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Protection of iron and steel structures against corrosion and oxidation
+    at elevated temperatures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO17834 : 2003 Thermal spraying - Protection of iron and steel structures
+    against corrosion and oxidation at elevated temperatures'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso17834-2003-thermal-spraying-protection-of-iron-and-steel-structures-against-corrosion-and-oxidation-at-elevated-temperatures
+docidentifier:
+- content: ISO 17834:2003
+  type: BSI
+  primary: true
+docnumber: '17834'
+date:
+- type: published
+  from: '2003-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 17834

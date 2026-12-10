@@ -1,0 +1,64 @@
+---
+id: ISO91422003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adhesives
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide to the selection of standard laboratory ageing conditions for testing
+    bonded joints
+  type: title-main
+- language: en
+  script: Latn
+  content: Adhesives - Guide to the selection of standard laboratory ageing conditions
+    for testing bonded joints
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/adhesives-guide-to-the-selection-of-standard-laboratory-ageing-conditions-for-testing-bonded-joints-2
+docidentifier:
+- content: ISO 9142:2003
+  type: BSI
+  primary: true
+docnumber: '9142'
+date:
+- type: published
+  from: '2003-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 9142

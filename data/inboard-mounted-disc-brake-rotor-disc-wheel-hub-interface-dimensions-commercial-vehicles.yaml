@@ -1,0 +1,63 @@
+---
+id: SAEJ2696_2023062023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Inboard Mounted Disc Brake Rotor/Disc Wheel Hub Interface Dimensions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Commercial Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Inboard Mounted Disc Brake Rotor/Disc Wheel Hub Interface Dimensions -
+    Commercial Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/inboard-mounted-disc-brake-rotor-disc-wheel-hub-interface-dimensions-commercial-vehicles
+docidentifier:
+- content: SAE J2696_202306:2023
+  type: BSI
+  primary: true
+docnumber: '2696'
+date:
+- type: published
+  from: '2012-05-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J2696_202306

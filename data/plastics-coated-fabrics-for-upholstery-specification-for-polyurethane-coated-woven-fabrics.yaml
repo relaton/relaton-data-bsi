@@ -1,0 +1,67 @@
+---
+id: ISO761731988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics-coated fabrics for upholstery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for polyurethane-coated woven fabrics
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics-coated fabrics for upholstery - Specification for polyurethane-coated
+    woven fabrics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-coated-fabrics-for-upholstery-specification-for-polyurethane-coated-woven-fabrics
+docidentifier:
+- content: ISO 7617-3:1988
+  type: BSI
+  primary: true
+docnumber: '7617'
+date:
+- type: published
+  from: '1988-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.40
+    text: Coated fabrics
+  - code: 91.010.30
+    text: Technical aspects
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: ISO 7617-3

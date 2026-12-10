@@ -1,0 +1,60 @@
+---
+id: SAEAIR84662024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydrogen Fueling Stations For Airports, In Both Gaseous And Liquid Form
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydrogen Fueling Stations For Airports, In Both Gaseous And Liquid Form
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydrogen-fueling-stations-for-airports-in-both-gaseous-and-liquid-form
+docidentifier:
+- content: SAE AIR 8466:2024
+  type: BSI
+  primary: true
+docnumber: '8466'
+date:
+- type: published
+  from: '2024-11-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.075'
+    text: Hydrogen technologies
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AIR 8466

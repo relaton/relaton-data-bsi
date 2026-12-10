@@ -1,0 +1,61 @@
+---
+id: ASTMC73722
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Limestone for Dusting of Coal Mines<sup>1</sup>
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Limestone for Dusting of Coal Mines<sup>1</sup>
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/b-standard-specification-for-limestone-for-dusting-of-coal-mines-b-sup-1-sup
+docidentifier:
+- content: ASTM C737 - 22
+  type: BSI
+  primary: true
+docnumber: '737'
+date:
+- type: published
+  from: '2022-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '73.020'
+    text: Mining and quarrying
+  - code: '73.080'
+    text: Non-metalliferous minerals
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+  - project_number:
+      content: ASTM C737 - 22

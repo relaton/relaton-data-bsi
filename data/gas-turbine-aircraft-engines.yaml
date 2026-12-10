@@ -1,0 +1,57 @@
+---
+id: ASMEPTC552013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas Turbine Aircraft Engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas Turbine Aircraft Engines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-turbine-aircraft-engines
+docidentifier:
+- content: ASME PTC 55-2013
+  type: BSI
+  primary: true
+docnumber: '55'
+date:
+- type: published
+  from: '2013-11-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME PTC 55-2013

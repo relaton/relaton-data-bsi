@@ -1,0 +1,54 @@
+---
+id: APISpec5CTERRATA3062026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Casing and Tubing
+  type: title-main
+- language: en
+  script: Latn
+  content: Casing and Tubing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/casing-and-tubing-2
+docidentifier:
+- content: API Spec 5CT ERRATA 3 (06/2026)
+  type: BSI
+  primary: true
+docnumber: '5'
+date:
+- type: published
+  from: '2026-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      content: API Spec 5CT ERRATA 3 (06/2026)

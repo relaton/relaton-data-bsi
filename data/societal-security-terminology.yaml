@@ -1,0 +1,77 @@
+---
+id: BSENISO223002014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Societal security. Terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Societal security. Terminology
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/societal-security-terminology
+docidentifier:
+- content: BS EN ISO 22300:2014
+  type: BSI
+  primary: true
+docnumber: '22300'
+date:
+- type: published
+  from: '2013-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.03
+    text: Services. Company organization, management and quality. Administration.
+      Transport. Sociology. (Vocabularies)
+  - code: 03.100.01
+    text: Company organization and management in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS EN ISO 22300

@@ -1,0 +1,82 @@
+---
+id: 2430490992DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60444-11. Measurement of quartz crystal unit parameters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 11. Standard method for the determination of the load resonance frequency
+    fL and the effective load capacitance CLeff using automatic network analyzer techniques
+    and error…
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 60444-11. Measurement of quartz crystal unit parameters - Part
+    11. Standard method for the determination of the load resonance frequency fL and
+    the effective load capacitance CLeff using automatic network analyzer techniques
+    and error…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60444-11-measurement-of-quartz-crystal-unit-parameters-part-11-standard-method-for-the-determination-of-the-load-resonance-frequency-fl-and-the-effective-load-capacitance-cleff-using-automatic-network-analyzer-techniques-and-error
+docidentifier:
+- content: 24/30490992 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+  - project_number:
+      content: 24/30490992 DC

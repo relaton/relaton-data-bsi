@@ -1,0 +1,62 @@
+---
+id: CWA178152025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Materials characterization. Terminology and structured documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Materials characterization. Terminology and structured documentation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/materials-characterization-terminology-and-structured-documentation
+docidentifier:
+- content: CWA 17815:2025
+  type: BSI
+  primary: true
+docnumber: '17815'
+date:
+- type: published
+  from: '2025-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 01.040.07
+    text: Natural and applied sciences (Vocabularies)
+  - code: '07.120'
+    text: Nanotechnologies
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: CWA 17815

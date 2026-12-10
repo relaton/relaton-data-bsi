@@ -1,0 +1,58 @@
+---
+id: CWA152452005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EU e-government metadata framework
+  type: title-main
+- language: en
+  script: Latn
+  content: EU e-government metadata framework
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/eu-e-government-metadata-framework
+docidentifier:
+- content: CWA 15245:2005
+  type: BSI
+  primary: true
+docnumber: '15245'
+date:
+- type: published
+  from: '2005-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.95
+    text: Internet applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: CWA 15245

@@ -1,0 +1,76 @@
+---
+id: BSENISO118972001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging. Sacks made from thermoplastic flexible film. Tear propagation
+    on edge folds
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging. Sacks made from thermoplastic flexible film. Tear propagation
+    on edge folds
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-sacks-made-from-thermoplastic-flexible-film-tear-propagation-on-edge-folds
+docidentifier:
+- content: BS EN ISO 11897:2001
+  type: BSI
+  primary: true
+docnumber: '11897'
+date:
+- type: published
+  from: '2001-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.080'
+    text: Sacks. Bags
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS EN ISO 11897

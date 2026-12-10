@@ -1,0 +1,63 @@
+---
+id: ISO219942007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 21994:2007 Passenger cars
+  type: title-intro
+- language: en
+  script: Latn
+  content: Stopping distance at straight-line braking with ABS -Open-loop test method
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 21994:2007 Passenger cars - Stopping distance at straight-line braking
+    with ABS -Open-loop test method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-21994-2007-passenger-cars-stopping-distance-at-straight-line-braking-with-abs-open-loop-test-method
+docidentifier:
+- content: ISO 21994:2007
+  type: BSI
+  primary: true
+docnumber: '21994'
+date:
+- type: published
+  from: '2007-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 21994

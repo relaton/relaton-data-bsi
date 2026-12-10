@@ -1,0 +1,61 @@
+---
+id: ASTMB99716
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Zinc-Aluminum Alloys in Ingot Form for Hot-Dip
+    Coatings
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Zinc-Aluminum Alloys in Ingot Form for Hot-Dip
+    Coatings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-zinc-aluminum-alloys-in-ingot-form-for-hot-dip-coatings-2
+docidentifier:
+- content: ASTM B997 - 16
+  type: BSI
+  primary: true
+docnumber: '997'
+date:
+- type: published
+  from: '2016-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  - code: 77.150.60
+    text: Lead, zinc and tin products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B997 - 16

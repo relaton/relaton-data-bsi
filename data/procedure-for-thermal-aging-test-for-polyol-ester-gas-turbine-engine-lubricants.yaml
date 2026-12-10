@@ -1,0 +1,58 @@
+---
+id: SAEARP62992020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Procedure For Thermal Aging Test For Polyol Ester Gas Turbine Engine Lubricants
+  type: title-main
+- language: en
+  script: Latn
+  content: Procedure For Thermal Aging Test For Polyol Ester Gas Turbine Engine Lubricants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/procedure-for-thermal-aging-test-for-polyol-ester-gas-turbine-engine-lubricants
+docidentifier:
+- content: SAE ARP 6299:2020
+  type: BSI
+  primary: true
+docnumber: '6299'
+date:
+- type: published
+  from: '2020-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE ARP 6299

@@ -1,0 +1,62 @@
+---
+id: SAEJ386_2022042022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Occupant Restraint System For Off-Road Work Machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Occupant Restraint System For Off-Road Work Machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/occupant-restraint-system-for-off-road-work-machines
+docidentifier:
+- content: SAE J386_202204:2022
+  type: BSI
+  primary: true
+docnumber: '386'
+date:
+- type: published
+  from: '2012-08-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 43.080.99
+    text: Other commercial vehicles
+  - code: 83.160.30
+    text: Tyres for agricultural machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J386_202204

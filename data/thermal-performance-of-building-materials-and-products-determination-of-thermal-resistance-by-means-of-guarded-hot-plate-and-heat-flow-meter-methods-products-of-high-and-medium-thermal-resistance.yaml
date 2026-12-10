@@ -1,0 +1,80 @@
+---
+id: BSEN126672001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal performance of building materials and products. Determination of
+    thermal resistance by means of guarded hot plate and heat flow meter methods.
+    Products of high and medium thermal resistance
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal performance of building materials and products. Determination of
+    thermal resistance by means of guarded hot plate and heat flow meter methods.
+    Products of high and medium thermal resistance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermal-performance-of-building-materials-and-products-determination-of-thermal-resistance-by-means-of-guarded-hot-plate-and-heat-flow-meter-methods-products-of-high-and-medium-thermal-resistance
+docidentifier:
+- content: BS EN 12667:2001
+  type: BSI
+  primary: true
+docnumber: '12667'
+date:
+- type: published
+  from: '2001-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.01
+    text: Construction materials in general
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS EN 12667

@@ -1,0 +1,64 @@
+---
+id: ISOTR87132019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles - Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrically-propelled-road-vehicles-vocabulary-2
+docidentifier:
+- content: ISO/TR 8713:2019
+  type: BSI
+  primary: true
+docnumber: '8713'
+date:
+- type: published
+  from: '2019-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO/TR 8713

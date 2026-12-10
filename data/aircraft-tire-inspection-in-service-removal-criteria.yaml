@@ -1,0 +1,62 @@
+---
+id: SAEARP6225B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft Tire Inspection
+  type: title-intro
+- language: en
+  script: Latn
+  content: In-Service Removal Criteria
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft Tire Inspection - In-Service Removal Criteria
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-tire-inspection-in-service-removal-criteria
+docidentifier:
+- content: SAE ARP 6225B:2023
+  type: BSI
+  primary: true
+docnumber: '6225'
+date:
+- type: published
+  from: '2023-03-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.20
+    text: Aircraft tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE ARP 6225B

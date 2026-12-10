@@ -1,0 +1,61 @@
+---
+id: ASTME70518
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Measuring Reaction Rates by Radioactivation of
+    Neptunium-237
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Measuring Reaction Rates by Radioactivation of
+    Neptunium-237
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-measuring-reaction-rates-by-radioactivation-of-neptunium-237
+docidentifier:
+- content: ASTM E705 - 18
+  type: BSI
+  primary: true
+docnumber: '705'
+date:
+- type: published
+  from: '2018-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+  - project_number:
+      content: ASTM E705 - 18

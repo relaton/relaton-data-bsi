@@ -1,0 +1,83 @@
+---
+id: BSISO46452022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber and rubber products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Identification of antidegradants
+  type: title-main
+- language: en
+  script: Latn
+  content: Thin layer chromatographic methods
+  type: title-part
+- language: en
+  script: Latn
+  content: Rubber and rubber products — Identification of antidegradants — Thin layer
+    chromatographic methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-and-rubber-products-identification-of-antidegradants-thin-layer-chromatographic-methods
+docidentifier:
+- content: BS ISO 4645:2022
+  type: BSI
+  primary: true
+docnumber: '4645'
+date:
+- type: published
+  from: '2022-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: BS ISO 4645

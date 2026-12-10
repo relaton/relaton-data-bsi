@@ -1,0 +1,58 @@
+---
+id: ISO209152018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Life cycle inventory calculation methodology for steel products
+  type: title-main
+- language: en
+  script: Latn
+  content: Life cycle inventory calculation methodology for steel products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/life-cycle-inventory-calculation-methodology-for-steel-products-1
+docidentifier:
+- content: ISO 20915:2018
+  type: BSI
+  primary: true
+docnumber: '20915'
+date:
+- type: published
+  from: '2018-11-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.080.20
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 20915

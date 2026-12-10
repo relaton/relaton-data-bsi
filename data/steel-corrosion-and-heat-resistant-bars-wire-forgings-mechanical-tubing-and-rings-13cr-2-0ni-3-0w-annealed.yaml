@@ -1,0 +1,60 @@
+---
+id: SAEAMS5616N2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion and Heat-Resistant, Bars, Wire, Forgings, Mechanical Tubing,
+    and Rings 13Cr. 2.0Ni. 3.0W Annealed
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel, Corrosion and Heat-Resistant, Bars, Wire, Forgings, Mechanical Tubing,
+    and Rings 13Cr. 2.0Ni. 3.0W Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-and-heat-resistant-bars-wire-forgings-mechanical-tubing-and-rings-13cr-2-0ni-3-0w-annealed
+docidentifier:
+- content: SAE AMS5616N:2020
+  type: BSI
+  primary: true
+docnumber: '5616'
+date:
+- type: published
+  from: '2020-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AMS5616N

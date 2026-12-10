@@ -1,0 +1,65 @@
+---
+id: IEC600501952021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary (IEV)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Earthing and protection against electric shock
+  type: title-main
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary (IEV) - Earthing and protection
+    against electric shock
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-electrotechnical-vocabulary-iev-earthing-and-protection-against-electric-shock
+docidentifier:
+- content: IEC 60050-195:2021
+  type: BSI
+  primary: true
+docnumber: '60050'
+date:
+- type: published
+  from: '2021-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: '13.260'
+    text: Protection against electric shock. Live working
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: IEC 60050-195

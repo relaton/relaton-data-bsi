@@ -1,0 +1,62 @@
+---
+id: ISO910022005Cor12009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glass containers. Vacuum lug finishes
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: 33 medium'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Glass containers. Vacuum lug finishes - Part 2: 33 medium'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glass-containers-vacuum-lug-finishes-part-2-33-medium
+docidentifier:
+- content: ISO 9100-2:2005/Cor 1:2009
+  type: BSI
+  primary: true
+docnumber: '9100'
+date:
+- type: published
+  from: '2009-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.100'
+    text: Bottles. Pots. Jars
+  structuredidentifier:
+  - project_number:
+      origyr: 2005/Cor 1
+      content: ISO 9100-2

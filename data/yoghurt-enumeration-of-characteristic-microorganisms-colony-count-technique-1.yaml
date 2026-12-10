@@ -1,0 +1,60 @@
+---
+id: ISO78892026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Yoghurt. Enumeration of characteristic microorganisms. Colony-count technique
+  type: title-main
+- language: en
+  script: Latn
+  content: Yoghurt. Enumeration of characteristic microorganisms. Colony-count technique
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/yoghurt-enumeration-of-characteristic-microorganisms-colony-count-technique-1
+docidentifier:
+- content: ISO 7889:2026
+  type: BSI
+  primary: true
+docnumber: '7889'
+date:
+- type: published
+  from: '2026-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  - code: 67.100.99
+    text: Other milk products
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 7889

@@ -1,0 +1,75 @@
+---
+id: 1930374208DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS IEC 63186. Nuclear power plants. Instrumentation and control systems
+    important to safety. Criteria for seismic trip system
+  type: title-main
+- language: en
+  script: Latn
+  content: BS IEC 63186. Nuclear power plants. Instrumentation and control systems
+    important to safety. Criteria for seismic trip system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iec-63186-nuclear-power-plants-instrumentation-and-control-systems-important-to-safety-criteria-for-seismic-trip-system
+docidentifier:
+- content: 19/30374208 DC
+  type: BSI
+  primary: true
+docnumber: '19'
+date:
+- type: published
+  from: '2020-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - project_number:
+      content: 19/30374208 DC

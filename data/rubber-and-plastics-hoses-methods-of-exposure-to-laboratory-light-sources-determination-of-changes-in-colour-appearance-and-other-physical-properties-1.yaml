@@ -1,0 +1,60 @@
+---
+id: ISO300132011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber and plastics hoses. Methods of exposure to laboratory light sources.
+    Determination of changes in colour, appearance and other physical properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber and plastics hoses. Methods of exposure to laboratory light sources.
+    Determination of changes in colour, appearance and other physical properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-and-plastics-hoses-methods-of-exposure-to-laboratory-light-sources-determination-of-changes-in-colour-appearance-and-other-physical-properties-1
+docidentifier:
+- content: ISO 30013:2011
+  type: BSI
+  primary: true
+docnumber: '30013'
+date:
+- type: published
+  from: '2011-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.70
+    text: Hoses and hose assemblies
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 30013

@@ -1,0 +1,80 @@
+---
+id: BSEN6031591997
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of measurement on radio receivers for various classes of emission
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of the characteristics relevant to radio data system (RDS)
+    reception
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement on radio receivers for various classes of emission
+    - Measurement of the characteristics relevant to radio data system (RDS) reception
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-measurement-on-radio-receivers-for-various-classes-of-emission-measurement-of-the-characteristics-relevant-to-radio-data-system-rds-reception
+docidentifier:
+- content: BS EN 60315-9:1997
+  type: BSI
+  primary: true
+docnumber: '60315'
+date:
+- type: published
+  from: '1997-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: BS EN 60315-9

@@ -1,0 +1,74 @@
+---
+id: BSENISO74392002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper-bearing intra-uterine contraceptive devices. Requirements, tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper-bearing intra-uterine contraceptive devices. Requirements, tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-bearing-intra-uterine-contraceptive-devices-requirements-tests
+docidentifier:
+- content: BS EN ISO 7439:2002
+  type: BSI
+  primary: true
+docnumber: '7439'
+date:
+- type: published
+  from: '2002-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '11.200'
+    text: Birth control. Mechanical contraceptives
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN ISO 7439

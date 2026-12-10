@@ -1,0 +1,61 @@
+---
+id: ASTME14007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Hardness Conversion Tables for Metals Relationship Among Brinell
+    Hardness, Vickers Hardness, Rockwell Hardness, Superficial Hardness, Knoop Hardness,
+    and Scleroscope Hardness
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Hardness Conversion Tables for Metals Relationship Among Brinell
+    Hardness, Vickers Hardness, Rockwell Hardness, Superficial Hardness, Knoop Hardness,
+    and Scleroscope Hardness
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-hardness-conversion-tables-for-metals-relationship-among-brinell-hardness-vickers-hardness-rockwell-hardness-superficial-hardness-knoop-hardness-and-scleroscope-hardness
+docidentifier:
+- content: ASTM E140 - 07
+  type: BSI
+  primary: true
+docnumber: '140'
+date:
+- type: published
+  from: '2007-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - project_number:
+      content: ASTM E140 - 07

@@ -1,0 +1,80 @@
+---
+id: BS2A2262019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Aerospace series. Specification for Bolts, Hexagonal head, Unified short
+    threads below .250 inch, Alloy steel, Cadmium plated. Classification: R<sub>m</sub>
+    = 124 000 – 146 000 lbf/in<sup>2</sup> (855 – 1 007 MPa) at ambient temp | +190
+    ºC.…'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Aerospace series. Specification for Bolts, Hexagonal head, Unified short
+    threads below .250 inch, Alloy steel, Cadmium plated. Classification: R<sub>m</sub>
+    = 124 000 – 146 000 lbf/in<sup>2</sup> (855 – 1 007 MPa) at ambient temp | +190
+    ºC.…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-specification-for-bolts-hexagonal-head-unified-short-threads-below-250-inch-alloy-steel-cadmium-plated-classification-r-sub-m-sub-124-000-146-000-lbf-in-sup-2-sup-855-1-007-mpa-at-ambient-temp-190-ºc
+docidentifier:
+- content: BS 2A 226:2019
+  type: BSI
+  primary: true
+docnumber: '2'
+date:
+- type: published
+  from: '2019-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS 2A 226

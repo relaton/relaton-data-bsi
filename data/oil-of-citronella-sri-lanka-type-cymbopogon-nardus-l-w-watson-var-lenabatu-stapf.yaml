@@ -1,0 +1,76 @@
+---
+id: BSISO38492003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Oil of citronella, Sri Lanka type [Cymbopogon nardus (L.) W. Watson var.
+    lenabatu Stapf.]
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil of citronella, Sri Lanka type [Cymbopogon nardus (L.) W. Watson var.
+    lenabatu Stapf.]
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/oil-of-citronella-sri-lanka-type-cymbopogon-nardus-l-w-watson-var-lenabatu-stapf
+docidentifier:
+- content: BS ISO 3849:2003
+  type: BSI
+  primary: true
+docnumber: '3849'
+date:
+- type: published
+  from: '2003-04-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS ISO 3849

@@ -1,0 +1,62 @@
+---
+id: ISO164242012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear energy. Evaluation of homogeneity of Gd distribution within gadolinium
+    fuel blends and determination of Gd<sub>2</sub>O<sub>3</sub> content in gadolinium
+    fuel pellets by measurements of uranium and gadolinium elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear energy. Evaluation of homogeneity of Gd distribution within gadolinium
+    fuel blends and determination of Gd<sub>2</sub>O<sub>3</sub> content in gadolinium
+    fuel pellets by measurements of uranium and gadolinium elements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-energy-evaluation-of-homogeneity-of-gd-distribution-within-gadolinium-fuel-blends-and-determination-of-gd-sub-2-sub-o-sub-3-sub-content-in-gadolinium-fuel-pellets-by-measurements-of-uranium-and-gadolinium-elements-1
+docidentifier:
+- content: ISO 16424:2012
+  type: BSI
+  primary: true
+docnumber: '16424'
+date:
+- type: published
+  from: '2012-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 16424

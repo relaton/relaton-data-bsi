@@ -1,0 +1,60 @@
+---
+id: IEC608402020A12023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power cables with extruded insulation and their accessories for rated voltages
+    above 30 kV (Um = 36 kV) up to 150 kV (Um = 170 kV). Test methods and requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Power cables with extruded insulation and their accessories for rated voltages
+    above 30 kV (Um = 36 kV) up to 150 kV (Um = 170 kV). Test methods and requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/power-cables-with-extruded-insulation-and-their-accessories-for-rated-voltages-above-30-kv-um-36-kv-up-to-150-kv-um-170-kv-test-methods-and-requirements
+docidentifier:
+- content: IEC 60840:2020+A1:2023
+  type: BSI
+  primary: true
+docnumber: '60840'
+date:
+- type: published
+  from: '2023-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: 2020+A1
+      content: IEC 60840

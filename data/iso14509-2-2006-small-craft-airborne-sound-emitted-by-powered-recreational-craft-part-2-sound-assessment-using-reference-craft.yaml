@@ -1,0 +1,69 @@
+---
+id: ISO1450922006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14509-2 : 2006 Small craft'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Airborne sound emitted by powered recreational craft
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Sound assessment using reference craft'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO14509-2 : 2006 Small craft - Airborne sound emitted by powered recreational
+    craft - Part 2: Sound assessment using reference craft'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14509-2-2006-small-craft-airborne-sound-emitted-by-powered-recreational-craft-part-2-sound-assessment-using-reference-craft
+docidentifier:
+- content: ISO 14509-2:2006
+  type: BSI
+  primary: true
+docnumber: '14509'
+date:
+- type: published
+  from: '2006-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 14509-2

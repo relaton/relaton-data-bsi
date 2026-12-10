@@ -1,0 +1,68 @@
+---
+id: SAEAMS4482A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cast Aluminum Alloy Composite 4.6Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 3.4Ti
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.4B -- 0.75Ag -- 0.27Mg (205.0/Tib2/3P-T7P) Sand Cast, Solution, And Precipitation
+    Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Cast Aluminum Alloy Composite 4.6Cu - 3.4Ti - 1.4B - 0.75Ag - 0.27Mg (205.0/Tib2/3P-T7P)
+    Sand Cast, Solution, And Precipitation Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cast-aluminum-alloy-composite-4-6cu-3-4ti-1-4b-0-75ag-0-27mg-205-0-tib2-3p-t7p-sand-cast-solution-and-precipitation-heat-treated
+docidentifier:
+- content: SAE AMS 4482A:2018
+  type: BSI
+  primary: true
+docnumber: '4482'
+date:
+- type: published
+  from: '2018-07-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 4482A

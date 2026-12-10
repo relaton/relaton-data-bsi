@@ -1,0 +1,63 @@
+---
+id: IEC60728102001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cabled distribution systems for television and sound signals
+  type: title-intro
+- language: en
+  script: Latn
+  content: System performance of return path
+  type: title-main
+- language: en
+  script: Latn
+  content: Cabled distribution systems for television and sound signals - System performance
+    of return path
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cabled-distribution-systems-for-television-and-sound-signals-system-performance-of-return-path
+docidentifier:
+- content: IEC 60728-10:2001
+  type: BSI
+  primary: true
+docnumber: '60728'
+date:
+- type: published
+  from: '2001-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC 60728-10

@@ -1,0 +1,76 @@
+---
+id: BS8571and21964
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety glass for land transport. General clauses and optical requirements
+    for windscreens. Requirements specific to heat treated safety glass
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety glass for land transport. General clauses and optical requirements
+    for windscreens. Requirements specific to heat treated safety glass
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-glass-for-land-transport-general-clauses-and-optical-requirements-for-windscreens-requirements-specific-to-heat-treated-safety-glass
+docidentifier:
+- content: BS 857-1 and 2:1964
+  type: BSI
+  primary: true
+docnumber: '857'
+date:
+- type: published
+  from: '1964-09-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1964'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.65
+    text: Glazing and wiper systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1964'
+      content: BS 857-1 and 2

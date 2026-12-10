@@ -1,0 +1,80 @@
+---
+id: BSEN6244232014A112017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of lamp controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: Controlgear for halogen lamps and LED modules. Method of measurement to
+    determine the efficiency of the controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy performance of lamp controlgear - Controlgear for halogen lamps
+    and LED modules. Method of measurement to determine the efficiency of the controlgear
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/energy-performance-of-lamp-controlgear-controlgear-for-halogen-lamps-and-led-modules-method-of-measurement-to-determine-the-efficiency-of-the-controlgear-1
+docidentifier:
+- content: BS EN 62442-3:2014+A11:2017
+  type: BSI
+  primary: true
+docnumber: '62442'
+date:
+- type: published
+  from: '2018-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - project_number:
+      origyr: 2014+A11
+      content: BS EN 62442-3

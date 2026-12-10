@@ -1,0 +1,63 @@
+---
+id: SAEAMS5521K2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion and Heat-Resistant, Sheet, Strip, and Plate, 25Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 20Ni (SAE 310S), Solution Heat Treated
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel, Corrosion and Heat-Resistant, Sheet, Strip, and Plate, 25Cr - 20Ni
+    (SAE 310S), Solution Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-and-heat-resistant-sheet-strip-and-plate-25cr-20ni-sae-310s-solution-heat-treated
+docidentifier:
+- content: SAE AMS5521K:2019
+  type: BSI
+  primary: true
+docnumber: '5521'
+date:
+- type: published
+  from: '2019-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS5521K

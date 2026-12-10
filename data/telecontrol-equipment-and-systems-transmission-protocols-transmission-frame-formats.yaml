@@ -1,0 +1,81 @@
+---
+id: BSEN60870511994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems. Transmission protocols
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transmission frame formats
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems. Transmission protocols - Transmission
+    frame formats
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/telecontrol-equipment-and-systems-transmission-protocols-transmission-frame-formats
+docidentifier:
+- content: BS EN 60870-5-1:1994
+  type: BSI
+  primary: true
+docnumber: '60870'
+date:
+- type: published
+  from: '1991-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: BS EN 60870-5-1

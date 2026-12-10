@@ -1,0 +1,64 @@
+---
+id: ISO269852008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 26985 Resilient floor coverings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Identification of linoleum and determination of cement content and ash
+    residue
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 26985 Resilient floor coverings - Identification of linoleum and determination
+    of cement content and ash residue
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-26985-resilient-floor-coverings-identification-of-linoleum-and-determination-of-cement-content-and-ash-residue
+docidentifier:
+- content: ISO 26985:2008
+  type: BSI
+  primary: true
+docnumber: '26985'
+date:
+- type: published
+  from: '2008-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.150'
+    text: Floor coverings
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 26985

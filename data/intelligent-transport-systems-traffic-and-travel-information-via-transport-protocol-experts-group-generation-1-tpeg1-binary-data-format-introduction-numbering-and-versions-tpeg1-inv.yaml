@@ -1,0 +1,83 @@
+---
+id: PDCENISOTS1823412013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Traffic and travel information via transport
+    protocol experts group, generation 1 (TPEG1) binary data format
+  type: title-intro
+- language: en
+  script: Latn
+  content: Introduction, numbering and versions (TPEG1-INV)
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Traffic and travel information via transport
+    protocol experts group, generation 1 (TPEG1) binary data format - Introduction,
+    numbering and versions (TPEG1-INV)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-traffic-and-travel-information-via-transport-protocol-experts-group-generation-1-tpeg1-binary-data-format-introduction-numbering-and-versions-tpeg1-inv
+docidentifier:
+- content: PD CEN ISO/TS 18234-1:2013
+  type: BSI
+  primary: true
+docnumber: '18234'
+date:
+- type: published
+  from: '2013-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: PD CEN ISO/TS 18234-1

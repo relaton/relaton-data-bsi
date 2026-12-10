@@ -1,0 +1,74 @@
+---
+id: BSSP1721999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rivets, solid, in aluminium or aluminium alloys. Procurement specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Rivets, solid, in aluminium or aluminium alloys. Procurement specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rivets-solid-in-aluminium-or-aluminium-alloys-procurement-specification
+docidentifier:
+- content: BS SP 172:1999
+  type: BSI
+  primary: true
+docnumber: '172'
+date:
+- type: published
+  from: '1999-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.60
+    text: Rivets
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS SP 172

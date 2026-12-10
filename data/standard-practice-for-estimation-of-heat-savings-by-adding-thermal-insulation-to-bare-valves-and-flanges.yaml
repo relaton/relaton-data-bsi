@@ -1,0 +1,61 @@
+---
+id: ASTMC112917
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Estimation of Heat Savings by Adding Thermal Insulation
+    to Bare Valves and Flanges
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Estimation of Heat Savings by Adding Thermal Insulation
+    to Bare Valves and Flanges
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-estimation-of-heat-savings-by-adding-thermal-insulation-to-bare-valves-and-flanges
+docidentifier:
+- content: ASTM C1129 - 17
+  type: BSI
+  primary: true
+docnumber: '1129'
+date:
+- type: published
+  from: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.200.10
+    text: Heat. Calorimetry
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1129 - 17

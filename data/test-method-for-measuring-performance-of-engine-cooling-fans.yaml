@@ -1,0 +1,60 @@
+---
+id: SAEJ1339_2024092024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test Method For Measuring Performance Of Engine Cooling Fans
+  type: title-main
+- language: en
+  script: Latn
+  content: Test Method For Measuring Performance Of Engine Cooling Fans
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-method-for-measuring-performance-of-engine-cooling-fans
+docidentifier:
+- content: SAE J1339_202409:2024
+  type: BSI
+  primary: true
+docnumber: '1339'
+date:
+- type: published
+  from: '2024-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 43.060.30
+    text: Cooling systems. Lubricating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J1339_202409

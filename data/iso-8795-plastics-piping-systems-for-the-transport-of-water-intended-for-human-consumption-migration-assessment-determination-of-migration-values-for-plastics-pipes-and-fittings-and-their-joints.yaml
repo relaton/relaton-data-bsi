@@ -1,0 +1,76 @@
+---
+id: ISO87952001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8795 Plastics piping systems for the transport of water intended for
+    human consumption
+  type: title-intro
+- language: en
+  script: Latn
+  content: Migration assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of migration values for plastics pipes and fittings and their
+    joints
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 8795 Plastics piping systems for the transport of water intended for
+    human consumption - Migration assessment - Determination of migration values for
+    plastics pipes and fittings and their joints
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8795-plastics-piping-systems-for-the-transport-of-water-intended-for-human-consumption-migration-assessment-determination-of-migration-values-for-plastics-pipes-and-fittings-and-their-joints
+docidentifier:
+- content: ISO 8795:2001
+  type: BSI
+  primary: true
+docnumber: '8795'
+date:
+- type: published
+  from: '2001-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  - code: 91.140.60
+    text: Water supply systems
+  - code: '93.025'
+    text: External water conveyance systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 8795

@@ -1,0 +1,64 @@
+---
+id: ISO2872142015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vitreous and porcelain enamels. Glass-lined apparatus for process plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Quality requirements for glass-lined flanged steel pipes and flanged steel
+    fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Vitreous and porcelain enamels. Glass-lined apparatus for process plants
+    - Quality requirements for glass-lined flanged steel pipes and flanged steel fittings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vitreous-and-porcelain-enamels-glass-lined-apparatus-for-process-plants-quality-requirements-for-glass-lined-flanged-steel-pipes-and-flanged-steel-fittings-3
+docidentifier:
+- content: ISO 28721-4:2015
+  type: BSI
+  primary: true
+docnumber: '28721'
+date:
+- type: published
+  from: '2015-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.50
+    text: Enamels
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 28721-4

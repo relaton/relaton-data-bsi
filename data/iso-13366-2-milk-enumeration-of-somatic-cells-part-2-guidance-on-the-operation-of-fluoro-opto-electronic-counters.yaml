@@ -1,0 +1,67 @@
+---
+id: ISO1336622006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13366-2 Milk
+  type: title-intro
+- language: en
+  script: Latn
+  content: Enumeration of somatic cells
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 2: Guidance on the operation of fluoro-opto-electronic counters"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 13366-2 Milk - Enumeration of somatic cells - - Part 2: Guidance on
+    the operation of fluoro-opto-electronic counters'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13366-2-milk-enumeration-of-somatic-cells-part-2-guidance-on-the-operation-of-fluoro-opto-electronic-counters
+docidentifier:
+- content: ISO 13366-2:2006
+  type: BSI
+  primary: true
+docnumber: '13366'
+date:
+- type: published
+  from: '2006-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 13366-2

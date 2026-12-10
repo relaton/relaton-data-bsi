@@ -1,0 +1,62 @@
+---
+id: SAEJ2120_2023022023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Personal Watercraft
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Personal Watercraft - Electrical Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/personal-watercraft-electrical-systems
+docidentifier:
+- content: SAE J2120_202302:2023
+  type: BSI
+  primary: true
+docnumber: '2120'
+date:
+- type: published
+  from: '1992-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J2120_202302

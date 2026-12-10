@@ -1,0 +1,59 @@
+---
+id: ASTMG4421
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Exposure of Metals and Alloys by Alternate Immersion
+    in Neutral 3.5 % Sodium Chloride Solution
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Exposure of Metals and Alloys by Alternate Immersion
+    in Neutral 3.5 % Sodium Chloride Solution
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-exposure-of-metals-and-alloys-by-alternate-immersion-in-neutral-3-5-sodium-chloride-solution-2
+docidentifier:
+- content: ASTM G44 - 21
+  type: BSI
+  primary: true
+docnumber: '44'
+date:
+- type: published
+  from: '2021-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  structuredidentifier:
+  - project_number:
+      content: ASTM G44 - 21

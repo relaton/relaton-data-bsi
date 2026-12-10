@@ -1,0 +1,76 @@
+---
+id: BS8821940
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Natural aggregates up to 1.1/2 in. nominal maximum size for concrete for
+    structural purposes including roads
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural aggregates up to 1.1/2 in. nominal maximum size for concrete for
+    structural purposes including roads
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/natural-aggregates-up-to-1-1-2-in-nominal-maximum-size-for-concrete-for-structural-purposes-including-roads
+docidentifier:
+- content: BS 882:1940
+  type: BSI
+  primary: true
+docnumber: '882'
+date:
+- type: published
+  from: '1940-01-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1940'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - project_number:
+      origyr: '1940'
+      content: BS 882

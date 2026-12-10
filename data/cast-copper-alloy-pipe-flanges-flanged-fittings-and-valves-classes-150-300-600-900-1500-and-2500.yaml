@@ -1,0 +1,59 @@
+---
+id: ASMEB16242016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cast Copper Alloy Pipe Flanges, Flanged Fittings, and Valves: Classes
+    150, 300, 600, 900, 1500, and 2500'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cast Copper Alloy Pipe Flanges, Flanged Fittings, and Valves: Classes
+    150, 300, 600, 900, 1500, and 2500'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cast-copper-alloy-pipe-flanges-flanged-fittings-and-valves-classes-150-300-600-900-1500-and-2500
+docidentifier:
+- content: ASME B16.24-2016
+  type: BSI
+  primary: true
+docnumber: '16'
+date:
+- type: published
+  from: '2016-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B16.24-2016

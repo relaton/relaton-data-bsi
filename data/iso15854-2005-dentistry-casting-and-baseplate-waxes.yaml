@@ -1,0 +1,62 @@
+---
+id: ISO158542005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15854 : 2005 Dentistry'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Casting and baseplate waxes
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15854 : 2005 Dentistry - Casting and baseplate waxes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15854-2005-dentistry-casting-and-baseplate-waxes
+docidentifier:
+- content: ISO 15854:2005
+  type: BSI
+  primary: true
+docnumber: '15854'
+date:
+- type: published
+  from: '2005-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.10
+    text: Dental materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 15854

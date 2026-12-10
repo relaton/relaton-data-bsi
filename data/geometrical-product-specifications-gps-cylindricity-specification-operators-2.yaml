@@ -1,0 +1,63 @@
+---
+id: ISO1218022011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Cylindricity
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification operators
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Cylindricity - Specification
+    operators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geometrical-product-specifications-gps-cylindricity-specification-operators-2
+docidentifier:
+- content: ISO 12180-2:2011
+  type: BSI
+  primary: true
+docnumber: '12180'
+date:
+- type: published
+  from: '2011-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 12180-2

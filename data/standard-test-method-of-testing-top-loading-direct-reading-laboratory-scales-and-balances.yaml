@@ -1,0 +1,61 @@
+---
+id: ASTME898882013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method of Testing Top-Loading, Direct-Reading Laboratory
+    Scales and Balances
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method of Testing Top-Loading, Direct-Reading Laboratory
+    Scales and Balances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-of-testing-top-loading-direct-reading-laboratory-scales-and-balances
+docidentifier:
+- content: ASTM E898 - 88(2013)
+  type: BSI
+  primary: true
+docnumber: '898'
+date:
+- type: published
+  from: '2013-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.080'
+    text: Biology. Botany. Zoology
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  structuredidentifier:
+  - project_number:
+      content: ASTM E898 - 88(2013)

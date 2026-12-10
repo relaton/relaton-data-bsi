@@ -1,0 +1,84 @@
+---
+id: 2530471707DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 16400-5 Automation systems and integration
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment behaviour catalogues for virtual production system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Interfaces of an equipment behaviour catalogue with production
+    systems engineering and manufacturing operations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 16400-5 Automation systems and integration - Equipment behaviour
+    catalogues for virtual production system - Part 5: Interfaces of an equipment
+    behaviour catalogue with production systems engineering and manufacturing operations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-16400-5-automation-systems-and-integration-equipment-behaviour-catalogues-for-virtual-production-system-part-5-interfaces-of-an-equipment-behaviour-catalogue-with-production-systems-engineering-and-manufacturing-operations
+docidentifier:
+- content: 25/30471707 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2024-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - project_number:
+      content: 25/30471707 DC

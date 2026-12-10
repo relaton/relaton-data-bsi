@@ -1,0 +1,62 @@
+---
+id: ISO2177112024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cylindrical involute gears and gear pairs
+  type: title-intro
+- language: en
+  script: Latn
+  content: Concepts and geometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Cylindrical involute gears and gear pairs - Concepts and geometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cylindrical-involute-gears-and-gear-pairs-concepts-and-geometry-1
+docidentifier:
+- content: ISO 21771-1:2024
+  type: BSI
+  primary: true
+docnumber: '21771'
+date:
+- type: published
+  from: '2024-10-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 21771-1

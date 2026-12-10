@@ -1,0 +1,57 @@
+---
+id: ASTMD169117
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for Zinc in Water
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for Zinc in Water
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-methods-for-zinc-in-water
+docidentifier:
+- content: ASTM D1691 - 17
+  type: BSI
+  primary: true
+docnumber: '1691'
+date:
+- type: published
+  from: '2017-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      content: ASTM D1691 - 17

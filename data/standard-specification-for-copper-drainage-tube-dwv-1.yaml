@@ -1,0 +1,59 @@
+---
+id: ASTMB30613
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Copper Drainage Tube (DWV)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Copper Drainage Tube (DWV)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-copper-drainage-tube-dwv-1
+docidentifier:
+- content: ASTM B306 - 13
+  type: BSI
+  primary: true
+docnumber: '306'
+date:
+- type: published
+  from: '2013-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.15
+    text: Non-ferrous metal pipes
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B306 - 13

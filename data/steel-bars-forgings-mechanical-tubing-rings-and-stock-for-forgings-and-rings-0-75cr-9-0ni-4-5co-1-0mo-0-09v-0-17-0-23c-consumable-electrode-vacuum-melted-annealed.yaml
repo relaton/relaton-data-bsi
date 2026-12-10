@@ -1,0 +1,70 @@
+---
+id: SAEAMS6525F2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Bars, Forgings, Mechanical Tubing, Rings, And Stock For Forgings
+    And Rings 0.75Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 9.0Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 4.5Co -- 1.0Mo -- 0.09V (0.17 -- 0.23C) Consumable Electrode Vacuum Melted,
+    Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Bars, Forgings, Mechanical Tubing, Rings, And Stock For Forgings
+    And Rings 0.75Cr - 9.0Ni - 4.5Co - 1.0Mo - 0.09V (0.17 - 0.23C) Consumable Electrode
+    Vacuum Melted, Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-forgings-mechanical-tubing-rings-and-stock-for-forgings-and-rings-0-75cr-9-0ni-4-5co-1-0mo-0-09v-0-17-0-23c-consumable-electrode-vacuum-melted-annealed
+docidentifier:
+- content: SAE AMS 6525F:2022
+  type: BSI
+  primary: true
+docnumber: '6525'
+date:
+- type: published
+  from: '2022-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 6525F

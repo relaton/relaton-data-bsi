@@ -1,0 +1,60 @@
+---
+id: ASME122025Hardcopy
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Section XII, Rules for Construction and Continued Service of Transport
+    Tanks
+  type: title-main
+- language: en
+  script: Latn
+  content: Section XII, Rules for Construction and Continued Service of Transport
+    Tanks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/section-xii-rules-for-construction-and-continued-service-of-transport-tanks-5
+docidentifier:
+- content: ASME 12:2025 (Hardcopy)
+  type: BSI
+  primary: true
+docnumber: '12'
+date:
+- type: published
+  from: '2025-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 2025 (Hardcopy)
+      content: ASME 12

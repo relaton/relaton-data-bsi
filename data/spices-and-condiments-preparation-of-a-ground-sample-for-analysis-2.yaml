@@ -1,0 +1,58 @@
+---
+id: ISO28252026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Spices and condiments. Preparation of a ground sample for analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Spices and condiments. Preparation of a ground sample for analysis
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/spices-and-condiments-preparation-of-a-ground-sample-for-analysis-2
+docidentifier:
+- content: ISO 2825:2026
+  type: BSI
+  primary: true
+docnumber: '2825'
+date:
+- type: published
+  from: '2026-04-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 2825

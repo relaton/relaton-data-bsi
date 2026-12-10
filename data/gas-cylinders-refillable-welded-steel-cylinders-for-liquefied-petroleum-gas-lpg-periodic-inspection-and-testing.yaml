@@ -1,0 +1,64 @@
+---
+id: ISO104642004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas cylinders. Refillable welded steel cylinders for liquefied petroleum
+    gas (LPG). Periodic inspection and testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas cylinders. Refillable welded steel cylinders for liquefied petroleum
+    gas (LPG). Periodic inspection and testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-cylinders-refillable-welded-steel-cylinders-for-liquefied-petroleum-gas-lpg-periodic-inspection-and-testing
+docidentifier:
+- content: ISO 10464:2004
+  type: BSI
+  primary: true
+docnumber: '10464'
+date:
+- type: published
+  from: '2004-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  - code: 23.020.35
+    text: Gas cylinders
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 10464

@@ -1,0 +1,62 @@
+---
+id: ISO159822002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open end blind rivets with break pull mandrel and countersunk head
+  type: title-intro
+- language: en
+  script: Latn
+  content: AIA/AIA
+  type: title-main
+- language: en
+  script: Latn
+  content: Open end blind rivets with break pull mandrel and countersunk head - AIA/AIA
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/open-end-blind-rivets-with-break-pull-mandrel-and-countersunk-head-aia-aia-1
+docidentifier:
+- content: ISO 15982:2002
+  type: BSI
+  primary: true
+docnumber: '15982'
+date:
+- type: published
+  from: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.40
+    text: Rivets
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 15982

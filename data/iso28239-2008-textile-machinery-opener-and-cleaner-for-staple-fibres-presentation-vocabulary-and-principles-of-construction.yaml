@@ -1,0 +1,69 @@
+---
+id: ISO282392008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO28239 : 2008 Textile machinery'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Opener and cleaner for staple fibres presentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary and principles of construction
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO28239 : 2008 Textile machinery — Opener and cleaner for staple fibres
+    presentation - Vocabulary and principles of construction'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso28239-2008-textile-machinery-opener-and-cleaner-for-staple-fibres-presentation-vocabulary-and-principles-of-construction
+docidentifier:
+- content: ISO 28239:2008
+  type: BSI
+  primary: true
+docnumber: '28239'
+date:
+- type: published
+  from: '2008-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.59
+    text: Textile and leather technology (Vocabularies)
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 28239

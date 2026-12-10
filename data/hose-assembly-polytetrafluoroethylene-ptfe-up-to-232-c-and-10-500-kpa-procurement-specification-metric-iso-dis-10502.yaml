@@ -1,0 +1,62 @@
+---
+id: SAEMA2126B2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose Assembly, Polytetrafluoroethylene (Ptfe), Up To 232 °C And 10 500
+    Kpa Procurement Specification, Metric (Iso/Dis 10502)
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose Assembly, Polytetrafluoroethylene (Ptfe), Up To 232 °C And 10 500
+    Kpa Procurement Specification, Metric (Iso/Dis 10502)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-assembly-polytetrafluoroethylene-ptfe-up-to-232-c-and-10-500-kpa-procurement-specification-metric-iso-dis-10502
+docidentifier:
+- content: SAE MA 2126B:2015
+  type: BSI
+  primary: true
+docnumber: '2126'
+date:
+- type: published
+  from: '2005-02-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 2126B

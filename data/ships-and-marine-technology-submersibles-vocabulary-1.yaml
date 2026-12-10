@@ -1,0 +1,60 @@
+---
+id: ISO54112024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ships and marine technology. Submersibles. Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology. Submersibles. Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ships-and-marine-technology-submersibles-vocabulary-1
+docidentifier:
+- content: ISO 5411:2024
+  type: BSI
+  primary: true
+docnumber: '5411'
+date:
+- type: published
+  from: '2024-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.47
+    text: Shipbuilding and marine structures (Vocabularies)
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 5411

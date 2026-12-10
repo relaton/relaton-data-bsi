@@ -1,0 +1,78 @@
+---
+id: BSIEC616501997
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reliability data analysis techniques. Procedures for comparison of two
+    constant failure rates and two constant failure (event) intensities
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability data analysis techniques. Procedures for comparison of two
+    constant failure rates and two constant failure (event) intensities
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reliability-data-analysis-techniques-procedures-for-comparison-of-two-constant-failure-rates-and-two-constant-failure-event-intensities
+docidentifier:
+- content: BS IEC 61650:1997
+  type: BSI
+  primary: true
+docnumber: '61650'
+date:
+- type: published
+  from: '1997-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: BS IEC 61650

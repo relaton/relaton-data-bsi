@@ -1,0 +1,79 @@
+---
+id: BSENISO12832020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical product documentation. General principles of representation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Views, sections and cuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical product documentation. General principles of representation -
+    Views, sections and cuts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/technical-product-documentation-general-principles-of-representation-views-sections-and-cuts
+docidentifier:
+- content: BS EN ISO 128-3:2020
+  type: BSI
+  primary: true
+docnumber: '128'
+date:
+- type: published
+  from: '2020-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.01
+    text: Technical drawings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: BS EN ISO 128-3

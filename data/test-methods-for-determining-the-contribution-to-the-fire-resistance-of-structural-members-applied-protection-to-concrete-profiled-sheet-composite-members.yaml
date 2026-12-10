@@ -1,0 +1,82 @@
+---
+id: DDENV1338152002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test methods for determining the contribution to the fire resistance of
+    structural members
+  type: title-intro
+- language: en
+  script: Latn
+  content: Applied protection to concrete/profiled sheet composite members
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods for determining the contribution to the fire resistance of
+    structural members - Applied protection to concrete/profiled sheet composite members
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-methods-for-determining-the-contribution-to-the-fire-resistance-of-structural-members-applied-protection-to-concrete-profiled-sheet-composite-members
+docidentifier:
+- content: DD ENV 13381-5:2002
+  type: BSI
+  primary: true
+docnumber: '13381'
+date:
+- type: published
+  from: '2002-08-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  - code: 91.060.01
+    text: Elements of buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: DD ENV 13381-5

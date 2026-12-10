@@ -1,0 +1,65 @@
+---
+id: ISO6743132002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (class L). Classification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Family G (Slideways)
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (class L). Classification
+    - Family G (Slideways)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lubricants-industrial-oils-and-related-products-class-l-classification-family-g-slideways
+docidentifier:
+- content: ISO 6743-13:2002
+  type: BSI
+  primary: true
+docnumber: '6743'
+date:
+- type: published
+  from: '2002-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 6743-13

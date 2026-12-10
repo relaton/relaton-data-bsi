@@ -1,0 +1,58 @@
+---
+id: SAEJ3098_2017062017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Front Decorative Lamp
+  type: title-main
+- language: en
+  script: Latn
+  content: Front Decorative Lamp
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/front-decorative-lamp
+docidentifier:
+- content: SAE J3098_201706:2017
+  type: BSI
+  primary: true
+docnumber: '3098'
+date:
+- type: published
+  from: '2017-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE J3098_201706

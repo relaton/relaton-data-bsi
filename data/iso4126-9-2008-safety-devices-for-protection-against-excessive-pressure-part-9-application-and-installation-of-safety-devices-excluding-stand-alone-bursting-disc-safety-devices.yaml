@@ -1,0 +1,65 @@
+---
+id: ISO412692008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4126-9 : 2008 Safety devices for protection against excessive pressure'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 9. Application and installation of safety devices excluding stand-alone
+    bursting disc safety devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO4126-9 : 2008 Safety devices for protection against excessive pressure
+    - Part 9. Application and installation of safety devices excluding stand-alone
+    bursting disc safety devices'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4126-9-2008-safety-devices-for-protection-against-excessive-pressure-part-9-application-and-installation-of-safety-devices-excluding-stand-alone-bursting-disc-safety-devices
+docidentifier:
+- content: ISO 4126-9:2008
+  type: BSI
+  primary: true
+docnumber: '4126'
+date:
+- type: published
+  from: '2008-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.240'
+    text: Protection against excessive pressure
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 4126-9

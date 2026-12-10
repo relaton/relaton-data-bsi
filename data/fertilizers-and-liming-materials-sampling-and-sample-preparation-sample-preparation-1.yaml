@@ -1,0 +1,63 @@
+---
+id: ISO1482022016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fertilizers and liming materials. Sampling and sample preparation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sample preparation
+  type: title-main
+- language: en
+  script: Latn
+  content: Fertilizers and liming materials. Sampling and sample preparation - Sample
+    preparation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fertilizers-and-liming-materials-sampling-and-sample-preparation-sample-preparation-1
+docidentifier:
+- content: ISO 14820-2:2016
+  type: BSI
+  primary: true
+docnumber: '14820'
+date:
+- type: published
+  from: '2016-04-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 14820-2

@@ -1,0 +1,60 @@
+---
+id: SAEAMS7719F2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel-Iron Alloy, Magnetic, Sheet And Strip 50Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 50Fe Stamping Quality, Half-Hard Temper
+  type: title-main
+- language: en
+  script: Latn
+  content: Nickel-Iron Alloy, Magnetic, Sheet And Strip 50Ni - 50Fe Stamping Quality,
+    Half-Hard Temper
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-iron-alloy-magnetic-sheet-and-strip-50ni-50fe-stamping-quality-half-hard-temper
+docidentifier:
+- content: SAE AMS 7719F:2025
+  type: BSI
+  primary: true
+docnumber: '7719'
+date:
+- type: published
+  from: '2025-01-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 7719F

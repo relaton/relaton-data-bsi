@@ -1,0 +1,62 @@
+---
+id: ISO2207732023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. Medical waveform format.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Long-term electrocardiography'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Health informatics. Medical waveform format. - Part 3: Long-term electrocardiography'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-medical-waveform-format-part-3-long-term-electrocardiography
+docidentifier:
+- content: ISO 22077-3:2023
+  type: BSI
+  primary: true
+docnumber: '22077'
+date:
+- type: published
+  from: '2023-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 22077-3

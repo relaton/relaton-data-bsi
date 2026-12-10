@@ -1,0 +1,58 @@
+---
+id: SAEAS5163A2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting, Connector, Multiple Fluid Pressure Line, 75°
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting, Connector, Multiple Fluid Pressure Line, 75°
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-connector-multiple-fluid-pressure-line-75
+docidentifier:
+- content: SAE AS 5163A:2021
+  type: BSI
+  primary: true
+docnumber: '5163'
+date:
+- type: published
+  from: '2021-05-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 5163A

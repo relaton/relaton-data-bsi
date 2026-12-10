@@ -1,0 +1,65 @@
+---
+id: ISOIECTR880212001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchangebetween
+    systems. Local and metropolitan area networks. Technical Reports and Guidelines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Overview of Local Area Network Standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchangebetween
+    systems. Local and metropolitan area networks. Technical Reports and Guidelines
+    - Overview of Local Area Network Standards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-telecommunications-and-information-exchangebetween-systems-local-and-metropolitan-area-networks-technical-reports-and-guidelines-overview-of-local-area-network-standards
+docidentifier:
+- content: ISO/IEC TR 8802-1:2001
+  type: BSI
+  primary: true
+docnumber: '8802'
+date:
+- type: published
+  from: '2001-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO/IEC TR 8802-1

@@ -1,0 +1,78 @@
+---
+id: BS5591986
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for electric signs and high-voltage luminous-discharge-tube
+    installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for electric signs and high-voltage luminous-discharge-tube
+    installations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-electric-signs-and-high-voltage-luminous-discharge-tube-installations-2
+docidentifier:
+- content: BS 559:1986
+  type: BSI
+  primary: true
+docnumber: '559'
+date:
+- type: published
+  from: '1986-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.99
+    text: Other graphical symbols
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: BS 559

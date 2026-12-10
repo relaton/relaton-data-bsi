@@ -1,0 +1,61 @@
+---
+id: ASTME257919
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Specimen Preparation and Mounting of Wood Products
+    to Assess Surface Burning Characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Specimen Preparation and Mounting of Wood Products
+    to Assess Surface Burning Characteristics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-specimen-preparation-and-mounting-of-wood-products-to-assess-surface-burning-characteristics-6
+docidentifier:
+- content: ASTM E2579 - 19
+  type: BSI
+  primary: true
+docnumber: '2579'
+date:
+- type: published
+  from: '2019-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '79.080'
+    text: Semi-manufactures of timber
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2579 - 19

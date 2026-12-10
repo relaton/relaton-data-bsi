@@ -1,0 +1,65 @@
+---
+id: ISOIEC1151862000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. High-Performance Parallel Interface
+  type: title-intro
+- language: en
+  script: Latn
+  content: Physical Switch Control (HIPPI-SC)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. High-Performance Parallel Interface - Physical
+    Switch Control (HIPPI-SC)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-high-performance-parallel-interface-physical-switch-control-hippi-sc
+docidentifier:
+- content: ISO/IEC 11518-6:2000
+  type: BSI
+  primary: true
+docnumber: '11518'
+date:
+- type: published
+  from: '2000-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.40
+    text: Hydrological properties of soils
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2000 Ed 2
+      content: ISO/IEC 11518-6

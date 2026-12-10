@@ -1,0 +1,67 @@
+---
+id: IEC62321142026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of certain substances in electrotechnical products.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 14: Short-chain chlorinated paraffins (SCCPs) and medium-chain chlorinated
+    paraffins (MCCPs) in plastics by gas chromatography-negative chemical ionization-mass…'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Determination of certain substances in electrotechnical products. - Part
+    14: Short-chain chlorinated paraffins (SCCPs) and medium-chain chlorinated paraffins
+    (MCCPs) in plastics by gas chromatography-negative chemical ionization-mass…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-certain-substances-in-electrotechnical-products-part-14-short-chain-chlorinated-paraffins-sccps-and-medium-chain-chlorinated-paraffins-mccps-in-plastics-by-gas-chromatography-negative-chemical-ionization-mass
+docidentifier:
+- content: IEC 62321-14:2026
+  type: BSI
+  primary: true
+docnumber: '62321'
+date:
+- type: published
+  from: '2026-05-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.01
+    text: Environment and environmental protection in general
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: IEC 62321-14

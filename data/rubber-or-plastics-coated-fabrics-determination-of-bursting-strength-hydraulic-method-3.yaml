@@ -1,0 +1,63 @@
+---
+id: ISO330322012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber- or plastics-coated fabrics. Determination of bursting strength
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hydraulic method
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber- or plastics-coated fabrics. Determination of bursting strength
+    - Hydraulic method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-or-plastics-coated-fabrics-determination-of-bursting-strength-hydraulic-method-3
+docidentifier:
+- content: ISO 3303-2:2012
+  type: BSI
+  primary: true
+docnumber: '3303'
+date:
+- type: published
+  from: '2012-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.40
+    text: Coated fabrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 3303-2

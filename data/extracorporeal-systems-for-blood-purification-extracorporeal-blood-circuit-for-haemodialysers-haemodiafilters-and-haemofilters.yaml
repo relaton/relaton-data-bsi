@@ -1,0 +1,63 @@
+---
+id: ANSIAAMIISO863722018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Extracorporeal systems for blood purification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Extracorporeal blood circuit for haemodialysers, haemodiafilters and haemofilters
+  type: title-main
+- language: en
+  script: Latn
+  content: Extracorporeal systems for blood purification - Extracorporeal blood circuit
+    for haemodialysers, haemodiafilters and haemofilters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/extracorporeal-systems-for-blood-purification-extracorporeal-blood-circuit-for-haemodialysers-haemodiafilters-and-haemofilters
+docidentifier:
+- content: ANSI/AAMI/ISO 8637-2:2018
+  type: BSI
+  primary: true
+docnumber: '8637'
+date:
+- type: published
+  from: '2020-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ANSI/AAMI/ISO 8637-2

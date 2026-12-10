@@ -1,0 +1,58 @@
+---
+id: ISO92982017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber compounding ingredients. Zinc oxide. Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber compounding ingredients. Zinc oxide. Test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-compounding-ingredients-zinc-oxide-test-methods-1
+docidentifier:
+- content: ISO 9298:2017
+  type: BSI
+  primary: true
+docnumber: '9298'
+date:
+- type: published
+  from: '2017-03-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.20
+    text: Rubber compounding ingredients
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 9298

@@ -1,0 +1,55 @@
+---
+id: SAEJ270_1971091971
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engine Rating Code Diesel
+  type: title-main
+- language: en
+  script: Latn
+  content: Engine Rating Code Diesel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/engine-rating-code-diesel
+docidentifier:
+- content: SAE J270_197109:1971
+  type: BSI
+  primary: true
+docnumber: '270'
+date:
+- type: published
+  from: '1971-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1971'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1971'
+      content: SAE J270_197109

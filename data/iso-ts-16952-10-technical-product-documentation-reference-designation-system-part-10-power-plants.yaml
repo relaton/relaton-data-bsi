@@ -1,0 +1,67 @@
+---
+id: ISOTS16952102008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TS 16952-10 Technical product documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference designation system
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 10: Power plants"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/TS 16952-10 Technical product documentation - Reference designation
+    system - - Part 10: Power plants'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-ts-16952-10-technical-product-documentation-reference-designation-system-part-10-power-plants
+docidentifier:
+- content: ISO/TS 16952-10:2008
+  type: BSI
+  primary: true
+docnumber: '16952'
+date:
+- type: published
+  from: '2008-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/TS 16952-10

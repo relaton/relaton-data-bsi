@@ -1,0 +1,82 @@
+---
+id: BS53102B1981
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification. Hand crimping tools for the termination of electrical cables
+    and wires for low frequency and radio frequency applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hand crimping tools (removable and interchangeable dies, sizes A to G and
+    Q to S) for radio frequency…
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification. Hand crimping tools for the termination of electrical cables
+    and wires for low frequency and radio frequency applications - Hand crimping tools
+    (removable and interchangeable dies, sizes A to G and Q to S) for radio frequency…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-hand-crimping-tools-for-the-termination-of-electrical-cables-and-wires-for-low-frequency-and-radio-frequency-applications-hand-crimping-tools-removable-and-interchangeable-dies-sizes-a-to-g-and-q-to-s-for-radio-frequency
+docidentifier:
+- content: BS 5310-2B:1981
+  type: BSI
+  primary: true
+docnumber: '5310'
+date:
+- type: published
+  from: '1981-05-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  structuredidentifier:
+  - project_number:
+      origyr: '1981'
+      content: BS 5310-2B

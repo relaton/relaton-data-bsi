@@ -1,0 +1,66 @@
+---
+id: ISOTS16840142023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wheelchair seating.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 14: Concepts related to managing external forces to maintain tissue
+    integrity'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Wheelchair seating. - Part 14: Concepts related to managing external forces
+    to maintain tissue integrity'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wheelchair-seating-part-14-concepts-related-to-managing-external-forces-to-maintain-tissue-integrity
+docidentifier:
+- content: ISO/TS 16840-14:2023
+  type: BSI
+  primary: true
+docnumber: '16840'
+date:
+- type: published
+  from: '2023-05-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.11
+    text: Health care technology (Vocabularies)
+  - code: 11.180.10
+    text: Aids and adaptation for moving
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/TS 16840-14

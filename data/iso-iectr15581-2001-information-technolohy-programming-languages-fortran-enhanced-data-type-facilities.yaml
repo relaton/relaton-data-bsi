@@ -1,0 +1,67 @@
+---
+id: ISOIECTR155812001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IECTR15581 : 2001 Information technolohy'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Programming Languages
+  type: title-main
+- language: en
+  script: Latn
+  content: Fortran -- Enhanced data type facilities
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IECTR15581 : 2001 Information technolohy - Programming Languages -
+    Fortran - Enhanced data type facilities'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iectr15581-2001-information-technolohy-programming-languages-fortran-enhanced-data-type-facilities
+docidentifier:
+- content: ISO/IEC TR 15581:2001
+  type: BSI
+  primary: true
+docnumber: '15581'
+date:
+- type: published
+  from: '2001-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO/IEC TR 15581

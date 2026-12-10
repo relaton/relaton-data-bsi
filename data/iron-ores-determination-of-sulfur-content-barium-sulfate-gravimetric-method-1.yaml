@@ -1,0 +1,63 @@
+---
+id: ISOTS468912023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Iron ores. Determination of sulfur content
+  type: title-intro
+- language: en
+  script: Latn
+  content: Barium sulfate gravimetric method
+  type: title-main
+- language: en
+  script: Latn
+  content: Iron ores. Determination of sulfur content - Barium sulfate gravimetric
+    method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iron-ores-determination-of-sulfur-content-barium-sulfate-gravimetric-method-1
+docidentifier:
+- content: ISO/TS 4689-1:2023
+  type: BSI
+  primary: true
+docnumber: '4689'
+date:
+- type: published
+  from: '2023-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.060.10
+    text: Iron ores
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/TS 4689-1

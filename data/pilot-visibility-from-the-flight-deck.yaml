@@ -1,0 +1,55 @@
+---
+id: SAEARP41012A2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pilot Visibility From The Flight Deck
+  type: title-main
+- language: en
+  script: Latn
+  content: Pilot Visibility From The Flight Deck
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pilot-visibility-from-the-flight-deck
+docidentifier:
+- content: SAE ARP 4101/2A:2025
+  type: BSI
+  primary: true
+docnumber: '4101'
+date:
+- type: published
+  from: '2025-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE ARP 4101/2A

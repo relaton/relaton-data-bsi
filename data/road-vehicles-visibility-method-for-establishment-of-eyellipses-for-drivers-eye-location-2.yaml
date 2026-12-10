@@ -1,0 +1,67 @@
+---
+id: ISO45132022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Visibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for establishment of eyellipses for driver's eye location
+  type: title-part
+- language: en
+  script: Latn
+  content: Road vehicles - Visibility - Method for establishment of eyellipses for
+    driver's eye location
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-visibility-method-for-establishment-of-eyellipses-for-drivers-eye-location-2
+docidentifier:
+- content: ISO 4513:2022
+  type: BSI
+  primary: true
+docnumber: '4513'
+date:
+- type: published
+  from: '2022-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 4513

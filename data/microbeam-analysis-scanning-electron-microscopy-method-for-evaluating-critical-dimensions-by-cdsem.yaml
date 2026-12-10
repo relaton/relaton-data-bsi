@@ -1,0 +1,76 @@
+---
+id: BSISO214662019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbeam analysis. Scanning electron microscopy. Method for evaluating
+    critical dimensions by CDSEM
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbeam analysis. Scanning electron microscopy. Method for evaluating
+    critical dimensions by CDSEM
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microbeam-analysis-scanning-electron-microscopy-method-for-evaluating-critical-dimensions-by-cdsem
+docidentifier:
+- content: BS ISO 21466:2019
+  type: BSI
+  primary: true
+docnumber: '21466'
+date:
+- type: published
+  from: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS ISO 21466

@@ -1,0 +1,60 @@
+---
+id: SAEAMS5552H2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alloy, Corrosion And Heat-Resistant, Sheet, Strip, And Plate 46Fe ? 20.5Cr
+    ? 32Ni ? 1.1Ti Annealed
+  type: title-main
+- language: en
+  script: Latn
+  content: Alloy, Corrosion And Heat-Resistant, Sheet, Strip, And Plate 46Fe ? 20.5Cr
+    ? 32Ni ? 1.1Ti Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alloy-corrosion-and-heat-resistant-sheet-strip-and-plate-46fe-20-5cr-32ni-1-1ti-annealed
+docidentifier:
+- content: SAE AMS 5552H:2018
+  type: BSI
+  primary: true
+docnumber: '5552'
+date:
+- type: published
+  from: '2018-07-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 5552H

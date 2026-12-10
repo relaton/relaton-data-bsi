@@ -1,0 +1,63 @@
+---
+id: ASTMF2446042010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Classification for Hierarchy of Equipment Identifiers and Boundaries
+    for Reliability, Availability, and Maintainability (RAM) Performance Data Exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Classification for Hierarchy of Equipment Identifiers and Boundaries
+    for Reliability, Availability, and Maintainability (RAM) Performance Data Exchange
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-classification-for-hierarchy-of-equipment-identifiers-and-boundaries-for-reliability-availability-and-maintainability-ram-performance-data-exchange-1
+docidentifier:
+- content: ASTM F2446 - 04(2010)
+  type: BSI
+  primary: true
+docnumber: '2446'
+date:
+- type: published
+  from: '2010-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  - code: 47.020.99
+    text: Other standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2446 - 04(2010)

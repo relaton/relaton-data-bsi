@@ -1,0 +1,64 @@
+---
+id: ISO19252001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 1925 Mechanical vibration Balancing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 1925 Mechanical vibration Balancing - Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-1925-mechanical-vibration-balancing-vocabulary
+docidentifier:
+- content: ISO 1925:2001
+  type: BSI
+  primary: true
+docnumber: '1925'
+date:
+- type: published
+  from: '2001-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.21
+    text: Mechanical systems and components for general use (Vocabularies)
+  - code: 21.120.40
+    text: Balancing and balancing machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 1925

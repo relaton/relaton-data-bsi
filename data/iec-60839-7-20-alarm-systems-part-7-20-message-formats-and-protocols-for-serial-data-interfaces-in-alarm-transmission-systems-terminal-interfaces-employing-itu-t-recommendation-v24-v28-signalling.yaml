@@ -1,0 +1,69 @@
+---
+id: IEC608397202001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 60839-7-20 Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-20: Message formats and protocols for serial data interfaces in
+    alarm transmission systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminal interfaces employing ITU-T Recommendation V24/V28 signalling
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC 60839-7-20 Alarm systems - Part 7-20: Message formats and protocols
+    for serial data interfaces in alarm transmission systems - Terminal interfaces
+    employing ITU-T Recommendation V24/V28 signalling'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-60839-7-20-alarm-systems-part-7-20-message-formats-and-protocols-for-serial-data-interfaces-in-alarm-transmission-systems-terminal-interfaces-employing-itu-t-recommendation-v24-v28-signalling
+docidentifier:
+- content: IEC 60839-7-20:2001
+  type: BSI
+  primary: true
+docnumber: '60839'
+date:
+- type: published
+  from: '2001-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC 60839-7-20

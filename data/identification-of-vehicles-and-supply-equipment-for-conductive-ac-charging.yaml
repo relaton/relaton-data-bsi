@@ -1,0 +1,58 @@
+---
+id: SAEJ30681_2023122023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification Of Vehicles And Supply Equipment For Conductive Ac Charging
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification Of Vehicles And Supply Equipment For Conductive Ac Charging
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/identification-of-vehicles-and-supply-equipment-for-conductive-ac-charging
+docidentifier:
+- content: SAE J3068/1_202312:2023
+  type: BSI
+  primary: true
+docnumber: '3068'
+date:
+- type: published
+  from: '2023-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J3068/1_202312

@@ -1,0 +1,69 @@
+---
+id: ISO5667192004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO 5667-19 : 2004 Water quality'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sampling
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 19: Guidelines on sampling of marine sediments"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 5667-19 : 2004 Water quality - Sampling - - Part 19: Guidelines on
+    sampling of marine sediments'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-5667-19-2004-water-quality-sampling-part-19-guidelines-on-sampling-of-marine-sediments
+docidentifier:
+- content: ISO 5667-19:2004
+  type: BSI
+  primary: true
+docnumber: '5667'
+date:
+- type: published
+  from: '2004-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.10
+    text: Water of natural resources
+  - code: 13.060.45
+    text: Examination of water in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 5667-19

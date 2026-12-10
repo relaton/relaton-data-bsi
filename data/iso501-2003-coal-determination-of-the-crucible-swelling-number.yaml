@@ -1,0 +1,62 @@
+---
+id: ISO5012003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO501 : 2003 Coal'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the crucible swelling number
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO501 : 2003 Coal - Determination of the crucible swelling number'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso501-2003-coal-determination-of-the-crucible-swelling-number
+docidentifier:
+- content: ISO 501:2003
+  type: BSI
+  primary: true
+docnumber: '501'
+date:
+- type: published
+  from: '2003-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '73.040'
+    text: Coals
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 501

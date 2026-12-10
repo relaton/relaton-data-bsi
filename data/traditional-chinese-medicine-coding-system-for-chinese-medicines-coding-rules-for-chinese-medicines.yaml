@@ -1,0 +1,63 @@
+---
+id: ISO1866812016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traditional Chinese medicine. Coding system for Chinese medicines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coding rules for Chinese medicines
+  type: title-main
+- language: en
+  script: Latn
+  content: Traditional Chinese medicine. Coding system for Chinese medicines - Coding
+    rules for Chinese medicines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/traditional-chinese-medicine-coding-system-for-chinese-medicines-coding-rules-for-chinese-medicines
+docidentifier:
+- content: ISO 18668-1:2016
+  type: BSI
+  primary: true
+docnumber: '18668'
+date:
+- type: published
+  from: '2016-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.120.10
+    text: Medicaments
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 18668-1

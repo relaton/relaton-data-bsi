@@ -1,0 +1,67 @@
+---
+id: ISO563052008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Paper and board
+  type: title-intro
+- language: en
+  script: Latn
+  content: Accelerated ageing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Exposure to elevated temperature at 100 °C'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Paper and board - Accelerated ageing - Part 5: Exposure to elevated temperature
+    at 100 °C'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/paper-and-board-accelerated-ageing-part-5-exposure-to-elevated-temperature-at-100-c
+docidentifier:
+- content: ISO 5630-5:2008
+  type: BSI
+  primary: true
+docnumber: '5630'
+date:
+- type: published
+  from: '2008-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 5630-5

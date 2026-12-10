@@ -1,0 +1,89 @@
+---
+id: BSIEC6289950212017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Printed electronics
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 502-1: Quality assessment"
+  type: title-main
+- language: en
+  script: Latn
+  content: Organic light emitting diode (OLED) elements -- Mechanical stress testing
+    of OLED elements formed on flexible substrates
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Printed electronics - - Part 502-1: Quality assessment - Organic light
+    emitting diode (OLED) elements - Mechanical stress testing of OLED elements formed
+    on flexible substrates'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/printed-electronics-part-502-1-quality-assessment-organic-light-emitting-diode-oled-elements-mechanical-stress-testing-of-oled-elements-formed-on-flexible-substrates
+docidentifier:
+- content: BS IEC 62899-502-1:2017
+  type: BSI
+  primary: true
+docnumber: '62899'
+date:
+- type: published
+  from: '2017-03-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 29.035.01
+    text: Insulating materials in general
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS IEC 62899-502-1

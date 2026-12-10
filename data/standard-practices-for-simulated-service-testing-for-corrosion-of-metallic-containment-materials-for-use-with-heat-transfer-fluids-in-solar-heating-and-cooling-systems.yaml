@@ -1,0 +1,61 @@
+---
+id: ASTME745802009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practices for Simulated Service Testing for Corrosion of Metallic
+    Containment Materials for Use With Heat-Transfer Fluids in Solar Heating and Cooling
+    Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practices for Simulated Service Testing for Corrosion of Metallic
+    Containment Materials for Use With Heat-Transfer Fluids in Solar Heating and Cooling
+    Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practices-for-simulated-service-testing-for-corrosion-of-metallic-containment-materials-for-use-with-heat-transfer-fluids-in-solar-heating-and-cooling-systems
+docidentifier:
+- content: ASTM E745 - 80(2009)
+  type: BSI
+  primary: true
+docnumber: '745'
+date:
+- type: published
+  from: '2009-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+  - project_number:
+      content: ASTM E745 - 80(2009)

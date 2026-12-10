@@ -1,0 +1,60 @@
+---
+id: SAEAS40602013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tube Fitting Swaged Joint, Roller Expander Manual Process, Requirements
+    For
+  type: title-main
+- language: en
+  script: Latn
+  content: Tube Fitting Swaged Joint, Roller Expander Manual Process, Requirements
+    For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tube-fitting-swaged-joint-roller-expander-manual-process-requirements-for
+docidentifier:
+- content: SAE AS 4060:2013
+  type: BSI
+  primary: true
+docnumber: '4060'
+date:
+- type: published
+  from: '2013-01-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AS 4060

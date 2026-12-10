@@ -1,0 +1,82 @@
+---
+id: PDIECTS606952202024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire hazard testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Glowing/hot wire based test methods. Hot-wire ignition (HWI) test method.
+    Apparatus, verification, test method and guidance
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire hazard testing - Glowing/hot wire based test methods. Hot-wire ignition
+    (HWI) test method. Apparatus, verification, test method and guidance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-hazard-testing-glowing-hot-wire-based-test-methods-hot-wire-ignition-hwi-test-method-apparatus-verification-test-method-and-guidance
+docidentifier:
+- content: PD IEC TS 60695-2-20:2024
+  type: BSI
+  primary: true
+docnumber: '60695'
+date:
+- type: published
+  from: '2024-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: PD IEC TS 60695-2-20

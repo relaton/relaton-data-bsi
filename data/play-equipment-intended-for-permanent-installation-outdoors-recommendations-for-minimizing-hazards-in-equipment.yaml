@@ -1,0 +1,79 @@
+---
+id: BS569621979
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Play equipment intended for permanent installation outdoors.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Recommendations for minimizing hazards in equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Play equipment intended for permanent installation outdoors. - Recommendations
+    for minimizing hazards in equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/play-equipment-intended-for-permanent-installation-outdoors-recommendations-for-minimizing-hazards-in-equipment
+docidentifier:
+- content: BS 5696-2:1979
+  type: BSI
+  primary: true
+docnumber: '5696'
+date:
+- type: published
+  from: '1979-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1979'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.200.40
+    text: Playgrounds
+  structuredidentifier:
+  - project_number:
+      origyr: '1979'
+      content: BS 5696-2

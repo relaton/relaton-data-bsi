@@ -1,0 +1,82 @@
+---
+id: 2630501804DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 6182-11 Fire protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic sprinkler systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Requirements and test methods for pipe hangers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 6182-11 Fire protection — Automatic sprinkler systems - Part 11:
+    Requirements and test methods for pipe hangers'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-6182-11-fire-protection-automatic-sprinkler-systems-part-11-requirements-and-test-methods-for-pipe-hangers-1
+docidentifier:
+- content: 26/30501804 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+  - project_number:
+      content: 26/30501804 DC

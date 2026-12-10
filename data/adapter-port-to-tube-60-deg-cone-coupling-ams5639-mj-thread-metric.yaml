@@ -1,0 +1,62 @@
+---
+id: SAEMA2532A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adapter
+  type: title-intro
+- language: en
+  script: Latn
+  content: Port To Tube, 60 Deg Cone Coupling, Ams5639, Mj Thread, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Adapter - Port To Tube, 60 Deg Cone Coupling, Ams5639, Mj Thread, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/adapter-port-to-tube-60-deg-cone-coupling-ams5639-mj-thread-metric
+docidentifier:
+- content: SAE MA 2532A:2023
+  type: BSI
+  primary: true
+docnumber: '2532'
+date:
+- type: published
+  from: '1997-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE MA 2532A

@@ -1,0 +1,80 @@
+---
+id: BSISO112221999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vocabulary of gear terms
+  type: title-intro
+- language: en
+  script: Latn
+  content: Definitions related to worm gear geometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary of gear terms - Definitions related to worm gear geometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vocabulary-of-gear-terms-definitions-related-to-worm-gear-geometry
+docidentifier:
+- content: BS ISO 1122-2:1999
+  type: BSI
+  primary: true
+docnumber: '1122'
+date:
+- type: published
+  from: '2015-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.21
+    text: Mechanical systems and components for general use (Vocabularies)
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS ISO 1122-2

@@ -1,0 +1,74 @@
+---
+id: BS47301985
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for UK 7-bit coded character set
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for UK 7-bit coded character set
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-uk-7-bit-coded-character-set-1
+docidentifier:
+- content: BS 4730:1985
+  type: BSI
+  primary: true
+docnumber: '4730'
+date:
+- type: published
+  from: '1985-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.10
+    text: Coding of character sets
+  structuredidentifier:
+  - project_number:
+      origyr: '1985'
+      content: BS 4730

@@ -1,0 +1,58 @@
+---
+id: ISO151192000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging. Sacks. Determination of the friction of filled sacks
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging. Sacks. Determination of the friction of filled sacks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-sacks-determination-of-the-friction-of-filled-sacks
+docidentifier:
+- content: ISO 15119:2000
+  type: BSI
+  primary: true
+docnumber: '15119'
+date:
+- type: published
+  from: '2000-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.080'
+    text: Sacks. Bags
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 15119

@@ -1,0 +1,62 @@
+---
+id: SAEAS60705B2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable, High Performance, 4 Pair, Shielded, 100 Ohm, 200 °C, Ethernet 1000
+    Base T
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable, High Performance, 4 Pair, Shielded, 100 Ohm, 200 °C, Ethernet 1000
+    Base T
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cable-high-performance-4-pair-shielded-100-ohm-200-c-ethernet-1000-base-t
+docidentifier:
+- content: SAE AS 6070/5B:2022
+  type: BSI
+  primary: true
+docnumber: '6070'
+date:
+- type: published
+  from: '2022-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 6070/5B

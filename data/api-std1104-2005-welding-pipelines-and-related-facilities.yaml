@@ -1,0 +1,55 @@
+---
+id: APISTD11042005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'API STD1104 : 2005 WELDING PIPELINES AND RELATED FACILITIES'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'API STD1104 : 2005 WELDING PIPELINES AND RELATED FACILITIES'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/api-std1104-2005-welding-pipelines-and-related-facilities
+docidentifier:
+- content: API STD 1104:2005
+  type: BSI
+  primary: true
+docnumber: '1104'
+date:
+- type: published
+  from: '2005-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: API STD 1104

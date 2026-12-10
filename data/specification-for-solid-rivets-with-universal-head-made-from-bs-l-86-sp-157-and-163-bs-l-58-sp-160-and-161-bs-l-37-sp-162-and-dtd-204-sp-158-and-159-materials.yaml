@@ -1,0 +1,78 @@
+---
+id: BS2SP1571631973
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for solid rivets with universal head made from BS L 86 (SP
+    157 and 163), BS L 58 (SP 160 and 161), BS L 37 (SP 162) and DTD 204 (SP 158 and
+    159) materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for solid rivets with universal head made from BS L 86 (SP
+    157 and 163), BS L 58 (SP 160 and 161), BS L 37 (SP 162) and DTD 204 (SP 158 and
+    159) materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-solid-rivets-with-universal-head-made-from-bs-l-86-sp-157-and-163-bs-l-58-sp-160-and-161-bs-l-37-sp-162-and-dtd-204-sp-158-and-159-materials
+docidentifier:
+- content: BS 2SP 157-163:1973
+  type: BSI
+  primary: true
+docnumber: '2'
+date:
+- type: published
+  from: '1973-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1973'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.60
+    text: Rivets
+  structuredidentifier:
+  - project_number:
+      origyr: '1973'
+      content: BS 2SP 157-163

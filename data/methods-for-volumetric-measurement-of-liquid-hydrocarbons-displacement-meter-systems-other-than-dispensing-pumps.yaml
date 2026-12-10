@@ -1,0 +1,79 @@
+---
+id: BS616911981
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for volumetric measurement of liquid hydrocarbons
+  type: title-intro
+- language: en
+  script: Latn
+  content: Displacement meter systems (other than dispensing pumps)
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for volumetric measurement of liquid hydrocarbons - Displacement
+    meter systems (other than dispensing pumps)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-volumetric-measurement-of-liquid-hydrocarbons-displacement-meter-systems-other-than-dispensing-pumps
+docidentifier:
+- content: BS 6169-1:1981
+  type: BSI
+  primary: true
+docnumber: '6169'
+date:
+- type: published
+  from: '1981-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.30
+    text: Volumetric equipment and measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '1981'
+      content: BS 6169-1

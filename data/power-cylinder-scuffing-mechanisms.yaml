@@ -1,0 +1,58 @@
+---
+id: SAEJ3070_2020082020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Power Cylinder Scuffing: Mechanisms'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Power Cylinder Scuffing: Mechanisms'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/power-cylinder-scuffing-mechanisms
+docidentifier:
+- content: SAE J3070_202008:2020
+  type: BSI
+  primary: true
+docnumber: '3070'
+date:
+- type: published
+  from: '2020-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.01
+    text: Internal combustion engines for road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J3070_202008

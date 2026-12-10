@@ -1,0 +1,76 @@
+---
+id: PAS20502011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for the assessment of the life cycle greenhouse gas emissions
+    of goods and services
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for the assessment of the life cycle greenhouse gas emissions
+    of goods and services
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-the-assessment-of-the-life-cycle-greenhouse-gas-emissions-of-goods-and-services
+docidentifier:
+- content: PAS 2050:2011
+  type: BSI
+  primary: true
+docnumber: '2050'
+date:
+- type: published
+  from: '2011-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 13.020.40
+    text: Pollution, pollution control and conservation
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: PAS 2050

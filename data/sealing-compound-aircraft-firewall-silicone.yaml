@@ -1,0 +1,58 @@
+---
+id: SAEAMS3374G2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sealing Compound Aircraft Firewall, Silicone
+  type: title-main
+- language: en
+  script: Latn
+  content: Sealing Compound Aircraft Firewall, Silicone
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sealing-compound-aircraft-firewall-silicone
+docidentifier:
+- content: SAE AMS 3374G:2023
+  type: BSI
+  primary: true
+docnumber: '3374'
+date:
+- type: published
+  from: '2023-05-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 3374G

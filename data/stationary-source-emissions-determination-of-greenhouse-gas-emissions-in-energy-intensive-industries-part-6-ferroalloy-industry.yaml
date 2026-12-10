@@ -1,0 +1,66 @@
+---
+id: ISO1969462023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stationary source emissions. Determination of greenhouse gas emissions
+    in energy-intensive industries
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6: Ferroalloy industry'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Stationary source emissions. Determination of greenhouse gas emissions
+    in energy-intensive industries - Part 6: Ferroalloy industry'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stationary-source-emissions-determination-of-greenhouse-gas-emissions-in-energy-intensive-industries-part-6-ferroalloy-industry
+docidentifier:
+- content: ISO 19694-6:2023
+  type: BSI
+  primary: true
+docnumber: '19694'
+date:
+- type: published
+  from: '2023-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.40
+    text: Pollution, pollution control and conservation
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 19694-6

@@ -1,0 +1,58 @@
+---
+id: SAEJ795A_1973051973
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design And Application Of Helical And Spiral Springs
+  type: title-main
+- language: en
+  script: Latn
+  content: Design And Application Of Helical And Spiral Springs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/design-and-application-of-helical-and-spiral-springs
+docidentifier:
+- content: SAE J795A_197305:1973
+  type: BSI
+  primary: true
+docnumber: '795'
+date:
+- type: published
+  from: '2018-07-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1973'
+      content: SAE J795A_197305

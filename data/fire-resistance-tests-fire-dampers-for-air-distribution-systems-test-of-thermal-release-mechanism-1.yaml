@@ -1,0 +1,65 @@
+---
+id: ISO1029442001Amd12014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire resistance tests. Fire dampers for air distribution systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test of thermal release mechanism
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire resistance tests. Fire dampers for air distribution systems - Test
+    of thermal release mechanism
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-resistance-tests-fire-dampers-for-air-distribution-systems-test-of-thermal-release-mechanism-1
+docidentifier:
+- content: ISO 10294-4:2001/Amd 1:2014
+  type: BSI
+  primary: true
+docnumber: '10294'
+date:
+- type: published
+  from: '2014-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+  - project_number:
+      origyr: 2001/Amd 1
+      content: ISO 10294-4

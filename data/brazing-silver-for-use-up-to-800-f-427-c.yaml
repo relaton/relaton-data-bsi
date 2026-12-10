@@ -1,0 +1,55 @@
+---
+id: SAEAMS2664G2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Brazing, Silver For Use Up To 800 °F (427 °C)
+  type: title-main
+- language: en
+  script: Latn
+  content: Brazing, Silver For Use Up To 800 °F (427 °C)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/brazing-silver-for-use-up-to-800-f-427-c
+docidentifier:
+- content: SAE AMS 2664G:2025
+  type: BSI
+  primary: true
+docnumber: '2664'
+date:
+- type: published
+  from: '2025-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 2664G

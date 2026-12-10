@@ -1,0 +1,81 @@
+---
+id: BSIEC6115672023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multicore and symmetrical pair/quad cables for digital communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Symmetrical pair cables with transmission characteristics up to 1 200 MHz.
+    Sectional specification for digital and analogue communication cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Multicore and symmetrical pair/quad cables for digital communications -
+    Symmetrical pair cables with transmission characteristics up to 1 200 MHz. Sectional
+    specification for digital and analogue communication cables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/multicore-and-symmetrical-pair-quad-cables-for-digital-communications-symmetrical-pair-cables-with-transmission-characteristics-up-to-1-200-mhz-sectional-specification-for-digital-and-analogue-communication-cables
+docidentifier:
+- content: BS IEC 61156-7:2023
+  type: BSI
+  primary: true
+docnumber: '61156'
+date:
+- type: published
+  from: '2023-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.120.20
+    text: Wires and symmetrical cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS IEC 61156-7

@@ -1,0 +1,71 @@
+---
+id: BS971958
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Waterproof electric light fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Waterproof electric light fittings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/waterproof-electric-light-fittings
+docidentifier:
+- content: BS 97:1958
+  type: BSI
+  primary: true
+docnumber: '97'
+date:
+- type: published
+  from: '1958-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1958'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1958'
+      content: BS 97

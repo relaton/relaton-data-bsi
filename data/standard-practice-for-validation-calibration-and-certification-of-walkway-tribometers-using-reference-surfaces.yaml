@@ -1,0 +1,61 @@
+---
+id: ASTMF250816e1
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Validation, Calibration, and Certification of Walkway
+    Tribometers Using Reference Surfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Validation, Calibration, and Certification of Walkway
+    Tribometers Using Reference Surfaces
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-validation-calibration-and-certification-of-walkway-tribometers-using-reference-surfaces
+docidentifier:
+- content: ASTM F2508 - 16e1
+  type: BSI
+  primary: true
+docnumber: '2508'
+date:
+- type: published
+  from: '2017-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2508 - 16e1

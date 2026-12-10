@@ -1,0 +1,76 @@
+---
+id: BSENISO153502010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel and iron. Determination of total carbon and sulfur content. Infrared
+    absorption method after combustion in an induction furnace (routine method)
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel and iron. Determination of total carbon and sulfur content. Infrared
+    absorption method after combustion in an induction furnace (routine method)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-and-iron-determination-of-total-carbon-and-sulfur-content-infrared-absorption-method-after-combustion-in-an-induction-furnace-routine-method
+docidentifier:
+- content: BS EN ISO 15350:2010
+  type: BSI
+  primary: true
+docnumber: '15350'
+date:
+- type: published
+  from: '2001-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.080.01
+    text: Ferrous metals in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN ISO 15350

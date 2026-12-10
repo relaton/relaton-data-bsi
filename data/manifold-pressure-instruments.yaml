@@ -1,0 +1,58 @@
+---
+id: SAEAS80422008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manifold Pressure Instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Manifold Pressure Instruments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/manifold-pressure-instruments
+docidentifier:
+- content: SAE AS 8042:2008
+  type: BSI
+  primary: true
+docnumber: '8042'
+date:
+- type: published
+  from: '1985-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: SAE AS 8042

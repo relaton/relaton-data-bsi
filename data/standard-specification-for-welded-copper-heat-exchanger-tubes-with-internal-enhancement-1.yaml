@@ -1,0 +1,61 @@
+---
+id: ASTMB91912
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Welded Copper Heat Exchanger Tubes With Internal
+    Enhancement
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Welded Copper Heat Exchanger Tubes With Internal
+    Enhancement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-welded-copper-heat-exchanger-tubes-with-internal-enhancement-1
+docidentifier:
+- content: ASTM B919 - 12
+  type: BSI
+  primary: true
+docnumber: '919'
+date:
+- type: published
+  from: '2012-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.30
+    text: Steels for pressure purposes
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B919 - 12

@@ -1,0 +1,80 @@
+---
+id: BSEN77712009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multi-burner gas-fired overhead radiant tube heater systems for non-domestic
+    use
+  type: title-intro
+- language: en
+  script: Latn
+  content: System D. Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Multi-burner gas-fired overhead radiant tube heater systems for non-domestic
+    use - System D. Safety
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/multi-burner-gas-fired-overhead-radiant-tube-heater-systems-for-non-domestic-use-system-d-safety-1
+docidentifier:
+- content: BS EN 777-1:2009
+  type: BSI
+  primary: true
+docnumber: '777'
+date:
+- type: published
+  from: '2009-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.100.20
+    text: Gas heaters
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: BS EN 777-1

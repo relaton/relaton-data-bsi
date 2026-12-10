@@ -1,0 +1,84 @@
+---
+id: BSEN165062014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Systems for renovation of drains and sewers. Lining with a rigidly anchored
+    plastics inner layer (RAPL)
+  type: title-main
+- language: en
+  script: Latn
+  content: Systems for renovation of drains and sewers. Lining with a rigidly anchored
+    plastics inner layer (RAPL)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/systems-for-renovation-of-drains-and-sewers-lining-with-a-rigidly-anchored-plastics-inner-layer-rapl
+docidentifier:
+- content: BS EN 16506:2014
+  type: BSI
+  primary: true
+docnumber: '16506'
+date:
+- type: published
+  from: '2014-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.05
+    text: Pipelines and its parts for external sewage systems
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  - code: 23.040.99
+    text: Other pipeline components
+  - code: '93.030'
+    text: External sewage systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS EN 16506

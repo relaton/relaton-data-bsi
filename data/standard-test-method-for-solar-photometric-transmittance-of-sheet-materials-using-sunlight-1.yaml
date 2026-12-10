@@ -1,0 +1,61 @@
+---
+id: ASTME972962013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Solar Photometric Transmittance of Sheet Materials
+    Using Sunlight
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Solar Photometric Transmittance of Sheet Materials
+    Using Sunlight
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-solar-photometric-transmittance-of-sheet-materials-using-sunlight-1
+docidentifier:
+- content: ASTM E972 - 96(2013)
+  type: BSI
+  primary: true
+docnumber: '972'
+date:
+- type: published
+  from: '2013-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - project_number:
+      content: ASTM E972 - 96(2013)

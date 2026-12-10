@@ -1,0 +1,81 @@
+---
+id: BS432711981
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glossary of terms relating to the winding of textile yarns
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic terms for winding
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of terms relating to the winding of textile yarns - Basic terms
+    for winding
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glossary-of-terms-relating-to-the-winding-of-textile-yarns-basic-terms-for-winding
+docidentifier:
+- content: BS 4327-1:1981
+  type: BSI
+  primary: true
+docnumber: '4327'
+date:
+- type: published
+  from: '1981-01-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.59
+    text: Textile and leather technology (Vocabularies)
+  - code: '59.020'
+    text: Processes of the textile industry
+  structuredidentifier:
+  - project_number:
+      origyr: '1981'
+      content: BS 4327-1

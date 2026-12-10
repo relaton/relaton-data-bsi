@@ -1,0 +1,58 @@
+---
+id: ASMENM22018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glass-Fiber-Reinforced Thermosetting-Resin Piping Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Glass-Fiber-Reinforced Thermosetting-Resin Piping Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glass-fiber-reinforced-thermosetting-resin-piping-systems-1
+docidentifier:
+- content: ASME NM.2:2018
+  type: BSI
+  primary: true
+docnumber: '2'
+date:
+- type: published
+  from: '2018-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ASME NM.2

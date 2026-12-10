@@ -1,0 +1,62 @@
+---
+id: ISO918632014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphical symbols. Test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for testing symbol referent association
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols. Test methods - Method for testing symbol referent association
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphical-symbols-test-methods-method-for-testing-symbol-referent-association-1
+docidentifier:
+- content: ISO 9186-3:2014
+  type: BSI
+  primary: true
+docnumber: '9186'
+date:
+- type: published
+  from: '2014-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 9186-3

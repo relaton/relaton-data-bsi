@@ -1,0 +1,58 @@
+---
+id: SAEAMS37784B2012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Webbing, Woven, Nylon 2600 Pounds Force (11,565 N)
+  type: title-main
+- language: en
+  script: Latn
+  content: Webbing, Woven, Nylon 2600 Pounds Force (11,565 N)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/webbing-woven-nylon-2600-pounds-force-11-565-n
+docidentifier:
+- content: SAE AMS 3778/4B:2012
+  type: BSI
+  primary: true
+docnumber: '3778'
+date:
+- type: published
+  from: '2012-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE AMS 3778/4B

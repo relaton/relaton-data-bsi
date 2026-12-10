@@ -1,0 +1,78 @@
+---
+id: PDISOTS1291332019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics. Soundscape
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics. Soundscape - Data analysis
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acoustics-soundscape-data-analysis
+docidentifier:
+- content: PD ISO/TS 12913-3:2019
+  type: BSI
+  primary: true
+docnumber: '12913'
+date:
+- type: published
+  from: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: PD ISO/TS 12913-3

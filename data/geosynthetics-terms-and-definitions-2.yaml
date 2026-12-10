@@ -1,0 +1,66 @@
+---
+id: ISO1031812015Amd12018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geosynthetics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terms and definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Geosynthetics - Terms and definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geosynthetics-terms-and-definitions-2
+docidentifier:
+- content: ISO 10318-1:2015/Amd 1:2018
+  type: BSI
+  primary: true
+docnumber: '10318'
+date:
+- type: published
+  from: '2018-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.59
+    text: Textile and leather technology (Vocabularies)
+  - code: 01.080.99
+    text: Other graphical symbols
+  - code: 59.080.70
+    text: Geotextiles
+  structuredidentifier:
+  - project_number:
+      origyr: 2015/Amd 1
+      content: ISO 10318-1

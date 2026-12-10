@@ -1,0 +1,61 @@
+---
+id: ASTMF236118
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Ordering Low Voltage (1000 VAC or Less) Alternating
+    Current Electric Motors for Shipboard Service. Up to and Including Motors of 500
+    Horsepower
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Ordering Low Voltage (1000 VAC or Less) Alternating
+    Current Electric Motors for Shipboard Service. Up to and Including Motors of 500
+    Horsepower
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-ordering-low-voltage-1000-vac-or-less-alternating-current-electric-motors-for-shipboard-service-up-to-and-including-motors-of-500-horsepower
+docidentifier:
+- content: ASTM F2361 - 18
+  type: BSI
+  primary: true
+docnumber: '2361'
+date:
+- type: published
+  from: '2018-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2361 - 18

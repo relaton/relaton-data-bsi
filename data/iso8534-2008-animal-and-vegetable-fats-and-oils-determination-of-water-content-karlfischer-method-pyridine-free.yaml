@@ -1,0 +1,60 @@
+---
+id: ISO85342008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8534 : 2008 Animal and vegetable fats and oils. Determination of water
+    content. KarlFischer method (pyridine free)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8534 : 2008 Animal and vegetable fats and oils. Determination of water
+    content. KarlFischer method (pyridine free)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8534-2008-animal-and-vegetable-fats-and-oils-determination-of-water-content-karlfischer-method-pyridine-free
+docidentifier:
+- content: ISO 8534:2008
+  type: BSI
+  primary: true
+docnumber: '8534'
+date:
+- type: published
+  from: '2008-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 8534

@@ -1,0 +1,58 @@
+---
+id: SAEAS34081A2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors, Plug, Electric, 90 Degree Assembly, Crimp Contact An Type
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors, Plug, Electric, 90 Degree Assembly, Crimp Contact An Type
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connectors-plug-electric-90-degree-assembly-crimp-contact-an-type
+docidentifier:
+- content: SAE AS 34081A:2021
+  type: BSI
+  primary: true
+docnumber: '34081'
+date:
+- type: published
+  from: '2021-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 34081A

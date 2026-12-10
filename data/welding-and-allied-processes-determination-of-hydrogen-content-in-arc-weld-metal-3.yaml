@@ -1,0 +1,60 @@
+---
+id: ISO36902018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welding and allied processes. Determination of hydrogen content in arc
+    weld metal
+  type: title-main
+- language: en
+  script: Latn
+  content: Welding and allied processes. Determination of hydrogen content in arc
+    weld metal
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/welding-and-allied-processes-determination-of-hydrogen-content-in-arc-weld-metal-3
+docidentifier:
+- content: ISO 3690:2018
+  type: BSI
+  primary: true
+docnumber: '3690'
+date:
+- type: published
+  from: '2018-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 3690

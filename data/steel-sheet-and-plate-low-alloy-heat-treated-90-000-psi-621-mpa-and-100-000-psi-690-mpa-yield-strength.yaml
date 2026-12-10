@@ -1,0 +1,60 @@
+---
+id: SAEAMS6386D2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Sheet And Plate Low Alloy, Heat Treated 90,000 Psi (621 Mpa) And
+    100,000 Psi (690 Mpa) Yield Strength
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel Sheet And Plate Low Alloy, Heat Treated 90,000 Psi (621 Mpa) And
+    100,000 Psi (690 Mpa) Yield Strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-sheet-and-plate-low-alloy-heat-treated-90-000-psi-621-mpa-and-100-000-psi-690-mpa-yield-strength
+docidentifier:
+- content: SAE AMS 6386D:2016
+  type: BSI
+  primary: true
+docnumber: '6386'
+date:
+- type: published
+  from: '2016-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 6386D

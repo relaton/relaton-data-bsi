@@ -1,0 +1,82 @@
+---
+id: BS181911963
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for spring interior mattresses for hospitals, institutions
+    and government departments.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mattresses for adult beds and cots
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for spring interior mattresses for hospitals, institutions
+    and government departments. - Mattresses for adult beds and cots
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-spring-interior-mattresses-for-hospitals-institutions-and-government-departments-mattresses-for-adult-beds-and-cots
+docidentifier:
+- content: BS 1819-1:1963
+  type: BSI
+  primary: true
+docnumber: '1819'
+date:
+- type: published
+  from: '1963-06-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1963'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '11.140'
+    text: Hospital equipment
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+  - project_number:
+      origyr: '1963'
+      content: BS 1819-1

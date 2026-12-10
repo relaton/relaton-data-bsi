@@ -1,0 +1,65 @@
+---
+id: ISO139502007Cor12008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13950 : 2007 Plastics pipes and fittings'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic recognition systems for electrofusion joints
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO13950 : 2007 Plastics pipes and fittings - Automatic recognition systems
+    for electrofusion joints'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13950-2007-plastics-pipes-and-fittings-automatic-recognition-systems-for-electrofusion-joints
+docidentifier:
+- content: ISO 13950:2007/Cor 1:2008
+  type: BSI
+  primary: true
+docnumber: '13950'
+date:
+- type: published
+  from: '2008-01-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  structuredidentifier:
+  - project_number:
+      origyr: 2007/Cor 1
+      content: ISO 13950

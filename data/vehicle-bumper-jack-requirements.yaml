@@ -1,0 +1,58 @@
+---
+id: SAEJ979_1967011967
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vehicle Bumper Jack Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Vehicle Bumper Jack Requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vehicle-bumper-jack-requirements
+docidentifier:
+- content: SAE J979_196701:1967
+  type: BSI
+  primary: true
+docnumber: '979'
+date:
+- type: published
+  from: '2023-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '1967'
+      content: SAE J979_196701

@@ -1,0 +1,67 @@
+---
+id: ISO283412006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 2834-1 Graphic technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Laboratory preparation test prints
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Paste inks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 2834-1 Graphic technology - Laboratory preparation test prints - Part
+    1: Paste inks'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-2834-1-graphic-technology-laboratory-preparation-test-prints-part-1-paste-inks
+docidentifier:
+- content: ISO 2834-1:2006
+  type: BSI
+  primary: true
+docnumber: '2834'
+date:
+- type: published
+  from: '2006-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '87.080'
+    text: Inks. Printing inks
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 2834-1

@@ -1,0 +1,86 @@
+---
+id: BSEN112422014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pipes and fittings of longitudinally welded stainless steel pipes with
+    spigot and socket for waste water systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: System S, forms and dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Pipes and fittings of longitudinally welded stainless steel pipes with
+    spigot and socket for waste water systems - System S, forms and dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pipes-and-fittings-of-longitudinally-welded-stainless-steel-pipes-with-spigot-and-socket-for-waste-water-systems-system-s-forms-and-dimensions
+docidentifier:
+- content: BS EN 1124-2:2014
+  type: BSI
+  primary: true
+docnumber: '1124'
+date:
+- type: published
+  from: '2014-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.05
+    text: Pipelines and its parts for external sewage systems
+  - code: 23.040.10
+    text: Iron and steel pipes
+  - code: 23.040.40
+    text: Metal fittings
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS EN 1124-2

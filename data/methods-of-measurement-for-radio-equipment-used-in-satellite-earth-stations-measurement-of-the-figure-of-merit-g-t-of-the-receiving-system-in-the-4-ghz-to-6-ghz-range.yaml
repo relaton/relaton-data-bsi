@@ -1,0 +1,81 @@
+---
+id: BS60803321982
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of measurement for radio equipment used in satellite earth stations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of the figure of merit (G/T) of the receiving system in the
+    4 GHz to 6 GHz range
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement for radio equipment used in satellite earth stations
+    - Measurement of the figure of merit (G/T) of the receiving system in the 4 GHz
+    to 6 GHz range
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-measurement-for-radio-equipment-used-in-satellite-earth-stations-measurement-of-the-figure-of-merit-g-t-of-the-receiving-system-in-the-4-ghz-to-6-ghz-range
+docidentifier:
+- content: BS 6080-3-3.2:1982
+  type: BSI
+  primary: true
+docnumber: '6080'
+date:
+- type: published
+  from: '1982-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1982'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1982'
+      content: BS 6080-3-3.2

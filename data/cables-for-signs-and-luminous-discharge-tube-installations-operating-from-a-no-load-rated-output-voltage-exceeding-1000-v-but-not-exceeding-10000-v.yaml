@@ -1,0 +1,76 @@
+---
+id: BSEN501432009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cables for signs and luminous-discharge-tube installations operating from
+    a no-load rated output voltage exceeding 1000 V but not exceeding 10000 V
+  type: title-main
+- language: en
+  script: Latn
+  content: Cables for signs and luminous-discharge-tube installations operating from
+    a no-load rated output voltage exceeding 1000 V but not exceeding 10000 V
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cables-for-signs-and-luminous-discharge-tube-installations-operating-from-a-no-load-rated-output-voltage-exceeding-1000-v-but-not-exceeding-10000-v
+docidentifier:
+- content: BS EN 50143:2009
+  type: BSI
+  primary: true
+docnumber: '50143'
+date:
+- type: published
+  from: '2009-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: BS EN 50143

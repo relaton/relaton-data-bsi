@@ -1,0 +1,76 @@
+---
+id: BSISO202892018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface chemical analysis. Total reflection X-ray fluorescence analysis
+    of water
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface chemical analysis. Total reflection X-ray fluorescence analysis
+    of water
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-chemical-analysis-total-reflection-x-ray-fluorescence-analysis-of-water
+docidentifier:
+- content: BS ISO 20289:2018
+  type: BSI
+  primary: true
+docnumber: '20289'
+date:
+- type: published
+  from: '2018-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: BS ISO 20289

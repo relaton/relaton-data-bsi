@@ -1,0 +1,58 @@
+---
+id: SAEARP55542024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines For Specifying Linear And Rotary Variable Differential Transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines For Specifying Linear And Rotary Variable Differential Transformers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-for-specifying-linear-and-rotary-variable-differential-transformers
+docidentifier:
+- content: SAE ARP 5554:2024
+  type: BSI
+  primary: true
+docnumber: '5554'
+date:
+- type: published
+  from: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE ARP 5554

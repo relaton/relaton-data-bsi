@@ -1,0 +1,60 @@
+---
+id: SAEJ640_2011072011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Symbols For Hydrodynamic Drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Symbols For Hydrodynamic Drives
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/symbols-for-hydrodynamic-drives
+docidentifier:
+- content: SAE J640_201107:2011
+  type: BSI
+  primary: true
+docnumber: '640'
+date:
+- type: published
+  from: '2011-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J640_201107

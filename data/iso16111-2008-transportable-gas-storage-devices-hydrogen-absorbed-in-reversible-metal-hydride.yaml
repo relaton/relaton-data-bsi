@@ -1,0 +1,60 @@
+---
+id: ISO161112008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16111 : 2008 Transportable gas storage devices. Hydrogen absorbed in
+    reversible metal hydride'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO16111 : 2008 Transportable gas storage devices. Hydrogen absorbed in
+    reversible metal hydride'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16111-2008-transportable-gas-storage-devices-hydrogen-absorbed-in-reversible-metal-hydride
+docidentifier:
+- content: ISO 16111:2008
+  type: BSI
+  primary: true
+docnumber: '16111'
+date:
+- type: published
+  from: '2008-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 16111

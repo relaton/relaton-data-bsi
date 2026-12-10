@@ -1,0 +1,61 @@
+---
+id: ASTMD80714
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Assessing the Tendency of Industrial Boiler Waters
+    to Cause Embrittlement (USBM Embrittlement Detector Method)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Assessing the Tendency of Industrial Boiler Waters
+    to Cause Embrittlement (USBM Embrittlement Detector Method)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-assessing-the-tendency-of-industrial-boiler-waters-to-cause-embrittlement-usbm-embrittlement-detector-method-1
+docidentifier:
+- content: ASTM D807 - 14
+  type: BSI
+  primary: true
+docnumber: '807'
+date:
+- type: published
+  from: '2014-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASTM D807 - 14

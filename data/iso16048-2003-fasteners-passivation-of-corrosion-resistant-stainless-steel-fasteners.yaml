@@ -1,0 +1,60 @@
+---
+id: ISO160482003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16048 : 2003 Fasteners- Passivation of corrosion-resistant stainless
+    steel fasteners'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO16048 : 2003 Fasteners- Passivation of corrosion-resistant stainless
+    steel fasteners'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16048-2003-fasteners-passivation-of-corrosion-resistant-stainless-steel-fasteners
+docidentifier:
+- content: ISO 16048:2003
+  type: BSI
+  primary: true
+docnumber: '16048'
+date:
+- type: published
+  from: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 16048

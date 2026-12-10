@@ -1,0 +1,59 @@
+---
+id: ASTMD7205D7205M21
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Tensile Properties of Fiber Reinforced Polymer
+    Matrix Composite Bars
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Tensile Properties of Fiber Reinforced Polymer
+    Matrix Composite Bars
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-tensile-properties-of-fiber-reinforced-polymer-matrix-composite-bars
+docidentifier:
+- content: ASTM D7205/D7205M - 21
+  type: BSI
+  primary: true
+docnumber: '7205'
+date:
+- type: published
+  from: '2021-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.40
+    text: Products in fibre-reinforced cement
+  structuredidentifier:
+  - project_number:
+      content: ASTM D7205/D7205M - 21

@@ -1,0 +1,63 @@
+---
+id: ISO2461412010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Language resource management. Word segmentation of written texts
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic concepts and general principles
+  type: title-main
+- language: en
+  script: Latn
+  content: Language resource management. Word segmentation of written texts - Basic
+    concepts and general principles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/language-resource-management-word-segmentation-of-written-texts-basic-concepts-and-general-principles-1
+docidentifier:
+- content: ISO 24614-1:2010
+  type: BSI
+  primary: true
+docnumber: '24614'
+date:
+- type: published
+  from: '2010-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.10
+    text: Writing and transliteration
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 24614-1

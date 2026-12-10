@@ -1,0 +1,62 @@
+---
+id: SAEAMS3215N2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acrylonitrile Butadiene (Nbr) Rubber Aromatic Fuel Resistant 65
+  type: title-intro
+- language: en
+  script: Latn
+  content: '75'
+  type: title-main
+- language: en
+  script: Latn
+  content: Acrylonitrile Butadiene (Nbr) Rubber Aromatic Fuel Resistant 65 - 75
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acrylonitrile-butadiene-nbr-rubber-aromatic-fuel-resistant-65-75
+docidentifier:
+- content: SAE AMS 3215N:2019
+  type: BSI
+  primary: true
+docnumber: '3215'
+date:
+- type: published
+  from: '2019-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS 3215N

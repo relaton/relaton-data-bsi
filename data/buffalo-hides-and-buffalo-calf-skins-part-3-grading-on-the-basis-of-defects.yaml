@@ -1,0 +1,63 @@
+---
+id: ISO2849932009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Buffalo hides and buffalo calf skins
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 3. Grading on the basis of defects
+  type: title-main
+- language: en
+  script: Latn
+  content: Buffalo hides and buffalo calf skins - Part 3. Grading on the basis of
+    defects
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/buffalo-hides-and-buffalo-calf-skins-part-3-grading-on-the-basis-of-defects
+docidentifier:
+- content: ISO 28499-3:2009
+  type: BSI
+  primary: true
+docnumber: '28499'
+date:
+- type: published
+  from: '2009-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.140.20
+    text: Raw skins, hides and pelts
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 28499-3

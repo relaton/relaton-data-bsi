@@ -1,0 +1,68 @@
+---
+id: ISO8528122022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engine driven alternating current generating
+    sets
+  type: title-intro
+- language: en
+  script: Latn
+  content: Emergency power supply to safety services
+  type: title-main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engine driven alternating current generating
+    sets - Emergency power supply to safety services
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reciprocating-internal-combustion-engine-driven-alternating-current-generating-sets-emergency-power-supply-to-safety-services-1
+docidentifier:
+- content: ISO 8528-12:2022
+  type: BSI
+  primary: true
+docnumber: '8528'
+date:
+- type: published
+  from: '2022-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  - code: '27.020'
+    text: Internal combustion engines
+  - code: 29.160.40
+    text: Generating sets
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 8528-12

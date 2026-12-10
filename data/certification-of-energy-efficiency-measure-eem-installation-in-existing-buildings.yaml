@@ -1,0 +1,80 @@
+---
+id: PAS20312017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Certification of energy efficiency measure (EEM) installation in existing
+    buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Certification of energy efficiency measure (EEM) installation in existing
+    buildings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/certification-of-energy-efficiency-measure-eem-installation-in-existing-buildings
+docidentifier:
+- content: PAS 2031:2017
+  type: BSI
+  primary: true
+docnumber: '2031'
+date:
+- type: published
+  from: '2017-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  - code: 91.140.10
+    text: Central heating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: PAS 2031

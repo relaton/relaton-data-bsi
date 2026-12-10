@@ -1,0 +1,60 @@
+---
+id: ISO34691989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Passenger cars. Windscreen washing systems. Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Passenger cars. Windscreen washing systems. Test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/passenger-cars-windscreen-washing-systems-test-methods
+docidentifier:
+- content: ISO 3469:1989
+  type: BSI
+  primary: true
+docnumber: '3469'
+date:
+- type: published
+  from: '1989-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.65
+    text: Glazing and wiper systems
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 3469

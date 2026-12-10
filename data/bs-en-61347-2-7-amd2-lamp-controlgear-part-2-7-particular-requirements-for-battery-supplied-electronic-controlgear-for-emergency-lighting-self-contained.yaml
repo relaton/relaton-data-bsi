@@ -1,0 +1,83 @@
+---
+id: 1830369820DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 61347-2-7 AMD2. Lamp controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2-7. Particular requirements for battery supplied electronic controlgear
+    for emergency lighting (self-contained)
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 61347-2-7 AMD2. Lamp controlgear - Part 2-7. Particular requirements
+    for battery supplied electronic controlgear for emergency lighting (self-contained)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-61347-2-7-amd2-lamp-controlgear-part-2-7-particular-requirements-for-battery-supplied-electronic-controlgear-for-emergency-lighting-self-contained
+docidentifier:
+- content: 18/30369820 DC
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2018-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      content: 18/30369820 DC

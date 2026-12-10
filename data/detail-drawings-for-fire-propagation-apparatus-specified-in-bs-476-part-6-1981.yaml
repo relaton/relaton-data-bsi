@@ -1,0 +1,81 @@
+---
+id: PD64981981
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Detail drawings for fire propagation apparatus specified in BS 476
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6: 1981'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Detail drawings for fire propagation apparatus specified in BS 476 - Part
+    6: 1981'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/detail-drawings-for-fire-propagation-apparatus-specified-in-bs-476-part-6-1981
+docidentifier:
+- content: PD 6498:1981
+  type: BSI
+  primary: true
+docnumber: '6498'
+date:
+- type: published
+  from: '1981-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 01.100.99
+    text: Other standards related to technical drawings
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  structuredidentifier:
+  - project_number:
+      origyr: '1981'
+      content: PD 6498

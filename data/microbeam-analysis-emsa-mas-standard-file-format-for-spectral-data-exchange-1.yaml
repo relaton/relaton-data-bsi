@@ -1,0 +1,76 @@
+---
+id: BSISO220292022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbeam analysis. EMSA/MAS standard file format for spectral-data exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbeam analysis. EMSA/MAS standard file format for spectral-data exchange
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microbeam-analysis-emsa-mas-standard-file-format-for-spectral-data-exchange-1
+docidentifier:
+- content: BS ISO 22029:2022
+  type: BSI
+  primary: true
+docnumber: '22029'
+date:
+- type: published
+  from: '2022-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  - code: 71.040.99
+    text: Other standards related to analytical chemistry
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: BS ISO 22029

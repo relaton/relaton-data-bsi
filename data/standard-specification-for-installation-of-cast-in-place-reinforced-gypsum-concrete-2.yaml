@@ -1,0 +1,61 @@
+---
+id: ASTMC956042015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Installation of Cast-In-Place Reinforced Gypsum
+    Concrete
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Installation of Cast-In-Place Reinforced Gypsum
+    Concrete
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-installation-of-cast-in-place-reinforced-gypsum-concrete-2
+docidentifier:
+- content: ASTM C956 - 04(2015)
+  type: BSI
+  primary: true
+docnumber: '956'
+date:
+- type: published
+  from: '2015-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      content: ASTM C956 - 04(2015)

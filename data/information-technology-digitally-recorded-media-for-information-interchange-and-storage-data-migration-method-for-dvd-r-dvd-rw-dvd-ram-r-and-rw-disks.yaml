@@ -1,0 +1,60 @@
+---
+id: ISOIEC291212009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Digitally recorded media for information interchange
+    and storage. Data migration method for DVD-R, DVD-RW, DVD-RAM, +R, and +RW disks
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Digitally recorded media for information interchange
+    and storage. Data migration method for DVD-R, DVD-RW, DVD-RAM, +R, and +RW disks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-digitally-recorded-media-for-information-interchange-and-storage-data-migration-method-for-dvd-r-dvd-rw-dvd-ram-r-and-rw-disks
+docidentifier:
+- content: ISO/IEC 29121:2009
+  type: BSI
+  primary: true
+docnumber: '29121'
+date:
+- type: published
+  from: '2009-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.220.30
+    text: Optical storage devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO/IEC 29121

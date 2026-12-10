@@ -1,0 +1,58 @@
+---
+id: SAEAMS3804E2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cloth, Airplane, Cotton, Mercerized 65 Pounds (290 N) Breaking Strength
+  type: title-main
+- language: en
+  script: Latn
+  content: Cloth, Airplane, Cotton, Mercerized 65 Pounds (290 N) Breaking Strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cloth-airplane-cotton-mercerized-65-pounds-290-n-breaking-strength
+docidentifier:
+- content: SAE AMS 3804E:2016
+  type: BSI
+  primary: true
+docnumber: '3804'
+date:
+- type: published
+  from: '2016-06-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3804E

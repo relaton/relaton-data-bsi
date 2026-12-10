@@ -1,0 +1,60 @@
+---
+id: SAEARP1931B2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glossary Of Terms With Specific Reference To Electrical Wire And Cable
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary Of Terms With Specific Reference To Electrical Wire And Cable
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glossary-of-terms-with-specific-reference-to-electrical-wire-and-cable
+docidentifier:
+- content: SAE ARP 1931B:2013
+  type: BSI
+  primary: true
+docnumber: '1931'
+date:
+- type: published
+  from: '2013-05-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.49
+    text: Aircraft and space vehicle engineering (Vocabularies)
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE ARP 1931B

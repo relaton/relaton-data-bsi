@@ -1,0 +1,60 @@
+---
+id: SAEJ1129_1976041976
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Operator Cab Environment For Heated, Ventilated, And Air Conditioned Construction
+    And Industrial Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Operator Cab Environment For Heated, Ventilated, And Air Conditioned Construction
+    And Industrial Equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/operator-cab-environment-for-heated-ventilated-and-air-conditioned-construction-and-industrial-equipment
+docidentifier:
+- content: SAE J1129_197604:1976
+  type: BSI
+  primary: true
+docnumber: '1129'
+date:
+- type: published
+  from: '1976-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: SAE J1129_197604

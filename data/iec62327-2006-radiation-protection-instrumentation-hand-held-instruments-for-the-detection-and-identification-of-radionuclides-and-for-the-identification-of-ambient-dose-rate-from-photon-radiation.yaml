@@ -1,0 +1,65 @@
+---
+id: IEC623272006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC62327 : 2006 Radiation protection instrumentation'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hand-held instruments for the detection and identification of radionuclides
+    and for the identification of ambient dose rate from photon radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC62327 : 2006 Radiation protection instrumentation - Hand-held instruments
+    for the detection and identification of radionuclides and for the identification
+    of ambient dose rate from photon radiation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec62327-2006-radiation-protection-instrumentation-hand-held-instruments-for-the-detection-and-identification-of-radionuclides-and-for-the-identification-of-ambient-dose-rate-from-photon-radiation
+docidentifier:
+- content: IEC 62327:2006
+  type: BSI
+  primary: true
+docnumber: '62327'
+date:
+- type: published
+  from: '2006-02-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: IEC 62327

@@ -1,0 +1,58 @@
+---
+id: SAEAS625D2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose Assembly, 3000 Psi, Ptfe, Flareless, 45 To 90°, Heavyweight
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose Assembly, 3000 Psi, Ptfe, Flareless, 45 To 90°, Heavyweight
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-assembly-3000-psi-ptfe-flareless-45-to-90-heavyweight
+docidentifier:
+- content: SAE AS 625D:2022
+  type: BSI
+  primary: true
+docnumber: '625'
+date:
+- type: published
+  from: '2022-05-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 625D

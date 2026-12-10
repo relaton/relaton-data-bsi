@@ -1,0 +1,62 @@
+---
+id: ISO150072020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Measurement and analysis of driver visual behaviour with
+    respect to transport information and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Measurement and analysis of driver visual behaviour with
+    respect to transport information and control systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-measurement-and-analysis-of-driver-visual-behaviour-with-respect-to-transport-information-and-control-systems
+docidentifier:
+- content: ISO 15007:2020
+  type: BSI
+  primary: true
+docnumber: '15007'
+date:
+- type: published
+  from: '2020-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 15007

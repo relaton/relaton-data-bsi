@@ -1,0 +1,80 @@
+---
+id: BSENISO111172019A12026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas cylinders. Valve protection caps and guards. Design, construction and
+    tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas cylinders. Valve protection caps and guards. Design, construction and
+    tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-cylinders-valve-protection-caps-and-guards-design-construction-and-tests-2
+docidentifier:
+- content: BS EN ISO 11117:2019+A1:2026
+  type: BSI
+  primary: true
+docnumber: '11117'
+date:
+- type: published
+  from: '2026-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  - code: 23.020.35
+    text: Gas cylinders
+  - code: 23.060.99
+    text: Other valves
+  structuredidentifier:
+  - project_number:
+      origyr: 2019+A1
+      content: BS EN ISO 11117

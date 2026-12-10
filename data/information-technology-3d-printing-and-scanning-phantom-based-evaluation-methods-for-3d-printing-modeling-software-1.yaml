@@ -1,0 +1,62 @@
+---
+id: ISOIEC249562026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. 3D printing and scanning. Phantom-based evaluation
+    methods for 3D printing modeling software
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. 3D printing and scanning. Phantom-based evaluation
+    methods for 3D printing modeling software
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-3d-printing-and-scanning-phantom-based-evaluation-methods-for-3d-printing-modeling-software-1
+docidentifier:
+- content: ISO/IEC 24956:2026
+  type: BSI
+  primary: true
+docnumber: '24956'
+date:
+- type: published
+  from: '2026-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO/IEC 24956

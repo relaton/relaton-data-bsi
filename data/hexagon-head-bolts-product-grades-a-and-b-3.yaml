@@ -1,0 +1,58 @@
+---
+id: ISO40142011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hexagon head bolts. Product grades A and B
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon head bolts. Product grades A and B
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hexagon-head-bolts-product-grades-a-and-b-3
+docidentifier:
+- content: ISO 4014:2011
+  type: BSI
+  primary: true
+docnumber: '4014'
+date:
+- type: published
+  from: '2011-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 4014

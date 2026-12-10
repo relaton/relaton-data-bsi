@@ -1,0 +1,63 @@
+---
+id: ISO2358212023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics and rubber machines. Clamping systems.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Safety requirements for magnetic clamping systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plastics and rubber machines. Clamping systems. - Part 1: Safety requirements
+    for magnetic clamping systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-and-rubber-machines-clamping-systems-part-1-safety-requirements-for-magnetic-clamping-systems
+docidentifier:
+- content: ISO 23582-1:2023
+  type: BSI
+  primary: true
+docnumber: '23582'
+date:
+- type: published
+  from: '2023-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.200'
+    text: Equipment for the rubber and plastics industries
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 23582-1

@@ -1,0 +1,78 @@
+---
+id: 2230442135DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 60335-2-85. Household and similar electrical appliances. Safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2-85. Particular requirements for fabric steamers
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 60335-2-85. Household and similar electrical appliances. Safety -
+    Part 2-85. Particular requirements for fabric steamers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-60335-2-85-household-and-similar-electrical-appliances-safety-part-2-85-particular-requirements-for-fabric-steamers
+docidentifier:
+- content: 22/30442135 DC
+  type: BSI
+  primary: true
+docnumber: '22'
+date:
+- type: published
+  from: '2022-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.060'
+    text: Laundry appliances
+  structuredidentifier:
+  - project_number:
+      content: 22/30442135 DC

@@ -1,0 +1,67 @@
+---
+id: SAEAMS6356K2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Sheet, Strip, And Plate 0.95Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.20Mo
+  type: title-main
+- language: en
+  script: Latn
+  content: "(0.30 -- 0.35C) (Sae 4132), Aircraft Quality"
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Sheet, Strip, And Plate 0.95Cr - 0.20Mo - (0.30 - 0.35C) (Sae 4132),
+    Aircraft Quality
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-sheet-strip-and-plate-0-95cr-0-20mo-0-30-0-35c-sae-4132-aircraft-quality
+docidentifier:
+- content: SAE AMS 6356K:2024
+  type: BSI
+  primary: true
+docnumber: '6356'
+date:
+- type: published
+  from: '2024-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 6356K

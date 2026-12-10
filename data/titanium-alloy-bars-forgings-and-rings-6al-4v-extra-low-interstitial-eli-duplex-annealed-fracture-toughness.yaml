@@ -1,0 +1,63 @@
+---
+id: SAEAMS4931G2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy Bars, Forgings, And Rings 6Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 4V Extra Low Interstitial (Eli) Duplex Annealed, Fracture Toughness
+  type: title-main
+- language: en
+  script: Latn
+  content: Titanium Alloy Bars, Forgings, And Rings 6Al - 4V Extra Low Interstitial
+    (Eli) Duplex Annealed, Fracture Toughness
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-bars-forgings-and-rings-6al-4v-extra-low-interstitial-eli-duplex-annealed-fracture-toughness
+docidentifier:
+- content: SAE AMS 4931G:2019
+  type: BSI
+  primary: true
+docnumber: '4931'
+date:
+- type: published
+  from: '2019-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS 4931G

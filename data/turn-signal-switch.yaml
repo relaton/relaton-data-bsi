@@ -1,0 +1,58 @@
+---
+id: SAEJ589_1977101977
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Turn Signal Switch
+  type: title-main
+- language: en
+  script: Latn
+  content: Turn Signal Switch
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/turn-signal-switch
+docidentifier:
+- content: SAE J589_197710:1977
+  type: BSI
+  primary: true
+docnumber: '589'
+date:
+- type: published
+  from: '1977-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1977'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+  - project_number:
+      origyr: '1977'
+      content: SAE J589_197710

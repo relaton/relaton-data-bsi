@@ -1,0 +1,60 @@
+---
+id: SAEJ1618_2011092011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Continuously Variable Transmission Test Code For Passenger Cars
+  type: title-main
+- language: en
+  script: Latn
+  content: Continuously Variable Transmission Test Code For Passenger Cars
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/continuously-variable-transmission-test-code-for-passenger-cars
+docidentifier:
+- content: SAE J1618_201109:2011
+  type: BSI
+  primary: true
+docnumber: '1618'
+date:
+- type: published
+  from: '2011-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  - code: '43.100'
+    text: Passenger cars. Caravans and light trailers
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J1618_201109

@@ -1,0 +1,60 @@
+---
+id: SAEAS3486E2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Nut, Self-Locking, Extended Double Hexagon, Reduced Flange, Dry Film Lube,
+    Uns S66286, Class: 160 Ksi/800 °F'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Nut, Self-Locking, Extended Double Hexagon, Reduced Flange, Dry Film Lube,
+    Uns S66286, Class: 160 Ksi/800 °F'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-self-locking-extended-double-hexagon-reduced-flange-dry-film-lube-uns-s66286-class-160-ksi-800-f
+docidentifier:
+- content: SAE AS 3486E:2019
+  type: BSI
+  primary: true
+docnumber: '3486'
+date:
+- type: published
+  from: '2019-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 3486E

@@ -1,0 +1,81 @@
+---
+id: BS9210N000921978
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Detail specification for radio frequency connectors (series SMC). Unsealed,
+    soldered, captive contact, 50 ohms, screw coupling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control drawings. Mating face details and gauge information
+  type: title-main
+- language: en
+  script: Latn
+  content: Detail specification for radio frequency connectors (series SMC). Unsealed,
+    soldered, captive contact, 50 ohms, screw coupling - Control drawings. Mating
+    face details and gauge information
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/detail-specification-for-radio-frequency-connectors-series-smc-unsealed-soldered-captive-contact-50-ohms-screw-coupling-control-drawings-mating-face-details-and-gauge-information
+docidentifier:
+- content: BS 9210 N0009-2:1978
+  type: BSI
+  primary: true
+docnumber: '9210'
+date:
+- type: published
+  from: '1978-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1978'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - project_number:
+      origyr: '1978'
+      content: BS 9210 N0009-2

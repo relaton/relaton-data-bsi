@@ -1,0 +1,63 @@
+---
+id: ISO2467832022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire safety engineering. Requirements governing algebraic equations.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ceiling jet flows
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire safety engineering. Requirements governing algebraic equations. -
+    Ceiling jet flows
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-safety-engineering-requirements-governing-algebraic-equations-ceiling-jet-flows
+docidentifier:
+- content: ISO 24678-3:2022
+  type: BSI
+  primary: true
+docnumber: '24678'
+date:
+- type: published
+  from: '2022-08-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 24678-3

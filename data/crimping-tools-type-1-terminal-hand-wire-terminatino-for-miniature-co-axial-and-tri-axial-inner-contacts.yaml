@@ -1,0 +1,60 @@
+---
+id: SAEAS2252046A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Crimping Tools, Type 1, Terminal, Hand, Wire Terminatino For Miniature
+    Co-Axial And Tri-Axial Inner Contacts
+  type: title-main
+- language: en
+  script: Latn
+  content: Crimping Tools, Type 1, Terminal, Hand, Wire Terminatino For Miniature
+    Co-Axial And Tri-Axial Inner Contacts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/crimping-tools-type-1-terminal-hand-wire-terminatino-for-miniature-co-axial-and-tri-axial-inner-contacts
+docidentifier:
+- content: SAE AS 22520/46A:2023
+  type: BSI
+  primary: true
+docnumber: '22520'
+date:
+- type: published
+  from: '2023-01-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 22520/46A

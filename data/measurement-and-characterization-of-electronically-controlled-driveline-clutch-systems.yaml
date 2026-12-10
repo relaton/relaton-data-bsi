@@ -1,0 +1,60 @@
+---
+id: SAEJ3011_2021042021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement And Characterization Of Electronically Controlled Driveline
+    Clutch Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement And Characterization Of Electronically Controlled Driveline
+    Clutch Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-and-characterization-of-electronically-controlled-driveline-clutch-systems
+docidentifier:
+- content: SAE J3011_202104:2021
+  type: BSI
+  primary: true
+docnumber: '3011'
+date:
+- type: published
+  from: '2012-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J3011_202104

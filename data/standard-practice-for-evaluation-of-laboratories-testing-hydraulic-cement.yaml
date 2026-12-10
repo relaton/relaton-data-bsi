@@ -1,0 +1,59 @@
+---
+id: ASTMC122219
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Evaluation of Laboratories Testing Hydraulic Cement
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Evaluation of Laboratories Testing Hydraulic Cement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-evaluation-of-laboratories-testing-hydraulic-cement
+docidentifier:
+- content: ASTM C1222 - 19
+  type: BSI
+  primary: true
+docnumber: '1222'
+date:
+- type: published
+  from: '2019-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1222 - 19

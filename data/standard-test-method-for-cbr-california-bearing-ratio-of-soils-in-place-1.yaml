@@ -1,0 +1,57 @@
+---
+id: ASTMD442909a
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for CBR (California Bearing Ratio) of Soils in Place
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for CBR (California Bearing Ratio) of Soils in Place
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-cbr-california-bearing-ratio-of-soils-in-place-1
+docidentifier:
+- content: ASTM D4429 - 09a
+  type: BSI
+  primary: true
+docnumber: '4429'
+date:
+- type: published
+  from: '2009-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - project_number:
+      content: ASTM D4429 - 09a

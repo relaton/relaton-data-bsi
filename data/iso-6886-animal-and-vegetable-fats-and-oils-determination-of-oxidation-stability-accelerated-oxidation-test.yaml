@@ -1,0 +1,63 @@
+---
+id: ISO68862006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 6886 Animal and vegetable fats and oils
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of oxidation stability (accelerated oxidation test)
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 6886 Animal and vegetable fats and oils - Determination of oxidation
+    stability (accelerated oxidation test)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-6886-animal-and-vegetable-fats-and-oils-determination-of-oxidation-stability-accelerated-oxidation-test
+docidentifier:
+- content: ISO 6886:2006
+  type: BSI
+  primary: true
+docnumber: '6886'
+date:
+- type: published
+  from: '2006-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 6886

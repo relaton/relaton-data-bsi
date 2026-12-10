@@ -1,0 +1,64 @@
+---
+id: ISOIEC2918252013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Information technology. Sensor networks: Sensor Network Reference Architecture
+    (SNRA)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interface definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Sensor networks: Sensor Network Reference Architecture
+    (SNRA) - Interface definitions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-sensor-networks-sensor-network-reference-architecture-snra-interface-definitions-1
+docidentifier:
+- content: ISO/IEC 29182-5:2013
+  type: BSI
+  primary: true
+docnumber: '29182'
+date:
+- type: published
+  from: '2013-07-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO/IEC 29182-5

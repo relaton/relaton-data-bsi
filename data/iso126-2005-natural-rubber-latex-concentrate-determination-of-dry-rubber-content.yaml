@@ -1,0 +1,63 @@
+---
+id: ISO1262005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO126 : 2005 Natural rubber latex concentrate'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of dry rubber content
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO126 : 2005 Natural rubber latex concentrate - Determination of dry
+    rubber content'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso126-2005-natural-rubber-latex-concentrate-determination-of-dry-rubber-content
+docidentifier:
+- content: ISO 126:2005
+  type: BSI
+  primary: true
+docnumber: '126'
+date:
+- type: published
+  from: '2005-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.10
+    text: Latex and raw rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 126

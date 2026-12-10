@@ -1,0 +1,77 @@
+---
+id: 2430499729DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 23719. Cereals and cereal products. Determination of 17 mycotoxins
+    by ultra high performance liquid chromatography and tandem mass spectrometry method
+    (UHPLC-MS/MS)
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 23719. Cereals and cereal products. Determination of 17 mycotoxins
+    by ultra high performance liquid chromatography and tandem mass spectrometry method
+    (UHPLC-MS/MS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-23719-cereals-and-cereal-products-determination-of-17-mycotoxins-by-ultra-high-performance-liquid-chromatography-and-tandem-mass-spectrometry-method-uhplc-ms-ms-72
+docidentifier:
+- content: 24/30499729 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-11-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+  - project_number:
+      content: 24/30499729 DC

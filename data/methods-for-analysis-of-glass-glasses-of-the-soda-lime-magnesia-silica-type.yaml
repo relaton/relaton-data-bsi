@@ -1,0 +1,79 @@
+---
+id: BS264911988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for analysis of glass
+  type: title-intro
+- language: en
+  script: Latn
+  content: Glasses of the soda-lime-magnesia-silica type
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for analysis of glass - Glasses of the soda-lime-magnesia-silica
+    type
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-analysis-of-glass-glasses-of-the-soda-lime-magnesia-silica-type
+docidentifier:
+- content: BS 2649-1:1988
+  type: BSI
+  primary: true
+docnumber: '2649'
+date:
+- type: published
+  from: '1988-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.040.01
+    text: Glass in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: BS 2649-1

@@ -1,0 +1,60 @@
+---
+id: ISO61832022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire protection equipment. Carbon dioxide extinguishing systems for use
+    on premises. Design and installation
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire protection equipment. Carbon dioxide extinguishing systems for use
+    on premises. Design and installation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-protection-equipment-carbon-dioxide-extinguishing-systems-for-use-on-premises-design-and-installation-3
+docidentifier:
+- content: ISO 6183:2022
+  type: BSI
+  primary: true
+docnumber: '6183'
+date:
+- type: published
+  from: '2022-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 6183

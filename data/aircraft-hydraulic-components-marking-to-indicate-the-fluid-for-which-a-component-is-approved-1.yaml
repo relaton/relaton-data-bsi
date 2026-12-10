@@ -1,0 +1,60 @@
+---
+id: ISO33232023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft. Hydraulic components. Marking to indicate the fluid for which
+    a component is approved
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft. Hydraulic components. Marking to indicate the fluid for which
+    a component is approved
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-hydraulic-components-marking-to-indicate-the-fluid-for-which-a-component-is-approved-1
+docidentifier:
+- content: ISO 3323:2023
+  type: BSI
+  primary: true
+docnumber: '3323'
+date:
+- type: published
+  from: '2023-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 3323

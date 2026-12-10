@@ -1,0 +1,80 @@
+---
+id: PDCENISOTR149692005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical devices. Quality management systems. Guidance on the application
+    of ISO 13485:2003
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical devices. Quality management systems. Guidance on the application
+    of ISO 13485:2003
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/medical-devices-quality-management-systems-guidance-on-the-application-of-iso-13485-2003
+docidentifier:
+- content: PD CEN ISO/TR 14969:2005
+  type: BSI
+  primary: true
+docnumber: '14969'
+date:
+- type: published
+  from: '2004-11-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: PD CEN ISO/TR 14969

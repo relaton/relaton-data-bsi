@@ -1,0 +1,83 @@
+---
+id: BS628331991
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety and control devices for use in hot water systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for combined temperature and pressure relief valves for pressures
+    from 1 bar to 10 bar
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety and control devices for use in hot water systems - Specification
+    for combined temperature and pressure relief valves for pressures from 1 bar to
+    10 bar
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-and-control-devices-for-use-in-hot-water-systems-specification-for-combined-temperature-and-pressure-relief-valves-for-pressures-from-1-bar-to-10-bar
+docidentifier:
+- content: BS 6283-3:1991
+  type: BSI
+  primary: true
+docnumber: '6283'
+date:
+- type: published
+  from: '1991-06-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.240'
+    text: Protection against excessive pressure
+  - code: 91.140.60
+    text: Water supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: BS 6283-3

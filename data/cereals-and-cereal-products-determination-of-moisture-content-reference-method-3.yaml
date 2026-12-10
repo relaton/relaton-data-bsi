@@ -1,0 +1,60 @@
+---
+id: ISO7122009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cereals and cereal products. Determination of moisture content. Reference
+    method
+  type: title-main
+- language: en
+  script: Latn
+  content: Cereals and cereal products. Determination of moisture content. Reference
+    method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cereals-and-cereal-products-determination-of-moisture-content-reference-method-3
+docidentifier:
+- content: ISO 712:2009
+  type: BSI
+  primary: true
+docnumber: '712'
+date:
+- type: published
+  from: '2009-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 712

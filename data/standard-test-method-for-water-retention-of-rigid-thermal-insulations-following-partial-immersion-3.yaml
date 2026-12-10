@@ -1,0 +1,59 @@
+---
+id: ASTMC113423
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Water Retention of Rigid Thermal Insulations Following
+    Partial Immersion
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Water Retention of Rigid Thermal Insulations Following
+    Partial Immersion
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-water-retention-of-rigid-thermal-insulations-following-partial-immersion-3
+docidentifier:
+- content: ASTM C1134 - 23
+  type: BSI
+  primary: true
+docnumber: '1134'
+date:
+- type: published
+  from: '2023-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.220'
+    text: Heat recovery. Thermal insulation
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1134 - 23

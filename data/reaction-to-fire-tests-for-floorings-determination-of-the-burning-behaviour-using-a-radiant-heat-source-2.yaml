@@ -1,0 +1,67 @@
+---
+id: ISO923912010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reaction to fire tests for floorings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the burning behaviour using a radiant heat source
+  type: title-main
+- language: en
+  script: Latn
+  content: Reaction to fire tests for floorings - Determination of the burning behaviour
+    using a radiant heat source
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reaction-to-fire-tests-for-floorings-determination-of-the-burning-behaviour-using-a-radiant-heat-source-2
+docidentifier:
+- content: ISO 9239-1:2010
+  type: BSI
+  primary: true
+docnumber: '9239'
+date:
+- type: published
+  from: '2010-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 59.080.01
+    text: Textiles in general
+  - code: '97.150'
+    text: Floor coverings
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 9239-1

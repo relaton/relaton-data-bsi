@@ -1,0 +1,59 @@
+---
+id: ASTMD4211822012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Classification for Fish Sampling
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification for Fish Sampling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/classification-for-fish-sampling
+docidentifier:
+- content: ASTM D4211 - 82(2012)
+  type: BSI
+  primary: true
+docnumber: '4211'
+date:
+- type: published
+  from: '2012-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  - code: 67.120.30
+    text: Fish and fishery products
+  structuredidentifier:
+  - project_number:
+      content: ASTM D4211 - 82(2012)

@@ -1,0 +1,79 @@
+---
+id: BSEN67111995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fixed fire fighting systems. Hose systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hose reels with semi-rigid hose
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed fire fighting systems. Hose systems - Hose reels with semi-rigid
+    hose
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fixed-fire-fighting-systems-hose-systems-hose-reels-with-semi-rigid-hose
+docidentifier:
+- content: BS EN 671-1:1995
+  type: BSI
+  primary: true
+docnumber: '671'
+date:
+- type: published
+  from: '1995-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS EN 671-1

@@ -1,0 +1,62 @@
+---
+id: ISO205412008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO20541 : 2008 Milk and milk products. Determination of nitrate content.
+    Method by enzymatic reduction and molecular- absorption spectrometry after Griess
+    reaction'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO20541 : 2008 Milk and milk products. Determination of nitrate content.
+    Method by enzymatic reduction and molecular- absorption spectrometry after Griess
+    reaction'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso20541-2008-milk-and-milk-products-determination-of-nitrate-content-method-by-enzymatic-reduction-and-molecular-absorption-spectrometry-after-griess-reaction
+docidentifier:
+- content: ISO 20541:2008
+  type: BSI
+  primary: true
+docnumber: '20541'
+date:
+- type: published
+  from: '2008-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.01
+    text: Milk and milk products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 20541

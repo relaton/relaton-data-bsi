@@ -1,0 +1,62 @@
+---
+id: IECTS6264272011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems. Intrusion and hold-up systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Alarm systems. Intrusion and hold-up systems - Application guidelines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alarm-systems-intrusion-and-hold-up-systems-application-guidelines-1
+docidentifier:
+- content: IEC TS 62642-7:2011
+  type: BSI
+  primary: true
+docnumber: '62642'
+date:
+- type: published
+  from: '2011-02-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: IEC TS 62642-7

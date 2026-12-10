@@ -1,0 +1,58 @@
+---
+id: ISO55552001AMD12014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Animal and vegetable fats and oils. Sampling
+  type: title-main
+- language: en
+  script: Latn
+  content: Animal and vegetable fats and oils. Sampling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/animal-and-vegetable-fats-and-oils-sampling-2
+docidentifier:
+- content: ISO 5555:2001/AMD 1:2014
+  type: BSI
+  primary: true
+docnumber: '5555'
+date:
+- type: published
+  from: '2014-07-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+  - project_number:
+      origyr: 2001/AMD 1
+      content: ISO 5555

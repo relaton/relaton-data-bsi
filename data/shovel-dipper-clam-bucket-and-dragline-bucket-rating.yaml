@@ -1,0 +1,58 @@
+---
+id: SAEJ67_2014102014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shovel Dipper, Clam Bucket, And Dragline Bucket Rating
+  type: title-main
+- language: en
+  script: Latn
+  content: Shovel Dipper, Clam Bucket, And Dragline Bucket Rating
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/shovel-dipper-clam-bucket-and-dragline-bucket-rating
+docidentifier:
+- content: SAE J67_201410:2014
+  type: BSI
+  primary: true
+docnumber: '67'
+date:
+- type: published
+  from: '2014-10-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.040.01
+    text: Continuous handling equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE J67_201410

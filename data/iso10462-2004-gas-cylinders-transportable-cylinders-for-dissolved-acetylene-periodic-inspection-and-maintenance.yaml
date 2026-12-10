@@ -1,0 +1,67 @@
+---
+id: ISO104622005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10462 : 2004 Gas cylinders'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transportable cylinders for dissolved acetylene
+  type: title-main
+- language: en
+  script: Latn
+  content: Periodic inspection and maintenance
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO10462 : 2004 Gas cylinders - Transportable cylinders for dissolved
+    acetylene - Periodic inspection and maintenance'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10462-2004-gas-cylinders-transportable-cylinders-for-dissolved-acetylene-periodic-inspection-and-maintenance
+docidentifier:
+- content: ISO 10462:2005
+  type: BSI
+  primary: true
+docnumber: '10462'
+date:
+- type: published
+  from: '2005-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 10462

@@ -1,0 +1,58 @@
+---
+id: ISOIEC235312020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Systems and software engineering. Capabilities of issue management tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Systems and software engineering. Capabilities of issue management tools
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/systems-and-software-engineering-capabilities-of-issue-management-tools-1
+docidentifier:
+- content: ISO/IEC 23531:2020
+  type: BSI
+  primary: true
+docnumber: '23531'
+date:
+- type: published
+  from: '2020-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO/IEC 23531

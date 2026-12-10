@@ -1,0 +1,58 @@
+---
+id: SAEJ3076_2022122022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clock Extension Peripheral Interface (Cxpi)
+  type: title-main
+- language: en
+  script: Latn
+  content: Clock Extension Peripheral Interface (Cxpi)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/clock-extension-peripheral-interface-cxpi
+docidentifier:
+- content: SAE J3076_202212:2022
+  type: BSI
+  primary: true
+docnumber: '3076'
+date:
+- type: published
+  from: '2015-10-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J3076_202212

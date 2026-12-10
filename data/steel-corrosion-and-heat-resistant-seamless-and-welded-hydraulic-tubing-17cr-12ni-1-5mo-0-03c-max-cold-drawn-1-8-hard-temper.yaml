@@ -1,0 +1,68 @@
+---
+id: SAEAMS5584B2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion And Heat Resistant, Seamless And Welded Hydraulic Tubing
+    17Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 12Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.5Mo -- 0.03C Max Cold Drawn, 1/8 Hard Temper
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Corrosion And Heat Resistant, Seamless And Welded Hydraulic Tubing
+    17Cr - 12Ni - 1.5Mo - 0.03C Max Cold Drawn, 1/8 Hard Temper
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-and-heat-resistant-seamless-and-welded-hydraulic-tubing-17cr-12ni-1-5mo-0-03c-max-cold-drawn-1-8-hard-temper
+docidentifier:
+- content: SAE AMS 5584B:2022
+  type: BSI
+  primary: true
+docnumber: '5584'
+date:
+- type: published
+  from: '2022-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 5584B

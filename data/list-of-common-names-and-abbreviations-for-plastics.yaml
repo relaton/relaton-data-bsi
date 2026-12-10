@@ -1,0 +1,75 @@
+---
+id: BS35021962
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: List of common names and abbreviations for plastics.
+  type: title-main
+- language: en
+  script: Latn
+  content: List of common names and abbreviations for plastics.
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/list-of-common-names-and-abbreviations-for-plastics
+docidentifier:
+- content: BS 3502:1962
+  type: BSI
+  primary: true
+docnumber: '3502'
+date:
+- type: published
+  from: '1962-05-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1962'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.30
+    text: Graphical symbols for use on mechanical engineering and construction drawings,
+      diagrams, plans, maps and in relevant technical product documentation
+  structuredidentifier:
+  - project_number:
+      origyr: '1962'
+      content: BS 3502

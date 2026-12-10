@@ -1,0 +1,60 @@
+---
+id: SAEJ121321988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glossary of Reliability Terminology Associated With Automotive Electronics
+  type: title-main
+- language: en
+  script: Latn
+  content: Glossary of Reliability Terminology Associated With Automotive Electronics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glossary-of-reliability-terminology-associated-with-automotive-electronics
+docidentifier:
+- content: SAE J1213-2:1988
+  type: BSI
+  primary: true
+docnumber: '1213'
+date:
+- type: published
+  from: '1988-10-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: SAE J1213-2

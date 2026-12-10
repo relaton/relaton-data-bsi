@@ -1,0 +1,63 @@
+---
+id: ASTMD588113
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for (Analytical Procedure) Determining Transmissivity
+    of Confined Nonleaky Aquifers by Critically Damped Well Response to Instantaneous
+    Change in Head (Slug)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for (Analytical Procedure) Determining Transmissivity
+    of Confined Nonleaky Aquifers by Critically Damped Well Response to Instantaneous
+    Change in Head (Slug)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-analytical-procedure-determining-transmissivity-of-confined-nonleaky-aquifers-by-critically-damped-well-response-to-instantaneous-change-in-head-slug
+docidentifier:
+- content: ASTM D5881 - 13
+  type: BSI
+  primary: true
+docnumber: '5881'
+date:
+- type: published
+  from: '2013-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: 13.060.10
+    text: Water of natural resources
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5881 - 13

@@ -1,0 +1,78 @@
+---
+id: BS90621972
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for engineers' parallels.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Imperial units
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for engineers' parallels. - Imperial units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-engineers-parallels-imperial-units
+docidentifier:
+- content: BS 906-2:1972
+  type: BSI
+  primary: true
+docnumber: '906'
+date:
+- type: published
+  from: '1972-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1972'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '1972'
+      content: BS 906-2

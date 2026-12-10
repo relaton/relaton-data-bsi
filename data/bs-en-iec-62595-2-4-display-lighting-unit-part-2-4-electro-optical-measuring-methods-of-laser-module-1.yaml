@@ -1,0 +1,80 @@
+---
+id: 2630564425DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 62595-2-4 Display lighting unit
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-4: Electro-optical measuring methods of laser module'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS EN IEC 62595-2-4 Display lighting unit - Part 2-4: Electro-optical
+    measuring methods of laser module'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-62595-2-4-display-lighting-unit-part-2-4-electro-optical-measuring-methods-of-laser-module-1
+docidentifier:
+- content: 26/30564425 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-05-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.120'
+    text: Electronic display devices
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - project_number:
+      content: 26/30564425 DC

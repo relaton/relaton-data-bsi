@@ -1,0 +1,78 @@
+---
+id: BSEN103782025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welded stainless steel square and rectangular tubes for mechanical and
+    structural engineering and decorative use. Technical delivery conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: Welded stainless steel square and rectangular tubes for mechanical and
+    structural engineering and decorative use. Technical delivery conditions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/welded-stainless-steel-square-and-rectangular-tubes-for-mechanical-and-structural-engineering-and-decorative-use-technical-delivery-conditions
+docidentifier:
+- content: BS EN 10378:2025
+  type: BSI
+  primary: true
+docnumber: '10378'
+date:
+- type: published
+  from: '2025-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: BS EN 10378

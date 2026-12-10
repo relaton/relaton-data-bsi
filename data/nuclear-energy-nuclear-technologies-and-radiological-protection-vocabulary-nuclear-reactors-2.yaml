@@ -1,0 +1,65 @@
+---
+id: ISO1274952018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear energy, nuclear technologies, and radiological protection. Vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: Nuclear reactors
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear energy, nuclear technologies, and radiological protection. Vocabulary
+    - Nuclear reactors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-energy-nuclear-technologies-and-radiological-protection-vocabulary-nuclear-reactors-2
+docidentifier:
+- content: ISO 12749-5:2018
+  type: BSI
+  primary: true
+docnumber: '12749'
+date:
+- type: published
+  from: '2018-02-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.13
+    text: Environment. Health protection. Safety (Vocabularies)
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 12749-5

@@ -1,0 +1,69 @@
+---
+id: ISO33812005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3381 : 2005 Railway applications'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of noise inside railbound vehicles
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO3381 : 2005 Railway applications - Acoustics - Measurement of noise
+    inside railbound vehicles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3381-2005-railway-applications-acoustics-measurement-of-noise-inside-railbound-vehicles
+docidentifier:
+- content: ISO 3381:2005
+  type: BSI
+  primary: true
+docnumber: '3381'
+date:
+- type: published
+  from: '2005-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 3381

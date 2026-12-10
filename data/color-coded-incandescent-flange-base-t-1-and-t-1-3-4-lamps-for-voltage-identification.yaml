@@ -1,0 +1,60 @@
+---
+id: SAEAS4156C2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Color-Coded Incandescent Flange Base T-1 And T-1 3/4 Lamps For Voltage
+    Identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Color-Coded Incandescent Flange Base T-1 And T-1 3/4 Lamps For Voltage
+    Identification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/color-coded-incandescent-flange-base-t-1-and-t-1-3-4-lamps-for-voltage-identification
+docidentifier:
+- content: SAE AS 4156C:2020
+  type: BSI
+  primary: true
+docnumber: '4156'
+date:
+- type: published
+  from: '2020-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 4156C

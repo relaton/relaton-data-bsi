@@ -1,0 +1,68 @@
+---
+id: ISO158531999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermoplastics materials. Preparation of injection-moulded tubular test
+    pieces for the determination of the hydrostatic strength of materials used for
+    injection moulding
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermoplastics materials. Preparation of injection-moulded tubular test
+    pieces for the determination of the hydrostatic strength of materials used for
+    injection moulding
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermoplastics-materials-preparation-of-injection-moulded-tubular-test-pieces-for-the-determination-of-the-hydrostatic-strength-of-materials-used-for-injection-moulding
+docidentifier:
+- content: ISO 15853:1999
+  type: BSI
+  primary: true
+docnumber: '15853'
+date:
+- type: published
+  from: '1999-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.01
+    text: Pipeline components and pipelines in general
+  - code: 23.040.45
+    text: Plastics fittings
+  - code: 83.080.20
+    text: Thermoplastic materials
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 15853

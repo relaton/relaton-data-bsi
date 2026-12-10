@@ -1,0 +1,60 @@
+---
+id: ISOIEC163532011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchange between
+    systems. Front-end configuration command for NFC-WI (NFC-FEC)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchange between
+    systems. Front-end configuration command for NFC-WI (NFC-FEC)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-telecommunications-and-information-exchange-between-systems-front-end-configuration-command-for-nfc-wi-nfc-fec
+docidentifier:
+- content: ISO/IEC 16353:2011
+  type: BSI
+  primary: true
+docnumber: '16353'
+date:
+- type: published
+  from: '2011-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.10
+    text: Physical layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO/IEC 16353

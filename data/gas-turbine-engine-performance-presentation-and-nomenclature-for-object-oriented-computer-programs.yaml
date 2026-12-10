@@ -1,0 +1,60 @@
+---
+id: SAEAS55712024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas Turbine Engine Performance Presentation And Nomenclature For Object-Oriented
+    Computer Programs
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas Turbine Engine Performance Presentation And Nomenclature For Object-Oriented
+    Computer Programs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-turbine-engine-performance-presentation-and-nomenclature-for-object-oriented-computer-programs
+docidentifier:
+- content: SAE AS 5571:2024
+  type: BSI
+  primary: true
+docnumber: '5571'
+date:
+- type: published
+  from: '2024-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.040'
+    text: Gas and steam turbines. Steam engines
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 5571

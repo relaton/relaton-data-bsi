@@ -1,0 +1,64 @@
+---
+id: ISOTS2389322007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO23893-2 : 2007 Water quality. Biochemical and physiological measurements
+    on fish'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2. Determination of ethoxyresorufin-O-deethylase (EROD)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO23893-2 : 2007 Water quality. Biochemical and physiological measurements
+    on fish - Part 2. Determination of ethoxyresorufin-O-deethylase (EROD)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso23893-2-2007-water-quality-biochemical-and-physiological-measurements-on-fish-part-2-determination-of-ethoxyresorufin-o-deethylase-erod
+docidentifier:
+- content: ISO/TS 23893-2:2007
+  type: BSI
+  primary: true
+docnumber: '23893'
+date:
+- type: published
+  from: '2007-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/TS 23893-2

@@ -1,0 +1,62 @@
+---
+id: ISO218872007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Durability of wood and wood-based products. Use classes
+  type: title-main
+- language: en
+  script: Latn
+  content: Durability of wood and wood-based products. Use classes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/durability-of-wood-and-wood-based-products-use-classes
+docidentifier:
+- content: ISO 21887:2007
+  type: BSI
+  primary: true
+docnumber: '21887'
+date:
+- type: published
+  from: '2007-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.50
+    text: Wood-protecting chemicals
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  - code: 79.060.01
+    text: Wood-based panels in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 21887

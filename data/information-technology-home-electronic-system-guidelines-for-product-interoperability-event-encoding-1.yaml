@@ -1,0 +1,63 @@
+---
+id: ISOIEC1801242025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information Technology–Home Electronic System–Guidelines for product interoperability
+  type: title-intro
+- language: en
+  script: Latn
+  content: Event encoding
+  type: title-main
+- language: en
+  script: Latn
+  content: Information Technology–Home Electronic System–Guidelines for product interoperability
+    - Event encoding
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-home-electronic-system-guidelines-for-product-interoperability-event-encoding-1
+docidentifier:
+- content: ISO/IEC 18012-4:2025
+  type: BSI
+  primary: true
+docnumber: '18012'
+date:
+- type: published
+  from: '2025-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO/IEC 18012-4

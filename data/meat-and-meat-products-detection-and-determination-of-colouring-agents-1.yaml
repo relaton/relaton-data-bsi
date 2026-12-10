@@ -1,0 +1,58 @@
+---
+id: ISO134962021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Meat and meat products. Detection and determination of colouring agents
+  type: title-main
+- language: en
+  script: Latn
+  content: Meat and meat products. Detection and determination of colouring agents
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/meat-and-meat-products-detection-and-determination-of-colouring-agents-1
+docidentifier:
+- content: ISO 13496:2021
+  type: BSI
+  primary: true
+docnumber: '13496'
+date:
+- type: published
+  from: '2021-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.120.10
+    text: Meat and meat products
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 13496

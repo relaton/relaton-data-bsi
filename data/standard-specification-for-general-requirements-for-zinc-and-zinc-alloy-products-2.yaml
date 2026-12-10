@@ -1,0 +1,61 @@
+---
+id: ASTMB94913
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for General Requirements for Zinc and Zinc Alloy
+    Products
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for General Requirements for Zinc and Zinc Alloy
+    Products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-general-requirements-for-zinc-and-zinc-alloy-products-2
+docidentifier:
+- content: ASTM B949 - 13
+  type: BSI
+  primary: true
+docnumber: '949'
+date:
+- type: published
+  from: '2013-01-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  - code: 77.150.60
+    text: Lead, zinc and tin products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B949 - 13

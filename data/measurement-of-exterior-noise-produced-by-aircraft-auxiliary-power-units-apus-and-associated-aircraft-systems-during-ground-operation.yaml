@@ -1,0 +1,62 @@
+---
+id: SAEARP1307C2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement Of Exterior Noise Produced By Aircraft Auxiliary Power Units
+    (Apus) And Associated Aircraft Systems During Ground Operation
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement Of Exterior Noise Produced By Aircraft Auxiliary Power Units
+    (Apus) And Associated Aircraft Systems During Ground Operation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-exterior-noise-produced-by-aircraft-auxiliary-power-units-apus-and-associated-aircraft-systems-during-ground-operation
+docidentifier:
+- content: SAE ARP 1307C:2024
+  type: BSI
+  primary: true
+docnumber: '1307'
+date:
+- type: published
+  from: '2024-05-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE ARP 1307C

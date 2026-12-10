@@ -1,0 +1,81 @@
+---
+id: 2630549487DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EN 14243-1 Materials obtained from end of life tyres.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: General definitions related to the methods for determining their
+    dimension(s) and impurities'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'EN 14243-1 Materials obtained from end of life tyres. - Part 1: General
+    definitions related to the methods for determining their dimension(s) and impurities'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/en-14243-1-materials-obtained-from-end-of-life-tyres-part-1-general-definitions-related-to-the-methods-for-determining-their-dimensions-and-impurities
+docidentifier:
+- content: 26/30549487 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-02-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.50
+    text: Recycling
+  - code: 83.160.01
+    text: Tyres in general
+  structuredidentifier:
+  - project_number:
+      content: 26/30549487 DC

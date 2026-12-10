@@ -1,0 +1,59 @@
+---
+id: ASTMF360523
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Additive Manufacturing of Metals. Data. File Structure
+    for In-Process Monitoring of Powder Bed Fusion (PBF)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Additive Manufacturing of Metals. Data. File Structure
+    for In-Process Monitoring of Powder Bed Fusion (PBF)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-additive-manufacturing-of-metals-data-file-structure-for-in-process-monitoring-of-powder-bed-fusion-pbf
+docidentifier:
+- content: ASTM F3605 - 23
+  type: BSI
+  primary: true
+docnumber: '3605'
+date:
+- type: published
+  from: '2023-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3605 - 23

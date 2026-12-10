@@ -1,0 +1,63 @@
+---
+id: SAEJ9681_2021032021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Diesel Injection Pump Testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Calibrating Nozzle And Holder Assemblies'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Diesel Injection Pump Testing - Part 1: Calibrating Nozzle And Holder
+    Assemblies'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/diesel-injection-pump-testing-part-1-calibrating-nozzle-and-holder-assemblies
+docidentifier:
+- content: SAE J968/1_202103:2021
+  type: BSI
+  primary: true
+docnumber: '968'
+date:
+- type: published
+  from: '2014-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J968/1_202103

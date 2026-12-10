@@ -1,0 +1,62 @@
+---
+id: SAEAS3293B2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gasket
+  type: title-intro
+- language: en
+  script: Latn
+  content: 37° Flared Tube Fitting, Copper, Ams4500
+  type: title-main
+- language: en
+  script: Latn
+  content: Gasket - 37° Flared Tube Fitting, Copper, Ams4500
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gasket-37-flared-tube-fitting-copper-ams4500-2
+docidentifier:
+- content: SAE AS 3293B:2014
+  type: BSI
+  primary: true
+docnumber: '3293'
+date:
+- type: published
+  from: '2014-10-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 3293B

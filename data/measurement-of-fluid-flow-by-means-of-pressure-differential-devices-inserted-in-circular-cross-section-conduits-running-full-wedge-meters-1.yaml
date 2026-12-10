@@ -1,0 +1,80 @@
+---
+id: BSENISO516762022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of fluid flow by means of pressure differential devices inserted
+    in circular cross-section conduits running full
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wedge meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of fluid flow by means of pressure differential devices inserted
+    in circular cross-section conduits running full - Wedge meters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-fluid-flow-by-means-of-pressure-differential-devices-inserted-in-circular-cross-section-conduits-running-full-wedge-meters-1
+docidentifier:
+- content: BS EN ISO 5167-6:2022
+  type: BSI
+  primary: true
+docnumber: '5167'
+date:
+- type: published
+  from: '2022-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: BS EN ISO 5167-6

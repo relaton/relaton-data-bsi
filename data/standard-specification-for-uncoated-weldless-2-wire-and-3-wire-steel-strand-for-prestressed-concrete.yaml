@@ -1,0 +1,59 @@
+---
+id: ASTMA910A910M18
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Uncoated, Weldless, 2-Wire and 3-Wire Steel
+    Strand for Prestressed Concrete
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Uncoated, Weldless, 2-Wire and 3-Wire Steel
+    Strand for Prestressed Concrete
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-uncoated-weldless-2-wire-and-3-wire-steel-strand-for-prestressed-concrete
+docidentifier:
+- content: ASTM A910/A910M - 18
+  type: BSI
+  primary: true
+docnumber: '910'
+date:
+- type: published
+  from: '2018-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.15
+    text: Steels for reinforcement of concrete
+  structuredidentifier:
+  - project_number:
+      content: ASTM A910/A910M - 18

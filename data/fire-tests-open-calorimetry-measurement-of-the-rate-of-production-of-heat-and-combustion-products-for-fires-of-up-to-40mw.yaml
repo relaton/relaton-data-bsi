@@ -1,0 +1,62 @@
+---
+id: ISO244732008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire tests. Open calorimetry. Measurement of the rate of production of
+    heat and combustion products for fires of up to 40MW
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire tests. Open calorimetry. Measurement of the rate of production of
+    heat and combustion products for fires of up to 40MW
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-tests-open-calorimetry-measurement-of-the-rate-of-production-of-heat-and-combustion-products-for-fires-of-up-to-40mw
+docidentifier:
+- content: ISO 24473:2008
+  type: BSI
+  primary: true
+docnumber: '24473'
+date:
+- type: published
+  from: '2008-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 24473

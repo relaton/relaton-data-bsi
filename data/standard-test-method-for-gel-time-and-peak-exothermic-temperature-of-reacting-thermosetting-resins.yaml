@@ -1,0 +1,59 @@
+---
+id: ASTMD247199
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Gel Time and Peak Exothermic Temperature of Reacting
+    Thermosetting Resins
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Gel Time and Peak Exothermic Temperature of Reacting
+    Thermosetting Resins
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-gel-time-and-peak-exothermic-temperature-of-reacting-thermosetting-resins
+docidentifier:
+- content: ASTM D2471 - 99
+  type: BSI
+  primary: true
+docnumber: '2471'
+date:
+- type: published
+  from: '1999-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - project_number:
+      content: ASTM D2471 - 99

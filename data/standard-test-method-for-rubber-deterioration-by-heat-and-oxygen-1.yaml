@@ -1,0 +1,57 @@
+---
+id: ASTMD572042015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Rubber. Deterioration by Heat and Oxygen
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Rubber. Deterioration by Heat and Oxygen
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-rubber-deterioration-by-heat-and-oxygen-1
+docidentifier:
+- content: ASTM D572 - 04(2015)
+  type: BSI
+  primary: true
+docnumber: '572'
+date:
+- type: published
+  from: '2015-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      content: ASTM D572 - 04(2015)

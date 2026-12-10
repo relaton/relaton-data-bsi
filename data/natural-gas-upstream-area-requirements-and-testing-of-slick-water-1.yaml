@@ -1,0 +1,58 @@
+---
+id: ISO233332025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Natural gas. Upstream area. Requirements and testing of slick water
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural gas. Upstream area. Requirements and testing of slick water
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/natural-gas-upstream-area-requirements-and-testing-of-slick-water-1
+docidentifier:
+- content: ISO 23333:2025
+  type: BSI
+  primary: true
+docnumber: '23333'
+date:
+- type: published
+  from: '2025-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 23333

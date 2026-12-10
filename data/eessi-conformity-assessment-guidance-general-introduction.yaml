@@ -1,0 +1,64 @@
+---
+id: CWA1417212004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EESSI conformity assessment guidance
+  type: title-intro
+- language: en
+  script: Latn
+  content: General introduction
+  type: title-main
+- language: en
+  script: Latn
+  content: EESSI conformity assessment guidance - General introduction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/eessi-conformity-assessment-guidance-general-introduction
+docidentifier:
+- content: CWA 14172-1:2004
+  type: BSI
+  primary: true
+docnumber: '14172'
+date:
+- type: published
+  from: '2004-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: CWA 14172-1

@@ -1,0 +1,63 @@
+---
+id: ISO860042014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Endoscopes. Medical endoscopes and endotherapy devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of maximum width of insertion portion
+  type: title-main
+- language: en
+  script: Latn
+  content: Endoscopes. Medical endoscopes and endotherapy devices - Determination
+    of maximum width of insertion portion
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/endoscopes-medical-endoscopes-and-endotherapy-devices-determination-of-maximum-width-of-insertion-portion-3
+docidentifier:
+- content: ISO 8600-4:2014
+  type: BSI
+  primary: true
+docnumber: '8600'
+date:
+- type: published
+  from: '2014-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.55
+    text: Diagnostic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 8600-4

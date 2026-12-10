@@ -1,0 +1,78 @@
+---
+id: PDCLCTS614002632017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Availability for wind power stations
+  type: title-main
+- language: en
+  script: Latn
+  content: Wind energy generation systems - Availability for wind power stations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wind-energy-generation-systems-availability-for-wind-power-stations-1
+docidentifier:
+- content: PD CLC/TS 61400-26-3:2017
+  type: BSI
+  primary: true
+docnumber: '61400'
+date:
+- type: published
+  from: '2017-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: PD CLC/TS 61400-26-3

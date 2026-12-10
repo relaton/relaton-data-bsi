@@ -1,0 +1,62 @@
+---
+id: ISOTR251072006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TR 25107 Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for NDT training syllabuses
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO/TR 25107 Non-destructive testing - Guidelines for NDT training syllabuses
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr-25107-non-destructive-testing-guidelines-for-ndt-training-syllabuses
+docidentifier:
+- content: ISO/TR 25107:2006
+  type: BSI
+  primary: true
+docnumber: '25107'
+date:
+- type: published
+  from: '2006-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/TR 25107

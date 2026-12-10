@@ -1,0 +1,63 @@
+---
+id: ISO105A112012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles. Tests for colour fastness
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of colour fastness grades by digital imaging techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles. Tests for colour fastness - Determination of colour fastness
+    grades by digital imaging techniques
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-tests-for-colour-fastness-determination-of-colour-fastness-grades-by-digital-imaging-techniques-1
+docidentifier:
+- content: ISO 105-A11:2012
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '2012-09-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 105-A11

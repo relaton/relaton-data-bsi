@@ -1,0 +1,60 @@
+---
+id: SAEAMS2448C2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Of Tungsten Carbide Coatings On Ultra High Strength Steels
+    High Velocity Oxygen / Fuel Process
+  type: title-main
+- language: en
+  script: Latn
+  content: Application Of Tungsten Carbide Coatings On Ultra High Strength Steels
+    High Velocity Oxygen / Fuel Process
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/application-of-tungsten-carbide-coatings-on-ultra-high-strength-steels-high-velocity-oxygen-fuel-process
+docidentifier:
+- content: SAE AMS 2448C:2020
+  type: BSI
+  primary: true
+docnumber: '2448'
+date:
+- type: published
+  from: '2020-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AMS 2448C

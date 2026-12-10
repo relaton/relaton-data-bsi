@@ -1,0 +1,63 @@
+---
+id: ISO2297522016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solar energy. Collector components and materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Heat-pipes for solar thermal application. Durability and performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Solar energy. Collector components and materials - Heat-pipes for solar
+    thermal application. Durability and performance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/solar-energy-collector-components-and-materials-heat-pipes-for-solar-thermal-application-durability-and-performance-1
+docidentifier:
+- content: ISO 22975-2:2016
+  type: BSI
+  primary: true
+docnumber: '22975'
+date:
+- type: published
+  from: '2016-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 22975-2

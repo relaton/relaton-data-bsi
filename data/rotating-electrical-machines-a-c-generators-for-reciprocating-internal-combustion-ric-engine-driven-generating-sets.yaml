@@ -1,0 +1,80 @@
+---
+id: BSEN60034221998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: A.C. generators for reciprocating internal combustion (RIC) engine driven
+    generating sets
+  type: title-main
+- language: en
+  script: Latn
+  content: Rotating electrical machines - A.C. generators for reciprocating internal
+    combustion (RIC) engine driven generating sets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rotating-electrical-machines-a-c-generators-for-reciprocating-internal-combustion-ric-engine-driven-generating-sets
+docidentifier:
+- content: BS EN 60034-22:1998
+  type: BSI
+  primary: true
+docnumber: '60034'
+date:
+- type: published
+  from: '1998-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.160.20
+    text: Generators
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS EN 60034-22

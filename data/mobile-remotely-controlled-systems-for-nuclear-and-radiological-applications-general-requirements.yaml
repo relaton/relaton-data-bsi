@@ -1,0 +1,60 @@
+---
+id: IEC630482020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mobile remotely controlled systems for nuclear and radiological applications.
+    General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Mobile remotely controlled systems for nuclear and radiological applications.
+    General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mobile-remotely-controlled-systems-for-nuclear-and-radiological-applications-general-requirements
+docidentifier:
+- content: IEC 63048:2020
+  type: BSI
+  primary: true
+docnumber: '63048'
+date:
+- type: published
+  from: '2020-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.01
+    text: Nuclear energy in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: IEC 63048

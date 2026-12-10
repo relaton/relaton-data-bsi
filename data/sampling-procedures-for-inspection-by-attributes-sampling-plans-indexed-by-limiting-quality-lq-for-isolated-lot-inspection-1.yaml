@@ -1,0 +1,63 @@
+---
+id: ISO285922020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sampling procedures for inspection by attributes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sampling plans indexed by limiting quality (LQ) for isolated lot inspection
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling procedures for inspection by attributes - Sampling plans indexed
+    by limiting quality (LQ) for isolated lot inspection
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sampling-procedures-for-inspection-by-attributes-sampling-plans-indexed-by-limiting-quality-lq-for-isolated-lot-inspection-1
+docidentifier:
+- content: ISO 2859-2:2020
+  type: BSI
+  primary: true
+docnumber: '2859'
+date:
+- type: published
+  from: '2020-02-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 2859-2

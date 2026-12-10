@@ -1,0 +1,59 @@
+---
+id: ASTMD5836082013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Determination of 2,4-Toluene Diisocyanate (2,4-TDI)
+    and 2,6-Toluene Diisocyanate (2,6-TDI) in Workplace Atmospheres (1-2 PP Method)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Determination of 2,4-Toluene Diisocyanate (2,4-TDI)
+    and 2,6-Toluene Diisocyanate (2,6-TDI) in Workplace Atmospheres (1-2 PP Method)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-determination-of-2-4-toluene-diisocyanate-2-4-tdi-and-2-6-toluene-diisocyanate-2-6-tdi-in-workplace-atmospheres-1-2-pp-method-1
+docidentifier:
+- content: ASTM D5836 - 08(2013)
+  type: BSI
+  primary: true
+docnumber: '5836'
+date:
+- type: published
+  from: '2013-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5836 - 08(2013)

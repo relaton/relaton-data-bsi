@@ -1,0 +1,60 @@
+---
+id: CWA505602010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interoperability framework requirements specification for service to the
+    home (IFRS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperability framework requirements specification for service to the
+    home (IFRS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/interoperability-framework-requirements-specification-for-service-to-the-home-ifrs
+docidentifier:
+- content: CWA 50560:2010
+  type: BSI
+  primary: true
+docnumber: '50560'
+date:
+- type: published
+  from: '2010-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CENELEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: CENELEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: CWA 50560

@@ -1,0 +1,62 @@
+---
+id: SAEAMS4999B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy Direct Deposited Products 6Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 4V Annealed
+  type: title-main
+- language: en
+  script: Latn
+  content: Titanium Alloy Direct Deposited Products 6Al - 4V Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-direct-deposited-products-6al-4v-annealed
+docidentifier:
+- content: SAE AMS 4999B:2024
+  type: BSI
+  primary: true
+docnumber: '4999'
+date:
+- type: published
+  from: '2024-07-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.50
+    text: Titanium and titanium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4999B

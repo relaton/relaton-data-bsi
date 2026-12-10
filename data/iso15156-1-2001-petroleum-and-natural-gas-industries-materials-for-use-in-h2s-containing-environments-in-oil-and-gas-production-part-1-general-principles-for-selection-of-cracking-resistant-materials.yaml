@@ -1,0 +1,68 @@
+---
+id: ISO1515612001Cor12005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15156-1 : 2001 Petroleum and natural gas industries'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Materials for use in H2S-containing environments in oil and gas production
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General principles for selection of cracking-resistant materials'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15156-1 : 2001 Petroleum and natural gas industries - Materials for
+    use in H2S-containing environments in oil and gas production - Part 1: General
+    principles for selection of cracking-resistant materials'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15156-1-2001-petroleum-and-natural-gas-industries-materials-for-use-in-h2s-containing-environments-in-oil-and-gas-production-part-1-general-principles-for-selection-of-cracking-resistant-materials
+docidentifier:
+- content: ISO 15156-1:2001/Cor 1:2005
+  type: BSI
+  primary: true
+docnumber: '15156'
+date:
+- type: published
+  from: '2005-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.01
+    text: Equipment for petroleum and natural gas industries in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2001/Cor 1
+      content: ISO 15156-1

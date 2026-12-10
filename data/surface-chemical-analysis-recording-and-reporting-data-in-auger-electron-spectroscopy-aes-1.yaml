@@ -1,0 +1,60 @@
+---
+id: ISO162422011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface chemical analysis. Recording and reporting data in Auger electron
+    spectroscopy (AES)
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface chemical analysis. Recording and reporting data in Auger electron
+    spectroscopy (AES)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-chemical-analysis-recording-and-reporting-data-in-auger-electron-spectroscopy-aes-1
+docidentifier:
+- content: ISO 16242:2011
+  type: BSI
+  primary: true
+docnumber: '16242'
+date:
+- type: published
+  from: '2011-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 16242

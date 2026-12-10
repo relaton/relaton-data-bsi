@@ -1,0 +1,64 @@
+---
+id: ISO2355212026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Control and protective devices for gaseous and liquid fuels
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Particular requirements. Part 1: Electronic fuel/air ratio control systems, including associated sensors and mechanical actuators"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Control and protective devices for gaseous and liquid fuels — - Particular
+    requirements. Part 1: Electronic fuel/air ratio control systems, including associated
+    sensors and mechanical actuators'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/control-and-protective-devices-for-gaseous-and-liquid-fuels-particular-requirements-part-1-electronic-fuel-air-ratio-control-systems-including-associated-sensors-and-mechanical-actuators
+docidentifier:
+- content: ISO 23552-1:2026
+  type: BSI
+  primary: true
+docnumber: '23552'
+date:
+- type: published
+  from: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.20
+    text: Gas fuel burners
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 23552-1

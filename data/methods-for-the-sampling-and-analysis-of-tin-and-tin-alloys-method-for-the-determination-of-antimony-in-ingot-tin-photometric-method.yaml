@@ -1,0 +1,79 @@
+---
+id: BS333831961
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for the sampling and analysis of tin and tin alloys
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for the determination of antimony in ingot tin (photometric method)
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for the sampling and analysis of tin and tin alloys - Method for
+    the determination of antimony in ingot tin (photometric method)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-the-sampling-and-analysis-of-tin-and-tin-alloys-method-for-the-determination-of-antimony-in-ingot-tin-photometric-method
+docidentifier:
+- content: BS 3338-3:1961
+  type: BSI
+  primary: true
+docnumber: '3338'
+date:
+- type: published
+  from: '1961-04-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1961'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '1961'
+      content: BS 3338-3

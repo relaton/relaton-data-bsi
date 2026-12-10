@@ -1,0 +1,60 @@
+---
+id: ISO223132012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Societal security. Business continuity management systems. Guidance
+  type: title-main
+- language: en
+  script: Latn
+  content: Societal security. Business continuity management systems. Guidance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/societal-security-business-continuity-management-systems-guidance-1
+docidentifier:
+- content: ISO 22313:2012
+  type: BSI
+  primary: true
+docnumber: '22313'
+date:
+- type: published
+  from: '2012-12-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: 03.100.70
+    text: Management systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 22313

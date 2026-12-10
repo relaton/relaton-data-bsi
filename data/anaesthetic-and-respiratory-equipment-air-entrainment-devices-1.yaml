@@ -1,0 +1,58 @@
+---
+id: ISO233722022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Anaesthetic and respiratory equipment. Air entrainment devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Anaesthetic and respiratory equipment. Air entrainment devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/anaesthetic-and-respiratory-equipment-air-entrainment-devices-1
+docidentifier:
+- content: ISO 23372:2022
+  type: BSI
+  primary: true
+docnumber: '23372'
+date:
+- type: published
+  from: '2022-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 23372

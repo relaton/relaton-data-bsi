@@ -1,0 +1,68 @@
+---
+id: SAEAMS6308G2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Bars, And Forgings And Forging Stock 0.90Si
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.0Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 2.0Ni -- 3.2Mo -- 2.0Cu -- 0.10V (0.07 -- 0.13C) Vacuum Arc Or Electroslag
+    Remelted
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Bars, And Forgings And Forging Stock 0.90Si - 1.0Cr - 2.0Ni - 3.2Mo
+    - 2.0Cu - 0.10V (0.07 - 0.13C) Vacuum Arc Or Electroslag Remelted
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-and-forgings-and-forging-stock-0-90si-1-0cr-2-0ni-3-2mo-2-0cu-0-10v-0-07-0-13c-vacuum-arc-or-electroslag-remelted
+docidentifier:
+- content: SAE AMS 6308G:2023
+  type: BSI
+  primary: true
+docnumber: '6308'
+date:
+- type: published
+  from: '2023-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 6308G

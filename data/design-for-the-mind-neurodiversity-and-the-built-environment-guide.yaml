@@ -1,0 +1,76 @@
+---
+id: PAS64632022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design for the mind. Neurodiversity and the built environment. Guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Design for the mind. Neurodiversity and the built environment. Guide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/design-for-the-mind-neurodiversity-and-the-built-environment-guide
+docidentifier:
+- content: PAS 6463:2022
+  type: BSI
+  primary: true
+docnumber: '6463'
+date:
+- type: published
+  from: '2022-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 11.180.01
+    text: Aids for disabled and handicapped persons in general
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: PAS 6463

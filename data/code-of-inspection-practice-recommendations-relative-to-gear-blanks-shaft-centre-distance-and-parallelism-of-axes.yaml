@@ -1,0 +1,80 @@
+---
+id: BSISOTR1006431996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Code of inspection practice
+  type: title-intro
+- language: en
+  script: Latn
+  content: Recommendations relative to gear blanks, shaft centre distance and parallelism
+    of axes
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of inspection practice - Recommendations relative to gear blanks,
+    shaft centre distance and parallelism of axes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/code-of-inspection-practice-recommendations-relative-to-gear-blanks-shaft-centre-distance-and-parallelism-of-axes
+docidentifier:
+- content: BS ISO/TR 10064-3:1996
+  type: BSI
+  primary: true
+docnumber: '10064'
+date:
+- type: published
+  from: '1997-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: BS ISO TR 10064-3

@@ -1,0 +1,60 @@
+---
+id: ISO37612005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3761 : 2005 Oil of rosewood, Brazilian type [Aniba rosaeodora Ducke
+    or Aniba parviflora (Meisn) Mez.]'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO3761 : 2005 Oil of rosewood, Brazilian type [Aniba rosaeodora Ducke
+    or Aniba parviflora (Meisn) Mez.]'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3761-2005-oil-of-rosewood-brazilian-type-aniba-rosaeodora-ducke-or-aniba-parviflora-meisn-mez
+docidentifier:
+- content: ISO 3761:2005
+  type: BSI
+  primary: true
+docnumber: '3761'
+date:
+- type: published
+  from: '2005-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 3761

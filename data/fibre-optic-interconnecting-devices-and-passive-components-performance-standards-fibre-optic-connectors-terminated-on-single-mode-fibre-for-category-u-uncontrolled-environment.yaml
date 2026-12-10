@@ -1,0 +1,66 @@
+---
+id: IEC61753212000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components performance
+    standards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fibre optic connectors terminated on single-mode fibre for category U.
+    Uncontrolled environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components performance
+    standards - Fibre optic connectors terminated on single-mode fibre for category
+    U. Uncontrolled environment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fibre-optic-interconnecting-devices-and-passive-components-performance-standards-fibre-optic-connectors-terminated-on-single-mode-fibre-for-category-u-uncontrolled-environment
+docidentifier:
+- content: IEC 61753-2-1:2000
+  type: BSI
+  primary: true
+docnumber: '61753'
+date:
+- type: published
+  from: '2000-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: IEC 61753-2-1

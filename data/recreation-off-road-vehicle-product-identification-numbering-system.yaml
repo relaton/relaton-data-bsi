@@ -1,0 +1,55 @@
+---
+id: SAEICS1000_2012052012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recreation Off-Road Vehicle Product Identification Numbering System
+  type: title-main
+- language: en
+  script: Latn
+  content: Recreation Off-Road Vehicle Product Identification Numbering System
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/recreation-off-road-vehicle-product-identification-numbering-system
+docidentifier:
+- content: SAE ICS1000_201205:2012
+  type: BSI
+  primary: true
+docnumber: '1000'
+date:
+- type: published
+  from: '2012-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE ICS1000_201205

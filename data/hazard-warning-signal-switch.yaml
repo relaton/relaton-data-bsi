@@ -1,0 +1,58 @@
+---
+id: SAEJ910_1988101988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hazard Warning Signal Switch
+  type: title-main
+- language: en
+  script: Latn
+  content: Hazard Warning Signal Switch
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hazard-warning-signal-switch
+docidentifier:
+- content: SAE J910_198810:1988
+  type: BSI
+  primary: true
+docnumber: '910'
+date:
+- type: published
+  from: '1985-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: SAE J910_198810

@@ -1,0 +1,84 @@
+---
+id: PDIECTR6239662017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Process management for avionics. Atmospheric radiation effects
+  type: title-intro
+- language: en
+  script: Latn
+  content: Extreme space weather. Potential impact on the avionics environment and
+    electronics
+  type: title-main
+- language: en
+  script: Latn
+  content: Process management for avionics. Atmospheric radiation effects - Extreme
+    space weather. Potential impact on the avionics environment and electronics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/process-management-for-avionics-atmospheric-radiation-effects-extreme-space-weather-potential-impact-on-the-avionics-environment-and-electronics
+docidentifier:
+- content: PD IEC TR 62396-6:2017
+  type: BSI
+  primary: true
+docnumber: '62396'
+date:
+- type: published
+  from: '2017-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.100.50
+    text: Production. Production management
+  - code: '31.020'
+    text: Electronic components in general
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: PD IEC/TR 62396-6

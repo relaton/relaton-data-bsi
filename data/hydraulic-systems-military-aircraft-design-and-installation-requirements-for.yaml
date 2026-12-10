@@ -1,0 +1,60 @@
+---
+id: SAEAS5440B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic Systems, Military Aircraft, Design And Installation, Requirements
+    For
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic Systems, Military Aircraft, Design And Installation, Requirements
+    For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-systems-military-aircraft-design-and-installation-requirements-for
+docidentifier:
+- content: SAE AS 5440B:2024
+  type: BSI
+  primary: true
+docnumber: '5440'
+date:
+- type: published
+  from: '2024-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 5440B

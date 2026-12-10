@@ -1,0 +1,64 @@
+---
+id: ISO370032025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fraud control management systems. Guidance for organizations managing the
+    risk of fraud
+  type: title-main
+- language: en
+  script: Latn
+  content: Fraud control management systems. Guidance for organizations managing the
+    risk of fraud
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fraud-control-management-systems-guidance-for-organizations-managing-the-risk-of-fraud-1
+docidentifier:
+- content: ISO 37003:2025
+  type: BSI
+  primary: true
+docnumber: '37003'
+date:
+- type: published
+  from: '2025-05-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: 03.100.02
+    text: Governance and ethics
+  - code: 03.100.70
+    text: Management systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 37003

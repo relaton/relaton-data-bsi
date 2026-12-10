@@ -1,0 +1,63 @@
+---
+id: ASTMD513219
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Horizontal Burning Rate of Polymeric Materials
+    Used in Occupant Compartments of Motor Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Horizontal Burning Rate of Polymeric Materials
+    Used in Occupant Compartments of Motor Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-horizontal-burning-rate-of-polymeric-materials-used-in-occupant-compartments-of-motor-vehicles-3
+docidentifier:
+- content: ASTM D5132 - 19
+  type: BSI
+  primary: true
+docnumber: '5132'
+date:
+- type: published
+  from: '2019-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 43.040.60
+    text: Bodies and body components
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5132 - 19

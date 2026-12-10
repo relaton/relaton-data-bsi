@@ -1,0 +1,63 @@
+---
+id: ISO2256842021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Foot and leg protectors. Requirements and test methods for footwear components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Non-metallic perforation resistant inserts
+  type: title-main
+- language: en
+  script: Latn
+  content: Foot and leg protectors. Requirements and test methods for footwear components
+    - Non-metallic perforation resistant inserts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/foot-and-leg-protectors-requirements-and-test-methods-for-footwear-components-non-metallic-perforation-resistant-inserts-2
+docidentifier:
+- content: ISO 22568-4:2021
+  type: BSI
+  primary: true
+docnumber: '22568'
+date:
+- type: published
+  from: '2021-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.50
+    text: Leg and foot protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 22568-4

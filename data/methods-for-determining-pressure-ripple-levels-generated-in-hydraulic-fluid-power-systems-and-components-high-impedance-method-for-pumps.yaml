@@ -1,0 +1,80 @@
+---
+id: BS633511983
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for determining pressure ripple levels generated in hydraulic fluid
+    power systems and components.
+  type: title-intro
+- language: en
+  script: Latn
+  content: High impedance method for pumps
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for determining pressure ripple levels generated in hydraulic fluid
+    power systems and components. - High impedance method for pumps
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-determining-pressure-ripple-levels-generated-in-hydraulic-fluid-power-systems-and-components-high-impedance-method-for-pumps
+docidentifier:
+- content: BS 6335-1:1983
+  type: BSI
+  primary: true
+docnumber: '6335'
+date:
+- type: published
+  from: '1983-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.10
+    text: Pumps and motors
+  structuredidentifier:
+  - project_number:
+      origyr: '1983'
+      content: BS 6335-1

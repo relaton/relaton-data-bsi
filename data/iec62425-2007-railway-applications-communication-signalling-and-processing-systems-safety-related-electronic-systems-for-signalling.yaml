@@ -1,0 +1,60 @@
+---
+id: IEC624252007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC62425 : 2007 Railway applications. Communication, signalling and processing
+    systems. Safety related electronic systems for signalling'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC62425 : 2007 Railway applications. Communication, signalling and processing
+    systems. Safety related electronic systems for signalling'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec62425-2007-railway-applications-communication-signalling-and-processing-systems-safety-related-electronic-systems-for-signalling
+docidentifier:
+- content: IEC 62425:2007
+  type: BSI
+  primary: true
+docnumber: '62425'
+date:
+- type: published
+  from: '2007-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC 62425

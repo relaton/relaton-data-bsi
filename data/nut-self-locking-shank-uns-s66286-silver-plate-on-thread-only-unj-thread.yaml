@@ -1,0 +1,58 @@
+---
+id: SAEAS3534B2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut, Self-Locking, Shank, Uns S66286 Silver Plate On Thread Only, Unj Thread
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut, Self-Locking, Shank, Uns S66286 Silver Plate On Thread Only, Unj Thread
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-self-locking-shank-uns-s66286-silver-plate-on-thread-only-unj-thread
+docidentifier:
+- content: SAE AS 3534B:2018
+  type: BSI
+  primary: true
+docnumber: '3534'
+date:
+- type: published
+  from: '2018-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 3534B

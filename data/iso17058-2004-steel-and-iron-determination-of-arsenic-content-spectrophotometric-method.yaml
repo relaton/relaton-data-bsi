@@ -1,0 +1,67 @@
+---
+id: ISO170582004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO17058 : 2004 Steel and iron'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of arsenic content
+  type: title-main
+- language: en
+  script: Latn
+  content: Spectrophotometric method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO17058 : 2004 Steel and iron - Determination of arsenic content - Spectrophotometric
+    method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso17058-2004-steel-and-iron-determination-of-arsenic-content-spectrophotometric-method
+docidentifier:
+- content: ISO 17058:2004
+  type: BSI
+  primary: true
+docnumber: '17058'
+date:
+- type: published
+  from: '2004-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.080.01
+    text: Ferrous metals in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 17058

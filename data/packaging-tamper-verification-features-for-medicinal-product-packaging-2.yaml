@@ -1,0 +1,60 @@
+---
+id: ISO219762018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging. Tamper verification features for medicinal product packaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging. Tamper verification features for medicinal product packaging
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-tamper-verification-features-for-medicinal-product-packaging-2
+docidentifier:
+- content: ISO 21976:2018
+  type: BSI
+  primary: true
+docnumber: '21976'
+date:
+- type: published
+  from: '2018-11-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.120.99
+    text: Other standards related to pharmaceutics
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 21976

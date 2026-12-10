@@ -1,0 +1,66 @@
+---
+id: ISO2107232010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Ships and marine technology. Marine environment protection: performance
+    testing of oil skimmers'
+  type: title-intro
+- language: en
+  script: Latn
+  content: High viscosity oil
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ships and marine technology. Marine environment protection: performance
+    testing of oil skimmers - High viscosity oil'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ships-and-marine-technology-marine-environment-protection-performance-testing-of-oil-skimmers-high-viscosity-oil-3
+docidentifier:
+- content: ISO 21072-3:2010
+  type: BSI
+  primary: true
+docnumber: '21072'
+date:
+- type: published
+  from: '2010-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.99
+    text: Other standards related to environmental protection
+  - code: 47.020.99
+    text: Other standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 21072-3

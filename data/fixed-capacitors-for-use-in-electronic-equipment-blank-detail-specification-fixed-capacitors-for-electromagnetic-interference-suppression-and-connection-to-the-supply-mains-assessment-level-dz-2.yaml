@@ -1,0 +1,81 @@
+---
+id: BSENIEC603841412025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fixed capacitors for use in electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Blank detail specification. Fixed capacitors for electromagnetic interference
+    suppression and connection to the supply mains. Assessment level DZ
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed capacitors for use in electronic equipment - Blank detail specification.
+    Fixed capacitors for electromagnetic interference suppression and connection to
+    the supply mains. Assessment level DZ
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fixed-capacitors-for-use-in-electronic-equipment-blank-detail-specification-fixed-capacitors-for-electromagnetic-interference-suppression-and-connection-to-the-supply-mains-assessment-level-dz-2
+docidentifier:
+- content: BS EN IEC 60384-14-1:2025
+  type: BSI
+  primary: true
+docnumber: '60384'
+date:
+- type: published
+  from: '2025-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.060.10
+    text: Fixed capacitors
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: BS EN IEC 60384-14-1

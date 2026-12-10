@@ -1,0 +1,86 @@
+---
+id: 2530492496DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 378-5 Refrigerating systems and heat pumps
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety and environmental requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Safety classification and information about refrigerants'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 378-5 Refrigerating systems and heat pumps - Safety and environmental
+    requirements - Part 5: Safety classification and information about refrigerants'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-378-5-refrigerating-systems-and-heat-pumps-safety-and-environmental-requirements-part-5-safety-classification-and-information-about-refrigerants
+docidentifier:
+- content: 25/30492496 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-07-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.080'
+    text: Heat pumps
+  - code: '27.200'
+    text: Refrigerating technology
+  - code: 71.100.45
+    text: Refrigerants and antifreezes
+  structuredidentifier:
+  - project_number:
+      content: 25/30492496 DC

@@ -1,0 +1,60 @@
+---
+id: SAEAIR5386A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose and Hose Assembly Selection, Installation, Inspection and Maintenance
+    Guidelines, Listing of (STABILIZED Feb 2022)
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose and Hose Assembly Selection, Installation, Inspection and Maintenance
+    Guidelines, Listing of (STABILIZED Feb 2022)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-and-hose-assembly-selection-installation-inspection-and-maintenance-guidelines-listing-of-stabilized-feb-2022
+docidentifier:
+- content: SAE AIR 5386A:2022
+  type: BSI
+  primary: true
+docnumber: '5386'
+date:
+- type: published
+  from: '2022-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AIR 5386A

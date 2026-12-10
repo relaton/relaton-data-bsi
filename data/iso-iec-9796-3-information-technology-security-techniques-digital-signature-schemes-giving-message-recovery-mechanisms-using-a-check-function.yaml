@@ -1,0 +1,68 @@
+---
+id: ISOIEC979632000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 9796-3 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital signature schemes giving message recovery -- Mechanisms using a
+    check-function
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/IEC 9796-3 Information technology - Security techniques - Digital signature
+    schemes giving message recovery - Mechanisms using a check-function
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-9796-3-information-technology-security-techniques-digital-signature-schemes-giving-message-recovery-mechanisms-using-a-check-function
+docidentifier:
+- content: ISO/IEC 9796-3:2000
+  type: BSI
+  primary: true
+docnumber: '9796'
+date:
+- type: published
+  from: '2000-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO/IEC 9796-3

@@ -1,0 +1,80 @@
+---
+id: BSEN502894142003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication cables. Specifications for test methods. Environmental test
+    methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lightning
+  type: title-main
+- language: en
+  script: Latn
+  content: Communication cables. Specifications for test methods. Environmental test
+    methods - Lightning
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/communication-cables-specifications-for-test-methods-environmental-test-methods-lightning
+docidentifier:
+- content: BS EN 50289-4-14:2003
+  type: BSI
+  primary: true
+docnumber: '50289'
+date:
+- type: published
+  from: '2003-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN 50289-4-14

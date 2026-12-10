@@ -1,0 +1,57 @@
+---
+id: ASTMA110219
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Sintered Samarium Cobalt (SmCo) Permanent Magnets
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Sintered Samarium Cobalt (SmCo) Permanent Magnets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-sintered-samarium-cobalt-smco-permanent-magnets
+docidentifier:
+- content: ASTM A1102 - 19
+  type: BSI
+  primary: true
+docnumber: '1102'
+date:
+- type: published
+  from: '2019-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+  - project_number:
+      content: ASTM A1102 - 19

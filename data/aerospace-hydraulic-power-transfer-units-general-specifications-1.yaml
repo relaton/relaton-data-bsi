@@ -1,0 +1,58 @@
+---
+id: ISO220892009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Hydraulic power transfer units. General specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Hydraulic power transfer units. General specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-hydraulic-power-transfer-units-general-specifications-1
+docidentifier:
+- content: ISO 22089:2009
+  type: BSI
+  primary: true
+docnumber: '22089'
+date:
+- type: published
+  from: '2009-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 22089

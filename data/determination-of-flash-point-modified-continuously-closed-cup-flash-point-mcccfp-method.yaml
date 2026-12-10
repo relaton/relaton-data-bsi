@@ -1,0 +1,64 @@
+---
+id: ISO249662026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of flash point. Modified continuously closed cup flash point
+    (MCCCFP) method
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of flash point. Modified continuously closed cup flash point
+    (MCCCFP) method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-flash-point-modified-continuously-closed-cup-flash-point-mcccfp-method
+docidentifier:
+- content: ISO 24966:2026
+  type: BSI
+  primary: true
+docnumber: '24966'
+date:
+- type: published
+  from: '2026-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  - code: 75.160.20
+    text: Liquid fuels
+  - code: 75.160.40
+    text: Biofuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 24966

@@ -1,0 +1,60 @@
+---
+id: ISO53512010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pulps. Determination of limiting viscosity number in cupriethylenediamine
+    (CED) solution
+  type: title-main
+- language: en
+  script: Latn
+  content: Pulps. Determination of limiting viscosity number in cupriethylenediamine
+    (CED) solution
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pulps-determination-of-limiting-viscosity-number-in-cupriethylenediamine-ced-solution
+docidentifier:
+- content: ISO 5351:2010
+  type: BSI
+  primary: true
+docnumber: '5351'
+date:
+- type: published
+  from: '2010-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 5351

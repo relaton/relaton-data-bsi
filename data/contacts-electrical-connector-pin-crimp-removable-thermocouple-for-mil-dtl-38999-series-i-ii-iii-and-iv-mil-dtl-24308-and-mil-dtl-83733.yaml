@@ -1,0 +1,60 @@
+---
+id: SAEAS3902987B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Contacts, Electrical Connector, Pin, Crimp Removable, Thermocouple (For
+    Mil-Dtl-38999 Series I, Ii, Iii, And Iv, Mil-Dtl-24308, And Mil-Dtl-83733)
+  type: title-main
+- language: en
+  script: Latn
+  content: Contacts, Electrical Connector, Pin, Crimp Removable, Thermocouple (For
+    Mil-Dtl-38999 Series I, Ii, Iii, And Iv, Mil-Dtl-24308, And Mil-Dtl-83733)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/contacts-electrical-connector-pin-crimp-removable-thermocouple-for-mil-dtl-38999-series-i-ii-iii-and-iv-mil-dtl-24308-and-mil-dtl-83733
+docidentifier:
+- content: SAE AS 39029/87B:2024
+  type: BSI
+  primary: true
+docnumber: '39029'
+date:
+- type: published
+  from: '2024-01-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 39029/87B

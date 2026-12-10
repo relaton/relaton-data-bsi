@@ -1,0 +1,63 @@
+---
+id: ISO836252016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Injection containers and accessories
+  type: title-intro
+- language: en
+  script: Latn
+  content: Freeze drying closures for injection vials
+  type: title-main
+- language: en
+  script: Latn
+  content: Injection containers and accessories - Freeze drying closures for injection
+    vials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/injection-containers-and-accessories-freeze-drying-closures-for-injection-vials-2
+docidentifier:
+- content: ISO 8362-5:2016
+  type: BSI
+  primary: true
+docnumber: '8362'
+date:
+- type: published
+  from: '2016-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 8362-5

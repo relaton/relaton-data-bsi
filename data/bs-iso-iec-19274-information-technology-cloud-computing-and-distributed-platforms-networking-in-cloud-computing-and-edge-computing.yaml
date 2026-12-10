@@ -1,0 +1,82 @@
+---
+id: 2630548002DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO/IEC 19274 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cloud computing and distributed platforms
+  type: title-main
+- language: en
+  script: Latn
+  content: Networking in cloud computing and edge computing
+  type: title-part
+- language: en
+  script: Latn
+  content: BS ISO/IEC 19274 Information technology — Cloud computing and distributed
+    platforms — Networking in cloud computing and edge computing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-iec-19274-information-technology-cloud-computing-and-distributed-platforms-networking-in-cloud-computing-and-edge-computing
+docidentifier:
+- content: 26/30548002 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.210'
+    text: Cloud computing
+  structuredidentifier:
+  - project_number:
+      content: 26/30548002 DC

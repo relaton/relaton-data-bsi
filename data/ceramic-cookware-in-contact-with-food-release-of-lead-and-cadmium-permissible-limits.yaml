@@ -1,0 +1,69 @@
+---
+id: ISO839121986
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ceramic cookware in contact with food. Release of lead and cadmium
+  type: title-intro
+- language: en
+  script: Latn
+  content: Permissible limits
+  type: title-main
+- language: en
+  script: Latn
+  content: Ceramic cookware in contact with food. Release of lead and cadmium - Permissible
+    limits
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ceramic-cookware-in-contact-with-food-release-of-lead-and-cadmium-permissible-limits
+docidentifier:
+- content: ISO 8391-2:1986
+  type: BSI
+  primary: true
+docnumber: '8391'
+date:
+- type: published
+  from: '1986-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.250'
+    text: Materials and articles in contact with foodstuffs
+  - code: 81.060.20
+    text: Ceramic products
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 97.040.60
+    text: Cookware, cutlery and flatware
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: ISO 8391-2

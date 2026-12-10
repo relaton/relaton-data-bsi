@@ -1,0 +1,64 @@
+---
+id: ISO1194022007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation. Transliteration of Thai characters into
+    Latin characters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Simplified transcription of Thai language
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation. Transliteration of Thai characters into
+    Latin characters - Simplified transcription of Thai language
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-documentation-transliteration-of-thai-characters-into-latin-characters-simplified-transcription-of-thai-language
+docidentifier:
+- content: ISO 11940-2:2007
+  type: BSI
+  primary: true
+docnumber: '11940'
+date:
+- type: published
+  from: '2007-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.10
+    text: Writing and transliteration
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 11940-2

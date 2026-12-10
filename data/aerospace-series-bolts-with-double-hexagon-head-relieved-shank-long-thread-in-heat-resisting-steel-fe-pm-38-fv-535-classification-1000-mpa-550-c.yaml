@@ -1,0 +1,78 @@
+---
+id: BSEN33232009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Aerospace series. Bolts with double hexagon head, relieved shank, long
+    thread, in heat resisting steel FE-PM 38 (FV 535). Classification: 1000 MPa/550
+    °C'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Aerospace series. Bolts with double hexagon head, relieved shank, long
+    thread, in heat resisting steel FE-PM 38 (FV 535). Classification: 1000 MPa/550
+    °C'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-bolts-with-double-hexagon-head-relieved-shank-long-thread-in-heat-resisting-steel-fe-pm-38-fv-535-classification-1000-mpa-550-c
+docidentifier:
+- content: BS EN 3323:2009
+  type: BSI
+  primary: true
+docnumber: '3323'
+date:
+- type: published
+  from: '2009-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: BS EN 3323

@@ -1,0 +1,69 @@
+---
+id: SAEJ1113132015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic Compatibility Measurement Procedure For Vehicle Components
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 13: Immunity To Electrostatic Discharge'
+  type: title-main
+- language: en
+  script: Latn
+  content: Immunity to Electrostatic Discharge
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic Compatibility Measurement Procedure For Vehicle Components
+    - Part 13: Immunity To Electrostatic Discharge - Immunity to Electrostatic Discharge'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electromagnetic-compatibility-measurement-procedure-for-vehicle-components-part-13-immunity-to-electrostatic-discharge-immunity-to-electrostatic-discharge
+docidentifier:
+- content: SAE J1113/13:2015
+  type: BSI
+  primary: true
+docnumber: '1113'
+date:
+- type: published
+  from: '2015-02-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE J1113/13

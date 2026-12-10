@@ -1,0 +1,63 @@
+---
+id: ISOTS2171932021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection. Personalization of on-board equipment (OBE)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Using integrated circuit(s) cards
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection. Personalization of on-board equipment (OBE)
+    - Using integrated circuit(s) cards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electronic-fee-collection-personalization-of-on-board-equipment-obe-using-integrated-circuits-cards-1
+docidentifier:
+- content: ISO/TS 21719-3:2021
+  type: BSI
+  primary: true
+docnumber: '21719'
+date:
+- type: published
+  from: '2021-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/TS 21719-3

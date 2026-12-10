@@ -1,0 +1,81 @@
+---
+id: 2430489389DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 62841-4-3. AMD 1. Electric motor-operated hand-held tools, transportable
+    tools and lawn and garden machinery. Safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 4-3. Particular requirements for pedestrian controlled walk-behind
+    lawnmowers
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 62841-4-3. AMD 1. Electric motor-operated hand-held tools, transportable
+    tools and lawn and garden machinery. Safety - Part 4-3. Particular requirements
+    for pedestrian controlled walk-behind lawnmowers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-62841-4-3-amd-1-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-4-3-particular-requirements-for-pedestrian-controlled-walk-behind-lawnmowers
+docidentifier:
+- content: 24/30489389 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-03-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.70
+    text: Horticultural equipment
+  structuredidentifier:
+  - project_number:
+      content: 24/30489389 DC

@@ -1,0 +1,64 @@
+---
+id: ISOTS240642023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Document management. Portable Document Format. 3D data streams conforming
+    to the ISO 10303:242 (STEP AP242) specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Document management. Portable Document Format. 3D data streams conforming
+    to the ISO 10303:242 (STEP AP242) specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/document-management-portable-document-format-3d-data-streams-conforming-to-the-iso-10303-242-step-ap242-specification
+docidentifier:
+- content: ISO/TS 24064:2023
+  type: BSI
+  primary: true
+docnumber: '24064'
+date:
+- type: published
+  from: '2023-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/TS 24064

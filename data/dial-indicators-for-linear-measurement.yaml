@@ -1,0 +1,57 @@
+---
+id: ASMEB89110M2001R2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dial Indicators (for Linear Measurement)
+  type: title-main
+- language: en
+  script: Latn
+  content: Dial Indicators (for Linear Measurement)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dial-indicators-for-linear-measurement
+docidentifier:
+- content: ASME B89.1.10M-2001 (R2021)
+  type: BSI
+  primary: true
+docnumber: '89'
+date:
+- type: published
+  from: '2002-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B89.1.10M-2001 (R2021)

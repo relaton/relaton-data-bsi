@@ -1,0 +1,63 @@
+---
+id: ISOIEC1444322010Amd22012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification cards. Contactless integrated circuit cards. Proximity cards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radio frequency power and signal interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification cards. Contactless integrated circuit cards. Proximity cards
+    - Radio frequency power and signal interface
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/identification-cards-contactless-integrated-circuit-cards-proximity-cards-radio-frequency-power-and-signal-interface-3
+docidentifier:
+- content: ISO/IEC 14443-2:2010/Amd 2:2012
+  type: BSI
+  primary: true
+docnumber: '14443'
+date:
+- type: published
+  from: '2012-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: 2010/Amd 2
+      content: ISO/IEC 14443-2

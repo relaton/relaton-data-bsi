@@ -1,0 +1,64 @@
+---
+id: ISOTS220032013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Food safety management systems. Requirements for bodies providing audit
+    and certification of food safety management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Food safety management systems. Requirements for bodies providing audit
+    and certification of food safety management systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/food-safety-management-systems-requirements-for-bodies-providing-audit-and-certification-of-food-safety-management-systems-1
+docidentifier:
+- content: ISO/TS 22003:2013
+  type: BSI
+  primary: true
+docnumber: '22003'
+date:
+- type: published
+  from: '2013-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  - code: '67.020'
+    text: Processes in the food industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO/TS 22003

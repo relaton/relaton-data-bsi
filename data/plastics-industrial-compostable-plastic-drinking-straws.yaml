@@ -1,0 +1,60 @@
+---
+id: ISO54242022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Industrial compostable plastic drinking straws
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Industrial compostable plastic drinking straws
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-industrial-compostable-plastic-drinking-straws
+docidentifier:
+- content: ISO 5424:2022
+  type: BSI
+  primary: true
+docnumber: '5424'
+date:
+- type: published
+  from: '2022-07-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.250'
+    text: Materials and articles in contact with foodstuffs
+  - code: 83.140.99
+    text: Other rubber and plastics products
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 5424

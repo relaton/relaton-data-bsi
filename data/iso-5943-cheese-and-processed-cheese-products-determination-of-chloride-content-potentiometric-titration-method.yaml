@@ -1,0 +1,67 @@
+---
+id: ISO59432006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 5943 Cheese and processed cheese products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of chloride content
+  type: title-main
+- language: en
+  script: Latn
+  content: Potentiometric titration method
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 5943 Cheese and processed cheese products - Determination of chloride
+    content - Potentiometric titration method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-5943-cheese-and-processed-cheese-products-determination-of-chloride-content-potentiometric-titration-method
+docidentifier:
+- content: ISO 5943:2006
+  type: BSI
+  primary: true
+docnumber: '5943'
+date:
+- type: published
+  from: '2006-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.30
+    text: Cheese
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 5943

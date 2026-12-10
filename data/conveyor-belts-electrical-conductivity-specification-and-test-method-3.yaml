@@ -1,0 +1,60 @@
+---
+id: ISO2842025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Conveyor belts. Electrical conductivity. Specification and test method
+  type: title-main
+- language: en
+  script: Latn
+  content: Conveyor belts. Electrical conductivity. Specification and test method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/conveyor-belts-electrical-conductivity-specification-and-test-method-3
+docidentifier:
+- content: ISO 284:2025
+  type: BSI
+  primary: true
+docnumber: '284'
+date:
+- type: published
+  from: '2025-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.040.10
+    text: Conveyors
+  - code: 53.040.20
+    text: Components for conveyors
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 284

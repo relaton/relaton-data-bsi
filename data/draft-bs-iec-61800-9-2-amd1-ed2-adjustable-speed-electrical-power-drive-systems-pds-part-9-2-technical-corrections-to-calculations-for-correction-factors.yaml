@@ -1,0 +1,86 @@
+---
+id: 2530509712DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS IEC 61800-9-2/AMD1 ED2 Adjustable speed electrical power drive
+    systems (PDS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 9-2: Technical corrections to calculations for correction factors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Draft BS IEC 61800-9-2/AMD1 ED2 Adjustable speed electrical power drive
+    systems (PDS) - Part 9-2: Technical corrections to calculations for correction
+    factors'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-iec-61800-9-2-amd1-ed2-adjustable-speed-electrical-power-drive-systems-pds-part-9-2-technical-corrections-to-calculations-for-correction-factors
+docidentifier:
+- content: 25/30509712 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-02-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.130.01
+    text: Switchgear and controlgear in general
+  - code: 29.160.30
+    text: Motors
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - project_number:
+      content: 25/30509712 DC

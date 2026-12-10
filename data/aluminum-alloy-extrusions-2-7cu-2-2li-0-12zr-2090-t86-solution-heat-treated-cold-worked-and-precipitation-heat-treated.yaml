@@ -1,0 +1,68 @@
+---
+id: SAEAMS4232E2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy Extrusions 2.7Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.2Li
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.12Zr (2090-T86) Solution Heat Treated, Cold Worked, And Precipitation
+    Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy Extrusions 2.7Cu - 2.2Li - 0.12Zr (2090-T86) Solution Heat
+    Treated, Cold Worked, And Precipitation Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-extrusions-2-7cu-2-2li-0-12zr-2090-t86-solution-heat-treated-cold-worked-and-precipitation-heat-treated
+docidentifier:
+- content: SAE AMS 4232E:2024
+  type: BSI
+  primary: true
+docnumber: '4232'
+date:
+- type: published
+  from: '2024-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4232E

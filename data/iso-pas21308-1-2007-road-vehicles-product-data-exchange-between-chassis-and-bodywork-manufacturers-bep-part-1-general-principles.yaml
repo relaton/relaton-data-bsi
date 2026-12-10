@@ -1,0 +1,64 @@
+---
+id: ISOPAS2130812007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/PAS21308-1 : 2007 Road vehicles. Product data exchange between chassis
+    and bodywork manufacturers (BEP)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: General principles'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/PAS21308-1 : 2007 Road vehicles. Product data exchange between chassis
+    and bodywork manufacturers (BEP) - Part 1: General principles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-pas21308-1-2007-road-vehicles-product-data-exchange-between-chassis-and-bodywork-manufacturers-bep-part-1-general-principles
+docidentifier:
+- content: ISO/PAS 21308-1:2007
+  type: BSI
+  primary: true
+docnumber: '21308'
+date:
+- type: published
+  from: '2007-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.080.01
+    text: Commercial vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/PAS 21308-1

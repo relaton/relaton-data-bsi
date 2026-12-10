@@ -1,0 +1,71 @@
+---
+id: ISOTR1481311999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14813-1 Transport Information and Control Systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: TICS Reference Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 1:TICS Fundamental Services
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 14813-1 Transport Information and Control Systems - TICS Reference
+    Architecture - Part 1:TICS Fundamental Services
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14813-1-transport-information-and-control-systems-tics-reference-architecture-part-1-tics-fundamental-services
+docidentifier:
+- content: ISO/TR 14813-1:1999
+  type: BSI
+  primary: true
+docnumber: '14813'
+date:
+- type: published
+  from: '1999-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/TR 14813-1

@@ -1,0 +1,58 @@
+---
+id: SAEJ445_2022052022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic Shot And Grit Mechanical Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic Shot And Grit Mechanical Testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/metallic-shot-and-grit-mechanical-testing
+docidentifier:
+- content: SAE J445_202205:2022
+  type: BSI
+  primary: true
+docnumber: '445'
+date:
+- type: published
+  from: '1984-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.10
+    text: Surface preparation
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J445_202205

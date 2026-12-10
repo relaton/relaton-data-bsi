@@ -1,0 +1,78 @@
+---
+id: BSISO421162025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Furniture. Tests for surface finishes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Assessment of resistance to scratching
+  type: title-main
+- language: en
+  script: Latn
+  content: Furniture. Tests for surface finishes - Assessment of resistance to scratching
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/furniture-tests-for-surface-finishes-assessment-of-resistance-to-scratching
+docidentifier:
+- content: BS ISO 4211-6:2025
+  type: BSI
+  primary: true
+docnumber: '4211'
+date:
+- type: published
+  from: '2025-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: BS ISO 4211-6

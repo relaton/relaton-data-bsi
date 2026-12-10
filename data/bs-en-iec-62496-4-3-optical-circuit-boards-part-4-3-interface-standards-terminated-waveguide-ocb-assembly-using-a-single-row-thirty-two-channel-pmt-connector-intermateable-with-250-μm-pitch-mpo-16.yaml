@@ -1,0 +1,85 @@
+---
+id: 2330481610DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 62496-4-3. Optical circuit boards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 4-3. Interface standards. Terminated waveguide OCB assembly using
+    a single-row thirty-two-channel PMT connector intermateable with 250 μm pitch
+    MPO 16
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 62496-4-3. Optical circuit boards - Part 4-3. Interface standards.
+    Terminated waveguide OCB assembly using a single-row thirty-two-channel PMT connector
+    intermateable with 250 μm pitch MPO 16
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-62496-4-3-optical-circuit-boards-part-4-3-interface-standards-terminated-waveguide-ocb-assembly-using-a-single-row-thirty-two-channel-pmt-connector-intermateable-with-250-μm-pitch-mpo-16
+docidentifier:
+- content: 23/30481610 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-10-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.180.01
+    text: Optics and optical measurements in general
+  - code: 17.180.99
+    text: Other standards related to optics and optical measurements
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - project_number:
+      content: 23/30481610 DC

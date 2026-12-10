@@ -1,0 +1,76 @@
+---
+id: BSEN127132000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Screw cap closure systems for plastics containers with a nominal capacity
+    of 20 L to 60 L
+  type: title-main
+- language: en
+  script: Latn
+  content: Screw cap closure systems for plastics containers with a nominal capacity
+    of 20 L to 60 L
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/screw-cap-closure-systems-for-plastics-containers-with-a-nominal-capacity-of-20-l-to-60-l
+docidentifier:
+- content: BS EN 12713:2000
+  type: BSI
+  primary: true
+docnumber: '12713'
+date:
+- type: published
+  from: '2000-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.140'
+    text: Barrels. Drums. Canisters
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS EN 12713

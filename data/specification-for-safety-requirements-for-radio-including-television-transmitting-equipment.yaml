@@ -1,0 +1,76 @@
+---
+id: BS31921979
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for safety requirements for radio (including television)
+    transmitting equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for safety requirements for radio (including television)
+    transmitting equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-safety-requirements-for-radio-including-television-transmitting-equipment
+docidentifier:
+- content: BS 3192:1979
+  type: BSI
+  primary: true
+docnumber: '3192'
+date:
+- type: published
+  from: '1979-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1979'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1979'
+      content: BS 3192

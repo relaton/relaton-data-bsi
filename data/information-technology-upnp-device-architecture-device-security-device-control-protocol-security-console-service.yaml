@@ -1,0 +1,63 @@
+---
+id: ISOIEC2934113112008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. UPnP Device Architecture
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device Security Device Control Protocol. Security Console Service
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. UPnP Device Architecture - Device Security Device
+    Control Protocol. Security Console Service
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-upnp-device-architecture-device-security-device-control-protocol-security-console-service
+docidentifier:
+- content: ISO/IEC 29341-13-11:2008
+  type: BSI
+  primary: true
+docnumber: '29341'
+date:
+- type: published
+  from: '2008-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/IEC 29341-13-11

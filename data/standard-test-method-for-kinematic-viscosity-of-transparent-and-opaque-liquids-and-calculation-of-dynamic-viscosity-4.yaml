@@ -1,0 +1,61 @@
+---
+id: ASTMD44524
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Kinematic Viscosity of Transparent and Opaque
+    Liquids (and Calculation of Dynamic Viscosity)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Kinematic Viscosity of Transparent and Opaque
+    Liquids (and Calculation of Dynamic Viscosity)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-kinematic-viscosity-of-transparent-and-opaque-liquids-and-calculation-of-dynamic-viscosity-4
+docidentifier:
+- content: ASTM D445 - 24
+  type: BSI
+  primary: true
+docnumber: '445'
+date:
+- type: published
+  from: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.060'
+    text: Measurement of volume, mass, density, viscosity
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM D445 - 24

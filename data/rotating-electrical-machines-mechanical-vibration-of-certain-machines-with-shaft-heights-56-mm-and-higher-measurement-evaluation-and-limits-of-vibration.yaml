@@ -1,0 +1,82 @@
+---
+id: BSEN60034141998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical vibration of certain machines with shaft heights 56 mm and higher.
+    Measurement, evaluation and limits of vibration
+  type: title-main
+- language: en
+  script: Latn
+  content: Rotating electrical machines - Mechanical vibration of certain machines
+    with shaft heights 56 mm and higher. Measurement, evaluation and limits of vibration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rotating-electrical-machines-mechanical-vibration-of-certain-machines-with-shaft-heights-56-mm-and-higher-measurement-evaluation-and-limits-of-vibration
+docidentifier:
+- content: BS EN 60034-14:1998
+  type: BSI
+  primary: true
+docnumber: '60034'
+date:
+- type: published
+  from: '1998-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS EN 60034-14

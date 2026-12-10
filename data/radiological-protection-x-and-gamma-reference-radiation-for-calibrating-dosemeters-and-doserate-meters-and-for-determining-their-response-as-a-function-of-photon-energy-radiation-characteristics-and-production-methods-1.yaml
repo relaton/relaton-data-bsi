@@ -1,0 +1,66 @@
+---
+id: ISO403712019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiological protection. X and gamma reference radiation for calibrating
+    dosemeters and doserate meters and for determining their response as a function
+    of photon energy
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radiation characteristics and production methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiological protection. X and gamma reference radiation for calibrating
+    dosemeters and doserate meters and for determining their response as a function
+    of photon energy - Radiation characteristics and production methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radiological-protection-x-and-gamma-reference-radiation-for-calibrating-dosemeters-and-doserate-meters-and-for-determining-their-response-as-a-function-of-photon-energy-radiation-characteristics-and-production-methods-1
+docidentifier:
+- content: ISO 4037-1:2019
+  type: BSI
+  primary: true
+docnumber: '4037'
+date:
+- type: published
+  from: '2019-01-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 4037-1

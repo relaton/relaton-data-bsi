@@ -1,0 +1,80 @@
+---
+id: PDCENTS159682010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of extractable perfluorooctanesulphonate (PFOS) in coated
+    and impregnated solid articles, liquids and fire fighting foams. Method for sampling,
+    extraction and analysis by LCqMS or LC-tandem/MS
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of extractable perfluorooctanesulphonate (PFOS) in coated
+    and impregnated solid articles, liquids and fire fighting foams. Method for sampling,
+    extraction and analysis by LCqMS or LC-tandem/MS
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-extractable-perfluorooctanesulphonate-pfos-in-coated-and-impregnated-solid-articles-liquids-and-fire-fighting-foams-method-for-sampling-extraction-and-analysis-by-lcqms-or-lc-tandem-ms
+docidentifier:
+- content: PD CEN/TS 15968:2010
+  type: BSI
+  primary: true
+docnumber: '15968'
+date:
+- type: published
+  from: '2014-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 71.040.50
+    text: Physicochemical methods of analysis
+  - code: 71.080.20
+    text: Halogenated hydrocarbons
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: PD CEN/TS 15968

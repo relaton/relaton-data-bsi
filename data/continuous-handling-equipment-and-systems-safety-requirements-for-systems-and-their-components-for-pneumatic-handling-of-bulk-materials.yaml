@@ -1,0 +1,76 @@
+---
+id: BSEN7412000A12010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Continuous handling equipment and systems. Safety requirements for systems
+    and their components for pneumatic handling of bulk materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Continuous handling equipment and systems. Safety requirements for systems
+    and their components for pneumatic handling of bulk materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/continuous-handling-equipment-and-systems-safety-requirements-for-systems-and-their-components-for-pneumatic-handling-of-bulk-materials
+docidentifier:
+- content: BS EN 741:2000+A1:2010
+  type: BSI
+  primary: true
+docnumber: '741'
+date:
+- type: published
+  from: '2000-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.040.30
+    text: Pneumatic transport and its components
+  structuredidentifier:
+  - project_number:
+      origyr: 2000+A1
+      content: BS EN 741

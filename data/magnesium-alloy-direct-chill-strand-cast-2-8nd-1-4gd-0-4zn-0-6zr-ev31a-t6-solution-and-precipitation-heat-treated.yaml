@@ -1,0 +1,63 @@
+---
+id: SAEAMS44312019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnesium Alloy, Direct Chill Strand Cast, 2.8Nd. 1.4Gd. 0.4Zn. 0.6Zr (EV31A
+  type: title-intro
+- language: en
+  script: Latn
+  content: T6), Solution and Precipitation Heat Treated
+  type: title-main
+- language: en
+  script: Latn
+  content: Magnesium Alloy, Direct Chill Strand Cast, 2.8Nd. 1.4Gd. 0.4Zn. 0.6Zr (EV31A
+    - T6), Solution and Precipitation Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/magnesium-alloy-direct-chill-strand-cast-2-8nd-1-4gd-0-4zn-0-6zr-ev31a-t6-solution-and-precipitation-heat-treated
+docidentifier:
+- content: SAE AMS4431:2019
+  type: BSI
+  primary: true
+docnumber: '4431'
+date:
+- type: published
+  from: '2019-05-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.20
+    text: Magnesium and magnesium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS4431

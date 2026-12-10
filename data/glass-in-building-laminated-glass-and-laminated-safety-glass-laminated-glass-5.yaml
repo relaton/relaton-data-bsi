@@ -1,0 +1,63 @@
+---
+id: ISO1254332011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glass in building. Laminated glass and laminated safety glass
+  type: title-intro
+- language: en
+  script: Latn
+  content: Laminated glass
+  type: title-main
+- language: en
+  script: Latn
+  content: Glass in building. Laminated glass and laminated safety glass - Laminated
+    glass
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glass-in-building-laminated-glass-and-laminated-safety-glass-laminated-glass-5
+docidentifier:
+- content: ISO 12543-3:2011
+  type: BSI
+  primary: true
+docnumber: '12543'
+date:
+- type: published
+  from: '2011-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.040.20
+    text: Glass in building
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 12543-3

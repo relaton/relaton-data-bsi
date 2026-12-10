@@ -1,0 +1,68 @@
+---
+id: ISO670712020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Buildings and civil engineering works. Vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: General terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Buildings and civil engineering works. Vocabulary - General terms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/buildings-and-civil-engineering-works-vocabulary-general-terms-5
+docidentifier:
+- content: ISO 6707-1:2020
+  type: BSI
+  primary: true
+docnumber: '6707'
+date:
+- type: published
+  from: '2020-08-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.91
+    text: Construction materials and building (Vocabularies)
+  - code: 01.040.93
+    text: Civil engineering (Vocabularies)
+  - code: 91.010.01
+    text: Construction industry in general
+  - code: '93.010'
+    text: Civil engineering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 6707-1

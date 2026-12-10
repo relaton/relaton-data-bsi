@@ -1,0 +1,71 @@
+---
+id: ISO909322002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9093-2 : 2002 Small craft'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Seacocks and through-hull fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Non-metallic'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO9093-2 : 2002 Small craft - Seacocks and through-hull fittings - Part
+    2: Non-metallic'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9093-2-2002-small-craft-seacocks-and-through-hull-fittings-part-2-non-metallic
+docidentifier:
+- content: ISO 9093-2:2002
+  type: BSI
+  primary: true
+docnumber: '9093'
+date:
+- type: published
+  from: '2002-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '47.080'
+    text: Small craft
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 9093-2

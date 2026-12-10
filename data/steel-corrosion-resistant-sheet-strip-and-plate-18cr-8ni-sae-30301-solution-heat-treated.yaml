@@ -1,0 +1,60 @@
+---
+id: SAEAMS5901D2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion-Resistant, Sheet, Strip, and Plate 18Cr. 8Ni (SAE 30301)
+    Solution Heat Treated
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel, Corrosion-Resistant, Sheet, Strip, and Plate 18Cr. 8Ni (SAE 30301)
+    Solution Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-resistant-sheet-strip-and-plate-18cr-8ni-sae-30301-solution-heat-treated
+docidentifier:
+- content: SAE AMS 5901D:2022
+  type: BSI
+  primary: true
+docnumber: '5901'
+date:
+- type: published
+  from: '2022-03-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 5901D

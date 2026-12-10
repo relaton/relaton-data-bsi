@@ -1,0 +1,63 @@
+---
+id: ISO200612022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber latex, synthetic. Determination of mechanical stability.
+  type: title-intro
+- language: en
+  script: Latn
+  content: High-speed method
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber latex, synthetic. Determination of mechanical stability. - High-speed
+    method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-latex-synthetic-determination-of-mechanical-stability-high-speed-method-2
+docidentifier:
+- content: ISO 2006-1:2022
+  type: BSI
+  primary: true
+docnumber: '2006'
+date:
+- type: published
+  from: '2022-08-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.10
+    text: Latex and raw rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 2006-1

@@ -1,0 +1,59 @@
+---
+id: ASTMF370225
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Additive Manufacturing (AM). Metallic Powder Feedstock.
+    Assessing the Effect of Moisture
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Additive Manufacturing (AM). Metallic Powder Feedstock.
+    Assessing the Effect of Moisture
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-additive-manufacturing-am-metallic-powder-feedstock-assessing-the-effect-of-moisture
+docidentifier:
+- content: ASTM F3702 - 25
+  type: BSI
+  primary: true
+docnumber: '3702'
+date:
+- type: published
+  from: '2025-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3702 - 25

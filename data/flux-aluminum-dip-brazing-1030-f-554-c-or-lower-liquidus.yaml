@@ -1,0 +1,60 @@
+---
+id: SAEAMS3415E2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flux, Aluminum Dip Brazing 1030 °F (554 °C) Or Lower Liquidus
+  type: title-main
+- language: en
+  script: Latn
+  content: Flux, Aluminum Dip Brazing 1030 °F (554 °C) Or Lower Liquidus
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/flux-aluminum-dip-brazing-1030-f-554-c-or-lower-liquidus
+docidentifier:
+- content: SAE AMS 3415E:2021
+  type: BSI
+  primary: true
+docnumber: '3415'
+date:
+- type: published
+  from: '2021-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 3415E

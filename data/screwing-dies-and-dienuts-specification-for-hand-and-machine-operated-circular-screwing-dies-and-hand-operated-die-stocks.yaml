@@ -1,0 +1,80 @@
+---
+id: BS112711990
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Screwing dies and dienuts
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for hand- and machine-operated circular screwing dies and
+    hand-operated die stocks
+  type: title-main
+- language: en
+  script: Latn
+  content: Screwing dies and dienuts - Specification for hand- and machine-operated
+    circular screwing dies and hand-operated die stocks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/screwing-dies-and-dienuts-specification-for-hand-and-machine-operated-circular-screwing-dies-and-hand-operated-die-stocks
+docidentifier:
+- content: BS 1127-1:1990
+  type: BSI
+  primary: true
+docnumber: '1127'
+date:
+- type: published
+  from: '1990-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.100.50
+    text: Taps and threading dies
+  structuredidentifier:
+  - project_number:
+      origyr: '1990'
+      content: BS 1127-1

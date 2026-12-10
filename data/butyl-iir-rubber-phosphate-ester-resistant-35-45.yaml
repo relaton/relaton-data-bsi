@@ -1,0 +1,62 @@
+---
+id: SAEAMS3237G2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Butyl (Iir) Rubber Phosphate Ester Resistant 35
+  type: title-intro
+- language: en
+  script: Latn
+  content: '45'
+  type: title-main
+- language: en
+  script: Latn
+  content: Butyl (Iir) Rubber Phosphate Ester Resistant 35 - 45
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/butyl-iir-rubber-phosphate-ester-resistant-35-45
+docidentifier:
+- content: SAE AMS 3237G:2018
+  type: BSI
+  primary: true
+docnumber: '3237'
+date:
+- type: published
+  from: '2018-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 3237G

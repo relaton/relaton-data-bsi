@@ -1,0 +1,58 @@
+---
+id: CWA136781999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for naming in the directory
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for naming in the directory
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-for-naming-in-the-directory
+docidentifier:
+- content: CWA 13678:1999
+  type: BSI
+  primary: true
+docnumber: '13678'
+date:
+- type: published
+  from: '1999-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: CWA 13678

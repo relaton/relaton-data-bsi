@@ -1,0 +1,67 @@
+---
+id: ISO28362004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO2836 : 2004 Graphic technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Prints and printing inks
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment of resistance to various agents
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO2836 : 2004 Graphic technology - Prints and printing inks - Assessment
+    of resistance to various agents'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso2836-2004-graphic-technology-prints-and-printing-inks-assessment-of-resistance-to-various-agents
+docidentifier:
+- content: ISO 2836:2004
+  type: BSI
+  primary: true
+docnumber: '2836'
+date:
+- type: published
+  from: '2004-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '87.080'
+    text: Inks. Printing inks
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 2836

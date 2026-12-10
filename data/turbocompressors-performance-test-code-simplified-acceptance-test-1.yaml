@@ -1,0 +1,58 @@
+---
+id: ISO187402016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Turbocompressors. Performance test code. Simplified acceptance test
+  type: title-main
+- language: en
+  script: Latn
+  content: Turbocompressors. Performance test code. Simplified acceptance test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/turbocompressors-performance-test-code-simplified-acceptance-test-1
+docidentifier:
+- content: ISO 18740:2016
+  type: BSI
+  primary: true
+docnumber: '18740'
+date:
+- type: published
+  from: '2016-07-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 18740

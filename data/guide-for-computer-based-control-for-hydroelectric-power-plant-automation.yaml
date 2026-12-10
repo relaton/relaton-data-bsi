@@ -1,0 +1,58 @@
+---
+id: IEC622702013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for computer-based control for hydroelectric power plant automation
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for computer-based control for hydroelectric power plant automation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guide-for-computer-based-control-for-hydroelectric-power-plant-automation
+docidentifier:
+- content: IEC 62270:2013
+  type: BSI
+  primary: true
+docnumber: '62270'
+date:
+- type: published
+  from: '2013-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: IEC 62270

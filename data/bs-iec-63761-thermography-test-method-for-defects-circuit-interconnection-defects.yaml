@@ -1,0 +1,75 @@
+---
+id: 2630568873DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS IEC 63761 Thermography test method for defects circuit interconnection
+    defects
+  type: title-main
+- language: en
+  script: Latn
+  content: BS IEC 63761 Thermography test method for defects circuit interconnection
+    defects
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iec-63761-thermography-test-method-for-defects-circuit-interconnection-defects
+docidentifier:
+- content: 26/30568873 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - project_number:
+      content: 26/30568873 DC

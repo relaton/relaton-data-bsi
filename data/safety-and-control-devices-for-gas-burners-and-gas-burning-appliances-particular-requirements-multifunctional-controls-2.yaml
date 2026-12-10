@@ -1,0 +1,64 @@
+---
+id: ISO2355182023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety and control devices for gas burners and gas-burning appliances.
+    Particular requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Multifunctional controls
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety and control devices for gas burners and gas-burning appliances.
+    Particular requirements - Multifunctional controls
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-and-control-devices-for-gas-burners-and-gas-burning-appliances-particular-requirements-multifunctional-controls-2
+docidentifier:
+- content: ISO 23551-8:2023
+  type: BSI
+  primary: true
+docnumber: '23551'
+date:
+- type: published
+  from: '2023-05-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.20
+    text: Gas fuel burners
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 23551-8

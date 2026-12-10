@@ -1,0 +1,63 @@
+---
+id: ISO156522003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15652 : 2003 EDTN 1 Small craft'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Remote steering systems for inboard mini jet boats
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15652 : 2003 EDTN 1 Small craft - Remote steering systems for inboard
+    mini jet boats'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15652-2003-edtn-1-small-craft-remote-steering-systems-for-inboard-mini-jet-boats
+docidentifier:
+- content: ISO 15652:2003
+  type: BSI
+  primary: true
+docnumber: '15652'
+date:
+- type: published
+  from: '2003-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 15652

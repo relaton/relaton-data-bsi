@@ -1,0 +1,59 @@
+---
+id: ASTMD526813
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Topsoil Used for Landscaping Purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Topsoil Used for Landscaping Purposes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-topsoil-used-for-landscaping-purposes
+docidentifier:
+- content: ASTM D5268 - 13
+  type: BSI
+  primary: true
+docnumber: '5268'
+date:
+- type: published
+  from: '2013-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.020.40
+    text: Landscaping and silviculture
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5268 - 13

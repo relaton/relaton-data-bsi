@@ -1,0 +1,60 @@
+---
+id: SAEAS817146B2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terminal Junction System, Terminal Junction Blocks, Sectional, Bussing
+    Modules, Feed Thru Type, Size 22, Series I
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminal Junction System, Terminal Junction Blocks, Sectional, Bussing
+    Modules, Feed Thru Type, Size 22, Series I
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/terminal-junction-system-terminal-junction-blocks-sectional-bussing-modules-feed-thru-type-size-22-series-i
+docidentifier:
+- content: SAE AS 81714/6B:2021
+  type: BSI
+  primary: true
+docnumber: '81714'
+date:
+- type: published
+  from: '2021-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 81714/6B

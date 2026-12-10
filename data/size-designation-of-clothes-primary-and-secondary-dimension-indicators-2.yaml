@@ -1,0 +1,62 @@
+---
+id: ISO855922017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Size designation of clothes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Primary and secondary dimension indicators
+  type: title-main
+- language: en
+  script: Latn
+  content: Size designation of clothes - Primary and secondary dimension indicators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/size-designation-of-clothes-primary-and-secondary-dimension-indicators-2
+docidentifier:
+- content: ISO 8559-2:2017
+  type: BSI
+  primary: true
+docnumber: '8559'
+date:
+- type: published
+  from: '2017-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 8559-2

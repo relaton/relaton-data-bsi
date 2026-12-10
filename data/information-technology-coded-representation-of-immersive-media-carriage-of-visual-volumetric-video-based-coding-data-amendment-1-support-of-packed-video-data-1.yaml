@@ -1,0 +1,65 @@
+---
+id: ISOIEC23090102022A12022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Coded representation of immersive media
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Carriage of visual volumetric video-based coding data. Amendment 1: Support
+    of packed video data'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Coded representation of immersive media - Carriage
+    of visual volumetric video-based coding data. Amendment 1: Support of packed video
+    data'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-coded-representation-of-immersive-media-carriage-of-visual-volumetric-video-based-coding-data-amendment-1-support-of-packed-video-data-1
+docidentifier:
+- content: ISO/IEC 23090-10:2022+A1:2022
+  type: BSI
+  primary: true
+docnumber: '23090'
+date:
+- type: published
+  from: '2022-11-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  structuredidentifier:
+  - project_number:
+      origyr: 2022+A1
+      content: ISO/IEC 23090-10

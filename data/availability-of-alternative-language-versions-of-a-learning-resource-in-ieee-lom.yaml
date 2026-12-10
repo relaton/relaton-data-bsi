@@ -1,0 +1,64 @@
+---
+id: CWA146452003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Availability of alternative language versions of a learning resource in
+    IEEE LOM
+  type: title-main
+- language: en
+  script: Latn
+  content: Availability of alternative language versions of a learning resource in
+    IEEE LOM
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/availability-of-alternative-language-versions-of-a-learning-resource-in-ieee-lom
+docidentifier:
+- content: CWA 14645:2003
+  type: BSI
+  primary: true
+docnumber: '14645'
+date:
+- type: published
+  from: '2003-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '03.180'
+    text: Education
+  - code: '35.060'
+    text: Languages used in information technology
+  - code: 35.240.90
+    text: IT applications in education
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: CWA 14645

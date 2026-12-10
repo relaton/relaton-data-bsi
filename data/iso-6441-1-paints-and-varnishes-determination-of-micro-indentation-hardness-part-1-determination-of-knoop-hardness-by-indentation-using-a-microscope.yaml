@@ -1,0 +1,67 @@
+---
+id: ISO644111999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 6441-1 Paints and varnishes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of micro-indentation hardness
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Determination of Knoop hardness by indentation using a microscope'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 6441-1 Paints and varnishes - Determination of micro-indentation hardness
+    - Part 1: Determination of Knoop hardness by indentation using a microscope'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-6441-1-paints-and-varnishes-determination-of-micro-indentation-hardness-part-1-determination-of-knoop-hardness-by-indentation-using-a-microscope
+docidentifier:
+- content: ISO 6441-1:1999
+  type: BSI
+  primary: true
+docnumber: '6441'
+date:
+- type: published
+  from: '1999-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 6441-1

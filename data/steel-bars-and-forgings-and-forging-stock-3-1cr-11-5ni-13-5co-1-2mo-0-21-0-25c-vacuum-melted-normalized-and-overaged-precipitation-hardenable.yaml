@@ -1,0 +1,68 @@
+---
+id: SAEAMS6532L2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Bars And Forgings, And Forging Stock 3.1Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 11.5Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 13.5Co -- 1.2Mo (0.21 -- 0.25C) Vacuum Melted, Normalized And Overaged
+    Precipitation Hardenable
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Bars And Forgings, And Forging Stock 3.1Cr - 11.5Ni - 13.5Co - 1.2Mo
+    (0.21 - 0.25C) Vacuum Melted, Normalized And Overaged Precipitation Hardenable
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-and-forgings-and-forging-stock-3-1cr-11-5ni-13-5co-1-2mo-0-21-0-25c-vacuum-melted-normalized-and-overaged-precipitation-hardenable
+docidentifier:
+- content: SAE AMS 6532L:2024
+  type: BSI
+  primary: true
+docnumber: '6532'
+date:
+- type: published
+  from: '2024-06-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 6532L

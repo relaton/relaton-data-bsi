@@ -1,0 +1,79 @@
+---
+id: BSENISO90162011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Destructive tests on welds in metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Impact tests. Test specimen location, notch orientation and examination
+  type: title-main
+- language: en
+  script: Latn
+  content: Destructive tests on welds in metallic materials - Impact tests. Test specimen
+    location, notch orientation and examination
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/destructive-tests-on-welds-in-metallic-materials-impact-tests-test-specimen-location-notch-orientation-and-examination-2
+docidentifier:
+- content: BS EN ISO 9016:2011
+  type: BSI
+  primary: true
+docnumber: '9016'
+date:
+- type: published
+  from: '2011-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: BS EN ISO 9016

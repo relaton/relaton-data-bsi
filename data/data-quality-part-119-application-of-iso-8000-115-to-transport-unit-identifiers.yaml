@@ -1,0 +1,63 @@
+---
+id: ISO80001192026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 119: Application of ISO 8000-115 to transport unit identifiers"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Data quality — - Part 119: Application of ISO 8000-115 to transport unit
+    identifiers'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/data-quality-part-119-application-of-iso-8000-115-to-transport-unit-identifiers
+docidentifier:
+- content: ISO 8000-119:2026
+  type: BSI
+  primary: true
+docnumber: '8000'
+date:
+- type: published
+  from: '2026-01-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 8000-119

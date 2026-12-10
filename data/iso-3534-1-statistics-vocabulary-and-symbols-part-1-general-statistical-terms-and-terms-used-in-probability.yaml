@@ -1,0 +1,70 @@
+---
+id: ISO353412006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 3534-1 Statistics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary and symbols
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 1: General statistical terms and terms used in probability"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 3534-1 Statistics - Vocabulary and symbols - - Part 1: General statistical
+    terms and terms used in probability'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-3534-1-statistics-vocabulary-and-symbols-part-1-general-statistical-terms-and-terms-used-in-probability
+docidentifier:
+- content: ISO 3534-1:2006
+  type: BSI
+  primary: true
+docnumber: '3534'
+date:
+- type: published
+  from: '2006-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.03
+    text: Services. Company organization, management and quality. Administration.
+      Transport. Sociology. (Vocabularies)
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 3534-1

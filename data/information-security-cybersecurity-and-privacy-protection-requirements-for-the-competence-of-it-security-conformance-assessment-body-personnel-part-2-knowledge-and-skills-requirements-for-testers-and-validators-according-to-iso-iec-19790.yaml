@@ -1,0 +1,66 @@
+---
+id: ISOIEC1989622026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection. Requirements
+    for the competence of IT security conformance assessment body personnel
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 2: Knowledge and skills requirements for testers and validators according to ISO/IEC 19790…"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information security, cybersecurity and privacy protection. Requirements
+    for the competence of IT security conformance assessment body personnel — - Part
+    2: Knowledge and skills requirements for testers and validators according to ISO/IEC
+    19790…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-security-cybersecurity-and-privacy-protection-requirements-for-the-competence-of-it-security-conformance-assessment-body-personnel-part-2-knowledge-and-skills-requirements-for-testers-and-validators-according-to-iso-iec-19790
+docidentifier:
+- content: ISO/IEC 19896-2:2026
+  type: BSI
+  primary: true
+docnumber: '19896'
+date:
+- type: published
+  from: '2026-01-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO/IEC 19896-2

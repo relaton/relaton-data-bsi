@@ -1,0 +1,60 @@
+---
+id: SAEAIR655212024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Inline Optical Power Monitoring, Network End-To-End Data Link Evaluation
+    System
+  type: title-main
+- language: en
+  script: Latn
+  content: Inline Optical Power Monitoring, Network End-To-End Data Link Evaluation
+    System
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/inline-optical-power-monitoring-network-end-to-end-data-link-evaluation-system
+docidentifier:
+- content: SAE AIR 6552/1:2024
+  type: BSI
+  primary: true
+docnumber: '6552'
+date:
+- type: published
+  from: '2024-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AIR 6552/1

@@ -1,0 +1,58 @@
+---
+id: SAEJ2211_2011112011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recommended Service Procedure For The Containment Of Hfc-134A (R-134A)
+  type: title-main
+- language: en
+  script: Latn
+  content: Recommended Service Procedure For The Containment Of Hfc-134A (R-134A)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/recommended-service-procedure-for-the-containment-of-hfc-134a-r-134a
+docidentifier:
+- content: SAE J2211_201111:2011
+  type: BSI
+  primary: true
+docnumber: '2211'
+date:
+- type: published
+  from: '2011-11-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J2211_201111

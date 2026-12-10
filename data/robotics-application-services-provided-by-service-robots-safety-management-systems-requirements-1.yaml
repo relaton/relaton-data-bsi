@@ -1,0 +1,64 @@
+---
+id: ISO311012023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Robotics. Application services provided by service robots. Safety management
+    systems requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Robotics. Application services provided by service robots. Safety management
+    systems requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/robotics-application-services-provided-by-service-robots-safety-management-systems-requirements-1
+docidentifier:
+- content: ISO 31101:2023
+  type: BSI
+  primary: true
+docnumber: '31101'
+date:
+- type: published
+  from: '2023-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.080.99
+    text: Other services
+  - code: 03.100.70
+    text: Management systems
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 31101

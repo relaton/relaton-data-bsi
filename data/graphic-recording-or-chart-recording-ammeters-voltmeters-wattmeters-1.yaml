@@ -1,0 +1,74 @@
+---
+id: BS901927
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphic (recording or chart--recording) ammeters, voltmeters, wattmeters.
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphic (recording or chart--recording) ammeters, voltmeters, wattmeters.
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphic-recording-or-chart-recording-ammeters-voltmeters-wattmeters-1
+docidentifier:
+- content: BS 90:1927
+  type: BSI
+  primary: true
+docnumber: '90'
+date:
+- type: published
+  from: '1927-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1927'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - project_number:
+      origyr: '1927'
+      content: BS 90

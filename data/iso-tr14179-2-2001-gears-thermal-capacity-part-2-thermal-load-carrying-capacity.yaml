@@ -1,0 +1,63 @@
+---
+id: ISOTR1417922001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TR14179-2 : 2001 Gears- Thermal capacity'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Thermal load carrying capacity'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TR14179-2 : 2001 Gears- Thermal capacity - Part 2: Thermal load carrying
+    capacity'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr14179-2-2001-gears-thermal-capacity-part-2-thermal-load-carrying-capacity
+docidentifier:
+- content: ISO/TR 14179-2:2001
+  type: BSI
+  primary: true
+docnumber: '14179'
+date:
+- type: published
+  from: '2001-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO/TR 14179-2

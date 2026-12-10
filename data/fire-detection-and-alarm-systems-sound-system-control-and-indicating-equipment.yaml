@@ -1,0 +1,63 @@
+---
+id: ISO7240162007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire detection and alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sound system control and indicating equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire detection and alarm systems - Sound system control and indicating
+    equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-detection-and-alarm-systems-sound-system-control-and-indicating-equipment
+docidentifier:
+- content: ISO 7240-16:2007
+  type: BSI
+  primary: true
+docnumber: '7240'
+date:
+- type: published
+  from: '2007-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 7240-16

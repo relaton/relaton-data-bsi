@@ -1,0 +1,68 @@
+---
+id: SAEAMS4078L2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy Sheet And Plate, 5.6Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.5Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: '1.6Cu -- 0.23Cr, 7075: (-T73 Sheet, -T7351 Plate), Solution Heat Treated
+    And Overaged'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aluminum Alloy Sheet And Plate, 5.6Zn - 2.5Mg - 1.6Cu - 0.23Cr, 7075:
+    (-T73 Sheet, -T7351 Plate), Solution Heat Treated And Overaged'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-sheet-and-plate-5-6zn-2-5mg-1-6cu-0-23cr-7075-t73-sheet-t7351-plate-solution-heat-treated-and-overaged
+docidentifier:
+- content: SAE AMS 4078L:2023
+  type: BSI
+  primary: true
+docnumber: '4078'
+date:
+- type: published
+  from: '2023-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 4078L

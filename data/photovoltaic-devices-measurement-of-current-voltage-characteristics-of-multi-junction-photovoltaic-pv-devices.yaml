@@ -1,0 +1,80 @@
+---
+id: BSEN60904112017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of current-voltage characteristics of multi-junction photovoltaic
+    (PV) devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic devices - Measurement of current-voltage characteristics of
+    multi-junction photovoltaic (PV) devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/photovoltaic-devices-measurement-of-current-voltage-characteristics-of-multi-junction-photovoltaic-pv-devices
+docidentifier:
+- content: BS EN 60904-1-1:2017
+  type: BSI
+  primary: true
+docnumber: '60904'
+date:
+- type: published
+  from: '2017-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS EN 60904-1-1

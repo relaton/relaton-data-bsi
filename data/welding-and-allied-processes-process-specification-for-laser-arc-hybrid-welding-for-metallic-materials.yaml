@@ -1,0 +1,76 @@
+---
+id: BSISO234932020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welding and allied processes. Process specification for laser-arc hybrid
+    welding for metallic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Welding and allied processes. Process specification for laser-arc hybrid
+    welding for metallic materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/welding-and-allied-processes-process-specification-for-laser-arc-hybrid-welding-for-metallic-materials
+docidentifier:
+- content: BS ISO 23493:2020
+  type: BSI
+  primary: true
+docnumber: '23493'
+date:
+- type: published
+  from: '2020-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: BS ISO 23493

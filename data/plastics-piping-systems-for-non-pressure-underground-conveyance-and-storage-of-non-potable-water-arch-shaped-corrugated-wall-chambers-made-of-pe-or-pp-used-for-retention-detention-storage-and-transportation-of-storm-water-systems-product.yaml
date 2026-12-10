@@ -1,0 +1,68 @@
+---
+id: ISO49822023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics piping systems for non-pressure underground conveyance and storage
+    of non-potable water. Arch-shaped, corrugated wall chambers made of PE or PP used
+    for retention, detention, storage and transportation of storm water systems. Product…
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics piping systems for non-pressure underground conveyance and storage
+    of non-potable water. Arch-shaped, corrugated wall chambers made of PE or PP used
+    for retention, detention, storage and transportation of storm water systems. Product…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-piping-systems-for-non-pressure-underground-conveyance-and-storage-of-non-potable-water-arch-shaped-corrugated-wall-chambers-made-of-pe-or-pp-used-for-retention-detention-storage-and-transportation-of-storm-water-systems-product
+docidentifier:
+- content: ISO 4982:2023
+  type: BSI
+  primary: true
+docnumber: '4982'
+date:
+- type: published
+  from: '2023-06-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  - code: 91.140.80
+    text: Drainage systems
+  - code: '93.030'
+    text: External sewage systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 4982

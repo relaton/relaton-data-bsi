@@ -1,0 +1,63 @@
+---
+id: ISO115562005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11556 : 2005 Paper and board'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of curl using a single vertically suspended test piece
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO11556 : 2005 Paper and board - Determination of curl using a single
+    vertically suspended test piece'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11556-2005-paper-and-board-determination-of-curl-using-a-single-vertically-suspended-test-piece
+docidentifier:
+- content: ISO 11556:2005
+  type: BSI
+  primary: true
+docnumber: '11556'
+date:
+- type: published
+  from: '2005-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 11556

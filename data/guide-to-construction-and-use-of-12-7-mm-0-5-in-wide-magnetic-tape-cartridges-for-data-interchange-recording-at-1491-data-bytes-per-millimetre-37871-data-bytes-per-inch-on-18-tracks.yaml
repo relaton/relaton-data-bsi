@@ -1,0 +1,78 @@
+---
+id: BS70621988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide to construction and use of 12.7 mm (0.5 in) wide magnetic tape cartridges
+    for data interchange, recording at 1491 data bytes per millimetre (37871 data
+    bytes per inch), on 18 tracks
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide to construction and use of 12.7 mm (0.5 in) wide magnetic tape cartridges
+    for data interchange, recording at 1491 data bytes per millimetre (37871 data
+    bytes per inch), on 18 tracks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guide-to-construction-and-use-of-12-7-mm-0-5-in-wide-magnetic-tape-cartridges-for-data-interchange-recording-at-1491-data-bytes-per-millimetre-37871-data-bytes-per-inch-on-18-tracks
+docidentifier:
+- content: BS 7062:1988
+  type: BSI
+  primary: true
+docnumber: '7062'
+date:
+- type: published
+  from: '1989-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.220.20
+    text: Magnetic storage devices in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: BS 7062

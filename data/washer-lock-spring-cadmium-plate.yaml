@@ -1,0 +1,62 @@
+---
+id: SAEAS122026B2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Washer
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lock, Spring, Cadmium Plate
+  type: title-main
+- language: en
+  script: Latn
+  content: Washer - Lock, Spring, Cadmium Plate
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/washer-lock-spring-cadmium-plate
+docidentifier:
+- content: SAE AS 122026B:2014
+  type: BSI
+  primary: true
+docnumber: '122026'
+date:
+- type: published
+  from: '2014-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.50
+    text: Washers and other locking elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 122026B

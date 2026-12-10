@@ -1,0 +1,55 @@
+---
+id: SAEJ2441_2015062015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shot Peening
+  type: title-main
+- language: en
+  script: Latn
+  content: Shot Peening
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/shot-peening-1
+docidentifier:
+- content: SAE J2441_201506:2015
+  type: BSI
+  primary: true
+docnumber: '2441'
+date:
+- type: published
+  from: '2015-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE J2441_201506

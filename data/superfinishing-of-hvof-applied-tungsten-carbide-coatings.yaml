@@ -1,0 +1,58 @@
+---
+id: SAEAMS24522025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Superfinishing Of Hvof Applied Tungsten Carbide Coatings
+  type: title-main
+- language: en
+  script: Latn
+  content: Superfinishing Of Hvof Applied Tungsten Carbide Coatings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/superfinishing-of-hvof-applied-tungsten-carbide-coatings
+docidentifier:
+- content: SAE AMS 2452:2025
+  type: BSI
+  primary: true
+docnumber: '2452'
+date:
+- type: published
+  from: '2025-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 2452

@@ -1,0 +1,64 @@
+---
+id: ISO81346102022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial systems, installations and equipment and industrial products.
+    Structuring principles and reference designations.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 10: Power supply systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial systems, installations and equipment and industrial products.
+    Structuring principles and reference designations. - Part 10: Power supply systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-systems-installations-and-equipment-and-industrial-products-structuring-principles-and-reference-designations-part-10-power-supply-systems
+docidentifier:
+- content: ISO 81346-10:2022
+  type: BSI
+  primary: true
+docnumber: '81346'
+date:
+- type: published
+  from: '2022-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 81346-10

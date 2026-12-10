@@ -1,0 +1,59 @@
+---
+id: SAEJ253421_5_002022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pass-Thru Extended Feature
+  type: title-intro
+- language: en
+  script: Latn
+  content: Single Wire Can
+  type: title-main
+- language: en
+  script: Latn
+  content: Pass-Thru Extended Feature - Single Wire Can
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pass-thru-extended-feature-single-wire-can
+docidentifier:
+- content: SAE J2534-2/1_5_00:2022
+  type: BSI
+  primary: true
+docnumber: '2534'
+date:
+- type: published
+  from: '2022-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J2534-2/1_5_00

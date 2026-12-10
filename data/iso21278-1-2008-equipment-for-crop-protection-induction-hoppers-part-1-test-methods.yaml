@@ -1,0 +1,63 @@
+---
+id: ISO2127812008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO21278-1 : 2008 Equipment for crop protection. Induction hoppers'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Test methods'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO21278-1 : 2008 Equipment for crop protection. Induction hoppers - Part
+    1: Test methods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso21278-1-2008-equipment-for-crop-protection-induction-hoppers-part-1-test-methods
+docidentifier:
+- content: ISO 21278-1:2008
+  type: BSI
+  primary: true
+docnumber: '21278'
+date:
+- type: published
+  from: '2008-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.40
+    text: Plant care equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 21278-1

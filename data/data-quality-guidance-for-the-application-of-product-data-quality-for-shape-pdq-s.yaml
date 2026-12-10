@@ -1,0 +1,65 @@
+---
+id: ISOTS80003112012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidance for the application of product data quality for shape (PDQ-S)
+  type: title-main
+- language: en
+  script: Latn
+  content: Data quality - Guidance for the application of product data quality for
+    shape (PDQ-S)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/data-quality-guidance-for-the-application-of-product-data-quality-for-shape-pdq-s
+docidentifier:
+- content: ISO/TS 8000-311:2012
+  type: BSI
+  primary: true
+docnumber: '8000'
+date:
+- type: published
+  from: '2012-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO/TS 8000-311

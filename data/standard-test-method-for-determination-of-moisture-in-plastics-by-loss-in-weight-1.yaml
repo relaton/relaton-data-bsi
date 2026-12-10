@@ -1,0 +1,61 @@
+---
+id: ASTMD698012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Determination of Moisture in Plastics by Loss
+    in Weight
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Determination of Moisture in Plastics by Loss
+    in Weight
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-determination-of-moisture-in-plastics-by-loss-in-weight-1
+docidentifier:
+- content: ASTM D6980 - 12
+  type: BSI
+  primary: true
+docnumber: '6980'
+date:
+- type: published
+  from: '2012-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+  - project_number:
+      content: ASTM D6980 - 12

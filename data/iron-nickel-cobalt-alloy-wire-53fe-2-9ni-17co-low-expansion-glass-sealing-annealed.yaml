@@ -1,0 +1,67 @@
+---
+id: SAEAMS7726H2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Iron-Nickel-Cobalt Alloy, Wire 53Fe
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.9Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 17Co Low Expansion, Glass Sealing, Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Iron-Nickel-Cobalt Alloy, Wire 53Fe - 2.9Ni - 17Co Low Expansion, Glass
+    Sealing, Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iron-nickel-cobalt-alloy-wire-53fe-2-9ni-17co-low-expansion-glass-sealing-annealed
+docidentifier:
+- content: SAE AMS 7726H:2017
+  type: BSI
+  primary: true
+docnumber: '7726'
+date:
+- type: published
+  from: '2017-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 7726H

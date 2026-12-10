@@ -1,0 +1,69 @@
+---
+id: SAEAMS6257G2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Bars, Forgings, Forging Stock, and Mechanical Tubing 1.6Si
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.82Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.8Ni -- 0.40Mo -- 0.08V (0.40 -- 0.44C) Consumable Electrode Vacuum Remelted
+    Normalized and Tempered
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel Bars, Forgings, Forging Stock, and Mechanical Tubing 1.6Si - 0.82Cr
+    - 1.8Ni - 0.40Mo - 0.08V (0.40 - 0.44C) Consumable Electrode Vacuum Remelted Normalized
+    and Tempered
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-bars-forgings-forging-stock-and-mechanical-tubing-1-6si-0-82cr-1-8ni-0-40mo-0-08v-0-40-0-44c-consumable-electrode-vacuum-remelted-normalized-and-tempered
+docidentifier:
+- content: SAE AMS 6257G:2022
+  type: BSI
+  primary: true
+docnumber: '6257'
+date:
+- type: published
+  from: '2022-10-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 6257G

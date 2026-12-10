@@ -1,0 +1,60 @@
+---
+id: SAEAMS32672A1992
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sealing Compound, Low Adhesion, Corrosion Inhibiting 9,000 To 14,000 Poises
+    (900 To 1400 Pas 1/2 Hour Application Time (B-1/2)
+  type: title-main
+- language: en
+  script: Latn
+  content: Sealing Compound, Low Adhesion, Corrosion Inhibiting 9,000 To 14,000 Poises
+    (900 To 1400 Pas 1/2 Hour Application Time (B-1/2)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sealing-compound-low-adhesion-corrosion-inhibiting-9-000-to-14-000-poises-900-to-1400-pas-1-2-hour-application-time-b-1-2
+docidentifier:
+- content: SAE AMS 3267/2A:1992
+  type: BSI
+  primary: true
+docnumber: '3267'
+date:
+- type: published
+  from: '1992-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: SAE AMS 3267/2A

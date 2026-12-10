@@ -1,0 +1,67 @@
+---
+id: ISOIEC202482018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic identification and data capture techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Data structures -- Digital signature meta structure
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology — Automatic identification and data capture techniques
+    — Data structures — Digital signature meta structure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-automatic-identification-and-data-capture-techniques-data-structures-digital-signature-meta-structure-1
+docidentifier:
+- content: ISO/IEC 20248:2018
+  type: BSI
+  primary: true
+docnumber: '20248'
+date:
+- type: published
+  from: '2018-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO/IEC 20248

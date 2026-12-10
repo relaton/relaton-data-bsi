@@ -1,0 +1,62 @@
+---
+id: ISO373012021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Compliance management systems. Requirements with guidance for use
+  type: title-main
+- language: en
+  script: Latn
+  content: Compliance management systems. Requirements with guidance for use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/compliance-management-systems-requirements-with-guidance-for-use-2
+docidentifier:
+- content: ISO 37301:2021
+  type: BSI
+  primary: true
+docnumber: '37301'
+date:
+- type: published
+  from: '2021-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: 03.100.02
+    text: Governance and ethics
+  - code: 03.100.70
+    text: Management systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 37301

@@ -1,0 +1,60 @@
+---
+id: ISO178512016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space systems. Space environment simulation for material tests. General
+    principles and criteria
+  type: title-main
+- language: en
+  script: Latn
+  content: Space systems. Space environment simulation for material tests. General
+    principles and criteria
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-systems-space-environment-simulation-for-material-tests-general-principles-and-criteria-1
+docidentifier:
+- content: ISO 17851:2016
+  type: BSI
+  primary: true
+docnumber: '17851'
+date:
+- type: published
+  from: '2016-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 17851

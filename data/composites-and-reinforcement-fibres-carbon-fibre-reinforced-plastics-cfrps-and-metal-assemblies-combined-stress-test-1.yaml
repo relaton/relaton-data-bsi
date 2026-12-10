@@ -1,0 +1,60 @@
+---
+id: ISO130942025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Composites and reinforcement fibres. Carbon fibre reinforced plastics (CFRPs)
+    and metal assemblies. Combined stress test
+  type: title-main
+- language: en
+  script: Latn
+  content: Composites and reinforcement fibres. Carbon fibre reinforced plastics (CFRPs)
+    and metal assemblies. Combined stress test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/composites-and-reinforcement-fibres-carbon-fibre-reinforced-plastics-cfrps-and-metal-assemblies-combined-stress-test-1
+docidentifier:
+- content: ISO 13094:2025
+  type: BSI
+  primary: true
+docnumber: '13094'
+date:
+- type: published
+  from: '2025-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 13094

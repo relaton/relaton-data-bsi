@@ -1,0 +1,62 @@
+---
+id: ISO245352007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO24535 : 2007 Intelligent transport systems. Automatic vehicle identification.
+    Basic electronic registration identification (Basic ERI)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO24535 : 2007 Intelligent transport systems. Automatic vehicle identification.
+    Basic electronic registration identification (Basic ERI)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso24535-2007-intelligent-transport-systems-automatic-vehicle-identification-basic-electronic-registration-identification-basic-eri
+docidentifier:
+- content: ISO 24535:2007
+  type: BSI
+  primary: true
+docnumber: '24535'
+date:
+- type: published
+  from: '2007-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 24535

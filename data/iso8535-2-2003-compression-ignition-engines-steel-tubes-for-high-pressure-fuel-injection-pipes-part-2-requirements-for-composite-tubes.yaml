@@ -1,0 +1,67 @@
+---
+id: ISO853522003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8535-2 : 2003 Compression ignition engines'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Steel tubes for high pressure fuel injection pipes
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2 : Requirements for composite tubes'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO8535-2 : 2003 Compression ignition engines - Steel tubes for high pressure
+    fuel injection pipes - Part 2 : Requirements for composite tubes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8535-2-2003-compression-ignition-engines-steel-tubes-for-high-pressure-fuel-injection-pipes-part-2-requirements-for-composite-tubes
+docidentifier:
+- content: ISO 8535-2:2003
+  type: BSI
+  primary: true
+docnumber: '8535'
+date:
+- type: published
+  from: '2003-09-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 8535-2

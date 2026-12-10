@@ -1,0 +1,64 @@
+---
+id: SAEAMS3357H2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Elastomer: Silicone Rubber (Vmq) Aircraft Piston Engine Oil Resistant
+    Compression Set Resistant 65'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 75 Type A Hardness
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Elastomer: Silicone Rubber (Vmq) Aircraft Piston Engine Oil Resistant
+    Compression Set Resistant 65 - 75 Type A Hardness'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/elastomer-silicone-rubber-vmq-aircraft-piston-engine-oil-resistant-compression-set-resistant-65-75-type-a-hardness
+docidentifier:
+- content: SAE AMS 3357H:2021
+  type: BSI
+  primary: true
+docnumber: '3357'
+date:
+- type: published
+  from: '2021-03-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 3357H

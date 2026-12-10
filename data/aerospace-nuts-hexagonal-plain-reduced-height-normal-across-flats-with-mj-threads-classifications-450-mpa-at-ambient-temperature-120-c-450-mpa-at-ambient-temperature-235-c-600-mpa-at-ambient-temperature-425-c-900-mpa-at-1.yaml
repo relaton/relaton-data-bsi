@@ -1,0 +1,64 @@
+---
+id: ISO96092016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Aerospace. Nuts, hexagonal, plain, reduced height, normal across flats,
+    with MJ threads, classifications: 450 MPa (at ambient temperature) /120 °C, 450
+    MPa (at ambient temperature) /235 °C, 600 MPa (at ambient temperature) /425 °C,
+    900 MPa (at…'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Aerospace. Nuts, hexagonal, plain, reduced height, normal across flats,
+    with MJ threads, classifications: 450 MPa (at ambient temperature) /120 °C, 450
+    MPa (at ambient temperature) /235 °C, 600 MPa (at ambient temperature) /425 °C,
+    900 MPa (at…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-nuts-hexagonal-plain-reduced-height-normal-across-flats-with-mj-threads-classifications-450-mpa-at-ambient-temperature-120-c-450-mpa-at-ambient-temperature-235-c-600-mpa-at-ambient-temperature-425-c-900-mpa-at-1
+docidentifier:
+- content: ISO 9609:2016
+  type: BSI
+  primary: true
+docnumber: '9609'
+date:
+- type: published
+  from: '2016-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 9609

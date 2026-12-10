@@ -1,0 +1,63 @@
+---
+id: ISO81562005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8156 : 2005 Dried milk and dried milk products'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of insolubility index
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8156 : 2005 Dried milk and dried milk products - Determination of insolubility
+    index'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8156-2005-dried-milk-and-dried-milk-products-determination-of-insolubility-index
+docidentifier:
+- content: ISO 8156:2005
+  type: BSI
+  primary: true
+docnumber: '8156'
+date:
+- type: published
+  from: '2005-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 8156

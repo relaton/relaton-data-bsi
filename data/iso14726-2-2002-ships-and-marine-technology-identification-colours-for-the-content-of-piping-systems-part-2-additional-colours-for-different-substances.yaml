@@ -1,0 +1,66 @@
+---
+id: ISO1472622002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14726-2 : 2002 Ships and marine technology- Identification colours
+    for the content of piping systems'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Additional colours for different substances'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO14726-2 : 2002 Ships and marine technology- Identification colours
+    for the content of piping systems - Part 2: Additional colours for different substances'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14726-2-2002-ships-and-marine-technology-identification-colours-for-the-content-of-piping-systems-part-2-additional-colours-for-different-substances
+docidentifier:
+- content: ISO 14726-2:2002
+  type: BSI
+  primary: true
+docnumber: '14726'
+date:
+- type: published
+  from: '2002-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.070'
+    text: Colour coding
+  - code: 47.020.30
+    text: Piping systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 14726-2

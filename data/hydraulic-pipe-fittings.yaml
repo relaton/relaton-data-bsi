@@ -1,0 +1,58 @@
+---
+id: SAEJ926B_1974081974
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic Pipe Fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic Pipe Fittings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-pipe-fittings
+docidentifier:
+- content: SAE J926B_197408:1974
+  type: BSI
+  primary: true
+docnumber: '926'
+date:
+- type: published
+  from: '2004-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '1974'
+      content: SAE J926B_197408

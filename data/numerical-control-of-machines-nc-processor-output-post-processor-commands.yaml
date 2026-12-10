@@ -1,0 +1,66 @@
+---
+id: ISO43432000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Numerical control of machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: NC processor output
+  type: title-main
+- language: en
+  script: Latn
+  content: Post processor commands
+  type: title-part
+- language: en
+  script: Latn
+  content: Numerical control of machines - NC processor output - Post processor commands
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/numerical-control-of-machines-nc-processor-output-post-processor-commands
+docidentifier:
+- content: ISO 4343:2000
+  type: BSI
+  primary: true
+docnumber: '4343'
+date:
+- type: published
+  from: '2000-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 4343

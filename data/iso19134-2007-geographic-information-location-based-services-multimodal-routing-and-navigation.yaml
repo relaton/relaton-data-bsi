@@ -1,0 +1,67 @@
+---
+id: ISO191342007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO19134 : 2007 Geographic information'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Location based services
+  type: title-main
+- language: en
+  script: Latn
+  content: Multimodal routing and navigation
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO19134 : 2007 Geographic information - Location based services - Multimodal
+    routing and navigation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso19134-2007-geographic-information-location-based-services-multimodal-routing-and-navigation
+docidentifier:
+- content: ISO 19134:2007
+  type: BSI
+  primary: true
+docnumber: '19134'
+date:
+- type: published
+  from: '2007-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 19134

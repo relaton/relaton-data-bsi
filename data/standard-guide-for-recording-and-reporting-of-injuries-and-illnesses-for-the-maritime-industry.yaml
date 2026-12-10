@@ -1,0 +1,61 @@
+---
+id: ASTMF328418
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Recording and Reporting of Injuries and Illnesses for
+    the Maritime Industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Recording and Reporting of Injuries and Illnesses for
+    the Maritime Industry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-recording-and-reporting-of-injuries-and-illnesses-for-the-maritime-industry
+docidentifier:
+- content: ASTM F3284 - 18
+  type: BSI
+  primary: true
+docnumber: '3284'
+date:
+- type: published
+  from: '2018-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3284 - 18

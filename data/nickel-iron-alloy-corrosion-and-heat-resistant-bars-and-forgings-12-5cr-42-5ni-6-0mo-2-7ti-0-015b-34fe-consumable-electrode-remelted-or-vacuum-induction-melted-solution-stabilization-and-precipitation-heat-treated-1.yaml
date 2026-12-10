@@ -1,0 +1,62 @@
+---
+id: SAEAMS5660N2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel-Iron Alloy, Corrosion and Heat-Resistant, Bars and Forgings 12.5Cr.
+    42.5Ni. 6.0Mo. 2.7Ti. 0.015B. 34Fe Consumable Electrode Remelted or Vacuum Induction
+    Melted Solution, Stabilization, and Precipitation Heat Treated
+  type: title-main
+- language: en
+  script: Latn
+  content: Nickel-Iron Alloy, Corrosion and Heat-Resistant, Bars and Forgings 12.5Cr.
+    42.5Ni. 6.0Mo. 2.7Ti. 0.015B. 34Fe Consumable Electrode Remelted or Vacuum Induction
+    Melted Solution, Stabilization, and Precipitation Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-iron-alloy-corrosion-and-heat-resistant-bars-and-forgings-12-5cr-42-5ni-6-0mo-2-7ti-0-015b-34fe-consumable-electrode-remelted-or-vacuum-induction-melted-solution-stabilization-and-precipitation-heat-treated-1
+docidentifier:
+- content: SAE AMS 5660N:2025
+  type: BSI
+  primary: true
+docnumber: '5660'
+date:
+- type: published
+  from: '2025-11-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 5660N

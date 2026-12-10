@@ -1,0 +1,62 @@
+---
+id: ISO1689312008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wood-based panels. Particle board
+  type: title-intro
+- language: en
+  script: Latn
+  content: Classifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Wood-based panels. Particle board - Classifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wood-based-panels-particle-board-classifications
+docidentifier:
+- content: ISO 16893-1:2008
+  type: BSI
+  primary: true
+docnumber: '16893'
+date:
+- type: published
+  from: '2008-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 79.060.20
+    text: Fibre and particle boards
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 16893-1

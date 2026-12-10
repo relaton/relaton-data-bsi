@@ -1,0 +1,63 @@
+---
+id: SAEJ2333_2013052013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ship Systems And Equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hydraulic Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Filter Selection Parameters
+  type: title-part
+- language: en
+  script: Latn
+  content: Ship Systems And Equipment - Hydraulic Systems - Filter Selection Parameters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ship-systems-and-equipment-hydraulic-systems-filter-selection-parameters
+docidentifier:
+- content: SAE J2333_201305:2013
+  type: BSI
+  primary: true
+docnumber: '2333'
+date:
+- type: published
+  from: '2013-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE J2333_201305

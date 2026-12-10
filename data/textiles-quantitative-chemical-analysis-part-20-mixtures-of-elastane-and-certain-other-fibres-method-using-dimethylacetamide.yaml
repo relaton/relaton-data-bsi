@@ -1,0 +1,63 @@
+---
+id: ISO1833202009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles. Quantitative chemical analysis
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 20. Mixtures of elastane and certain other fibres (method using dimethylacetamide)
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles. Quantitative chemical analysis - Part 20. Mixtures of elastane
+    and certain other fibres (method using dimethylacetamide)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-quantitative-chemical-analysis-part-20-mixtures-of-elastane-and-certain-other-fibres-method-using-dimethylacetamide
+docidentifier:
+- content: ISO 1833-20:2009
+  type: BSI
+  primary: true
+docnumber: '1833'
+date:
+- type: published
+  from: '2009-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.060.01
+    text: Textile fibres in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 1833-20

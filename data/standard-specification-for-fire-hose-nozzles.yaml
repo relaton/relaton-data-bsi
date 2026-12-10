@@ -1,0 +1,59 @@
+---
+id: ASTMF1546M962012e1
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Fire Hose Nozzles
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Fire Hose Nozzles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-fire-hose-nozzles
+docidentifier:
+- content: ASTM F1546M - 96(2012)e1
+  type: BSI
+  primary: true
+docnumber: '1546'
+date:
+- type: published
+  from: '2012-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      content: ASTM F1546M - 96(2012)e1

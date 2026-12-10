@@ -1,0 +1,58 @@
+---
+id: SAEAS1491B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interline Air Cargo Pallets
+  type: title-main
+- language: en
+  script: Latn
+  content: Interline Air Cargo Pallets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/interline-air-cargo-pallets
+docidentifier:
+- content: SAE AS 1491B:2023
+  type: BSI
+  primary: true
+docnumber: '1491'
+date:
+- type: published
+  from: '2023-01-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 55.180.30
+    text: Air mode containers, pallets and nets
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 1491B

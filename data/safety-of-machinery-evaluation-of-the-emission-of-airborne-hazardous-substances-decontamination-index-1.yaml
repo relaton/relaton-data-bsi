@@ -1,0 +1,63 @@
+---
+id: ISO2904292011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery. Evaluation of the emission of airborne hazardous substances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Decontamination index
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery. Evaluation of the emission of airborne hazardous substances
+    - Decontamination index
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-of-machinery-evaluation-of-the-emission-of-airborne-hazardous-substances-decontamination-index-1
+docidentifier:
+- content: ISO 29042-9:2011
+  type: BSI
+  primary: true
+docnumber: '29042'
+date:
+- type: published
+  from: '2011-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 29042-9

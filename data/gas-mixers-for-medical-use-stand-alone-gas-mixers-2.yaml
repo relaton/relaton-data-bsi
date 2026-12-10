@@ -1,0 +1,58 @@
+---
+id: ISO111952018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas mixers for medical use. Stand-alone gas mixers
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas mixers for medical use. Stand-alone gas mixers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-mixers-for-medical-use-stand-alone-gas-mixers-2
+docidentifier:
+- content: ISO 11195:2018
+  type: BSI
+  primary: true
+docnumber: '11195'
+date:
+- type: published
+  from: '2018-01-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 11195

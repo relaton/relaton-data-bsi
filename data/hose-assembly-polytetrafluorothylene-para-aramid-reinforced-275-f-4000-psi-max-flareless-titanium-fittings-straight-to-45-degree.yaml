@@ -1,0 +1,60 @@
+---
+id: SAEAS6014B2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose Assembly, Polytetrafluorothylene, Para Aramid Reinforced, 275 °F,
+    4000 Psi Max, Flareless, Titanium Fittings, Straight To 45 Degree
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose Assembly, Polytetrafluorothylene, Para Aramid Reinforced, 275 °F,
+    4000 Psi Max, Flareless, Titanium Fittings, Straight To 45 Degree
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-assembly-polytetrafluorothylene-para-aramid-reinforced-275-f-4000-psi-max-flareless-titanium-fittings-straight-to-45-degree
+docidentifier:
+- content: SAE AS 6014B:2019
+  type: BSI
+  primary: true
+docnumber: '6014'
+date:
+- type: published
+  from: '2019-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 6014B

@@ -1,0 +1,68 @@
+---
+id: IEC6188022002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC61880-2 : 2002 Video Systems (525/60)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Video and accompanied data using the vertical blanking interval
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Analogue interface -- Part 2 : 525 Progressive scan system'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC61880-2 : 2002 Video Systems (525/60) - Video and accompanied data
+    using the vertical blanking interval - Analogue interface - Part 2 : 525 Progressive
+    scan system'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec61880-2-2002-video-systems-525-60-video-and-accompanied-data-using-the-vertical-blanking-interval-analogue-interface-part-2-525-progressive-scan-system
+docidentifier:
+- content: IEC 61880-2:2002
+  type: BSI
+  primary: true
+docnumber: '61880'
+date:
+- type: published
+  from: '2002-09-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: IEC 61880-2

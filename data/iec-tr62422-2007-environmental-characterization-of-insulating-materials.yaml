@@ -1,0 +1,58 @@
+---
+id: IECTR624222007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC/TR62422 : 2007 Environmental characterization of insulating materials'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC/TR62422 : 2007 Environmental characterization of insulating materials'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-tr62422-2007-environmental-characterization-of-insulating-materials
+docidentifier:
+- content: IEC TR 62422:2007
+  type: BSI
+  primary: true
+docnumber: '62422'
+date:
+- type: published
+  from: '2007-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC TR 62422

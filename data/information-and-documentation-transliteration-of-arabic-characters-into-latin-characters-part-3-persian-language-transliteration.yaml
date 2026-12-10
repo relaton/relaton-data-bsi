@@ -1,0 +1,64 @@
+---
+id: ISO23332023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation. Transliteration of Arabic characters into
+    Latin characters.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Persian language. Transliteration'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information and documentation. Transliteration of Arabic characters into
+    Latin characters. - Part 3: Persian language. Transliteration'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-documentation-transliteration-of-arabic-characters-into-latin-characters-part-3-persian-language-transliteration
+docidentifier:
+- content: ISO 233-3:2023
+  type: BSI
+  primary: true
+docnumber: '233'
+date:
+- type: published
+  from: '2023-03-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.10
+    text: Writing and transliteration
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 233-3

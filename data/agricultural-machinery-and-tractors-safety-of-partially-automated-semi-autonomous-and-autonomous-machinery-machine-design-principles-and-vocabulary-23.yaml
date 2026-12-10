@@ -1,0 +1,82 @@
+---
+id: BSENISO1849712024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Agricultural machinery and tractors. Safety of partially automated, semi-autonomous
+    and autonomous machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Machine design principles and vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural machinery and tractors. Safety of partially automated, semi-autonomous
+    and autonomous machinery - Machine design principles and vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/agricultural-machinery-and-tractors-safety-of-partially-automated-semi-autonomous-and-autonomous-machinery-machine-design-principles-and-vocabulary-23
+docidentifier:
+- content: BS EN ISO 18497-1:2024
+  type: BSI
+  primary: true
+docnumber: '18497'
+date:
+- type: published
+  from: '2024-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.65
+    text: Agriculture (Vocabularies)
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: BS EN ISO 18497-1

@@ -1,0 +1,60 @@
+---
+id: SAEAS6116A2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Fittings, Axially Swaged Tube With Flareless Separable, Fluid
+    System Up To 1500 Psi (10340 Kpa) Maximum, Specification For
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminum Fittings, Axially Swaged Tube With Flareless Separable, Fluid
+    System Up To 1500 Psi (10340 Kpa) Maximum, Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-fittings-axially-swaged-tube-with-flareless-separable-fluid-system-up-to-1500-psi-10340-kpa-maximum-specification-for
+docidentifier:
+- content: SAE AS 6116A:2016
+  type: BSI
+  primary: true
+docnumber: '6116'
+date:
+- type: published
+  from: '2016-10-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AS 6116A

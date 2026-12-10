@@ -1,0 +1,62 @@
+---
+id: SAEAS121501C2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut, Plain
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hexagon, Steel Uns G87400, Cadmium Plated, 125 Ksi Min
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut, Plain - Hexagon, Steel Uns G87400, Cadmium Plated, 125 Ksi Min
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-plain-hexagon-steel-uns-g87400-cadmium-plated-125-ksi-min
+docidentifier:
+- content: SAE AS 121501C:2022
+  type: BSI
+  primary: true
+docnumber: '121501'
+date:
+- type: published
+  from: '2022-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 121501C

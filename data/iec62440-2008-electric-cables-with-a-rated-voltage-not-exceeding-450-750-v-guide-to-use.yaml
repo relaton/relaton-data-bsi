@@ -1,0 +1,64 @@
+---
+id: IEC624402008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC62440 : 2008 Electric cables with a rated voltage not exceeding 450/750
+    V'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide to use
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC62440 : 2008 Electric cables with a rated voltage not exceeding 450/750
+    V - Guide to use'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec62440-2008-electric-cables-with-a-rated-voltage-not-exceeding-450-750-v-guide-to-use
+docidentifier:
+- content: IEC 62440:2008
+  type: BSI
+  primary: true
+docnumber: '62440'
+date:
+- type: published
+  from: '2008-02-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: IEC 62440

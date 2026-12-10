@@ -1,0 +1,58 @@
+---
+id: ISO30341975
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Corrugated fibreboard. Determination of thickness
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrugated fibreboard. Determination of thickness
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/corrugated-fibreboard-determination-of-thickness
+docidentifier:
+- content: ISO 3034:1975
+  type: BSI
+  primary: true
+docnumber: '3034'
+date:
+- type: published
+  from: '1975-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1975'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '1975'
+      content: ISO 3034

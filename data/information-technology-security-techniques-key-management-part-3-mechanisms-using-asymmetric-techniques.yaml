@@ -1,0 +1,79 @@
+---
+id: BSISOIEC1177032015A12017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Security techniques. Key management
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Mechanisms using asymmetric techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Security techniques. Key management - Part 3:
+    Mechanisms using asymmetric techniques'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-security-techniques-key-management-part-3-mechanisms-using-asymmetric-techniques
+docidentifier:
+- content: BS ISO/IEC 11770-3:2015+A1:2017
+  type: BSI
+  primary: true
+docnumber: '11770'
+date:
+- type: published
+  from: '2018-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - project_number:
+      origyr: 2015+A1
+      content: BS ISO/IEC 11770-3

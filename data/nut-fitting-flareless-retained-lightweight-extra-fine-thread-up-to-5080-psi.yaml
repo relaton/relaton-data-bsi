@@ -1,0 +1,60 @@
+---
+id: SAEAS55462016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut, Fitting, Flareless, Retained, Lightweight, Extra Fine Thread, Up To
+    5080 Psi
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut, Fitting, Flareless, Retained, Lightweight, Extra Fine Thread, Up To
+    5080 Psi
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-fitting-flareless-retained-lightweight-extra-fine-thread-up-to-5080-psi
+docidentifier:
+- content: SAE AS 5546:2016
+  type: BSI
+  primary: true
+docnumber: '5546'
+date:
+- type: published
+  from: '2016-10-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AS 5546

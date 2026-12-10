@@ -1,0 +1,80 @@
+---
+id: BSISO1893712023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Imaging materials. Methods for measuring indoor light stability of photographic
+    prints
+  type: title-intro
+- language: en
+  script: Latn
+  content: General guidance and requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Imaging materials. Methods for measuring indoor light stability of photographic
+    prints - General guidance and requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/imaging-materials-methods-for-measuring-indoor-light-stability-of-photographic-prints-general-guidance-and-requirements
+docidentifier:
+- content: BS ISO 18937-1:2023
+  type: BSI
+  primary: true
+docnumber: '18937'
+date:
+- type: published
+  from: '2023-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS ISO 18937-1

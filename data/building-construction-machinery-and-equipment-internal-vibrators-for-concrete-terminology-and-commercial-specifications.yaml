@@ -1,0 +1,63 @@
+---
+id: ISO1865112011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building construction machinery and equipment. Internal vibrators for concrete
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminology and commercial specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Building construction machinery and equipment. Internal vibrators for concrete
+    - Terminology and commercial specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-construction-machinery-and-equipment-internal-vibrators-for-concrete-terminology-and-commercial-specifications
+docidentifier:
+- content: ISO 18651-1:2011
+  type: BSI
+  primary: true
+docnumber: '18651'
+date:
+- type: published
+  from: '2011-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 18651-1

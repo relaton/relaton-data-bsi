@@ -1,0 +1,84 @@
+---
+id: BSEN1494432007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Influence of cementitious products on water intended for human consumption.
+    Test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Migration of substances from factory-made cementitious products
+  type: title-main
+- language: en
+  script: Latn
+  content: Influence of cementitious products on water intended for human consumption.
+    Test methods - Migration of substances from factory-made cementitious products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/influence-of-cementitious-products-on-water-intended-for-human-consumption-test-methods-migration-of-substances-from-factory-made-cementitious-products
+docidentifier:
+- content: BS EN 14944-3:2007
+  type: BSI
+  primary: true
+docnumber: '14944'
+date:
+- type: published
+  from: '2008-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.20
+    text: Drinking water
+  - code: '67.250'
+    text: Materials and articles in contact with foodstuffs
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: BS EN 14944-3

@@ -1,0 +1,58 @@
+---
+id: ISO147112003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14711 : 2003 Space systems- Unmanned mission operations concepts- Guidelines'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO14711 : 2003 Space systems- Unmanned mission operations concepts- Guidelines'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14711-2003-space-systems-unmanned-mission-operations-concepts-guidelines
+docidentifier:
+- content: ISO 14711:2003
+  type: BSI
+  primary: true
+docnumber: '14711'
+date:
+- type: published
+  from: '2003-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 14711

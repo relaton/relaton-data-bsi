@@ -1,0 +1,73 @@
+---
+id: PD64351969
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instructions to technical committees for the preparation of generic specifications
+    for electronic parts of assessed quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Instructions to technical committees for the preparation of generic specifications
+    for electronic parts of assessed quality
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/instructions-to-technical-committees-for-the-preparation-of-generic-specifications-for-electronic-parts-of-assessed-quality
+docidentifier:
+- content: PD 6435:1969
+  type: BSI
+  primary: true
+docnumber: '6435'
+date:
+- type: published
+  from: '1969-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1969'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1969'
+      content: PD 6435

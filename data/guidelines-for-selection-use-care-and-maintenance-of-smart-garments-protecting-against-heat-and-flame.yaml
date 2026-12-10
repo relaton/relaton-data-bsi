@@ -1,0 +1,78 @@
+---
+id: PDCENTR176202021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for selection, use, care and maintenance of smart garments protecting
+    against heat and flame
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for selection, use, care and maintenance of smart garments protecting
+    against heat and flame
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-for-selection-use-care-and-maintenance-of-smart-garments-protecting-against-heat-and-flame
+docidentifier:
+- content: PD CEN/TR 17620:2021
+  type: BSI
+  primary: true
+docnumber: '17620'
+date:
+- type: published
+  from: '2021-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  - code: 59.080.80
+    text: Smart textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD CEN/TR 17620

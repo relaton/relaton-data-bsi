@@ -1,0 +1,60 @@
+---
+id: SAEJ29314_2023052023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Broadband Plc Communication For Plug-In Electric Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Broadband Plc Communication For Plug-In Electric Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/broadband-plc-communication-for-plug-in-electric-vehicles
+docidentifier:
+- content: SAE J2931/4_202305:2023
+  type: BSI
+  primary: true
+docnumber: '2931'
+date:
+- type: published
+  from: '2012-07-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J2931/4_202305

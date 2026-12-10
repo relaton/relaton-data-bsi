@@ -1,0 +1,62 @@
+---
+id: AAMITIR241999R2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acquisition and use of physiologic waveform databases for testing of medical
+    devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Acquisition and use of physiologic waveform databases for testing of medical
+    devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acquisition-and-use-of-physiologic-waveform-databases-for-testing-of-medical-devices
+docidentifier:
+- content: AAMI TIR24:1999(R)2025
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2019-09-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: 35.220.99
+    text: Other data storage devices
+  structuredidentifier:
+  - project_number:
+      origyr: 1999(R)2025
+      content: AAMI TIR24

@@ -1,0 +1,60 @@
+---
+id: ISO166322013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tobacco and tobacco products. Determination of water content. Gas-chromatographic
+    method
+  type: title-main
+- language: en
+  script: Latn
+  content: Tobacco and tobacco products. Determination of water content. Gas-chromatographic
+    method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tobacco-and-tobacco-products-determination-of-water-content-gas-chromatographic-method-5
+docidentifier:
+- content: ISO 16632:2013
+  type: BSI
+  primary: true
+docnumber: '16632'
+date:
+- type: published
+  from: '2013-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 16632

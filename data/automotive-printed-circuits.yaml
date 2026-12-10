@@ -1,0 +1,58 @@
+---
+id: SAEJ771_2012032012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automotive Printed Circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Automotive Printed Circuits
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automotive-printed-circuits
+docidentifier:
+- content: SAE J771_201203:2012
+  type: BSI
+  primary: true
+docnumber: '771'
+date:
+- type: published
+  from: '1996-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE J771_201203

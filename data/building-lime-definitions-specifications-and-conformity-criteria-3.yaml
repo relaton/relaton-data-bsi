@@ -1,0 +1,80 @@
+---
+id: BSEN45912010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building lime
+  type: title-intro
+- language: en
+  script: Latn
+  content: Definitions, specifications and conformity criteria
+  type: title-main
+- language: en
+  script: Latn
+  content: Building lime - Definitions, specifications and conformity criteria
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-lime-definitions-specifications-and-conformity-criteria-3
+docidentifier:
+- content: BS EN 459-1:2010
+  type: BSI
+  primary: true
+docnumber: '459'
+date:
+- type: published
+  from: '2011-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.91
+    text: Construction materials and building (Vocabularies)
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN 459-1

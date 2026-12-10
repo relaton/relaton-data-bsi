@@ -1,0 +1,76 @@
+---
+id: BS324721963
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for salt for spreading on highways for winter maintenance.
+    Salt other than rock salt
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for salt for spreading on highways for winter maintenance.
+    Salt other than rock salt
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-salt-for-spreading-on-highways-for-winter-maintenance-salt-other-than-rock-salt-1
+docidentifier:
+- content: BS 3247-2:1963
+  type: BSI
+  primary: true
+docnumber: '3247'
+date:
+- type: published
+  from: '1963-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1963'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 93.080.99
+    text: Other standards related to road engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '1963'
+      content: BS 3247-2

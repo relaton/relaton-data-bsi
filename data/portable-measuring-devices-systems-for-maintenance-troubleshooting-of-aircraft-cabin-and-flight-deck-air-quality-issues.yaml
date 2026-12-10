@@ -1,0 +1,60 @@
+---
+id: SAEAS69232021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Portable Measuring Devices/Systems For Maintenance Troubleshooting Of Aircraft
+    Cabin And Flight Deck Air Quality Issues
+  type: title-main
+- language: en
+  script: Latn
+  content: Portable Measuring Devices/Systems For Maintenance Troubleshooting Of Aircraft
+    Cabin And Flight Deck Air Quality Issues
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/portable-measuring-devices-systems-for-maintenance-troubleshooting-of-aircraft-cabin-and-flight-deck-air-quality-issues
+docidentifier:
+- content: SAE AS 6923:2021
+  type: BSI
+  primary: true
+docnumber: '6923'
+date:
+- type: published
+  from: '2021-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.095'
+    text: Passenger and cabin equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 6923

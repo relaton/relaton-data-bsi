@@ -1,0 +1,60 @@
+---
+id: SAEJ4292014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical and Material Requirements for Externally Threaded Fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical and Material Requirements for Externally Threaded Fasteners
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-and-material-requirements-for-externally-threaded-fasteners
+docidentifier:
+- content: SAE J429:2014
+  type: BSI
+  primary: true
+docnumber: '429'
+date:
+- type: published
+  from: '2014-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  - code: 21.060.20
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE J429

@@ -1,0 +1,61 @@
+---
+id: ASMEPTC2021965R1986
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Overspeed Trip Systems for Steam Turbine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Generator Units
+  type: title-main
+- language: en
+  script: Latn
+  content: Overspeed Trip Systems for Steam Turbine - Generator Units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/overspeed-trip-systems-for-steam-turbine-generator-units
+docidentifier:
+- content: ASME PTC 20.2-1965 (R1986)
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '1965-03-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1965'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME PTC 20.2-1965 (R1986)

@@ -1,0 +1,63 @@
+---
+id: ISOIEC177992000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 17799 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Code of practice for information security management
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO/IEC 17799 Information technology - Code of practice for information
+    security management
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-17799-information-technology-code-of-practice-for-information-security-management
+docidentifier:
+- content: ISO/IEC 17799:2000
+  type: BSI
+  primary: true
+docnumber: '17799'
+date:
+- type: published
+  from: '2000-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO/IEC 17799

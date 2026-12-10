@@ -1,0 +1,66 @@
+---
+id: ISO1650212024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Furniture. Assessment of the ignitability of mattresses and upholstered
+    bed bases
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Ignition source: smouldering cigarette'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Furniture. Assessment of the ignitability of mattresses and upholstered
+    bed bases - Ignition source: smouldering cigarette'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/furniture-assessment-of-the-ignitability-of-mattresses-and-upholstered-bed-bases-ignition-source-smouldering-cigarette-3
+docidentifier:
+- content: ISO 16502-1:2024
+  type: BSI
+  primary: true
+docnumber: '16502'
+date:
+- type: published
+  from: '2024-05-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 16502-1

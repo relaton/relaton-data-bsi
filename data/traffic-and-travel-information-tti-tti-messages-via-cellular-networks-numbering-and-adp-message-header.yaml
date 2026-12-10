@@ -1,0 +1,79 @@
+---
+id: DDCENTS1482122003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traffic and Travel Information (TTI). TTI messages via cellular networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Numbering and ADP message header
+  type: title-main
+- language: en
+  script: Latn
+  content: Traffic and Travel Information (TTI). TTI messages via cellular networks
+    - Numbering and ADP message header
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/traffic-and-travel-information-tti-tti-messages-via-cellular-networks-numbering-and-adp-message-header
+docidentifier:
+- content: DD CEN/TS 14821-2:2003
+  type: BSI
+  primary: true
+docnumber: '14821'
+date:
+- type: published
+  from: '2003-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: DD CEN/TS 14821-2

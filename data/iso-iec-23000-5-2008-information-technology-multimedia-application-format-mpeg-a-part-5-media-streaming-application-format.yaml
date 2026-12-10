@@ -1,0 +1,66 @@
+---
+id: ISOIEC2300052008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC 23000-5 : 2008 Information technology. Multimedia application
+    format (MPEG-A)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 5. Media streaming application format
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC 23000-5 : 2008 Information technology. Multimedia application
+    format (MPEG-A) - Part 5. Media streaming application format'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-23000-5-2008-information-technology-multimedia-application-format-mpeg-a-part-5-media-streaming-application-format
+docidentifier:
+- content: ISO/IEC 23000-5:2008
+  type: BSI
+  primary: true
+docnumber: '23000'
+date:
+- type: published
+  from: '2008-08-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/IEC 23000-5

@@ -1,0 +1,58 @@
+---
+id: SAEJ1927_2014062014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cumulative Damage Analysis For Hydraulic Hose Assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: Cumulative Damage Analysis For Hydraulic Hose Assemblies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cumulative-damage-analysis-for-hydraulic-hose-assemblies
+docidentifier:
+- content: SAE J1927_201406:2014
+  type: BSI
+  primary: true
+docnumber: '1927'
+date:
+- type: published
+  from: '1993-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.01
+    text: Fluid power systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE J1927_201406

@@ -1,0 +1,60 @@
+---
+id: SAEARP1256E2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Procedure For The Continuous Sampling And Measurement Of Gaseous Emissions
+    From Aircraft Turbine Engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Procedure For The Continuous Sampling And Measurement Of Gaseous Emissions
+    From Aircraft Turbine Engines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/procedure-for-the-continuous-sampling-and-measurement-of-gaseous-emissions-from-aircraft-turbine-engines
+docidentifier:
+- content: SAE ARP 1256E:2023
+  type: BSI
+  primary: true
+docnumber: '1256'
+date:
+- type: published
+  from: '2023-04-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE ARP 1256E

@@ -1,0 +1,58 @@
+---
+id: ISO117942010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper, lead, zinc and nickel concentrates. Sampling of slurries
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper, lead, zinc and nickel concentrates. Sampling of slurries
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-lead-zinc-and-nickel-concentrates-sampling-of-slurries-2
+docidentifier:
+- content: ISO 11794:2010
+  type: BSI
+  primary: true
+docnumber: '11794'
+date:
+- type: published
+  from: '2010-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.060.99
+    text: Other metalliferous minerals
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 11794

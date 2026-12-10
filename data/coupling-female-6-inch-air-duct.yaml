@@ -1,0 +1,58 @@
+---
+id: SAEAS736542013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coupling, Female, 6 Inch Air Duct
+  type: title-main
+- language: en
+  script: Latn
+  content: Coupling, Female, 6 Inch Air Duct
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/coupling-female-6-inch-air-duct
+docidentifier:
+- content: SAE AS 7365/4:2013
+  type: BSI
+  primary: true
+docnumber: '7365'
+date:
+- type: published
+  from: '2013-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.01
+    text: Fasteners in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AS 7365/4

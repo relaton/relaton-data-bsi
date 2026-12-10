@@ -1,0 +1,62 @@
+---
+id: ISOIEC2919922020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. JPEG XR image coding system
+  type: title-intro
+- language: en
+  script: Latn
+  content: Image coding specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. JPEG XR image coding system - Image coding specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-jpeg-xr-image-coding-system-image-coding-specification
+docidentifier:
+- content: ISO/IEC 29199-2:2020
+  type: BSI
+  primary: true
+docnumber: '29199'
+date:
+- type: published
+  from: '2020-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.30
+    text: Coding of graphical and photographical information
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO/IEC 29199-2

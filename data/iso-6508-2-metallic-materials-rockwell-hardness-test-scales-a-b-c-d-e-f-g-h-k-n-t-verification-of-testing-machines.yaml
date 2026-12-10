@@ -1,0 +1,67 @@
+---
+id: ISO650821999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 6508-2 Metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rockwell hardness test (Scales A, B, C, D, E, F, G, H, K, N, T)
+  type: title-main
+- language: en
+  script: Latn
+  content: Verification of testing machines
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 6508-2 Metallic materials - Rockwell hardness test (Scales A, B, C,
+    D, E, F, G, H, K, N, T) - Verification of testing machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-6508-2-metallic-materials-rockwell-hardness-test-scales-a-b-c-d-e-f-g-h-k-n-t-verification-of-testing-machines
+docidentifier:
+- content: ISO 6508-2:1999
+  type: BSI
+  primary: true
+docnumber: '6508'
+date:
+- type: published
+  from: '1999-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 6508-2

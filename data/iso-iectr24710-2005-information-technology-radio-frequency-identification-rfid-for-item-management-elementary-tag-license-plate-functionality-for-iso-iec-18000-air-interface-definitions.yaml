@@ -1,0 +1,71 @@
+---
+id: ISOIECTR247102005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IECTR24710 : 2005 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radio frequency identification (RFID) for item management
+  type: title-main
+- language: en
+  script: Latn
+  content: Elementary tag license plate functionality for ISO/IEC 18000 air interface
+    definitions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IECTR24710 : 2005 Information technology - Radio frequency identification
+    (RFID) for item management - Elementary tag license plate functionality for ISO/IEC
+    18000 air interface definitions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iectr24710-2005-information-technology-radio-frequency-identification-rfid-for-item-management-elementary-tag-license-plate-functionality-for-iso-iec-18000-air-interface-definitions
+docidentifier:
+- content: ISO/IEC TR 24710:2005
+  type: BSI
+  primary: true
+docnumber: '24710'
+date:
+- type: published
+  from: '2005-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/IEC TR 24710

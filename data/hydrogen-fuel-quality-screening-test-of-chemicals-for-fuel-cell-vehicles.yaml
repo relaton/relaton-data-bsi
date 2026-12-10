@@ -1,0 +1,62 @@
+---
+id: SAEJ3219_2022062022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydrogen Fuel Quality Screening Test Of Chemicals For Fuel Cell Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydrogen Fuel Quality Screening Test Of Chemicals For Fuel Cell Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydrogen-fuel-quality-screening-test-of-chemicals-for-fuel-cell-vehicles
+docidentifier:
+- content: SAE J3219_202206:2022
+  type: BSI
+  primary: true
+docnumber: '3219'
+date:
+- type: published
+  from: '2022-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  - code: '27.075'
+    text: Hydrogen technologies
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J3219_202206

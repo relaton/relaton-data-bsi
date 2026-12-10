@@ -1,0 +1,76 @@
+---
+id: BSEN6132021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Independent closed-fronted gas-fired type B11, type C11, type C31 and type
+    C91 heaters
+  type: title-main
+- language: en
+  script: Latn
+  content: Independent closed-fronted gas-fired type B11, type C11, type C31 and type
+    C91 heaters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/independent-closed-fronted-gas-fired-type-b11-type-c11-type-c31-and-type-c91-heaters
+docidentifier:
+- content: BS EN 613:2021
+  type: BSI
+  primary: true
+docnumber: '613'
+date:
+- type: published
+  from: '2022-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.100.20
+    text: Gas heaters
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS EN 613

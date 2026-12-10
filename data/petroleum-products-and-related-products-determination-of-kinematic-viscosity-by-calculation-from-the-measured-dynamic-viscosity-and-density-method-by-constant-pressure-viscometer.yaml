@@ -1,0 +1,62 @@
+---
+id: ISO183352024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum products and related products. Determination of kinematic viscosity
+    by calculation from the measured dynamic viscosity and density. Method by constant
+    pressure viscometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum products and related products. Determination of kinematic viscosity
+    by calculation from the measured dynamic viscosity and density. Method by constant
+    pressure viscometer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-products-and-related-products-determination-of-kinematic-viscosity-by-calculation-from-the-measured-dynamic-viscosity-and-density-method-by-constant-pressure-viscometer
+docidentifier:
+- content: ISO 18335:2024
+  type: BSI
+  primary: true
+docnumber: '18335'
+date:
+- type: published
+  from: '2024-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 18335

@@ -1,0 +1,63 @@
+---
+id: ISO232022006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO23202 : 2006 Aluminium oxide primarily used for the production of aluminium'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of particles passing a 20 micronmetre aperture sieve
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO23202 : 2006 Aluminium oxide primarily used for the production of aluminium
+    - Determination of particles passing a 20 micronmetre aperture sieve'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso23202-2006-aluminium-oxide-primarily-used-for-the-production-of-aluminium-determination-of-particles-passing-a-20-micronmetre-aperture-sieve
+docidentifier:
+- content: ISO 23202:2006
+  type: BSI
+  primary: true
+docnumber: '23202'
+date:
+- type: published
+  from: '2006-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.10
+    text: Materials for aluminium production
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 23202

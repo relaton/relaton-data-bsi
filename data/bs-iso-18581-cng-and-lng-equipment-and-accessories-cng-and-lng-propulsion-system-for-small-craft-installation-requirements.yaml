@@ -1,0 +1,82 @@
+---
+id: 2530490485DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 18581 CNG and LNG equipment and accessories
+  type: title-intro
+- language: en
+  script: Latn
+  content: CNG and LNG propulsion system for small craft
+  type: title-main
+- language: en
+  script: Latn
+  content: installation requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: BS ISO 18581 CNG and LNG equipment and accessories — CNG and LNG propulsion
+    system for small craft — installation requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-18581-cng-and-lng-equipment-and-accessories-cng-and-lng-propulsion-system-for-small-craft-installation-requirements
+docidentifier:
+- content: 25/30490485 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      content: 25/30490485 DC

@@ -1,0 +1,60 @@
+---
+id: ISO54912023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vertiports. Infrastructure and equipment for vertical take-off and landing
+    (VTOL) of electrically powered cargo unmanned aircraft systems (UAS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Vertiports. Infrastructure and equipment for vertical take-off and landing
+    (VTOL) of electrically powered cargo unmanned aircraft systems (UAS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vertiports-infrastructure-and-equipment-for-vertical-take-off-and-landing-vtol-of-electrically-powered-cargo-unmanned-aircraft-systems-uas-1
+docidentifier:
+- content: ISO 5491:2023
+  type: BSI
+  primary: true
+docnumber: '5491'
+date:
+- type: published
+  from: '2023-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 5491

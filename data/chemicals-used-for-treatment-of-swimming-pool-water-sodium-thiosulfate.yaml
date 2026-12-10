@@ -1,0 +1,74 @@
+---
+id: BSEN163992013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Chemicals used for treatment of swimming pool water. Sodium thiosulfate
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemicals used for treatment of swimming pool water. Sodium thiosulfate
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/chemicals-used-for-treatment-of-swimming-pool-water-sodium-thiosulfate
+docidentifier:
+- content: BS EN 16399:2013
+  type: BSI
+  primary: true
+docnumber: '16399'
+date:
+- type: published
+  from: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.80
+    text: Chemicals for purification of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: BS EN 16399

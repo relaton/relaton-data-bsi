@@ -1,0 +1,83 @@
+---
+id: 2530540423DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 60297-3-103 Mechanical structures for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dimensions of mechanical structures of the 482,6 mm (19 in) series
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-103: Keying and alignment pin'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Draft BS EN 60297-3-103 Mechanical structures for electronic equipment
+    - Dimensions of mechanical structures of the 482,6 mm (19 in) series - Part 3-103:
+    Keying and alignment pin'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-60297-3-103-mechanical-structures-for-electronic-equipment-dimensions-of-mechanical-structures-of-the-482-6-mm-19-in-series-part-3-103-keying-and-alignment-pin
+docidentifier:
+- content: 25/30540423 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+  - project_number:
+      content: 25/30540423 DC

@@ -1,0 +1,60 @@
+---
+id: SAEJ399_2023052023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Anodized Aluminum Automotive Parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Anodized Aluminum Automotive Parts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/anodized-aluminum-automotive-parts
+docidentifier:
+- content: SAE J399_202305:2023
+  type: BSI
+  primary: true
+docnumber: '399'
+date:
+- type: published
+  from: '2023-05-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J399_202305

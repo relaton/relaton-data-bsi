@@ -1,0 +1,78 @@
+---
+id: PDCENTR150682009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas welding equipment. Measurement of noise emitted by blowpipe for welding,
+    cutting, heating, brazing and soldering. Measurement method
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas welding equipment. Measurement of noise emitted by blowpipe for welding,
+    cutting, heating, brazing and soldering. Measurement method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-welding-equipment-measurement-of-noise-emitted-by-blowpipe-for-welding-cutting-heating-brazing-and-soldering-measurement-method
+docidentifier:
+- content: PD CEN/TR 15068:2009
+  type: BSI
+  primary: true
+docnumber: '15068'
+date:
+- type: published
+  from: '2009-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: PD CEN/TR 15068

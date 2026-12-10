@@ -1,0 +1,64 @@
+---
+id: ISO2101832008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO21018-3 : 2008 Hydraulic fluid power. Monitoring the level of particulate
+    contamination of the fluid'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 3. Use of the filter blockage technique
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO21018-3 : 2008 Hydraulic fluid power. Monitoring the level of particulate
+    contamination of the fluid - Part 3. Use of the filter blockage technique'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso21018-3-2008-hydraulic-fluid-power-monitoring-the-level-of-particulate-contamination-of-the-fluid-part-3-use-of-the-filter-blockage-technique
+docidentifier:
+- content: ISO 21018-3:2008
+  type: BSI
+  primary: true
+docnumber: '21018'
+date:
+- type: published
+  from: '2008-04-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 21018-3

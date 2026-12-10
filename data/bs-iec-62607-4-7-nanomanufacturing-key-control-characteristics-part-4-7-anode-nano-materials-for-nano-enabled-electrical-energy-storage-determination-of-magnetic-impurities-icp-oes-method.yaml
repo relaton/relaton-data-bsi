@@ -1,0 +1,79 @@
+---
+id: 1730352703DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS IEC 62607-4-7. Nanomanufacturing. Key control characteristics. Part
+    4-7. Anode nano-materials for nano-enabled electrical energy storage. Determination
+    of magnetic impurities, ICP-OES method
+  type: title-main
+- language: en
+  script: Latn
+  content: BS IEC 62607-4-7. Nanomanufacturing. Key control characteristics. Part
+    4-7. Anode nano-materials for nano-enabled electrical energy storage. Determination
+    of magnetic impurities, ICP-OES method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iec-62607-4-7-nanomanufacturing-key-control-characteristics-part-4-7-anode-nano-materials-for-nano-enabled-electrical-energy-storage-determination-of-magnetic-impurities-icp-oes-method
+docidentifier:
+- content: 17/30352703 DC
+  type: BSI
+  primary: true
+docnumber: '17'
+date:
+- type: published
+  from: '2017-07-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.030'
+    text: Physics. Chemistry
+  - code: '07.120'
+    text: Nanotechnologies
+  structuredidentifier:
+  - project_number:
+      content: 17/30352703 DC

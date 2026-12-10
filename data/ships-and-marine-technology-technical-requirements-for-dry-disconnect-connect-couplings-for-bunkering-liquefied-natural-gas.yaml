@@ -1,0 +1,60 @@
+---
+id: ISO215932019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ships and marine technology. Technical requirements for dry-disconnect/connect
+    couplings for bunkering liquefied natural gas
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology. Technical requirements for dry-disconnect/connect
+    couplings for bunkering liquefied natural gas
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ships-and-marine-technology-technical-requirements-for-dry-disconnect-connect-couplings-for-bunkering-liquefied-natural-gas
+docidentifier:
+- content: ISO 21593:2019
+  type: BSI
+  primary: true
+docnumber: '21593'
+date:
+- type: published
+  from: '2019-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.99
+    text: Other standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 21593

@@ -1,0 +1,65 @@
+---
+id: SAEJ1982_2023032023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nomenclature
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wheels For Passenger Cars, Light Trucks, And Multipurpose Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Nomenclature - Wheels For Passenger Cars, Light Trucks, And Multipurpose
+    Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nomenclature-wheels-for-passenger-cars-light-trucks-and-multipurpose-vehicles
+docidentifier:
+- content: SAE J1982_202303:2023
+  type: BSI
+  primary: true
+docnumber: '1982'
+date:
+- type: published
+  from: '1991-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J1982_202303

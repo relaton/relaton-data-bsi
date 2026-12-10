@@ -1,0 +1,63 @@
+---
+id: ASTMD570815
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for Determination of Nickel, Vanadium, and Iron in
+    Crude Oils and Residual Fuels by Inductively Coupled Plasma (ICP) Atomic Emission
+    Spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for Determination of Nickel, Vanadium, and Iron in
+    Crude Oils and Residual Fuels by Inductively Coupled Plasma (ICP) Atomic Emission
+    Spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-methods-for-determination-of-nickel-vanadium-and-iron-in-crude-oils-and-residual-fuels-by-inductively-coupled-plasma-icp-atomic-emission-spectrometry-3
+docidentifier:
+- content: ASTM D5708 - 15
+  type: BSI
+  primary: true
+docnumber: '5708'
+date:
+- type: published
+  from: '2015-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.040'
+    text: Crude petroleum
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5708 - 15

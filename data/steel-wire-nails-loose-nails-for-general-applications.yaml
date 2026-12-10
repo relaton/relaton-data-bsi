@@ -1,0 +1,78 @@
+---
+id: BSEN1023012000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel wire nails
+  type: title-intro
+- language: en
+  script: Latn
+  content: Loose nails for general applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel wire nails - Loose nails for general applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-wire-nails-loose-nails-for-general-applications
+docidentifier:
+- content: BS EN 10230-1:2000
+  type: BSI
+  primary: true
+docnumber: '10230'
+date:
+- type: published
+  from: '2000-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.50
+    text: Pins, nails
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS EN 10230-1

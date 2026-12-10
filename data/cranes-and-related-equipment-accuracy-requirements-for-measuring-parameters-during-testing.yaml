@@ -1,0 +1,62 @@
+---
+id: ISO93731989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cranes and related equipment. Accuracy requirements for measuring parameters
+    during testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Cranes and related equipment. Accuracy requirements for measuring parameters
+    during testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cranes-and-related-equipment-accuracy-requirements-for-measuring-parameters-during-testing
+docidentifier:
+- content: ISO 9373:1989
+  type: BSI
+  primary: true
+docnumber: '9373'
+date:
+- type: published
+  from: '1989-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 9373

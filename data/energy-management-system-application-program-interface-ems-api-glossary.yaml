@@ -1,0 +1,78 @@
+---
+id: DDCLCTS6197022005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Glossary
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API) - Glossary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/energy-management-system-application-program-interface-ems-api-glossary
+docidentifier:
+- content: DD CLC/TS 61970-2:2005
+  type: BSI
+  primary: true
+docnumber: '61970'
+date:
+- type: published
+  from: '2005-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: DD CLC/TS 61970-2

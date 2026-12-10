@@ -1,0 +1,84 @@
+---
+id: BSEN6099922003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connecting devices. Electrical copper conductors. Safety requirements for
+    screw-type and screwless-type clamping units
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements for clamping units for conductors above 35 mm<sup>2</sup>
+    up to 300 mm<sup>2</sup> (included)
+  type: title-main
+- language: en
+  script: Latn
+  content: Connecting devices. Electrical copper conductors. Safety requirements for
+    screw-type and screwless-type clamping units - Particular requirements for clamping
+    units for conductors above 35 mm<sup>2</sup> up to 300 mm<sup>2</sup> (included)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connecting-devices-electrical-copper-conductors-safety-requirements-for-screw-type-and-screwless-type-clamping-units-particular-requirements-for-clamping-units-for-conductors-above-35-mm-sup-2-sup-up-to-300-mm-sup-2-sup-included
+docidentifier:
+- content: BS EN 60999-2:2003
+  type: BSI
+  primary: true
+docnumber: '60999'
+date:
+- type: published
+  from: '2003-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.20
+    text: Connecting devices
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN 60999-2

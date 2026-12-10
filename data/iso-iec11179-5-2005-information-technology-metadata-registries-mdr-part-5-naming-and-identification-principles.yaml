@@ -1,0 +1,65 @@
+---
+id: ISOIEC1117952005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC11179-5 : 2005 Information technology -- Metadata Registries (MDR)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5: Naming and identification principles'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC11179-5 : 2005 Information technology -- Metadata Registries (MDR)
+    - Part 5: Naming and identification principles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec11179-5-2005-information-technology-metadata-registries-mdr-part-5-naming-and-identification-principles
+docidentifier:
+- content: ISO/IEC 11179-5:2005
+  type: BSI
+  primary: true
+docnumber: '11179'
+date:
+- type: published
+  from: '2005-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/IEC 11179-5

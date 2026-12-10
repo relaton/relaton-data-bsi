@@ -1,0 +1,82 @@
+---
+id: PDIECTR6157752019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiation protection instrumentation. Radon and radon decay product measuring
+    instruments
+  type: title-intro
+- language: en
+  script: Latn
+  content: General properties of radon and radon decay products and their measurement
+    methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiation protection instrumentation. Radon and radon decay product measuring
+    instruments - General properties of radon and radon decay products and their measurement
+    methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radiation-protection-instrumentation-radon-and-radon-decay-product-measuring-instruments-general-properties-of-radon-and-radon-decay-products-and-their-measurement-methods
+docidentifier:
+- content: PD IEC TR 61577-5:2019
+  type: BSI
+  primary: true
+docnumber: '61577'
+date:
+- type: published
+  from: '2019-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: PD IEC TR 61577-5

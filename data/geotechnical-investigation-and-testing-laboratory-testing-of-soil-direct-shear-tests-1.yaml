@@ -1,0 +1,65 @@
+---
+id: ISOTS17892102004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Laboratory testing of soil
+  type: title-intro
+- language: en
+  script: Latn
+  content: Direct shear tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Laboratory testing of soil - Direct
+    shear tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geotechnical-investigation-and-testing-laboratory-testing-of-soil-direct-shear-tests-1
+docidentifier:
+- content: ISO/TS 17892-10:2004
+  type: BSI
+  primary: true
+docnumber: '17892'
+date:
+- type: published
+  from: '2004-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.20
+    text: Physical properties of soils
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/TS 17892-10

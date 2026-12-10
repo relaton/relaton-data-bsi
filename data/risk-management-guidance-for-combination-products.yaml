@@ -1,0 +1,58 @@
+---
+id: AAMITIR1052020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Risk management guidance for combination products
+  type: title-main
+- language: en
+  script: Latn
+  content: Risk management guidance for combination products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/risk-management-guidance-for-combination-products
+docidentifier:
+- content: AAMI TIR105:2020
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '2020-09-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: AAMI TIR105

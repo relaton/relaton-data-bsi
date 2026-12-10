@@ -1,0 +1,62 @@
+---
+id: SAEAMS4387F2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnesium Alloy Extrusions 2.3Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.62Zr (Zk21A-F) As Extruded
+  type: title-main
+- language: en
+  script: Latn
+  content: Magnesium Alloy Extrusions 2.3Zn - 0.62Zr (Zk21A-F) As Extruded
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/magnesium-alloy-extrusions-2-3zn-0-62zr-zk21a-f-as-extruded
+docidentifier:
+- content: SAE AMS 4387F:2017
+  type: BSI
+  primary: true
+docnumber: '4387'
+date:
+- type: published
+  from: '2017-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 4387F

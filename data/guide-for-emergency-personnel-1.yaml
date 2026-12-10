@@ -1,0 +1,57 @@
+---
+id: ASMEA174Errata0902
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for Emergency Personnel
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for Emergency Personnel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guide-for-emergency-personnel-1
+docidentifier:
+- content: ASME A17.4 Errata (09/02)
+  type: BSI
+  primary: true
+docnumber: '17'
+date:
+- type: published
+  from: '2002-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME A17.4 Errata (09/02)

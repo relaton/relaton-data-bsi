@@ -1,0 +1,59 @@
+---
+id: ASTMB27212
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Copper Flat Products with Finished (Rolled or
+    Drawn) Edges (Flat Wire and Strip)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Copper Flat Products with Finished (Rolled or
+    Drawn) Edges (Flat Wire and Strip)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-copper-flat-products-with-finished-rolled-or-drawn-edges-flat-wire-and-strip-1
+docidentifier:
+- content: ASTM B272 - 12
+  type: BSI
+  primary: true
+docnumber: '272'
+date:
+- type: published
+  from: '2012-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B272 - 12

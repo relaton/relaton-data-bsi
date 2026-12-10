@@ -1,0 +1,62 @@
+---
+id: ISO363082026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry. Endodontic instruments
+  type: title-intro
+- language: en
+  script: Latn
+  content: Accuracy of electronic apex locator
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry. Endodontic instruments - Accuracy of electronic apex locator
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dentistry-endodontic-instruments-accuracy-of-electronic-apex-locator
+docidentifier:
+- content: ISO 3630-8:2026
+  type: BSI
+  primary: true
+docnumber: '3630'
+date:
+- type: published
+  from: '2026-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.25
+    text: Dental instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 3630-8

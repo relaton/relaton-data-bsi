@@ -1,0 +1,65 @@
+---
+id: SAEJ134_2013042013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Brake System Road Test Code
+  type: title-intro
+- language: en
+  script: Latn
+  content: Passenger Car And Light-Duty Truck-Trailer Combinations
+  type: title-main
+- language: en
+  script: Latn
+  content: Brake System Road Test Code - Passenger Car And Light-Duty Truck-Trailer
+    Combinations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/brake-system-road-test-code-passenger-car-and-light-duty-truck-trailer-combinations
+docidentifier:
+- content: SAE J134_201304:2013
+  type: BSI
+  primary: true
+docnumber: '134'
+date:
+- type: published
+  from: '2013-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  - code: 43.080.01
+    text: Commercial vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE J134_201304

@@ -1,0 +1,80 @@
+---
+id: BSEN1453512005A12011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications. Brake discs for railway rolling stock
+  type: title-intro
+- language: en
+  script: Latn
+  content: Brake discs pressed or shrunk onto the axle or drive shaft, dimensions
+    and quality requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications. Brake discs for railway rolling stock - Brake discs
+    pressed or shrunk onto the axle or drive shaft, dimensions and quality requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/railway-applications-brake-discs-for-railway-rolling-stock-brake-discs-pressed-or-shrunk-onto-the-axle-or-drive-shaft-dimensions-and-quality-requirements-1
+docidentifier:
+- content: BS EN 14535-1:2005+A1:2011
+  type: BSI
+  primary: true
+docnumber: '14535'
+date:
+- type: published
+  from: '2006-01-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2005+A1
+      content: BS EN 14535-1

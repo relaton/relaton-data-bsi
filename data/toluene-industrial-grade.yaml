@@ -1,0 +1,58 @@
+---
+id: SAEAMS3180G2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Toluene, Industrial Grade
+  type: title-main
+- language: en
+  script: Latn
+  content: Toluene, Industrial Grade
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/toluene-industrial-grade
+docidentifier:
+- content: SAE AMS 3180G:2015
+  type: BSI
+  primary: true
+docnumber: '3180'
+date:
+- type: published
+  from: '2015-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AMS 3180G

@@ -1,0 +1,85 @@
+---
+id: BSEN6151112017A12017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Functional safety. Safety instrumented systems for the process industry
+    sector
+  type: title-intro
+- language: en
+  script: Latn
+  content: Framework, definitions, system, hardware and application programming requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional safety. Safety instrumented systems for the process industry
+    sector - Framework, definitions, system, hardware and application programming
+    requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/functional-safety-safety-instrumented-systems-for-the-process-industry-sector-framework-definitions-system-hardware-and-application-programming-requirements
+docidentifier:
+- content: BS EN 61511-1:2017+A1:2017
+  type: BSI
+  primary: true
+docnumber: '61511'
+date:
+- type: published
+  from: '2018-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: 2017+A1
+      content: BS EN 61511-1

@@ -1,0 +1,62 @@
+---
+id: ISO190802016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Communications access for land mobiles (CALM).
+    CoAP facility
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Communications access for land mobiles (CALM).
+    CoAP facility
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-communications-access-for-land-mobiles-calm-coap-facility-1
+docidentifier:
+- content: ISO 19080:2016
+  type: BSI
+  primary: true
+docnumber: '19080'
+date:
+- type: published
+  from: '2016-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 19080

@@ -1,0 +1,60 @@
+---
+id: ISO266422010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Food products. Determination of the glycaemic index (GI) and recommendation
+    for food classification
+  type: title-main
+- language: en
+  script: Latn
+  content: Food products. Determination of the glycaemic index (GI) and recommendation
+    for food classification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/food-products-determination-of-the-glycaemic-index-gi-and-recommendation-for-food-classification-1
+docidentifier:
+- content: ISO 26642:2010
+  type: BSI
+  primary: true
+docnumber: '26642'
+date:
+- type: published
+  from: '2010-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.040'
+    text: Food products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 26642

@@ -1,0 +1,80 @@
+---
+id: BS6091311995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vulcanized fibre for electrical purposes. Specifications for individual
+    materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Flat sheets
+  type: title-main
+- language: en
+  script: Latn
+  content: Vulcanized fibre for electrical purposes. Specifications for individual
+    materials - Flat sheets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vulcanized-fibre-for-electrical-purposes-specifications-for-individual-materials-flat-sheets
+docidentifier:
+- content: BS 6091-3.1:1995
+  type: BSI
+  primary: true
+docnumber: '6091'
+date:
+- type: published
+  from: '1995-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.035.99
+    text: Other insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS 6091-3.1

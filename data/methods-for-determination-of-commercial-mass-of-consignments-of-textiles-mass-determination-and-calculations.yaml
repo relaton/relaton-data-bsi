@@ -1,0 +1,81 @@
+---
+id: BS478411988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for determination of commercial mass of consignments of textiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mass determination and calculations
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for determination of commercial mass of consignments of textiles
+    - Mass determination and calculations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-determination-of-commercial-mass-of-consignments-of-textiles-mass-determination-and-calculations
+docidentifier:
+- content: BS 4784-1:1988
+  type: BSI
+  primary: true
+docnumber: '4784'
+date:
+- type: published
+  from: '1988-01-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.060.01
+    text: Textile fibres in general
+  - code: 59.080.20
+    text: Yarns
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: BS 4784-1

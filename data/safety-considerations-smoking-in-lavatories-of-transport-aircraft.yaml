@@ -1,0 +1,62 @@
+---
+id: SAEARP4740A2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Considerations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Smoking In Lavatories Of Transport Aircraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Considerations - Smoking In Lavatories Of Transport Aircraft
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-considerations-smoking-in-lavatories-of-transport-aircraft
+docidentifier:
+- content: SAE ARP 4740A:2016
+  type: BSI
+  primary: true
+docnumber: '4740'
+date:
+- type: published
+  from: '2016-02-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.095'
+    text: Passenger and cabin equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE ARP 4740A

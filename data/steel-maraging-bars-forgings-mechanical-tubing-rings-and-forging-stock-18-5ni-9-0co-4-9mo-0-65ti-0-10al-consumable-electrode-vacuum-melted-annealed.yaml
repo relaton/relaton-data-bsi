@@ -1,0 +1,60 @@
+---
+id: SAEAMS6514K2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Maraging, Bars, Forgings, Mechanical Tubing, Rings and Forging Stock
+    18.5Ni. 9.0Co. 4.9Mo. 0.65Ti. 0.10Al Consumable Electrode Vacuum Melted, Annealed
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel, Maraging, Bars, Forgings, Mechanical Tubing, Rings and Forging Stock
+    18.5Ni. 9.0Co. 4.9Mo. 0.65Ti. 0.10Al Consumable Electrode Vacuum Melted, Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-maraging-bars-forgings-mechanical-tubing-rings-and-forging-stock-18-5ni-9-0co-4-9mo-0-65ti-0-10al-consumable-electrode-vacuum-melted-annealed
+docidentifier:
+- content: SAE AMS 6514K:2022
+  type: BSI
+  primary: true
+docnumber: '6514'
+date:
+- type: published
+  from: '2022-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 6514K

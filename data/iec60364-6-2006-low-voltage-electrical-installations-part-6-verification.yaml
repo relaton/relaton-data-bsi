@@ -1,0 +1,62 @@
+---
+id: IEC6036462006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC60364-6 : 2006 Low voltage electrical installations'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6: Verification'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC60364-6 : 2006 Low voltage electrical installations - Part 6: Verification'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec60364-6-2006-low-voltage-electrical-installations-part-6-verification
+docidentifier:
+- content: IEC 60364-6:2006
+  type: BSI
+  primary: true
+docnumber: '60364'
+date:
+- type: published
+  from: '2006-02-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: IEC 60364-6

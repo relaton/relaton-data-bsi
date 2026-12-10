@@ -1,0 +1,60 @@
+---
+id: ISO145942014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbeam analysis. Electron probe microanalysis. Guidelines for the determination
+    of experimental parameters for wavelength dispersive spectroscopy
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbeam analysis. Electron probe microanalysis. Guidelines for the determination
+    of experimental parameters for wavelength dispersive spectroscopy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microbeam-analysis-electron-probe-microanalysis-guidelines-for-the-determination-of-experimental-parameters-for-wavelength-dispersive-spectroscopy-4
+docidentifier:
+- content: ISO 14594:2014
+  type: BSI
+  primary: true
+docnumber: '14594'
+date:
+- type: published
+  from: '2014-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.50
+    text: Physicochemical methods of analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 14594

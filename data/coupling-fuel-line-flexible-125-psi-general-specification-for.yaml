@@ -1,0 +1,58 @@
+---
+id: SAEAS5356B2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coupling, Fuel Line, Flexible, 125 Psi General Specification For
+  type: title-main
+- language: en
+  script: Latn
+  content: Coupling, Fuel Line, Flexible, 125 Psi General Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/coupling-fuel-line-flexible-125-psi-general-specification-for
+docidentifier:
+- content: SAE AS 5356B:2017
+  type: BSI
+  primary: true
+docnumber: '5356'
+date:
+- type: published
+  from: '2017-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS 5356B

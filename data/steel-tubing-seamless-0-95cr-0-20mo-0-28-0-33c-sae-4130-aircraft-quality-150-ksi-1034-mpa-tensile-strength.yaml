@@ -1,0 +1,67 @@
+---
+id: SAEAMS6362J2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Tubing, Seamless 0.95Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.20Mo (0.28
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.33C) (Sae 4130), Aircraft Quality 150 Ksi (1034 Mpa) Tensile Strength
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel Tubing, Seamless 0.95Cr - 0.20Mo (0.28 - 0.33C) (Sae 4130), Aircraft
+    Quality 150 Ksi (1034 Mpa) Tensile Strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-tubing-seamless-0-95cr-0-20mo-0-28-0-33c-sae-4130-aircraft-quality-150-ksi-1034-mpa-tensile-strength
+docidentifier:
+- content: SAE AMS 6362J:2024
+  type: BSI
+  primary: true
+docnumber: '6362'
+date:
+- type: published
+  from: '2024-07-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 6362J

@@ -1,0 +1,60 @@
+---
+id: ISO180962013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal insulating products for building equipment and industrial installations.
+    Determination of maximum service temperature for preformed pipe insulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal insulating products for building equipment and industrial installations.
+    Determination of maximum service temperature for preformed pipe insulation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermal-insulating-products-for-building-equipment-and-industrial-installations-determination-of-maximum-service-temperature-for-preformed-pipe-insulation-5
+docidentifier:
+- content: ISO 18096:2013
+  type: BSI
+  primary: true
+docnumber: '18096'
+date:
+- type: published
+  from: '2013-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 18096

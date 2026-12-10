@@ -1,0 +1,68 @@
+---
+id: ISO135952000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13595 Aerospace
+  type: title-intro
+- language: en
+  script: Latn
+  content: Inserts, with self-locking floating nut, with MJ threads, in metallic material,
+    coated or uncoated
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 13595 Aerospace - Inserts, with self-locking floating nut, with MJ
+    threads, in metallic material, coated or uncoated - Dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13595-aerospace-inserts-with-self-locking-floating-nut-with-mj-threads-in-metallic-material-coated-or-uncoated-dimensions
+docidentifier:
+- content: ISO 13595:2000
+  type: BSI
+  primary: true
+docnumber: '13595'
+date:
+- type: published
+  from: '2000-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 13595

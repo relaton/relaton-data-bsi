@@ -1,0 +1,61 @@
+---
+id: ASTMD196815
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Terminology Relating to Paper and Paper Products
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Terminology Relating to Paper and Paper Products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-terminology-relating-to-paper-and-paper-products-2
+docidentifier:
+- content: ASTM D1968 - 15
+  type: BSI
+  primary: true
+docnumber: '1968'
+date:
+- type: published
+  from: '2015-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.55
+    text: Packaging and distribution of goods (Vocabularies)
+  - code: 01.040.85
+    text: Paper technology (Vocabularies)
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      content: ASTM D1968 - 15

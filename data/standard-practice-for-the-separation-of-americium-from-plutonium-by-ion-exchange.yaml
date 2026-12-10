@@ -1,0 +1,61 @@
+---
+id: ASTMC1414012014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for The Separation of Americium from Plutonium by Ion
+    Exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for The Separation of Americium from Plutonium by Ion
+    Exchange
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-the-separation-of-americium-from-plutonium-by-ion-exchange
+docidentifier:
+- content: ASTM C1414 - 01(2014)
+  type: BSI
+  primary: true
+docnumber: '1414'
+date:
+- type: published
+  from: '2014-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  - code: 71.060.10
+    text: Chemical elements
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1414 - 01(2014)

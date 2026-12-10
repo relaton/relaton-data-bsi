@@ -1,0 +1,66 @@
+---
+id: ISO146192003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14619 : 2003 Space systems'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Space experiments
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO14619 : 2003 Space systems - Space experiments - General requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14619-2003-space-systems-space-experiments-general-requirements
+docidentifier:
+- content: ISO 14619:2003
+  type: BSI
+  primary: true
+docnumber: '14619'
+date:
+- type: published
+  from: '2003-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 14619

@@ -1,0 +1,69 @@
+---
+id: ISO1180712001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11807-1 : 2001 Integrated optics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Basic terms and symbols'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO11807-1 : 2001 Integrated optics - Vocabulary - Part 1: Basic terms
+    and symbols'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11807-1-2001-integrated-optics-vocabulary-part-1-basic-terms-and-symbols
+docidentifier:
+- content: ISO 11807-1:2001
+  type: BSI
+  primary: true
+docnumber: '11807'
+date:
+- type: published
+  from: '2001-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.31
+    text: Electronics (Vocabularies)
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 11807-1

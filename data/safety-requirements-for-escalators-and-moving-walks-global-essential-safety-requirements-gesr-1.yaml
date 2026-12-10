@@ -1,0 +1,63 @@
+---
+id: ISOTS2574012011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for escalators and moving walks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Global essential safety requirements (GESR)
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for escalators and moving walks - Global essential
+    safety requirements (GESR)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-requirements-for-escalators-and-moving-walks-global-essential-safety-requirements-gesr-1
+docidentifier:
+- content: ISO/TS 25740-1:2011
+  type: BSI
+  primary: true
+docnumber: '25740'
+date:
+- type: published
+  from: '2011-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO/TS 25740-1

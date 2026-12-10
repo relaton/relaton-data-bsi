@@ -1,0 +1,58 @@
+---
+id: SAEAIR655232020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Network End-To-End Data Link Evaluation System Transceiver Health Monitoring
+  type: title-main
+- language: en
+  script: Latn
+  content: Network End-To-End Data Link Evaluation System Transceiver Health Monitoring
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/network-end-to-end-data-link-evaluation-system-transceiver-health-monitoring
+docidentifier:
+- content: SAE AIR 6552/3:2020
+  type: BSI
+  primary: true
+docnumber: '6552'
+date:
+- type: published
+  from: '2020-12-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AIR 6552/3

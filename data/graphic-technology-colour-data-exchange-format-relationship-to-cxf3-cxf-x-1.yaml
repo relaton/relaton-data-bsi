@@ -1,0 +1,65 @@
+---
+id: ISO1797212015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphic technology. Colour data exchange format
+  type: title-intro
+- language: en
+  script: Latn
+  content: Relationship to CxF3 (CxF/X)
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphic technology. Colour data exchange format - Relationship to CxF3
+    (CxF/X)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphic-technology-colour-data-exchange-format-relationship-to-cxf3-cxf-x-1
+docidentifier:
+- content: ISO 17972-1:2015
+  type: BSI
+  primary: true
+docnumber: '17972'
+date:
+- type: published
+  from: '2015-04-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: 37.100.99
+    text: Other standards related to graphic technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 17972-1

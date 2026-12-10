@@ -1,0 +1,61 @@
+---
+id: ASTME309319
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Structured Small Group Product Evaluations
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Structured Small Group Product Evaluations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-structured-small-group-product-evaluations-1
+docidentifier:
+- content: ASTM E3093 - 19
+  type: BSI
+  primary: true
+docnumber: '3093'
+date:
+- type: published
+  from: '2019-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: '67.240'
+    text: Sensory analysis
+  structuredidentifier:
+  - project_number:
+      content: ASTM E3093 - 19

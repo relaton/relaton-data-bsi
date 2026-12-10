@@ -1,0 +1,66 @@
+---
+id: SAEAS81511562020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connector, Plug, Electrical, Circular, High Density, Quick Disconnect,
+    Environment Resisting, Individual Release, Crimp Type Contacts (Class A, F, And
+    W
+  type: title-intro
+- language: en
+  script: Latn
+  content: Series 4)
+  type: title-main
+- language: en
+  script: Latn
+  content: Connector, Plug, Electrical, Circular, High Density, Quick Disconnect,
+    Environment Resisting, Individual Release, Crimp Type Contacts (Class A, F, And
+    W - Series 4)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connector-plug-electrical-circular-high-density-quick-disconnect-environment-resisting-individual-release-crimp-type-contacts-class-a-f-and-w-series-4
+docidentifier:
+- content: SAE AS 81511/56:2020
+  type: BSI
+  primary: true
+docnumber: '81511'
+date:
+- type: published
+  from: '2014-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 81511/56

@@ -1,0 +1,62 @@
+---
+id: ISOTR103582021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics pipes and fittings for industrial applications. Collection of
+    data on combined chemical-resistance
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics pipes and fittings for industrial applications. Collection of
+    data on combined chemical-resistance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-pipes-and-fittings-for-industrial-applications-collection-of-data-on-combined-chemical-resistance-1
+docidentifier:
+- content: ISO/TR 10358:2021
+  type: BSI
+  primary: true
+docnumber: '10358'
+date:
+- type: published
+  from: '2021-06-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/TR 10358

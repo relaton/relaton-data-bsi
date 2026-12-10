@@ -1,0 +1,65 @@
+---
+id: ISO134772008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13477 : 2008 Thermoplastics pipes for the conveyance of fluids'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of resistance to rapid crack propagation (RCP) – Small-scale
+    steady-state test (S4 test)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO13477 : 2008 Thermoplastics pipes for the conveyance of fluids - Determination
+    of resistance to rapid crack propagation (RCP) – Small-scale steady-state test
+    (S4 test)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13477-2008-thermoplastics-pipes-for-the-conveyance-of-fluids-determination-of-resistance-to-rapid-crack-propagation-rcp-small-scale-steady-state-test-s4-test
+docidentifier:
+- content: ISO 13477:2008
+  type: BSI
+  primary: true
+docnumber: '13477'
+date:
+- type: published
+  from: '2008-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 13477

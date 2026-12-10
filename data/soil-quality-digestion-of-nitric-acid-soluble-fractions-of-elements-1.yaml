@@ -1,0 +1,58 @@
+---
+id: ISO167292013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Digestion of nitric acid soluble fractions of elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Digestion of nitric acid soluble fractions of elements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-digestion-of-nitric-acid-soluble-fractions-of-elements-1
+docidentifier:
+- content: ISO 16729:2013
+  type: BSI
+  primary: true
+docnumber: '16729'
+date:
+- type: published
+  from: '2013-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 16729

@@ -1,0 +1,62 @@
+---
+id: ISO223132020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security and resilience. Business continuity management systems. Guidance
+    on the use of ISO 22301
+  type: title-main
+- language: en
+  script: Latn
+  content: Security and resilience. Business continuity management systems. Guidance
+    on the use of ISO 22301
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/security-and-resilience-business-continuity-management-systems-guidance-on-the-use-of-iso-22302
+docidentifier:
+- content: ISO 22313:2020
+  type: BSI
+  primary: true
+docnumber: '22313'
+date:
+- type: published
+  from: '2020-02-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: 03.100.70
+    text: Management systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 22313

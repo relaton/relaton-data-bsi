@@ -1,0 +1,65 @@
+---
+id: ISOTR444812024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Public-area mobile robots (PMR)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Overview of paradigm
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Public-area mobile robots (PMR) - Overview
+    of paradigm
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-public-area-mobile-robots-pmr-overview-of-paradigm-3
+docidentifier:
+- content: ISO/TR 4448-1:2024
+  type: BSI
+  primary: true
+docnumber: '4448'
+date:
+- type: published
+  from: '2024-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/TR 4448-1

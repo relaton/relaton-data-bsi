@@ -1,0 +1,62 @@
+---
+id: SAEAIR5654A2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ieee-1394B For Military And Aerospace Vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Applications Handbook
+  type: title-main
+- language: en
+  script: Latn
+  content: Ieee-1394B For Military And Aerospace Vehicles - Applications Handbook
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ieee-1394b-for-military-and-aerospace-vehicles-applications-handbook
+docidentifier:
+- content: SAE AIR 5654A:2025
+  type: BSI
+  primary: true
+docnumber: '5654'
+date:
+- type: published
+  from: '2025-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AIR 5654A

@@ -1,0 +1,62 @@
+---
+id: ISO1166032008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cranes access, guards and restraints
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tower cranes
+  type: title-main
+- language: en
+  script: Latn
+  content: Cranes access, guards and restraints - Tower cranes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cranes-access-guards-and-restraints-tower-cranes
+docidentifier:
+- content: ISO 11660-3:2008
+  type: BSI
+  primary: true
+docnumber: '11660'
+date:
+- type: published
+  from: '2008-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 11660-3

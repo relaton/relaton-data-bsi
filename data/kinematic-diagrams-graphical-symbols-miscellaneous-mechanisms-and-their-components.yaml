@@ -1,0 +1,79 @@
+---
+id: BSENISO395241997
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Kinematic diagrams. Graphical symbols
+  type: title-intro
+- language: en
+  script: Latn
+  content: Miscellaneous mechanisms and their components
+  type: title-main
+- language: en
+  script: Latn
+  content: Kinematic diagrams. Graphical symbols - Miscellaneous mechanisms and their
+    components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/kinematic-diagrams-graphical-symbols-miscellaneous-mechanisms-and-their-components
+docidentifier:
+- content: BS EN ISO 3952-4:1997
+  type: BSI
+  primary: true
+docnumber: '3952'
+date:
+- type: published
+  from: '1997-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: BS EN ISO 3952-4

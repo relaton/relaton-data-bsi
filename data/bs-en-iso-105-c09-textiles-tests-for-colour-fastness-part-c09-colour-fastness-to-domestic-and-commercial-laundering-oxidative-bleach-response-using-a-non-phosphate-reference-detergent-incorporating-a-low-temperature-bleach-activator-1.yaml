@@ -1,0 +1,85 @@
+---
+id: 2530502866DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 105-C09 Textiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests for colour fastness
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part C09: Colour fastness to domestic and commercial laundering -- Oxidative
+    bleach response using a non-phosphate reference detergent incorporating a low
+    temperature bleach activator'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN ISO 105-C09 Textiles — Tests for colour fastness - Part C09: Colour
+    fastness to domestic and commercial laundering — Oxidative bleach response using
+    a non-phosphate reference detergent incorporating a low temperature bleach activator'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-105-c09-textiles-tests-for-colour-fastness-part-c09-colour-fastness-to-domestic-and-commercial-laundering-oxidative-bleach-response-using-a-non-phosphate-reference-detergent-incorporating-a-low-temperature-bleach-activator-1
+docidentifier:
+- content: 25/30502866 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      content: 25/30502866 DC

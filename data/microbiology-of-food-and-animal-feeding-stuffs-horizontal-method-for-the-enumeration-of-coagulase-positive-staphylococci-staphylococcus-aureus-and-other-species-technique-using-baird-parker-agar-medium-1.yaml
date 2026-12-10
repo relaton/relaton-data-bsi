@@ -1,0 +1,66 @@
+---
+id: ISO688811999Amd22018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbiology of food and animal feeding stuffs. Horizontal method for the
+    enumeration of coagulase-positive staphylococci (Staphylococcus aureus and other
+    species)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technique using Baird-Parker agar medium
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbiology of food and animal feeding stuffs. Horizontal method for the
+    enumeration of coagulase-positive staphylococci (Staphylococcus aureus and other
+    species) - Technique using Baird-Parker agar medium
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microbiology-of-food-and-animal-feeding-stuffs-horizontal-method-for-the-enumeration-of-coagulase-positive-staphylococci-staphylococcus-aureus-and-other-species-technique-using-baird-parker-agar-medium-1
+docidentifier:
+- content: ISO 6888-1:1999/Amd 2:2018
+  type: BSI
+  primary: true
+docnumber: '6888'
+date:
+- type: published
+  from: '2018-07-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - project_number:
+      origyr: 1999/Amd 2
+      content: ISO 6888-1

@@ -1,0 +1,60 @@
+---
+id: ISO17622001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO1762 : 2001 Paper, board and pulps- Determination of residue (ash)
+    on ignition at 525 C'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO1762 : 2001 Paper, board and pulps- Determination of residue (ash)
+    on ignition at 525 C'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso1762-2001-paper-board-and-pulps-determination-of-residue-ash-on-ignition-at-525-c
+docidentifier:
+- content: ISO 1762:2001
+  type: BSI
+  primary: true
+docnumber: '1762'
+date:
+- type: published
+  from: '2001-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 1762

@@ -1,0 +1,62 @@
+---
+id: ISO1296722009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. Service architecture
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information viewpoint
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. Service architecture - Information viewpoint
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-service-architecture-information-viewpoint-2
+docidentifier:
+- content: ISO 12967-2:2009
+  type: BSI
+  primary: true
+docnumber: '12967'
+date:
+- type: published
+  from: '2009-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 12967-2

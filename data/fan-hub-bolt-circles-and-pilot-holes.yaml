@@ -1,0 +1,58 @@
+---
+id: SAEJ635_2018062018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fan Hub Bolt Circles And Pilot Holes
+  type: title-main
+- language: en
+  script: Latn
+  content: Fan Hub Bolt Circles And Pilot Holes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fan-hub-bolt-circles-and-pilot-holes
+docidentifier:
+- content: SAE J635_201806:2018
+  type: BSI
+  primary: true
+docnumber: '635'
+date:
+- type: published
+  from: '1984-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.30
+    text: Cooling systems. Lubricating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE J635_201806

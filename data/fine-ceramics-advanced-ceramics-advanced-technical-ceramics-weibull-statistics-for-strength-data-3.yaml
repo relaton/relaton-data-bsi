@@ -1,0 +1,60 @@
+---
+id: ISO205012019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fine ceramics (advanced ceramics, advanced technical ceramics). Weibull
+    statistics for strength data
+  type: title-main
+- language: en
+  script: Latn
+  content: Fine ceramics (advanced ceramics, advanced technical ceramics). Weibull
+    statistics for strength data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fine-ceramics-advanced-ceramics-advanced-technical-ceramics-weibull-statistics-for-strength-data-3
+docidentifier:
+- content: ISO 20501:2019
+  type: BSI
+  primary: true
+docnumber: '20501'
+date:
+- type: published
+  from: '2019-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 20501

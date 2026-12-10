@@ -1,0 +1,67 @@
+---
+id: ISO77892007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 7789:2007 Hydraulic fluid power
+  type: title-intro
+- language: en
+  script: Latn
+  content: Two, three and four-port screw-in cartridge valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Cavities
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 7789:2007 Hydraulic fluid power - Two, three and four-port screw-in
+    cartridge valves - Cavities
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-7789-2007-hydraulic-fluid-power-two-three-and-four-port-screw-in-cartridge-valves-cavities
+docidentifier:
+- content: ISO 7789:2007
+  type: BSI
+  primary: true
+docnumber: '7789'
+date:
+- type: published
+  from: '2007-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.50
+    text: Control components
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 7789

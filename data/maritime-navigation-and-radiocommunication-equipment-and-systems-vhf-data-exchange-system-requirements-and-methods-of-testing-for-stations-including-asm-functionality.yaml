@@ -1,0 +1,82 @@
+---
+id: PDIECPAS633432021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems. VHF data
+    exchange system. Requirements and methods of testing for stations including ASM
+    functionality
+  type: title-main
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems. VHF data
+    exchange system. Requirements and methods of testing for stations including ASM
+    functionality
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/maritime-navigation-and-radiocommunication-equipment-and-systems-vhf-data-exchange-system-requirements-and-methods-of-testing-for-stations-including-asm-functionality
+docidentifier:
+- content: PD IEC PAS 63343:2021
+  type: BSI
+  primary: true
+docnumber: '63343'
+date:
+- type: published
+  from: '2021-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  - code: '47.060'
+    text: Inland navigation vessels
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD IEC PAS 63343

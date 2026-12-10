@@ -1,0 +1,62 @@
+---
+id: ISO135782017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial furnaces and associated processing equipment. Safety requirements
+    for machinery and equipment for production of steel by electric arc furnaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial furnaces and associated processing equipment. Safety requirements
+    for machinery and equipment for production of steel by electric arc furnaces
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-furnaces-and-associated-processing-equipment-safety-requirements-for-machinery-and-equipment-for-production-of-steel-by-electric-arc-furnaces
+docidentifier:
+- content: ISO 13578:2017
+  type: BSI
+  primary: true
+docnumber: '13578'
+date:
+- type: published
+  from: '2017-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  - code: 25.180.01
+    text: Industrial furnaces in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 13578

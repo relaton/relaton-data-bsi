@@ -1,0 +1,68 @@
+---
+id: ISO1316522022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radium-226.
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Test method using emanometry'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Radium-226. - Part 2: Test method using emanometry'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-radium-226-part-2-test-method-using-emanometry
+docidentifier:
+- content: ISO 13165-2:2022
+  type: BSI
+  primary: true
+docnumber: '13165'
+date:
+- type: published
+  from: '2022-09-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 13165-2

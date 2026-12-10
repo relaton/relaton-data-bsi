@@ -1,0 +1,59 @@
+---
+id: ASTMF1182072013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Anodes, Sacrificial Zinc Alloy
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Anodes, Sacrificial Zinc Alloy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-anodes-sacrificial-zinc-alloy-2
+docidentifier:
+- content: ASTM F1182 - 07(2013)
+  type: BSI
+  primary: true
+docnumber: '1182'
+date:
+- type: published
+  from: '2013-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  - code: 77.150.60
+    text: Lead, zinc and tin products
+  structuredidentifier:
+  - project_number:
+      content: ASTM F1182 - 07(2013)

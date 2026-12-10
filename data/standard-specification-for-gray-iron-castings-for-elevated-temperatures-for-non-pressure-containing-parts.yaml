@@ -1,0 +1,59 @@
+---
+id: ASTMA319712020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Gray Iron Castings for Elevated Temperatures
+    for Non-Pressure-Containing Parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Gray Iron Castings for Elevated Temperatures
+    for Non-Pressure-Containing Parts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-gray-iron-castings-for-elevated-temperatures-for-non-pressure-containing-parts
+docidentifier:
+- content: ASTM A319 - 71(2020)
+  type: BSI
+  primary: true
+docnumber: '319'
+date:
+- type: published
+  from: '2020-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+  - project_number:
+      content: ASTM A319 - 71(2020)

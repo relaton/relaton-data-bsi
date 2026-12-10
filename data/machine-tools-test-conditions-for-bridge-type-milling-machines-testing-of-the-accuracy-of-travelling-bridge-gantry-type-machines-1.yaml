@@ -1,0 +1,63 @@
+---
+id: ISO863622024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Machine tools. Test conditions for bridge-type milling machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing of the accuracy of travelling bridge (gantry-type) machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Machine tools. Test conditions for bridge-type milling machines - Testing
+    of the accuracy of travelling bridge (gantry-type) machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/machine-tools-test-conditions-for-bridge-type-milling-machines-testing-of-the-accuracy-of-travelling-bridge-gantry-type-machines-1
+docidentifier:
+- content: ISO 8636-2:2024
+  type: BSI
+  primary: true
+docnumber: '8636'
+date:
+- type: published
+  from: '2024-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.080.20
+    text: Boring and milling machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 8636-2

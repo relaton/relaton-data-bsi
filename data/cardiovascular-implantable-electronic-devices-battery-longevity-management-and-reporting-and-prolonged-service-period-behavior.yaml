@@ -1,0 +1,60 @@
+---
+id: AAMITIR1072026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cardiovascular implantable electronic devices. Battery longevity management
+    and reporting and prolonged service period behavior
+  type: title-main
+- language: en
+  script: Latn
+  content: Cardiovascular implantable electronic devices. Battery longevity management
+    and reporting and prolonged service period behavior
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cardiovascular-implantable-electronic-devices-battery-longevity-management-and-reporting-and-prolonged-service-period-behavior
+docidentifier:
+- content: AAMI TIR107:2026
+  type: BSI
+  primary: true
+docnumber: '107'
+date:
+- type: published
+  from: '2026-04-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: AAMI TIR107

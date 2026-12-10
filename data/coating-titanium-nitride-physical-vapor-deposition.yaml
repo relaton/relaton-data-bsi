@@ -1,0 +1,58 @@
+---
+id: SAEAMS2444B2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coating, Titanium Nitride Physical Vapor Deposition
+  type: title-main
+- language: en
+  script: Latn
+  content: Coating, Titanium Nitride Physical Vapor Deposition
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/coating-titanium-nitride-physical-vapor-deposition
+docidentifier:
+- content: SAE AMS 2444B:2025
+  type: BSI
+  primary: true
+docnumber: '2444'
+date:
+- type: published
+  from: '2025-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 2444B

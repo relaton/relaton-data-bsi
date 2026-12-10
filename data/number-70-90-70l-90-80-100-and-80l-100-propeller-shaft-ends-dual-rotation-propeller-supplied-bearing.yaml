@@ -1,0 +1,60 @@
+---
+id: SAEAIR26B2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Number 70-90, 70L-90, 80-100, And 80L-100 Propeller Shaft Ends Dual Rotation
+    (Propeller Supplied Bearing)
+  type: title-main
+- language: en
+  script: Latn
+  content: Number 70-90, 70L-90, 80-100, And 80L-100 Propeller Shaft Ends Dual Rotation
+    (Propeller Supplied Bearing)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/number-70-90-70l-90-80-100-and-80l-100-propeller-shaft-ends-dual-rotation-propeller-supplied-bearing
+docidentifier:
+- content: SAE AIR 26B:2018
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2018-04-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AIR 26B

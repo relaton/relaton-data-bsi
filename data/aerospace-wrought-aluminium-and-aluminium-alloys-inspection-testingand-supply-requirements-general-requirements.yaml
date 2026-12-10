@@ -1,0 +1,66 @@
+---
+id: ISO859111989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Wrought aluminium and aluminium alloys. Inspection, testingand
+    supply requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Wrought aluminium and aluminium alloys. Inspection, testingand
+    supply requirements - General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-wrought-aluminium-and-aluminium-alloys-inspection-testingand-supply-requirements-general-requirements
+docidentifier:
+- content: ISO 8591-1:1989
+  type: BSI
+  primary: true
+docnumber: '8591'
+date:
+- type: published
+  from: '1989-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 8591-1

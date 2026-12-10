@@ -1,0 +1,60 @@
+---
+id: SAEAMS2376E2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Qualification, Approval, And Control Of Premium-Quality Forgings Alloy
+    Steels And Heat-Treatable Corrosion And Heat Resistant Steels And Alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Qualification, Approval, And Control Of Premium-Quality Forgings Alloy
+    Steels And Heat-Treatable Corrosion And Heat Resistant Steels And Alloys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/qualification-approval-and-control-of-premium-quality-forgings-alloy-steels-and-heat-treatable-corrosion-and-heat-resistant-steels-and-alloys
+docidentifier:
+- content: SAE AMS 2376E:2017
+  type: BSI
+  primary: true
+docnumber: '2376'
+date:
+- type: published
+  from: '2017-08-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 2376E

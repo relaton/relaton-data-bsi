@@ -1,0 +1,80 @@
+---
+id: 1930394742DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 16186-5. Railway applications. Driver's cabs
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 5. External visibility for tram vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 16186-5. Railway applications. Driver's cabs - Part 5. External visibility
+    for tram vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-16186-5-railway-applications-drivers-cabs-part-5-external-visibility-for-tram-vehicles
+docidentifier:
+- content: 19/30394742 DC
+  type: BSI
+  primary: true
+docnumber: '19'
+date:
+- type: published
+  from: '2019-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 45.060.10
+    text: Tractive stock
+  - code: '45.140'
+    text: Metro, tram and light rail equipment
+  structuredidentifier:
+  - project_number:
+      content: 19/30394742 DC

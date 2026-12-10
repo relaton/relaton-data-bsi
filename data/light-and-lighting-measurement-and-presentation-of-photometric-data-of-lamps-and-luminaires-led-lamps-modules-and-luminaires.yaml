@@ -1,0 +1,82 @@
+---
+id: BSEN1303242015A12019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Light and lighting. Measurement and presentation of photometric data of
+    lamps and luminaires
+  type: title-intro
+- language: en
+  script: Latn
+  content: LED lamps, modules and luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: Light and lighting. Measurement and presentation of photometric data of
+    lamps and luminaires - LED lamps, modules and luminaires
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/light-and-lighting-measurement-and-presentation-of-photometric-data-of-lamps-and-luminaires-led-lamps-modules-and-luminaires
+docidentifier:
+- content: BS EN 13032-4:2015+A1:2019
+  type: BSI
+  primary: true
+docnumber: '13032'
+date:
+- type: published
+  from: '2019-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - project_number:
+      origyr: 2015+A1
+      content: BS EN 13032-4

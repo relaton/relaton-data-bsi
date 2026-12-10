@@ -1,0 +1,64 @@
+---
+id: ISO2147422022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: In vitro diagnostic medical devices. Multiplex molecular testing for nucleic
+    acids
+  type: title-intro
+- language: en
+  script: Latn
+  content: Validation and verification
+  type: title-main
+- language: en
+  script: Latn
+  content: In vitro diagnostic medical devices. Multiplex molecular testing for nucleic
+    acids - Validation and verification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/in-vitro-diagnostic-medical-devices-multiplex-molecular-testing-for-nucleic-acids-validation-and-verification-1
+docidentifier:
+- content: ISO 21474-2:2022
+  type: BSI
+  primary: true
+docnumber: '21474'
+date:
+- type: published
+  from: '2022-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.100.10
+    text: In vitro diagnostic test systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 21474-2

@@ -1,0 +1,62 @@
+---
+id: SAEJ1123_2016042016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Leaf Springs For Motor Vehicle Suspension
+  type: title-intro
+- language: en
+  script: Latn
+  content: Made To Metric Units
+  type: title-main
+- language: en
+  script: Latn
+  content: Leaf Springs For Motor Vehicle Suspension - Made To Metric Units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/leaf-springs-for-motor-vehicle-suspension-made-to-metric-units
+docidentifier:
+- content: SAE J1123_201604:2016
+  type: BSI
+  primary: true
+docnumber: '1123'
+date:
+- type: published
+  from: '2016-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE J1123_201604

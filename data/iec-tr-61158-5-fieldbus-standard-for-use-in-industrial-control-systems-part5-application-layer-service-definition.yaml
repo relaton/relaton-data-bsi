@@ -1,0 +1,65 @@
+---
+id: IEC6115851999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC TR 61158-5 Fieldbus standard for use in industrial control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part5: Application Layer Service definition'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC TR 61158-5 Fieldbus standard for use in industrial control systems
+    - Part5: Application Layer Service definition'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-tr-61158-5-fieldbus-standard-for-use-in-industrial-control-systems-part5-application-layer-service-definition
+docidentifier:
+- content: IEC 61158-5:1999
+  type: BSI
+  primary: true
+docnumber: '61158'
+date:
+- type: published
+  from: '1999-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: IEC 61158-5

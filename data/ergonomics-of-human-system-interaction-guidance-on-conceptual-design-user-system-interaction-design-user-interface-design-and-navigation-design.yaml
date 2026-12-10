@@ -1,0 +1,66 @@
+---
+id: ISO92411152024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidance on conceptual design, user-system interaction design, user interface
+    design and navigation design
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction - Guidance on conceptual design,
+    user-system interaction design, user interface design and navigation design
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ergonomics-of-human-system-interaction-guidance-on-conceptual-design-user-system-interaction-design-user-interface-design-and-navigation-design
+docidentifier:
+- content: ISO 9241-115:2024
+  type: BSI
+  primary: true
+docnumber: '9241'
+date:
+- type: published
+  from: '2024-03-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 9241-115

@@ -1,0 +1,69 @@
+---
+id: ISOTR181122006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO18112 : 2006 Clinical laboratory testing and in vitro diagnostic test
+    systems'
+  type: title-intro
+- language: en
+  script: Latn
+  content: In vitro diagnostic medical devices for professional use
+  type: title-main
+- language: en
+  script: Latn
+  content: Summary of regulatory requirements for information supplied by the manufacturer
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO18112 : 2006 Clinical laboratory testing and in vitro diagnostic test
+    systems - In vitro diagnostic medical devices for professional use - Summary of
+    regulatory requirements for information supplied by the manufacturer'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso18112-2006-clinical-laboratory-testing-and-in-vitro-diagnostic-test-systems-in-vitro-diagnostic-medical-devices-for-professional-use-summary-of-regulatory-requirements-for-information-supplied-by-the-manufacturer
+docidentifier:
+- content: ISO/TR 18112:2006
+  type: BSI
+  primary: true
+docnumber: '18112'
+date:
+- type: published
+  from: '2006-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.100.10
+    text: In vitro diagnostic test systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/TR 18112

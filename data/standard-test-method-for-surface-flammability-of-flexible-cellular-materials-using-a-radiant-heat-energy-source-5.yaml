@@ -1,0 +1,61 @@
+---
+id: ASTMD367521
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Surface Flammability of Flexible Cellular Materials
+    Using a Radiant Heat Energy Source
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Surface Flammability of Flexible Cellular Materials
+    Using a Radiant Heat Energy Source
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-surface-flammability-of-flexible-cellular-materials-using-a-radiant-heat-energy-source-5
+docidentifier:
+- content: ASTM D3675 - 21
+  type: BSI
+  primary: true
+docnumber: '3675'
+date:
+- type: published
+  from: '2021-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '83.100'
+    text: Cellular materials
+  structuredidentifier:
+  - project_number:
+      content: ASTM D3675 - 21

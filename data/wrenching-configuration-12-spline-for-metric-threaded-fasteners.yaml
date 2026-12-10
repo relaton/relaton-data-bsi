@@ -1,0 +1,62 @@
+---
+id: SAEMA1549A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wrenching Configuration, 12 Spline, For Metric Threaded Fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Wrenching Configuration, 12 Spline, For Metric Threaded Fasteners
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wrenching-configuration-12-spline-for-metric-threaded-fasteners
+docidentifier:
+- content: SAE MA 1549A:2018
+  type: BSI
+  primary: true
+docnumber: '1549'
+date:
+- type: published
+  from: '2018-01-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  - code: 43.080.10
+    text: Trucks and trailers
+  - code: 49.030.01
+    text: Fasteners in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE MA 1549A

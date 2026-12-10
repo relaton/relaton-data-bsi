@@ -1,0 +1,63 @@
+---
+id: ISO27381999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 2738 Permeable sintered metal materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of density, oil content and open porosity
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 2738 Permeable sintered metal materials - Determination of density,
+    oil content and open porosity
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-2738-permeable-sintered-metal-materials-determination-of-density-oil-content-and-open-porosity
+docidentifier:
+- content: ISO 2738:1999
+  type: BSI
+  primary: true
+docnumber: '2738'
+date:
+- type: published
+  from: '1999-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 2738

@@ -1,0 +1,62 @@
+---
+id: ISO2015222011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Timber structures. Bond performance of adhesives
+  type: title-intro
+- language: en
+  script: Latn
+  content: Additional requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Timber structures. Bond performance of adhesives - Additional requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/timber-structures-bond-performance-of-adhesives-additional-requirements
+docidentifier:
+- content: ISO 20152-2:2011
+  type: BSI
+  primary: true
+docnumber: '20152'
+date:
+- type: published
+  from: '2011-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.20
+    text: Timber structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 20152-2

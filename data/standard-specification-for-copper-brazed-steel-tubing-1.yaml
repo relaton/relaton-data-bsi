@@ -1,0 +1,59 @@
+---
+id: ASTMA254A254M12
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Copper-Brazed Steel Tubing
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Copper-Brazed Steel Tubing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-copper-brazed-steel-tubing-1
+docidentifier:
+- content: ASTM A254/A254M - 12
+  type: BSI
+  primary: true
+docnumber: '254'
+date:
+- type: published
+  from: '2012-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  - code: 23.040.15
+    text: Non-ferrous metal pipes
+  structuredidentifier:
+  - project_number:
+      content: ASTM A254/A254M - 12

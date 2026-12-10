@@ -1,0 +1,67 @@
+---
+id: IEC600504411984A12000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: Switchgear, controlgear and fuses
+  type: title-main
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary - Switchgear, controlgear and
+    fuses
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-electrotechnical-vocabulary-switchgear-controlgear-and-fuses
+docidentifier:
+- content: IEC 60050-441:1984+A1:2000
+  type: BSI
+  primary: true
+docnumber: '60050'
+date:
+- type: published
+  from: '2000-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: 29.130.01
+    text: Switchgear and controlgear in general
+  structuredidentifier:
+  - project_number:
+      origyr: 1984+A1
+      content: IEC 60050-441

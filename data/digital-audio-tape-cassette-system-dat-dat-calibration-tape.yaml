@@ -1,0 +1,78 @@
+---
+id: BSEN6111921994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital audio tape cassette system (DAT)
+  type: title-intro
+- language: en
+  script: Latn
+  content: DAT calibration tape
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital audio tape cassette system (DAT) - DAT calibration tape
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/digital-audio-tape-cassette-system-dat-dat-calibration-tape
+docidentifier:
+- content: BS EN 61119-2:1994
+  type: BSI
+  primary: true
+docnumber: '61119'
+date:
+- type: published
+  from: '1994-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.160.30
+    text: Audio systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: BS EN 61119-2

@@ -1,0 +1,57 @@
+---
+id: SAESSB1D2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines For Using Plastic Encapsulated Microcircuits And Semiconductors
+    In Military, Aerospace, And Other Rugged Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines For Using Plastic Encapsulated Microcircuits And Semiconductors
+    In Military, Aerospace, And Other Rugged Applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-for-using-plastic-encapsulated-microcircuits-and-semiconductors-in-military-aerospace-and-other-rugged-applications
+docidentifier:
+- content: SAE SSB1D:2020
+  type: BSI
+  primary: true
+docnumber: '1'
+date:
+- type: published
+  from: '2020-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE SSB1D

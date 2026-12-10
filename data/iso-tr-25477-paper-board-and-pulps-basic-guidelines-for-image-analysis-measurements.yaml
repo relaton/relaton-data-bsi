@@ -1,0 +1,65 @@
+---
+id: ISOTR254772008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TR 25477 Paper, board and pulps
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic guidelines for image analysis measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO/TR 25477 Paper, board and pulps - Basic guidelines for image analysis
+    measurements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr-25477-paper-board-and-pulps-basic-guidelines-for-image-analysis-measurements
+docidentifier:
+- content: ISO/TR 25477:2008
+  type: BSI
+  primary: true
+docnumber: '25477'
+date:
+- type: published
+  from: '2008-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.040'
+    text: Pulps
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/TR 25477

@@ -1,0 +1,82 @@
+---
+id: BSEN1344412001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles. Measurement of emissions of hybrid
+    vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles. Measurement of emissions of hybrid
+    vehicles. Thermal electric hybrid vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrically propelled road vehicles. Measurement of emissions of hybrid
+    vehicles - Electrically propelled road vehicles. Measurement of emissions of hybrid
+    vehicles. Thermal electric hybrid vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrically-propelled-road-vehicles-measurement-of-emissions-of-hybrid-vehicles-electrically-propelled-road-vehicles-measurement-of-emissions-of-hybrid-vehicles-thermal-electric-hybrid-vehicles
+docidentifier:
+- content: BS EN 13444-1:2001
+  type: BSI
+  primary: true
+docnumber: '13444'
+date:
+- type: published
+  from: '2001-09-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: BS EN 13444-1

@@ -1,0 +1,67 @@
+---
+id: SAEAS91382018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace Series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Quality Management Systems Statistical Product Acceptance Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace Series - Quality Management Systems Statistical Product Acceptance
+    Requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-quality-management-systems-statistical-product-acceptance-requirements-1
+docidentifier:
+- content: SAE AS 9138:2018
+  type: BSI
+  primary: true
+docnumber: '9138'
+date:
+- type: published
+  from: '2018-01-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 9138

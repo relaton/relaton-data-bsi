@@ -1,0 +1,64 @@
+---
+id: IEC626292212016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 3D display devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measuring methods for autostereoscopic displays. Optical
+  type: title-main
+- language: en
+  script: Latn
+  content: 3D display devices - Measuring methods for autostereoscopic displays. Optical
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/3d-display-devices-measuring-methods-for-autostereoscopic-displays-optical
+docidentifier:
+- content: IEC 62629-22-1:2016
+  type: BSI
+  primary: true
+docnumber: '62629'
+date:
+- type: published
+  from: '2016-10-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.120'
+    text: Electronic display devices
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: IEC 62629-22-1

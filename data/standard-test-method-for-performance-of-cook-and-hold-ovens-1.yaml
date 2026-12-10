@@ -1,0 +1,57 @@
+---
+id: ASTMF305114
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Performance of Cook-and-Hold Ovens
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Performance of Cook-and-Hold Ovens
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-performance-of-cook-and-hold-ovens-1
+docidentifier:
+- content: ASTM F3051 - 14
+  type: BSI
+  primary: true
+docnumber: '3051'
+date:
+- type: published
+  from: '2014-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.040.20
+    text: Cooking ranges, working tables, ovens and similar appliances
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3051 - 14

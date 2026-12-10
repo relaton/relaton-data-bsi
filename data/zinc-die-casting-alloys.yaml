@@ -1,0 +1,58 @@
+---
+id: SAEJ469_2017122017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Zinc Die Casting Alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Zinc Die Casting Alloys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/zinc-die-casting-alloys
+docidentifier:
+- content: SAE J469_201712:2017
+  type: BSI
+  primary: true
+docnumber: '469'
+date:
+- type: published
+  from: '2017-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.60
+    text: Lead, zinc and tin products
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE J469_201712

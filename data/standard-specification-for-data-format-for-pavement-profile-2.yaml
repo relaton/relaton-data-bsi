@@ -1,0 +1,57 @@
+---
+id: ASTME256023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Data Format for Pavement Profile
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Data Format for Pavement Profile
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-data-format-for-pavement-profile-2
+docidentifier:
+- content: ASTM E2560 - 23
+  type: BSI
+  primary: true
+docnumber: '2560'
+date:
+- type: published
+  from: '2023-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2560 - 23

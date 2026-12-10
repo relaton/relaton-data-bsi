@@ -1,0 +1,80 @@
+---
+id: BSEN39152008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Aerospace series. Insert, thin wall, self-locking, MJ threads, in heat
+    resisting nickel base alloy NI-PH2601 (NI-P100HT, Inconel 718), for salvage of
+    components. Classification: 1275 MPa (at ambient temperature) / 550°C. Technical
+    specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Aerospace series. Insert, thin wall, self-locking, MJ threads, in heat
+    resisting nickel base alloy NI-PH2601 (NI-P100HT, Inconel 718), for salvage of
+    components. Classification: 1275 MPa (at ambient temperature) / 550°C. Technical
+    specification'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-insert-thin-wall-self-locking-mj-threads-in-heat-resisting-nickel-base-alloy-ni-ph2601-ni-p100ht-inconel-718-for-salvage-of-components-classification-1275-mpa-at-ambient-temperature-550-c-technical-specification
+docidentifier:
+- content: BS EN 3915:2008
+  type: BSI
+  primary: true
+docnumber: '3915'
+date:
+- type: published
+  from: '2008-05-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: BS EN 3915

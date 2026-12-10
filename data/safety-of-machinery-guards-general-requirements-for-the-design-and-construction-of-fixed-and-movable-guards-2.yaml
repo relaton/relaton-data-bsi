@@ -1,0 +1,60 @@
+---
+id: ISO141202002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery. Guards. General requirements for the design and construction
+    of fixed and movable guards
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery. Guards. General requirements for the design and construction
+    of fixed and movable guards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-of-machinery-guards-general-requirements-for-the-design-and-construction-of-fixed-and-movable-guards-2
+docidentifier:
+- content: ISO 14120:2002
+  type: BSI
+  primary: true
+docnumber: '14120'
+date:
+- type: published
+  from: '2002-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 14120

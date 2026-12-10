@@ -1,0 +1,78 @@
+---
+id: BSENISO227482021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Absorbent incontinence products for urine and/or faeces. Product type names
+    and illustrations
+  type: title-main
+- language: en
+  script: Latn
+  content: Absorbent incontinence products for urine and/or faeces. Product type names
+    and illustrations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/absorbent-incontinence-products-for-urine-and-or-faeces-product-type-names-and-illustrations
+docidentifier:
+- content: BS EN ISO 22748:2021
+  type: BSI
+  primary: true
+docnumber: '22748'
+date:
+- type: published
+  from: '2021-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.11
+    text: Health care technology (Vocabularies)
+  - code: 11.180.20
+    text: Aids for incontinence and ostomy
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS EN ISO 22748

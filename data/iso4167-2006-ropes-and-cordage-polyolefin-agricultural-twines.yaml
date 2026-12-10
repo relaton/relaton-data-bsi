@@ -1,0 +1,62 @@
+---
+id: ISO41672006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4167 : 2006 Ropes and cordage'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Polyolefin agricultural twines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO4167 : 2006 Ropes and cordage - Polyolefin agricultural twines'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4167-2006-ropes-and-cordage-polyolefin-agricultural-twines
+docidentifier:
+- content: ISO 4167:2006
+  type: BSI
+  primary: true
+docnumber: '4167'
+date:
+- type: published
+  from: '2006-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.50
+    text: Ropes
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 4167

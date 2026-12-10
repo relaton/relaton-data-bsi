@@ -1,0 +1,80 @@
+---
+id: BSEN60947621993
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for low-voltage switchgear and controlgear. Multiple function
+    equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control and protective switching devices (or equipment) (CPS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for low-voltage switchgear and controlgear. Multiple function
+    equipment - Control and protective switching devices (or equipment) (CPS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-low-voltage-switchgear-and-controlgear-multiple-function-equipment-control-and-protective-switching-devices-or-equipment-cps
+docidentifier:
+- content: BS EN 60947-6-2:1993
+  type: BSI
+  primary: true
+docnumber: '60947'
+date:
+- type: published
+  from: '1993-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: BS EN 60947-6-2

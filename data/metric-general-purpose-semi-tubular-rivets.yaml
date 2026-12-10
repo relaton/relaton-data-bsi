@@ -1,0 +1,57 @@
+---
+id: ASMEB1871M2007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metric General Purpose Semi-Tubular Rivets
+  type: title-main
+- language: en
+  script: Latn
+  content: Metric General Purpose Semi-Tubular Rivets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/metric-general-purpose-semi-tubular-rivets
+docidentifier:
+- content: ASME B18.7.1M-2007
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2007-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B18.7.1M-2007

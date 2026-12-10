@@ -1,0 +1,67 @@
+---
+id: SAEAMS3383A2011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Polytetrafluoroethylene (Ptfe)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fluorosilicone (Fvmq) Rubber High Temperature Fuel And Oil Resistant 75
+  type: title-main
+- language: en
+  script: Latn
+  content: '85'
+  type: title-part
+- language: en
+  script: Latn
+  content: Polytetrafluoroethylene (Ptfe) - Fluorosilicone (Fvmq) Rubber High Temperature
+    Fuel And Oil Resistant 75 - 85
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/polytetrafluoroethylene-ptfe-fluorosilicone-fvmq-rubber-high-temperature-fuel-and-oil-resistant-75-85
+docidentifier:
+- content: SAE AMS 3383A:2011
+  type: BSI
+  primary: true
+docnumber: '3383'
+date:
+- type: published
+  from: '2011-09-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE AMS 3383A

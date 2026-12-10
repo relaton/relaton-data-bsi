@@ -1,0 +1,58 @@
+---
+id: ISO29762005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coated abrasives. Abrasive belts. Selection of width/length combinations
+  type: title-main
+- language: en
+  script: Latn
+  content: Coated abrasives. Abrasive belts. Selection of width/length combinations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/coated-abrasives-abrasive-belts-selection-of-width-length-combinations-1
+docidentifier:
+- content: ISO 2976:2005
+  type: BSI
+  primary: true
+docnumber: '2976'
+date:
+- type: published
+  from: '2005-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 2976

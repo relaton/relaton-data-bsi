@@ -1,0 +1,67 @@
+---
+id: SAEAS7232C2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rivets, Solid And Tubular, Nickel Alloy Corrosion- And Heat-Resistant 74Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 15.5Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 8.0Fe Procurement Specification For
+  type: title-part
+- language: en
+  script: Latn
+  content: Rivets, Solid And Tubular, Nickel Alloy Corrosion- And Heat-Resistant 74Ni
+    - 15.5Cr - 8.0Fe Procurement Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rivets-solid-and-tubular-nickel-alloy-corrosion-and-heat-resistant-74ni-15-5cr-8-0fe-procurement-specification-for
+docidentifier:
+- content: SAE AS 7232C:2023
+  type: BSI
+  primary: true
+docnumber: '7232'
+date:
+- type: published
+  from: '2023-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 7232C

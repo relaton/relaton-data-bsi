@@ -1,0 +1,76 @@
+---
+id: BSEN144842003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. International transfer of personal health data covered
+    by the EU data protection directive. High level security policy
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. International transfer of personal health data covered
+    by the EU data protection directive. High level security policy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-international-transfer-of-personal-health-data-covered-by-the-eu-data-protection-directive-high-level-security-policy
+docidentifier:
+- content: BS EN 14484:2003
+  type: BSI
+  primary: true
+docnumber: '14484'
+date:
+- type: published
+  from: '2004-01-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN 14484

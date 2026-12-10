@@ -1,0 +1,74 @@
+---
+id: BSISO35262005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Oil of sage, Spanish (Salvia lavandulifolia Vahl)
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil of sage, Spanish (Salvia lavandulifolia Vahl)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/oil-of-sage-spanish-salvia-lavandulifolia-vahl
+docidentifier:
+- content: BS ISO 3526:2005
+  type: BSI
+  primary: true
+docnumber: '3526'
+date:
+- type: published
+  from: '2006-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS ISO 3526

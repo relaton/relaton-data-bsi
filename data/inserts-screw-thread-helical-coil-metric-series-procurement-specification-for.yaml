@@ -1,0 +1,60 @@
+---
+id: SAEMA1565C2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Inserts, Screw Thread, Helical Coil Metric Series, Procurement Specification
+    For
+  type: title-main
+- language: en
+  script: Latn
+  content: Inserts, Screw Thread, Helical Coil Metric Series, Procurement Specification
+    For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/inserts-screw-thread-helical-coil-metric-series-procurement-specification-for
+docidentifier:
+- content: SAE MA1565C:2014
+  type: BSI
+  primary: true
+docnumber: '1565'
+date:
+- type: published
+  from: '2014-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE MA1565C

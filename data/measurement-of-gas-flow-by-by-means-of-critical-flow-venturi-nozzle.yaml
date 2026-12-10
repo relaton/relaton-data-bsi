@@ -1,0 +1,58 @@
+---
+id: ASMEMFC7M1987R01
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Gas Flow by by Means of Critical Flow Venturi Nozzle
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Gas Flow by by Means of Critical Flow Venturi Nozzle
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-gas-flow-by-by-means-of-critical-flow-venturi-nozzle
+docidentifier:
+- content: ASME MFC-7M:1987 (R01)
+  type: BSI
+  primary: true
+docnumber: '7'
+date:
+- type: published
+  from: '1987-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 1987 (R01)
+      content: ASME MFC-7M

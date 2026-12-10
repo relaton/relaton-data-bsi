@@ -1,0 +1,63 @@
+---
+id: ISOIEC1976312023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Metamodel framework for interoperability (MFI).
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Framework'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Metamodel framework for interoperability (MFI).
+    - Part 1: Framework'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-metamodel-framework-for-interoperability-mfi-part-1-framework
+docidentifier:
+- content: ISO/IEC 19763-1:2023
+  type: BSI
+  primary: true
+docnumber: '19763'
+date:
+- type: published
+  from: '2023-07-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/IEC 19763-1

@@ -1,0 +1,59 @@
+---
+id: ASMEB191973R2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Buttress Inch Screw Threads (7 deg./45 deg. Form with 0.6 Pitch Basic Height
+    of Thread Engagement)
+  type: title-main
+- language: en
+  script: Latn
+  content: Buttress Inch Screw Threads (7 deg./45 deg. Form with 0.6 Pitch Basic Height
+    of Thread Engagement)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/buttress-inch-screw-threads-7-deg-45-deg-form-with-0-6-pitch-basic-height-of-thread-engagement
+docidentifier:
+- content: ASME B1.9-1973 (R2025)
+  type: BSI
+  primary: true
+docnumber: '1'
+date:
+- type: published
+  from: '1973-10-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1973'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B1.9-1973 (R2025)

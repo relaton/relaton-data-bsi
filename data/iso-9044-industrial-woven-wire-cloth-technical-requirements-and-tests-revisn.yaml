@@ -1,0 +1,63 @@
+---
+id: ISO90441999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 9044 Industrial woven wire cloth
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical requirements and tests (Revisn)
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 9044 Industrial woven wire cloth - Technical requirements and tests
+    (Revisn)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-9044-industrial-woven-wire-cloth-technical-requirements-and-tests-revisn
+docidentifier:
+- content: ISO 9044:1999
+  type: BSI
+  primary: true
+docnumber: '9044'
+date:
+- type: published
+  from: '1999-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '73.120'
+    text: Equipment for processing of minerals
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 9044

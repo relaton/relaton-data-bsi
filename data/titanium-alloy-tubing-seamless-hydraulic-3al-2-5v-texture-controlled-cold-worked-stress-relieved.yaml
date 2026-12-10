@@ -1,0 +1,60 @@
+---
+id: SAEAMS4946G2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy Tubing, Seamless, Hydraulic, 3Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.5V, Texture Controlled, Cold Worked, Stress Relieved
+  type: title-main
+- language: en
+  script: Latn
+  content: Titanium Alloy Tubing, Seamless, Hydraulic, 3Al - 2.5V, Texture Controlled,
+    Cold Worked, Stress Relieved
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-tubing-seamless-hydraulic-3al-2-5v-texture-controlled-cold-worked-stress-relieved
+docidentifier:
+- content: SAE AMS 4946G:2025
+  type: BSI
+  primary: true
+docnumber: '4946'
+date:
+- type: published
+  from: '2025-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 4946G

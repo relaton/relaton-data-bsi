@@ -1,0 +1,55 @@
+---
+id: APIRP11071991
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pipeline Maintenance and Welding Practices
+  type: title-main
+- language: en
+  script: Latn
+  content: Pipeline Maintenance and Welding Practices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pipeline-maintenance-and-welding-practices
+docidentifier:
+- content: API RP 1107:1991
+  type: BSI
+  primary: true
+docnumber: '1107'
+date:
+- type: published
+  from: '1991-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: API RP 1107

@@ -1,0 +1,67 @@
+---
+id: ISO697812003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO6978-1 : 2003 Natural gas'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of mercury
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Principles and general requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO6978-1 : 2003 Natural gas - Determination of mercury - Part 1: Principles
+    and general requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso6978-1-2003-natural-gas-determination-of-mercury-part-1-principles-and-general-requirements
+docidentifier:
+- content: ISO 6978-1:2003
+  type: BSI
+  primary: true
+docnumber: '6978'
+date:
+- type: published
+  from: '2003-10-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 6978-1

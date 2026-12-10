@@ -1,0 +1,58 @@
+---
+id: SAEAMS38971A2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Carbon Fiber Cloth 8Hs Style Fabric Epoxy Resin Impregnated
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbon Fiber Cloth 8Hs Style Fabric Epoxy Resin Impregnated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/carbon-fiber-cloth-8hs-style-fabric-epoxy-resin-impregnated
+docidentifier:
+- content: SAE AMS 3897/1A:2016
+  type: BSI
+  primary: true
+docnumber: '3897'
+date:
+- type: published
+  from: '2016-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3897/1A

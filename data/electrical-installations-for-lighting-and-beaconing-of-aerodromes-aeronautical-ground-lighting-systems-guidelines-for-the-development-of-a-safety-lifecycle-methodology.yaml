@@ -1,0 +1,80 @@
+---
+id: DDIECTS621432002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations for lighting and beaconing of aerodromes. Aeronautical
+    ground lighting systems. Guidelines for the development of a safety lifecycle
+    methodology
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations for lighting and beaconing of aerodromes. Aeronautical
+    ground lighting systems. Guidelines for the development of a safety lifecycle
+    methodology
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-installations-for-lighting-and-beaconing-of-aerodromes-aeronautical-ground-lighting-systems-guidelines-for-the-development-of-a-safety-lifecycle-methodology
+docidentifier:
+- content: DD IEC TS 62143:2002
+  type: BSI
+  primary: true
+docnumber: '62143'
+date:
+- type: published
+  from: '2003-01-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: '93.120'
+    text: Construction of airports
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: DD IEC/TS 62143

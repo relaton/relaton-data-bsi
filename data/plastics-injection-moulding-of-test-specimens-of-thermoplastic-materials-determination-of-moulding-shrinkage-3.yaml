@@ -1,0 +1,63 @@
+---
+id: ISO29442018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Injection moulding of test specimens of thermoplastic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of moulding shrinkage
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Injection moulding of test specimens of thermoplastic materials
+    - Determination of moulding shrinkage
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-injection-moulding-of-test-specimens-of-thermoplastic-materials-determination-of-moulding-shrinkage-3
+docidentifier:
+- content: ISO 294-4:2018
+  type: BSI
+  primary: true
+docnumber: '294'
+date:
+- type: published
+  from: '2018-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 294-4

@@ -1,0 +1,61 @@
+---
+id: ASTMD827320
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Determination of Total and Available Cyanide in Solid
+    Waste and Soil after Alkaline Extraction
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Determination of Total and Available Cyanide in Solid
+    Waste and Soil after Alkaline Extraction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-determination-of-total-and-available-cyanide-in-solid-waste-and-soil-after-alkaline-extraction
+docidentifier:
+- content: ASTM D8273 - 20
+  type: BSI
+  primary: true
+docnumber: '8273'
+date:
+- type: published
+  from: '2020-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.99
+    text: Other standards related to wastes
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      content: ASTM D8273 - 20

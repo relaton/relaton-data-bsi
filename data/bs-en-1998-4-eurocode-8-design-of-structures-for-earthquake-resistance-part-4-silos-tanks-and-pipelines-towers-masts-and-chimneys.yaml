@@ -1,0 +1,82 @@
+---
+id: 2330463048DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 1998-4. Eurocode 8. Design of structures for earthquake resistance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 4. Silos, tanks and pipelines, towers, masts and chimneys
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 1998-4. Eurocode 8. Design of structures for earthquake resistance
+    - Part 4. Silos, tanks and pipelines, towers, masts and chimneys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-1998-4-eurocode-8-design-of-structures-for-earthquake-resistance-part-4-silos-tanks-and-pipelines-towers-masts-and-chimneys
+docidentifier:
+- content: 23/30463048 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 91.060.40
+    text: Chimneys, shafts, ducts
+  - code: 91.120.25
+    text: Seismic and vibration protection
+  structuredidentifier:
+  - project_number:
+      content: 23/30463048 DC

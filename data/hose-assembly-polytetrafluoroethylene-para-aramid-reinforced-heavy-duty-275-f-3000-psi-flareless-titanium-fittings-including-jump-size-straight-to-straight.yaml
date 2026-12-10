@@ -1,0 +1,62 @@
+---
+id: SAEAS4624D2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose Assembly, Polytetrafluoroethylene, Para Aramid Reinforced, Heavy-Duty,
+    275 °F, 3000 Psi Flareless Titanium Fittings, Including Jump Size, Straight To
+    Straight
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose Assembly, Polytetrafluoroethylene, Para Aramid Reinforced, Heavy-Duty,
+    275 °F, 3000 Psi Flareless Titanium Fittings, Including Jump Size, Straight To
+    Straight
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-assembly-polytetrafluoroethylene-para-aramid-reinforced-heavy-duty-275-f-3000-psi-flareless-titanium-fittings-including-jump-size-straight-to-straight
+docidentifier:
+- content: SAE AS 4624D:2015
+  type: BSI
+  primary: true
+docnumber: '4624'
+date:
+- type: published
+  from: '2015-04-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AS 4624D

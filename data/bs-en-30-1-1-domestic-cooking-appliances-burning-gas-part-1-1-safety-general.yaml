@@ -1,0 +1,78 @@
+---
+id: 1730360232DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 30-1-1. Domestic cooking appliances burning gas
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1-1. Safety. General
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 30-1-1. Domestic cooking appliances burning gas - Part 1-1. Safety.
+    General
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-30-1-1-domestic-cooking-appliances-burning-gas-part-1-1-safety-general
+docidentifier:
+- content: 17/30360232 DC
+  type: BSI
+  primary: true
+docnumber: '17'
+date:
+- type: published
+  from: '2017-10-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.040.20
+    text: Cooking ranges, working tables, ovens and similar appliances
+  structuredidentifier:
+  - project_number:
+      content: 17/30360232 DC

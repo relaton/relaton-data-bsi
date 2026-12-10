@@ -1,0 +1,59 @@
+---
+id: ASTMD652922
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Operating Performance of Continuous Electrodeionization
+    Systems on Feeds from 50 μS/cm to 1000 μS/cm
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Operating Performance of Continuous Electrodeionization
+    Systems on Feeds from 50 μS/cm to 1000 μS/cm
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-operating-performance-of-continuous-electrodeionization-systems-on-feeds-from-50-μs-cm-to-1000-μs-cm
+docidentifier:
+- content: ASTM D6529 - 22
+  type: BSI
+  primary: true
+docnumber: '6529'
+date:
+- type: published
+  from: '2022-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  structuredidentifier:
+  - project_number:
+      content: ASTM D6529 - 22

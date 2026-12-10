@@ -1,0 +1,76 @@
+---
+id: BS46301970
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for tributyltin oxide (di(tributyltin) oxide)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for tributyltin oxide (di(tributyltin) oxide)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-tributyltin-oxide-ditributyltin-oxide
+docidentifier:
+- content: BS 4630:1970
+  type: BSI
+  primary: true
+docnumber: '4630'
+date:
+- type: published
+  from: '1970-09-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1970'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.080.10
+    text: Aliphatic hydrocarbons
+  - code: 71.100.99
+    text: Other products of the chemical industry
+  structuredidentifier:
+  - project_number:
+      origyr: '1970'
+      content: BS 4630

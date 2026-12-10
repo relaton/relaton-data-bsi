@@ -1,0 +1,80 @@
+---
+id: BS20001561985
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of test for petroleum and its products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hydrocarbon types in liquid petroleum products by fluorescent indicator
+    absorption
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of test for petroleum and its products - Hydrocarbon types in liquid
+    petroleum products by fluorescent indicator absorption
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-test-for-petroleum-and-its-products-hydrocarbon-types-in-liquid-petroleum-products-by-fluorescent-indicator-absorption
+docidentifier:
+- content: BS 2000-156:1985
+  type: BSI
+  primary: true
+docnumber: '2000'
+date:
+- type: published
+  from: '1985-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1985'
+      content: BS 2000-156

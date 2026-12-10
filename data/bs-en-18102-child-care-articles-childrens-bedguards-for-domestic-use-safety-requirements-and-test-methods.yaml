@@ -1,0 +1,84 @@
+---
+id: 2430490632DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 18102 Child care articles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Children's bedguards for domestic use
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements and test methods
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN 18102 Child care articles - Children's bedguards for domestic use
+    - Safety requirements and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-18102-child-care-articles-childrens-bedguards-for-domestic-use-safety-requirements-and-test-methods
+docidentifier:
+- content: 24/30490632 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.140'
+    text: Furniture
+  - code: '97.190'
+    text: Equipment for children
+  structuredidentifier:
+  - project_number:
+      content: 24/30490632 DC

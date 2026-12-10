@@ -1,0 +1,80 @@
+---
+id: 1830352607DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 60825-2. Safety of laser products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2. Safety of optical fibre communication systems (OFCS)
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 60825-2. Safety of laser products - Part 2. Safety of optical fibre
+    communication systems (OFCS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-60825-2-safety-of-laser-products-part-2-safety-of-optical-fibre-communication-systems-ofcs
+docidentifier:
+- content: 18/30352607 DC
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2018-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - project_number:
+      content: 18/30352607 DC

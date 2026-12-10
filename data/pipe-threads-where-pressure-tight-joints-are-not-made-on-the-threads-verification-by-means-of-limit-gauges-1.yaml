@@ -1,0 +1,63 @@
+---
+id: ISO22821987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pipe threads where pressure-tight joints are not made on the threads
+  type: title-intro
+- language: en
+  script: Latn
+  content: Verification by means of limit gauges
+  type: title-main
+- language: en
+  script: Latn
+  content: Pipe threads where pressure-tight joints are not made on the threads -
+    Verification by means of limit gauges
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pipe-threads-where-pressure-tight-joints-are-not-made-on-the-threads-verification-by-means-of-limit-gauges-1
+docidentifier:
+- content: ISO 228-2:1987
+  type: BSI
+  primary: true
+docnumber: '228'
+date:
+- type: published
+  from: '1987-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.040.30
+    text: Special screw threads
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 228-2

@@ -1,0 +1,63 @@
+---
+id: ISO1332011999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Particle size analysis. Guidance on laser diffraction methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles
+  type: title-main
+- language: en
+  script: Latn
+  content: Particle size analysis. Guidance on laser diffraction methods - General
+    principles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/particle-size-analysis-guidance-on-laser-diffraction-methods-general-principles
+docidentifier:
+- content: ISO 13320-1:1999
+  type: BSI
+  primary: true
+docnumber: '13320'
+date:
+- type: published
+  from: '1999-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 13320-1

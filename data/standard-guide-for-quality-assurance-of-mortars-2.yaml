@@ -1,0 +1,57 @@
+---
+id: ASTMC158617
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Quality Assurance of Mortars
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Quality Assurance of Mortars
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-quality-assurance-of-mortars-2
+docidentifier:
+- content: ASTM C1586 - 17
+  type: BSI
+  primary: true
+docnumber: '1586'
+date:
+- type: published
+  from: '2017-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1586 - 17

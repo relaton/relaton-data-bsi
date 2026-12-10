@@ -1,0 +1,62 @@
+---
+id: ISO1340812008Amd12013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aseptic processing of health care products
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Aseptic processing of health care products - General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aseptic-processing-of-health-care-products-general-requirements-5
+docidentifier:
+- content: ISO 13408-1:2008/Amd 1:2013
+  type: BSI
+  primary: true
+docnumber: '13408'
+date:
+- type: published
+  from: '2013-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2008/Amd 1
+      content: ISO 13408-1

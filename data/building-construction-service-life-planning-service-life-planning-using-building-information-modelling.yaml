@@ -1,0 +1,79 @@
+---
+id: BSISO1568642014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building Construction. Service Life Planning
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service Life Planning using Building Information Modelling
+  type: title-main
+- language: en
+  script: Latn
+  content: Building Construction. Service Life Planning - Service Life Planning using
+    Building Information Modelling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-construction-service-life-planning-service-life-planning-using-building-information-modelling
+docidentifier:
+- content: BS ISO 15686-4:2014
+  type: BSI
+  primary: true
+docnumber: '15686'
+date:
+- type: published
+  from: '2014-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS ISO 15686-4

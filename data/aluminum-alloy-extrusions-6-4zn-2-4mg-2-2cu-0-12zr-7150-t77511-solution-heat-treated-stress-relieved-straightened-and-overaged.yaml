@@ -1,0 +1,68 @@
+---
+id: SAEAMS4345C2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extrusions 6.4Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.4Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 2.2Cu -- 0.12Zr (7150-T77511) Solution Heat Treated, Stress-Relieved, Straightened,
+    And Overaged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extrusions 6.4Zn - 2.4Mg - 2.2Cu - 0.12Zr (7150-T77511)
+    Solution Heat Treated, Stress-Relieved, Straightened, And Overaged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-extrusions-6-4zn-2-4mg-2-2cu-0-12zr-7150-t77511-solution-heat-treated-stress-relieved-straightened-and-overaged
+docidentifier:
+- content: SAE AMS 4345C:2018
+  type: BSI
+  primary: true
+docnumber: '4345'
+date:
+- type: published
+  from: '2018-04-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 4345C

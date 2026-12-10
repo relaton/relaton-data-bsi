@@ -1,0 +1,76 @@
+---
+id: BS20431968
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method for the determination of wool fibre fineness by the use of a projection
+    microscope
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for the determination of wool fibre fineness by the use of a projection
+    microscope
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/method-for-the-determination-of-wool-fibre-fineness-by-the-use-of-a-projection-microscope
+docidentifier:
+- content: BS 2043:1968
+  type: BSI
+  primary: true
+docnumber: '2043'
+date:
+- type: published
+  from: '1968-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1968'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+  - project_number:
+      origyr: '1968'
+      content: BS 2043

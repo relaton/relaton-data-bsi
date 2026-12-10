@@ -1,0 +1,57 @@
+---
+id: ASTMB771112021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Short Rod Fracture Toughness of Cemented Carbides
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Short Rod Fracture Toughness of Cemented Carbides
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-short-rod-fracture-toughness-of-cemented-carbides-1
+docidentifier:
+- content: ASTM B771 - 11(2021)
+  type: BSI
+  primary: true
+docnumber: '771'
+date:
+- type: published
+  from: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+  - project_number:
+      content: ASTM B771 - 11(2021)

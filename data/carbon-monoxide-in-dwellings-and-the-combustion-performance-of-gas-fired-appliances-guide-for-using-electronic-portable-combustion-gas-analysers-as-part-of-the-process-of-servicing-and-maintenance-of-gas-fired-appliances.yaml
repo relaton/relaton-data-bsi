@@ -1,0 +1,84 @@
+---
+id: BS796742007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Carbon monoxide in dwellings and the combustion performance of gas-fired
+    appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide for using electronic portable combustion gas analysers as part of
+    the process of servicing and maintenance of gas-fired appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbon monoxide in dwellings and the combustion performance of gas-fired
+    appliances - Guide for using electronic portable combustion gas analysers as part
+    of the process of servicing and maintenance of gas-fired appliances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/carbon-monoxide-in-dwellings-and-the-combustion-performance-of-gas-fired-appliances-guide-for-using-electronic-portable-combustion-gas-analysers-as-part-of-the-process-of-servicing-and-maintenance-of-gas-fired-appliances
+docidentifier:
+- content: BS 7967-4:2007
+  type: BSI
+  primary: true
+docnumber: '7967'
+date:
+- type: published
+  from: '2007-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  - code: 97.100.20
+    text: Gas heaters
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: BS 7967-4

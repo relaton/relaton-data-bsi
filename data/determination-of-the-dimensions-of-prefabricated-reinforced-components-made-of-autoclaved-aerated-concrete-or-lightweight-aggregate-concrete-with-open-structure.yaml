@@ -1,0 +1,78 @@
+---
+id: BSEN9911996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of the dimensions of prefabricated reinforced components
+    made of autoclaved aerated concrete or lightweight aggregate concrete with open
+    structure
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the dimensions of prefabricated reinforced components
+    made of autoclaved aerated concrete or lightweight aggregate concrete with open
+    structure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-the-dimensions-of-prefabricated-reinforced-components-made-of-autoclaved-aerated-concrete-or-lightweight-aggregate-concrete-with-open-structure
+docidentifier:
+- content: BS EN 991:1996
+  type: BSI
+  primary: true
+docnumber: '991'
+date:
+- type: published
+  from: '1996-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: BS EN 991

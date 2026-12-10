@@ -1,0 +1,80 @@
+---
+id: PDCENTS1715412019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection. Evaluation of implementation for conformity
+    to CEN/TS 16986
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test suite structure and purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection. Evaluation of implementation for conformity
+    to CEN/TS 16986 - Test suite structure and purposes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electronic-fee-collection-evaluation-of-implementation-for-conformity-to-cen-ts-16986-test-suite-structure-and-purposes
+docidentifier:
+- content: PD CEN/TS 17154-1:2019
+  type: BSI
+  primary: true
+docnumber: '17154'
+date:
+- type: published
+  from: '2019-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: PD CEN/TS 17154-1

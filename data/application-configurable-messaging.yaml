@@ -1,0 +1,64 @@
+---
+id: SAEJ193974_2021082021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application
+  type: title-intro
+- language: en
+  script: Latn
+  content: Configurable Messaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Application - Configurable Messaging
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/application-configurable-messaging
+docidentifier:
+- content: SAE J1939/74_202108:2021
+  type: BSI
+  primary: true
+docnumber: '1939'
+date:
+- type: published
+  from: '2004-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.01
+    text: Fluid power systems in general
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J1939/74_202108

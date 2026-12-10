@@ -1,0 +1,64 @@
+---
+id: IECTS61994412001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Piezoelectric and dielectric devices for frequency control and selection.
+    Glossary
+  type: title-intro
+- language: en
+  script: Latn
+  content: Piezoelectric materials. Synthetic quartz crystal
+  type: title-main
+- language: en
+  script: Latn
+  content: Piezoelectric and dielectric devices for frequency control and selection.
+    Glossary - Piezoelectric materials. Synthetic quartz crystal
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/piezoelectric-and-dielectric-devices-for-frequency-control-and-selection-glossary-piezoelectric-materials-synthetic-quartz-crystal-1
+docidentifier:
+- content: IEC TS 61994-4-1:2001
+  type: BSI
+  primary: true
+docnumber: '61994'
+date:
+- type: published
+  from: '2001-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC TS 61994-4-1

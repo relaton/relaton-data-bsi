@@ -1,0 +1,69 @@
+---
+id: ISO48982006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4898 : 2006 Rigid cellular plastics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal insulation products for buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Sp ecifications
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO4898 : 2006 Rigid cellular plastics - Thermal insulation products for
+    buildings - Sp ecifications'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4898-2006-rigid-cellular-plastics-thermal-insulation-products-for-buildings-sp-ecifications
+docidentifier:
+- content: ISO 4898:2006
+  type: BSI
+  primary: true
+docnumber: '4898'
+date:
+- type: published
+  from: '2006-04-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.100'
+    text: Cellular materials
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 4898

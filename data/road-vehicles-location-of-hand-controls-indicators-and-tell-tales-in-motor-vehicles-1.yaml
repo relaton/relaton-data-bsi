@@ -1,0 +1,60 @@
+---
+id: ISO40402009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Location of hand controls, indicators and tell-tales in
+    motor vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Location of hand controls, indicators and tell-tales in
+    motor vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-location-of-hand-controls-indicators-and-tell-tales-in-motor-vehicles-1
+docidentifier:
+- content: ISO 4040:2009
+  type: BSI
+  primary: true
+docnumber: '4040'
+date:
+- type: published
+  from: '2009-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.30
+    text: Indicating and control devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 4040

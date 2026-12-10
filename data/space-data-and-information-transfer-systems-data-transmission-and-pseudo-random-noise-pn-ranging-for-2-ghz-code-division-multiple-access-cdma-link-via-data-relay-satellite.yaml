@@ -1,0 +1,62 @@
+---
+id: ISO178102014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space data and information transfer systems. Data transmission and pseudo-random
+    noise (PN) ranging for 2 GHz code division multiple access (CDMA) link via data
+    relay satellite
+  type: title-main
+- language: en
+  script: Latn
+  content: Space data and information transfer systems. Data transmission and pseudo-random
+    noise (PN) ranging for 2 GHz code division multiple access (CDMA) link via data
+    relay satellite
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-data-and-information-transfer-systems-data-transmission-and-pseudo-random-noise-pn-ranging-for-2-ghz-code-division-multiple-access-cdma-link-via-data-relay-satellite
+docidentifier:
+- content: ISO 17810:2014
+  type: BSI
+  primary: true
+docnumber: '17810'
+date:
+- type: published
+  from: '2014-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 17810

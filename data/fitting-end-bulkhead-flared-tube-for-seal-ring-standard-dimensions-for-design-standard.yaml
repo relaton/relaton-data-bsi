@@ -1,0 +1,60 @@
+---
+id: SAEAS1099D2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting End, Bulkhead Flared Tube, For Seal Ring, Standard Dimensions For,
+    Design Standard
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting End, Bulkhead Flared Tube, For Seal Ring, Standard Dimensions For,
+    Design Standard
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-end-bulkhead-flared-tube-for-seal-ring-standard-dimensions-for-design-standard
+docidentifier:
+- content: SAE AS 1099D:2021
+  type: BSI
+  primary: true
+docnumber: '1099'
+date:
+- type: published
+  from: '2021-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 1099D

@@ -1,0 +1,63 @@
+---
+id: ISO1285822020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optics and optical instruments. Ancillary devices for geodetic instruments
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tripods
+  type: title-main
+- language: en
+  script: Latn
+  content: Optics and optical instruments. Ancillary devices for geodetic instruments
+    - Tripods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optics-and-optical-instruments-ancillary-devices-for-geodetic-instruments-tripods-2
+docidentifier:
+- content: ISO 12858-2:2020
+  type: BSI
+  primary: true
+docnumber: '12858'
+date:
+- type: published
+  from: '2020-06-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.180.30
+    text: Optical measuring instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 12858-2

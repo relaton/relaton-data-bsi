@@ -1,0 +1,60 @@
+---
+id: ISO35192005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3519 : 2005 Oil of lime, Mexican type [Citrus aurantifolia (Christm.)
+    Swingle], obtained by distillation'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO3519 : 2005 Oil of lime, Mexican type [Citrus aurantifolia (Christm.)
+    Swingle], obtained by distillation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3519-2005-oil-of-lime-mexican-type-citrus-aurantifolia-christm-swingle-obtained-by-distillation
+docidentifier:
+- content: ISO 3519:2005
+  type: BSI
+  primary: true
+docnumber: '3519'
+date:
+- type: published
+  from: '2005-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 3519

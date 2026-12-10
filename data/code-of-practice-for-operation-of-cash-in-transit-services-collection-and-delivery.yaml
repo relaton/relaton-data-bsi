@@ -1,0 +1,78 @@
+---
+id: BS78721996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Code of practice for operation of cash-in-transit services (collection
+    and delivery)
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for operation of cash-in-transit services (collection
+    and delivery)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/code-of-practice-for-operation-of-cash-in-transit-services-collection-and-delivery
+docidentifier:
+- content: BS 7872:1996
+  type: BSI
+  primary: true
+docnumber: '7872'
+date:
+- type: published
+  from: '1996-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.080.20
+    text: Services for companies
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: BS 7872

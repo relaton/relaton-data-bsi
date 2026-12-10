@@ -1,0 +1,62 @@
+---
+id: ISO105022012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Hose assemblies in polytetrafluoroethylene (PTFE) for use up
+    to 232 °C and 10 500 kPa. Technical specifications and requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Hose assemblies in polytetrafluoroethylene (PTFE) for use up
+    to 232 °C and 10 500 kPa. Technical specifications and requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-hose-assemblies-in-polytetrafluoroethylene-ptfe-for-use-up-to-232-c-and-10-500-kpa-technical-specifications-and-requirements-1
+docidentifier:
+- content: ISO 10502:2012
+  type: BSI
+  primary: true
+docnumber: '10502'
+date:
+- type: published
+  from: '2012-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  - code: 83.140.40
+    text: Hoses
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 10502

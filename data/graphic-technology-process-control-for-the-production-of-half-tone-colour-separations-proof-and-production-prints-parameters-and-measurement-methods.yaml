@@ -1,0 +1,80 @@
+---
+id: BSISO1264712004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphic technology. Process control for the production of half-tone colour
+    separations, proof and production prints
+  type: title-intro
+- language: en
+  script: Latn
+  content: Parameters and measurement methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphic technology. Process control for the production of half-tone colour
+    separations, proof and production prints - Parameters and measurement methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphic-technology-process-control-for-the-production-of-half-tone-colour-separations-proof-and-production-prints-parameters-and-measurement-methods
+docidentifier:
+- content: BS ISO 12647-1:2004
+  type: BSI
+  primary: true
+docnumber: '12647'
+date:
+- type: published
+  from: '2006-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.100.01
+    text: Graphic technology in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS ISO 12647-1

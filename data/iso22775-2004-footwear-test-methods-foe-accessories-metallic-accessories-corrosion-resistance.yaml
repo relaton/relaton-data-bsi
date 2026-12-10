@@ -1,0 +1,63 @@
+---
+id: ISO227752004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO22775 : 2004 Footwear-Test methods foe accessories: Metallic accessories'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Corrosion resistance
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO22775 : 2004 Footwear-Test methods foe accessories: Metallic accessories
+    - Corrosion resistance'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso22775-2004-footwear-test-methods-foe-accessories-metallic-accessories-corrosion-resistance
+docidentifier:
+- content: ISO 22775:2004
+  type: BSI
+  primary: true
+docnumber: '22775'
+date:
+- type: published
+  from: '2004-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '61.060'
+    text: Footwear
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 22775

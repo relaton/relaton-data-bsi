@@ -1,0 +1,59 @@
+---
+id: ASTMF43721
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Threaded Chlorinated Poly(Vinyl Chloride) (CPVC)
+    Plastic Pipe Fittings, Schedule 80
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Threaded Chlorinated Poly(Vinyl Chloride) (CPVC)
+    Plastic Pipe Fittings, Schedule 80
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-threaded-chlorinated-polyvinyl-chloride-cpvc-plastic-pipe-fittings-schedule-80
+docidentifier:
+- content: ASTM F437 - 21
+  type: BSI
+  primary: true
+docnumber: '437'
+date:
+- type: published
+  from: '2021-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.45
+    text: Plastics fittings
+  structuredidentifier:
+  - project_number:
+      content: ASTM F437 - 21

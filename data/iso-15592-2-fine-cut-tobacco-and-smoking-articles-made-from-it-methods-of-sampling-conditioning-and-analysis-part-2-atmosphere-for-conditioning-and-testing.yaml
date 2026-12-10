@@ -1,0 +1,68 @@
+---
+id: ISO1559222001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 15592-2 Fine-cut tobacco and smoking articles made from it
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods of sampling, conditioning and analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Atmosphere for conditioning and testing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 15592-2 Fine-cut tobacco and smoking articles made from it - Methods
+    of sampling, conditioning and analysis - Part 2: Atmosphere for conditioning and
+    testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-15592-2-fine-cut-tobacco-and-smoking-articles-made-from-it-methods-of-sampling-conditioning-and-analysis-part-2-atmosphere-for-conditioning-and-testing
+docidentifier:
+- content: ISO 15592-2:2001
+  type: BSI
+  primary: true
+docnumber: '15592'
+date:
+- type: published
+  from: '2001-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 15592-2

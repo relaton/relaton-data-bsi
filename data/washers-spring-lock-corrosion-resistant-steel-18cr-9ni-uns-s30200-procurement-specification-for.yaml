@@ -1,0 +1,63 @@
+---
+id: SAEAS7241A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Washers, Spring Lock, Corrosion-Resistant Steel, 18Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 9Ni (Uns S30200), Procurement Specification For
+  type: title-main
+- language: en
+  script: Latn
+  content: Washers, Spring Lock, Corrosion-Resistant Steel, 18Cr - 9Ni (Uns S30200),
+    Procurement Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/washers-spring-lock-corrosion-resistant-steel-18cr-9ni-uns-s30200-procurement-specification-for
+docidentifier:
+- content: SAE AS 7241A:2022
+  type: BSI
+  primary: true
+docnumber: '7241'
+date:
+- type: published
+  from: '2022-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.50
+    text: Washers and other locking elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 7241A

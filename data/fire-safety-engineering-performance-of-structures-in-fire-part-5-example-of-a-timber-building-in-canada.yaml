@@ -1,0 +1,63 @@
+---
+id: ISOTR2467952023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire safety engineering. Performance of structures in fire.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5: Example of a timber building in Canada'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fire safety engineering. Performance of structures in fire. - Part 5:
+    Example of a timber building in Canada'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-safety-engineering-performance-of-structures-in-fire-part-5-example-of-a-timber-building-in-canada
+docidentifier:
+- content: ISO/TR 24679-5:2023
+  type: BSI
+  primary: true
+docnumber: '24679'
+date:
+- type: published
+  from: '2023-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/TR 24679-5

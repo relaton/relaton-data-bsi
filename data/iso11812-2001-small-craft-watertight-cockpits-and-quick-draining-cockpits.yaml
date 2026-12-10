@@ -1,0 +1,58 @@
+---
+id: ISO118122001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11812 : 2001 Small craft- Watertight cockpits and quick-draining cockpits'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO11812 : 2001 Small craft- Watertight cockpits and quick-draining cockpits'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11812-2001-small-craft-watertight-cockpits-and-quick-draining-cockpits
+docidentifier:
+- content: ISO 11812:2001
+  type: BSI
+  primary: true
+docnumber: '11812'
+date:
+- type: published
+  from: '2001-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 11812

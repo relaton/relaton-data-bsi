@@ -1,0 +1,80 @@
+---
+id: PAS2502012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-level work platform with one working platform with side protection
+    for use by one person with a maximum working platform height of less than 2.5
+    m. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Low-level work platform with one working platform with side protection
+    for use by one person with a maximum working platform height of less than 2.5
+    m. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/low-level-work-platform-with-one-working-platform-with-side-protection-for-use-by-one-person-with-a-maximum-working-platform-height-of-less-than-2-5-m-specification
+docidentifier:
+- content: PAS 250:2012
+  type: BSI
+  primary: true
+docnumber: '250'
+date:
+- type: published
+  from: '2012-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: PAS 250

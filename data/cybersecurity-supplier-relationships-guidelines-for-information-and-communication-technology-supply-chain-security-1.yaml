@@ -1,0 +1,63 @@
+---
+id: ISOIEC2703632023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cybersecurity. Supplier relationships
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for information and communication technology supply chain security
+  type: title-main
+- language: en
+  script: Latn
+  content: Cybersecurity. Supplier relationships - Guidelines for information and
+    communication technology supply chain security
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cybersecurity-supplier-relationships-guidelines-for-information-and-communication-technology-supply-chain-security-1
+docidentifier:
+- content: ISO/IEC 27036-3:2023
+  type: BSI
+  primary: true
+docnumber: '27036'
+date:
+- type: published
+  from: '2023-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/IEC 27036-3

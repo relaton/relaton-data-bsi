@@ -1,0 +1,63 @@
+---
+id: SAEAMS75101C2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnets, Rare-Earth/Cobalt, Permanent Samarium-Cobalt, 33/67
+  type: title-intro
+- language: en
+  script: Latn
+  content: 15 (119) 250
+  type: title-main
+- language: en
+  script: Latn
+  content: Magnets, Rare-Earth/Cobalt, Permanent Samarium-Cobalt, 33/67 - 15 (119)
+    250
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/magnets-rare-earth-cobalt-permanent-samarium-cobalt-33-67-15-119-250
+docidentifier:
+- content: SAE AMS 7510/1C:2017
+  type: BSI
+  primary: true
+docnumber: '7510'
+date:
+- type: published
+  from: '2017-07-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 7510/1C

@@ -1,0 +1,60 @@
+---
+id: SAEJ592_2016092016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sidemarker Lamps For Use On Road Vehicles Less Than 2032 Mm In Overall
+    Width
+  type: title-main
+- language: en
+  script: Latn
+  content: Sidemarker Lamps For Use On Road Vehicles Less Than 2032 Mm In Overall
+    Width
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sidemarker-lamps-for-use-on-road-vehicles-less-than-2032-mm-in-overall-width
+docidentifier:
+- content: SAE J592_201609:2016
+  type: BSI
+  primary: true
+docnumber: '592'
+date:
+- type: published
+  from: '2016-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE J592_201609

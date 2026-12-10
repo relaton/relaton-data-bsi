@@ -1,0 +1,79 @@
+---
+id: BS786122009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Strata reinforcement support systems components used in coal mines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for flexible systems for roof reinforcement
+  type: title-main
+- language: en
+  script: Latn
+  content: Strata reinforcement support systems components used in coal mines - Specification
+    for flexible systems for roof reinforcement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/strata-reinforcement-support-systems-components-used-in-coal-mines-specification-for-flexible-systems-for-roof-reinforcement
+docidentifier:
+- content: BS 7861-2:2009
+  type: BSI
+  primary: true
+docnumber: '7861'
+date:
+- type: published
+  from: '2009-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.100.10
+    text: Tunnelling and tubing equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: BS 7861-2

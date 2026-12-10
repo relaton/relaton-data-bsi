@@ -1,0 +1,60 @@
+---
+id: SAEJ1864_2021012021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method For Evaluating Material Separation In Automotive Sealers Under Pressure
+    In Static Conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: Method For Evaluating Material Separation In Automotive Sealers Under Pressure
+    In Static Conditions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/method-for-evaluating-material-separation-in-automotive-sealers-under-pressure-in-static-conditions
+docidentifier:
+- content: SAE J1864_202101:2021
+  type: BSI
+  primary: true
+docnumber: '1864'
+date:
+- type: published
+  from: '1996-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.140'
+    text: Seals, glands
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J1864_202101

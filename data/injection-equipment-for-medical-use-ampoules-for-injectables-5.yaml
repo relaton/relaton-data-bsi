@@ -1,0 +1,62 @@
+---
+id: ISO918712010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Injection equipment for medical use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ampoules for injectables
+  type: title-main
+- language: en
+  script: Latn
+  content: Injection equipment for medical use - Ampoules for injectables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/injection-equipment-for-medical-use-ampoules-for-injectables-5
+docidentifier:
+- content: ISO 9187-1:2010
+  type: BSI
+  primary: true
+docnumber: '9187'
+date:
+- type: published
+  from: '2010-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 9187-1

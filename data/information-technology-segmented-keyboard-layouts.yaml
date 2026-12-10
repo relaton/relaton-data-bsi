@@ -1,0 +1,62 @@
+---
+id: ISOIEC154111999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Segmented keyboard layouts
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Segmented keyboard layouts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-segmented-keyboard-layouts
+docidentifier:
+- content: ISO/IEC 15411:1999
+  type: BSI
+  primary: true
+docnumber: '15411'
+date:
+- type: published
+  from: '1999-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/IEC 15411

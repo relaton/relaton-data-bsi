@@ -1,0 +1,61 @@
+---
+id: ASTMF351921
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Establishing a Reporting Structure for Exoskeleton Analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Establishing a Reporting Structure for Exoskeleton Analysis
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-establishing-a-reporting-structure-for-exoskeleton-analysis
+docidentifier:
+- content: ASTM F3519 - 21
+  type: BSI
+  primary: true
+docnumber: '3519'
+date:
+- type: published
+  from: '2021-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 11.180.10
+    text: Aids and adaptation for moving
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3519 - 21

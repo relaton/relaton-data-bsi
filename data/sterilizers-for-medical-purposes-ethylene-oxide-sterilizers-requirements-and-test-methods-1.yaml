@@ -1,0 +1,76 @@
+---
+id: BSEN14221997A12009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sterilizers for medical purposes. Ethylene oxide sterilizers. Requirements
+    and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Sterilizers for medical purposes. Ethylene oxide sterilizers. Requirements
+    and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sterilizers-for-medical-purposes-ethylene-oxide-sterilizers-requirements-and-test-methods-1
+docidentifier:
+- content: BS EN 1422:1997+A1:2009
+  type: BSI
+  primary: true
+docnumber: '1422'
+date:
+- type: published
+  from: '1998-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.080.10
+    text: Sterilizing equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 1997+A1
+      content: BS EN 1422

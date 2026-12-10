@@ -1,0 +1,57 @@
+---
+id: ASTMA709A709M24
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Structural Steel for Bridges
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Structural Steel for Bridges
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-structural-steel-for-bridges-2
+docidentifier:
+- content: ASTM A709/A709M - 24
+  type: BSI
+  primary: true
+docnumber: '709'
+date:
+- type: published
+  from: '2024-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.10
+    text: Heat-treatable steels
+  structuredidentifier:
+  - project_number:
+      content: ASTM A709/A709M - 24

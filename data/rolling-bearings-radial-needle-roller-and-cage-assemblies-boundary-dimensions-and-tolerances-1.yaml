@@ -1,0 +1,60 @@
+---
+id: ISO30302011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rolling bearings. Radial needle roller and cage assemblies. Boundary dimensions
+    and tolerances
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings. Radial needle roller and cage assemblies. Boundary dimensions
+    and tolerances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rolling-bearings-radial-needle-roller-and-cage-assemblies-boundary-dimensions-and-tolerances-1
+docidentifier:
+- content: ISO 3030:2011
+  type: BSI
+  primary: true
+docnumber: '3030'
+date:
+- type: published
+  from: '2011-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 3030

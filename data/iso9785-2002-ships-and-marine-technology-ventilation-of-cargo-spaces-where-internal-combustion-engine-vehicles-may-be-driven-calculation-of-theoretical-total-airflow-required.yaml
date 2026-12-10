@@ -1,0 +1,69 @@
+---
+id: ISO97852002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9785 : 2002 Ships and marine technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ventilation of cargo spaces where internal combustion engine vehicles may
+    be driven
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation of theoretical total airflow required
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO9785 : 2002 Ships and marine technology - Ventilation of cargo spaces
+    where internal combustion engine vehicles may be driven - Calculation of theoretical
+    total airflow required'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9785-2002-ships-and-marine-technology-ventilation-of-cargo-spaces-where-internal-combustion-engine-vehicles-may-be-driven-calculation-of-theoretical-total-airflow-required
+docidentifier:
+- content: ISO 9785:2002
+  type: BSI
+  primary: true
+docnumber: '9785'
+date:
+- type: published
+  from: '2002-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.90
+    text: Marine ventilation, air conditioning and heating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 9785

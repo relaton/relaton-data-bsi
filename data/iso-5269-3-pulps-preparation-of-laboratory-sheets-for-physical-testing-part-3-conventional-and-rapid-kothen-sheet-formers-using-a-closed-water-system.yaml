@@ -1,0 +1,68 @@
+---
+id: ISO526932008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 5269-3 Pulps
+  type: title-intro
+- language: en
+  script: Latn
+  content: Preparation of laboratory sheets for physical testing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Conventional and Rapid-Köthen sheet formers using a closed water
+    system'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 5269-3 Pulps - Preparation of laboratory sheets for physical testing
+    - Part 3: Conventional and Rapid-Köthen sheet formers using a closed water system'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-5269-3-pulps-preparation-of-laboratory-sheets-for-physical-testing-part-3-conventional-and-rapid-kothen-sheet-formers-using-a-closed-water-system
+docidentifier:
+- content: ISO 5269-3:2008
+  type: BSI
+  primary: true
+docnumber: '5269'
+date:
+- type: published
+  from: '2008-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 5269-3

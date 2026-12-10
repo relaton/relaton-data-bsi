@@ -1,0 +1,60 @@
+---
+id: CWA162552010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Meat raw materials obtained by deboning. Assessment of the muscle fibre
+    structure. Pork, poultry and rabbit
+  type: title-main
+- language: en
+  script: Latn
+  content: Meat raw materials obtained by deboning. Assessment of the muscle fibre
+    structure. Pork, poultry and rabbit
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/meat-raw-materials-obtained-by-deboning-assessment-of-the-muscle-fibre-structure-pork-poultry-and-rabbit
+docidentifier:
+- content: CWA 16255:2010
+  type: BSI
+  primary: true
+docnumber: '16255'
+date:
+- type: published
+  from: '2010-12-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 67.120.01
+    text: Animal produce in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: CWA 16255

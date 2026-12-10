@@ -1,0 +1,63 @@
+---
+id: ISO189042000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Standard ISO 18904 Imaging materials -Processed films
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for determining lubrication
+  type: title-main
+- language: en
+  script: Latn
+  content: International Standard ISO 18904 Imaging materials -Processed films - Method
+    for determining lubrication
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-standard-iso-18904-imaging-materials-processed-films-method-for-determining-lubrication
+docidentifier:
+- content: ISO 18904:2000
+  type: BSI
+  primary: true
+docnumber: '18904'
+date:
+- type: published
+  from: '2000-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 18904

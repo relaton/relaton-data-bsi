@@ -1,0 +1,55 @@
+---
+id: SAEAMS79_0152017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Compound, Cleaning Gel For Aircraft Surfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Compound, Cleaning Gel For Aircraft Surfaces
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/compound-cleaning-gel-for-aircraft-surfaces
+docidentifier:
+- content: SAE AMS 79_015:2017
+  type: BSI
+  primary: true
+docnumber: '79'
+date:
+- type: published
+  from: '2017-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 79_015

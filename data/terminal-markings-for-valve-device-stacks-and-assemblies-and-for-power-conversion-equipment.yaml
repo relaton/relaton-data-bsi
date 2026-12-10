@@ -1,0 +1,76 @@
+---
+id: BSENIEC611482012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terminal markings for valve device stacks and assemblies and for power
+    conversion equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminal markings for valve device stacks and assemblies and for power
+    conversion equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/terminal-markings-for-valve-device-stacks-and-assemblies-and-for-power-conversion-equipment
+docidentifier:
+- content: BS EN IEC 61148:2012
+  type: BSI
+  primary: true
+docnumber: '61148'
+date:
+- type: published
+  from: '2012-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS EN 61148

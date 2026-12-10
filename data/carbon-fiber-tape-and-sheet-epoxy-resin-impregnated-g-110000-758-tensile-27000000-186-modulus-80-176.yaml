@@ -1,0 +1,60 @@
+---
+id: SAEAMS38945C2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Carbon Fiber Tape And Sheet Epoxy Resin Impregnated G 110000 (758) Tensile,
+    27000000 (186) Modulus, 80 (176)
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbon Fiber Tape And Sheet Epoxy Resin Impregnated G 110000 (758) Tensile,
+    27000000 (186) Modulus, 80 (176)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/carbon-fiber-tape-and-sheet-epoxy-resin-impregnated-g-110000-758-tensile-27000000-186-modulus-80-176
+docidentifier:
+- content: SAE AMS 3894/5C:2016
+  type: BSI
+  primary: true
+docnumber: '3894'
+date:
+- type: published
+  from: '2016-09-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3894/5C

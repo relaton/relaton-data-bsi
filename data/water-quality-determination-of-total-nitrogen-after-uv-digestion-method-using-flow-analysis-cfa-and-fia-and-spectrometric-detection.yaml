@@ -1,0 +1,60 @@
+---
+id: ISO294412010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Determination of total nitrogen after UV digestion. Method
+    using flow analysis (CFA and FIA) and spectrometric detection
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Determination of total nitrogen after UV digestion. Method
+    using flow analysis (CFA and FIA) and spectrometric detection
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-total-nitrogen-after-uv-digestion-method-using-flow-analysis-cfa-and-fia-and-spectrometric-detection
+docidentifier:
+- content: ISO 29441:2010
+  type: BSI
+  primary: true
+docnumber: '29441'
+date:
+- type: published
+  from: '2010-03-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 29441

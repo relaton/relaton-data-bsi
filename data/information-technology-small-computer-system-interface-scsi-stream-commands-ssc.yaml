@@ -1,0 +1,63 @@
+---
+id: ISOIEC147763312002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Small Computer System Interface (SCSI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Stream Commands (SSC)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Small Computer System Interface (SCSI) - Stream
+    Commands (SSC)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-small-computer-system-interface-scsi-stream-commands-ssc
+docidentifier:
+- content: ISO/IEC 14776-331:2002
+  type: BSI
+  primary: true
+docnumber: '14776'
+date:
+- type: published
+  from: '2002-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO/IEC 14776-331

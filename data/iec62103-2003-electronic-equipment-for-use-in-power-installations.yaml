@@ -1,0 +1,60 @@
+---
+id: IEC621032003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC62103 : 2003 Electronic equipment for use in power installations'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC62103 : 2003 Electronic equipment for use in power installations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec62103-2003-electronic-equipment-for-use-in-power-installations
+docidentifier:
+- content: IEC 62103:2003
+  type: BSI
+  primary: true
+docnumber: '62103'
+date:
+- type: published
+  from: '2003-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: IEC 62103

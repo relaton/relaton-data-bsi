@@ -1,0 +1,59 @@
+---
+id: ASTMD2095962015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Tensile Strength of Adhesives by Means of Bar
+    and Rod Specimens
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Tensile Strength of Adhesives by Means of Bar
+    and Rod Specimens
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-tensile-strength-of-adhesives-by-means-of-bar-and-rod-specimens
+docidentifier:
+- content: ASTM D2095 - 96(2015)
+  type: BSI
+  primary: true
+docnumber: '2095'
+date:
+- type: published
+  from: '2015-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+  - project_number:
+      content: ASTM D2095 - 96(2015)

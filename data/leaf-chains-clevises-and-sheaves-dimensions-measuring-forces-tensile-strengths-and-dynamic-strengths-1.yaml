@@ -1,0 +1,60 @@
+---
+id: ISO43472015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Leaf chains, clevises and sheaves. Dimensions, measuring forces, tensile
+    strengths and dynamic strengths
+  type: title-main
+- language: en
+  script: Latn
+  content: Leaf chains, clevises and sheaves. Dimensions, measuring forces, tensile
+    strengths and dynamic strengths
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/leaf-chains-clevises-and-sheaves-dimensions-measuring-forces-tensile-strengths-and-dynamic-strengths-1
+docidentifier:
+- content: ISO 4347:2015
+  type: BSI
+  primary: true
+docnumber: '4347'
+date:
+- type: published
+  from: '2015-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.220.30
+    text: Chain drives and their components
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 4347

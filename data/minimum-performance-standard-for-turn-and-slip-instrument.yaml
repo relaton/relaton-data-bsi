@@ -1,0 +1,58 @@
+---
+id: SAEAS80042008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Minimum Performance Standard For Turn And Slip Instrument
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum Performance Standard For Turn And Slip Instrument
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/minimum-performance-standard-for-turn-and-slip-instrument
+docidentifier:
+- content: SAE AS 8004:2008
+  type: BSI
+  primary: true
+docnumber: '8004'
+date:
+- type: published
+  from: '1975-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1975'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: SAE AS 8004

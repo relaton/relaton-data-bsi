@@ -1,0 +1,60 @@
+---
+id: ISO59092026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Business processes and data interchange of electronic bill of lading based
+    on distributed ledger technology (DLT)
+  type: title-main
+- language: en
+  script: Latn
+  content: Business processes and data interchange of electronic bill of lading based
+    on distributed ledger technology (DLT)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/business-processes-and-data-interchange-of-electronic-bill-of-lading-based-on-distributed-ledger-technology-dlt-1
+docidentifier:
+- content: ISO 5909:2026
+  type: BSI
+  primary: true
+docnumber: '5909'
+date:
+- type: published
+  from: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 5909

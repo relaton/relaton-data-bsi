@@ -1,0 +1,64 @@
+---
+id: ISO1790112015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optics and photonics. Holography
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods of measuring diffraction efficiency and associated optical characteristics
+    of holograms
+  type: title-main
+- language: en
+  script: Latn
+  content: Optics and photonics. Holography - Methods of measuring diffraction efficiency
+    and associated optical characteristics of holograms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optics-and-photonics-holography-methods-of-measuring-diffraction-efficiency-and-associated-optical-characteristics-of-holograms-1
+docidentifier:
+- content: ISO 17901-1:2015
+  type: BSI
+  primary: true
+docnumber: '17901'
+date:
+- type: published
+  from: '2015-06-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 17901-1

@@ -1,0 +1,60 @@
+---
+id: SAEAS857201B2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fittings, Tube, Fluid Systems, Separable, High Pressure, Dynamic Beam Seal,
+    Design Standard For Male End
+  type: title-main
+- language: en
+  script: Latn
+  content: Fittings, Tube, Fluid Systems, Separable, High Pressure, Dynamic Beam Seal,
+    Design Standard For Male End
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fittings-tube-fluid-systems-separable-high-pressure-dynamic-beam-seal-design-standard-for-male-end
+docidentifier:
+- content: SAE AS 85720/1B:2020
+  type: BSI
+  primary: true
+docnumber: '85720'
+date:
+- type: published
+  from: '2020-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 85720/1B

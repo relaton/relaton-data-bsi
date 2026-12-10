@@ -1,0 +1,60 @@
+---
+id: IEC632512023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test method for mechanical properties of flexible opto-electric circuit
+    boards under thermal stress
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for mechanical properties of flexible opto-electric circuit
+    boards under thermal stress
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-method-for-mechanical-properties-of-flexible-opto-electric-circuit-boards-under-thermal-stress
+docidentifier:
+- content: IEC 63251:2023
+  type: BSI
+  primary: true
+docnumber: '63251'
+date:
+- type: published
+  from: '2023-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: IEC 63251

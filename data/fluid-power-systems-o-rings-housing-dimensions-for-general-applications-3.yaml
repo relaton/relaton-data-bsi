@@ -1,0 +1,64 @@
+---
+id: ISO360122016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fluid power systems. O-rings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Housing dimensions for general applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid power systems. O-rings - Housing dimensions for general applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fluid-power-systems-o-rings-housing-dimensions-for-general-applications-3
+docidentifier:
+- content: ISO 3601-2:2016
+  type: BSI
+  primary: true
+docnumber: '3601'
+date:
+- type: published
+  from: '2016-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.60
+    text: Filters, seals and contamination of fluids
+  - code: 83.140.50
+    text: Seals
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 3601-2

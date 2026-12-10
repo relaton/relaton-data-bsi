@@ -1,0 +1,80 @@
+---
+id: BSISOIEC30113122019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. User interfaces. Gesture-based interfaces across
+    devices and methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Multi-point gestures for common system actions
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. User interfaces. Gesture-based interfaces across
+    devices and methods - Multi-point gestures for common system actions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-user-interfaces-gesture-based-interfaces-across-devices-and-methods-multi-point-gestures-for-common-system-actions
+docidentifier:
+- content: BS ISO/IEC 30113-12:2019
+  type: BSI
+  primary: true
+docnumber: '30113'
+date:
+- type: published
+  from: '2019-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS ISO/IEC 30113-12

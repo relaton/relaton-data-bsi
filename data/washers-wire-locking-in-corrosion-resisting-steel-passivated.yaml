@@ -1,0 +1,74 @@
+---
+id: BSEN29491997
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Washers, wire locking, in corrosion resisting steel, passivated
+  type: title-main
+- language: en
+  script: Latn
+  content: Washers, wire locking, in corrosion resisting steel, passivated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/washers-wire-locking-in-corrosion-resisting-steel-passivated
+docidentifier:
+- content: BS EN 2949:1997
+  type: BSI
+  primary: true
+docnumber: '2949'
+date:
+- type: published
+  from: '1997-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.50
+    text: Washers and other locking elements
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: BS EN 2949

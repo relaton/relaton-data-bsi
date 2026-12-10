@@ -1,0 +1,64 @@
+---
+id: ISOIEC1315722016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchange between
+    systems. NFC Security
+  type: title-intro
+- language: en
+  script: Latn
+  content: NFC-SEC cryptography standard using ECDH and AES
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchange between
+    systems. NFC Security - NFC-SEC cryptography standard using ECDH and AES
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-telecommunications-and-information-exchange-between-systems-nfc-security-nfc-sec-cryptography-standard-using-ecdh-and-aes
+docidentifier:
+- content: ISO/IEC 13157-2:2016
+  type: BSI
+  primary: true
+docnumber: '13157'
+date:
+- type: published
+  from: '2016-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO/IEC 13157-2

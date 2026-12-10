@@ -1,0 +1,58 @@
+---
+id: ISOIEC59652021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Swordfish Scalable Storage Management API Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Swordfish Scalable Storage Management API Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-swordfish-scalable-storage-management-api-specification-2
+docidentifier:
+- content: ISO/IEC 5965:2021
+  type: BSI
+  primary: true
+docnumber: '5965'
+date:
+- type: published
+  from: '2021-08-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/IEC 5965

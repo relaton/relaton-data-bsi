@@ -1,0 +1,79 @@
+---
+id: 2030420084DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS 9228. Recycling of roads and other paved areas using bitumen emulsion
+    or foamed bitumen. Materials, production, installation and product type testing.
+    Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: BS 9228. Recycling of roads and other paved areas using bitumen emulsion
+    or foamed bitumen. Materials, production, installation and product type testing.
+    Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-9228-recycling-of-roads-and-other-paved-areas-using-bitumen-emulsion-or-foamed-bitumen-materials-production-installation-and-product-type-testing-specification
+docidentifier:
+- content: 20/30420084 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-12-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.140'
+    text: Waxes, bituminous materials and other petroleum products
+  - code: 91.100.50
+    text: Binders. Sealing materials
+  structuredidentifier:
+  - project_number:
+      content: 20/30420084 DC

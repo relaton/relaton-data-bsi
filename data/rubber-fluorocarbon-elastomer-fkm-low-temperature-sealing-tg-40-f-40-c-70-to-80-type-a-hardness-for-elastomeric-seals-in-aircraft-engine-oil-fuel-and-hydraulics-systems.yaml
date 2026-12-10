@@ -1,0 +1,62 @@
+---
+id: SAEAMS7379A2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Rubber: Fluorocarbon Elastomer (Fkm) Low Temperature Sealing Tg -40 °F
+    (-40 °C) 70 To 80 Type ?A? Hardness For Elastomeric Seals In Aircraft Engine Oil,
+    Fuel And Hydraulics Systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rubber: Fluorocarbon Elastomer (Fkm) Low Temperature Sealing Tg -40 °F
+    (-40 °C) 70 To 80 Type ?A? Hardness For Elastomeric Seals In Aircraft Engine Oil,
+    Fuel And Hydraulics Systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-fluorocarbon-elastomer-fkm-low-temperature-sealing-tg-40-f-40-c-70-to-80-type-a-hardness-for-elastomeric-seals-in-aircraft-engine-oil-fuel-and-hydraulics-systems
+docidentifier:
+- content: SAE AMS 7379A:2020
+  type: BSI
+  primary: true
+docnumber: '7379'
+date:
+- type: published
+  from: '2020-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AMS 7379A

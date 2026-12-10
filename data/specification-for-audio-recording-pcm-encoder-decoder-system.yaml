@@ -1,0 +1,78 @@
+---
+id: BS71331989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for audio recording
+  type: title-intro
+- language: en
+  script: Latn
+  content: PCM encoder/decoder system
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for audio recording - PCM encoder/decoder system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-audio-recording-pcm-encoder-decoder-system
+docidentifier:
+- content: BS 7133:1989
+  type: BSI
+  primary: true
+docnumber: '7133'
+date:
+- type: published
+  from: '1989-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.160.30
+    text: Audio systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: BS 7133

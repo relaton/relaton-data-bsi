@@ -1,0 +1,79 @@
+---
+id: 2030405217DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 62047-40. Semiconductor devices. Micro-electromechanical devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 40. Test methods of Micro-electromechanical inertial shock switch
+    threshold
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 62047-40. Semiconductor devices. Micro-electromechanical devices
+    - Part 40. Test methods of Micro-electromechanical inertial shock switch threshold
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-62047-40-semiconductor-devices-micro-electromechanical-devices-part-40-test-methods-of-micro-electromechanical-inertial-shock-switch-threshold
+docidentifier:
+- content: 20/30405217 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - project_number:
+      content: 20/30405217 DC

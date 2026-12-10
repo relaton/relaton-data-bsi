@@ -1,0 +1,78 @@
+---
+id: DDCENTS76462004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pressure equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Structure and content of operating instructions
+  type: title-main
+- language: en
+  script: Latn
+  content: Pressure equipment - Structure and content of operating instructions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pressure-equipment-structure-and-content-of-operating-instructions-1
+docidentifier:
+- content: DD CEN/TS 764-6:2004
+  type: BSI
+  primary: true
+docnumber: '764'
+date:
+- type: published
+  from: '2004-08-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: DD CEN/TS 764-6

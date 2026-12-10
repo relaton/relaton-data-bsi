@@ -1,0 +1,69 @@
+---
+id: IEC615822004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC61582 : 2004 Radiation protection instrumentation'
+  type: title-intro
+- language: en
+  script: Latn
+  content: In vivo counters
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification, general requirements and test procedures for portable,
+    transportable and installed equipment
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC61582 : 2004 Radiation protection instrumentation - In vivo counters
+    - Classification, general requirements and test procedures for portable, transportable
+    and installed equipment'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec61582-2004-radiation-protection-instrumentation-in-vivo-counters-classification-general-requirements-and-test-procedures-for-portable-transportable-and-installed-equipment
+docidentifier:
+- content: IEC 61582:2004
+  type: BSI
+  primary: true
+docnumber: '61582'
+date:
+- type: published
+  from: '2004-01-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: IEC 61582

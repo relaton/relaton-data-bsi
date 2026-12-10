@@ -1,0 +1,62 @@
+---
+id: ISO182792003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO18279 : 2003 Brazing'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Imperfections in brazed joints
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO18279 : 2003 Brazing - Imperfections in brazed joints'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso18279-2003-brazing-imperfections-in-brazed-joints
+docidentifier:
+- content: ISO 18279:2003
+  type: BSI
+  primary: true
+docnumber: '18279'
+date:
+- type: published
+  from: '2003-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 18279

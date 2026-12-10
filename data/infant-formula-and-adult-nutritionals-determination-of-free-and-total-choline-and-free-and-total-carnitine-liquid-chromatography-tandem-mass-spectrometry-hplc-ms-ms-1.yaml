@@ -1,0 +1,62 @@
+---
+id: ISO214682020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Infant formula and adult nutritionals. Determination of free and total
+    choline and free and total carnitine. Liquid chromatography tandem mass spectrometry
+    (HPLC-MS/MS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Infant formula and adult nutritionals. Determination of free and total
+    choline and free and total carnitine. Liquid chromatography tandem mass spectrometry
+    (HPLC-MS/MS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/infant-formula-and-adult-nutritionals-determination-of-free-and-total-choline-and-free-and-total-carnitine-liquid-chromatography-tandem-mass-spectrometry-hplc-ms-ms-1
+docidentifier:
+- content: ISO 21468:2020
+  type: BSI
+  primary: true
+docnumber: '21468'
+date:
+- type: published
+  from: '2020-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 21468

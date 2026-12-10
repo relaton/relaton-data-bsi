@@ -1,0 +1,66 @@
+---
+id: ISO1612122011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Ergonomic requirements for the driver's workplace in line-service
+    buses
+  type: title-intro
+- language: en
+  script: Latn
+  content: Visibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Ergonomic requirements for the driver's workplace in line-service
+    buses - Visibility
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-ergonomic-requirements-for-the-drivers-workplace-in-line-service-buses-visibility-1
+docidentifier:
+- content: ISO 16121-2:2011
+  type: BSI
+  primary: true
+docnumber: '16121'
+date:
+- type: published
+  from: '2011-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: 43.080.20
+    text: Buses
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 16121-2

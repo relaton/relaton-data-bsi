@@ -1,0 +1,62 @@
+---
+id: SAEAS2275912A2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: WIRE, ELECTRICAL, FLUOROPOLYMER-INSULATED, EXTRUDED TFE, NICKEL-COATED
+    COPPER CONDUCTOR, 600 VOLT, ROHS
+  type: title-main
+- language: en
+  script: Latn
+  content: WIRE, ELECTRICAL, FLUOROPOLYMER-INSULATED, EXTRUDED TFE, NICKEL-COATED
+    COPPER CONDUCTOR, 600 VOLT, ROHS
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wire-electrical-fluoropolymer-insulated-extruded-tfe-nickel-coated-copper-conductor-600-volt-rohs
+docidentifier:
+- content: SAE AS 22759/12A:2015
+  type: BSI
+  primary: true
+docnumber: '22759'
+date:
+- type: published
+  from: '2015-12-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.10
+    text: Wires
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AS 22759/12A

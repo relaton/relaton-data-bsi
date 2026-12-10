@@ -1,0 +1,65 @@
+---
+id: ISOIECGuide732002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC GUIDE 73 : 2002 Risk Management- Vocabulary- Guidelines for use
+    in standards'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC GUIDE 73 : 2002 Risk Management- Vocabulary- Guidelines for use
+    in standards'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-guide-73-2002-risk-management-vocabulary-guidelines-for-use-in-standards
+docidentifier:
+- content: ISO/IEC Guide 73:2002
+  type: BSI
+  primary: true
+docnumber: '73'
+date:
+- type: published
+  from: '2002-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.03
+    text: Services. Company organization, management and quality. Administration.
+      Transport. Sociology. (Vocabularies)
+  - code: '01.120'
+    text: Standardization. General rules
+  - code: 03.100.01
+    text: Company organization and management in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO/IEC GUIDE 73

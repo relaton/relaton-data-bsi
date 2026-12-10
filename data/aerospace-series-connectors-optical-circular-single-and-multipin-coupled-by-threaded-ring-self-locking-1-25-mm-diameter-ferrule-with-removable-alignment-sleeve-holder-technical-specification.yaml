@@ -1,0 +1,84 @@
+---
+id: BSEN46450012010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Connectors, optical, circular, single and multipin, coupled
+    by threaded ring, self-locking 1,25 mm diameter ferrule with removable alignment
+    sleeve holder
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Connectors, optical, circular, single and multipin, coupled
+    by threaded ring, self-locking 1,25 mm diameter ferrule with removable alignment
+    sleeve holder - Technical specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-connectors-optical-circular-single-and-multipin-coupled-by-threaded-ring-self-locking-1-25-mm-diameter-ferrule-with-removable-alignment-sleeve-holder-technical-specification
+docidentifier:
+- content: BS EN 4645-001:2010
+  type: BSI
+  primary: true
+docnumber: '4645'
+date:
+- type: published
+  from: '2010-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN 4645-001

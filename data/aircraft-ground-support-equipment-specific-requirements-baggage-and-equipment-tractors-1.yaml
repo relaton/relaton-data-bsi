@@ -1,0 +1,79 @@
+---
+id: BSEN12312152006A12009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft ground support equipment. Specific requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Baggage and equipment tractors
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft ground support equipment. Specific requirements - Baggage and
+    equipment tractors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-ground-support-equipment-specific-requirements-baggage-and-equipment-tractors-1
+docidentifier:
+- content: BS EN 12312-15:2006+A1:2009
+  type: BSI
+  primary: true
+docnumber: '12312'
+date:
+- type: published
+  from: '2006-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2006+A1
+      content: BS EN 12312-15

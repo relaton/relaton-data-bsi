@@ -1,0 +1,82 @@
+---
+id: BSENISOIEC959241997
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information processing systems. Computer graphics. Programmer's Hierarchical
+    Interactive Graphics System (PHIGS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Plus lumière and surfaces, PHIGS PLUS
+  type: title-main
+- language: en
+  script: Latn
+  content: Information processing systems. Computer graphics. Programmer's Hierarchical
+    Interactive Graphics System (PHIGS) - Plus lumière and surfaces, PHIGS PLUS
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-processing-systems-computer-graphics-programmers-hierarchical-interactive-graphics-system-phigs-plus-lumiere-and-surfaces-phigs-plus
+docidentifier:
+- content: BS EN ISO/IEC 9592-4:1997
+  type: BSI
+  primary: true
+docnumber: '9592'
+date:
+- type: published
+  from: '1992-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.30
+    text: Coding of graphical and photographical information
+  - code: '35.140'
+    text: Computer graphics
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: BS EN ISO/IEC 9592-4

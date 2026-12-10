@@ -1,0 +1,68 @@
+---
+id: SAEAMS4600B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Sheet And Plate, 6.3Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.30Mn
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.06Ti -- 0.10V -- 0.18Zr, Solution Heat Treated, Cold Worked (8%) And
+    Naturally Aged (2219 -T37)
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Sheet And Plate, 6.3Cu - 0.30Mn - 0.06Ti - 0.10V - 0.18Zr,
+    Solution Heat Treated, Cold Worked (8%) And Naturally Aged (2219 -T37)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-sheet-and-plate-6-3cu-0-30mn-0-06ti-0-10v-0-18zr-solution-heat-treated-cold-worked-8-and-naturally-aged-2219-t37
+docidentifier:
+- content: SAE AMS 4600B:2024
+  type: BSI
+  primary: true
+docnumber: '4600'
+date:
+- type: published
+  from: '2024-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4600B

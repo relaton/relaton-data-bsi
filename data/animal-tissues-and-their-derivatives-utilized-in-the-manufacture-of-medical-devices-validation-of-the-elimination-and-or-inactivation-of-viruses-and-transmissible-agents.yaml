@@ -1,0 +1,82 @@
+---
+id: BSEN1244232000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Animal tissues and their derivatives utilized in the manufacture of medical
+    devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Validation of the elimination and/or inactivation of viruses and transmissible
+    agents
+  type: title-main
+- language: en
+  script: Latn
+  content: Animal tissues and their derivatives utilized in the manufacture of medical
+    devices - Validation of the elimination and/or inactivation of viruses and transmissible
+    agents
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/animal-tissues-and-their-derivatives-utilized-in-the-manufacture-of-medical-devices-validation-of-the-elimination-and-or-inactivation-of-viruses-and-transmissible-agents
+docidentifier:
+- content: BS EN 12442-3:2000
+  type: BSI
+  primary: true
+docnumber: '12442'
+date:
+- type: published
+  from: '2000-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.100.20
+    text: Biological evaluation of medical devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS EN 12442-3

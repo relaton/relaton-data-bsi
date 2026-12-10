@@ -1,0 +1,57 @@
+---
+id: ASMEEA1G2010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidance for ASME EA-1, Energy Assessment for Process Heating Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance for ASME EA-1, Energy Assessment for Process Heating Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidance-for-asme-ea-1-energy-assessment-for-process-heating-systems
+docidentifier:
+- content: ASME EA-1G-2010
+  type: BSI
+  primary: true
+docnumber: '1'
+date:
+- type: published
+  from: '2010-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME EA-1G-2010

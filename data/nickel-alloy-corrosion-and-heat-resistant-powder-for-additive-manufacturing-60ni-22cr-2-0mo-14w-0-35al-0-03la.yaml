@@ -1,0 +1,68 @@
+---
+id: SAEAMS70132019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion And Heat-Resistant, Powder For Additive Manufacturing,
+    60Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 22Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 2.0Mo -- 14W -- 0.35Al -- 0.03La
+  type: title-part
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion And Heat-Resistant, Powder For Additive Manufacturing,
+    60Ni - 22Cr - 2.0Mo - 14W - 0.35Al - 0.03La
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-alloy-corrosion-and-heat-resistant-powder-for-additive-manufacturing-60ni-22cr-2-0mo-14w-0-35al-0-03la
+docidentifier:
+- content: SAE AMS 7013:2019
+  type: BSI
+  primary: true
+docnumber: '7013'
+date:
+- type: published
+  from: '2019-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS 7013

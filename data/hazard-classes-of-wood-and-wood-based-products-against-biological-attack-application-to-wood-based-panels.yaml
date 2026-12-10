@@ -1,0 +1,81 @@
+---
+id: BSEN33531996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hazard classes of wood and wood-based products against biological attack
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application to wood-based panels
+  type: title-main
+- language: en
+  script: Latn
+  content: Hazard classes of wood and wood-based products against biological attack
+    - Application to wood-based panels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hazard-classes-of-wood-and-wood-based-products-against-biological-attack-application-to-wood-based-panels
+docidentifier:
+- content: BS EN 335-3:1996
+  type: BSI
+  primary: true
+docnumber: '335'
+date:
+- type: published
+  from: '1996-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.50
+    text: Wood-protecting chemicals
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: BS EN 335-3

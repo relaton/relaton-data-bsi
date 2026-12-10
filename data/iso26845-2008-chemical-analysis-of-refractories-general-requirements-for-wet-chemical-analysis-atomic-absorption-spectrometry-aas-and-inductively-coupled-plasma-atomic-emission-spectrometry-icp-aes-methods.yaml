@@ -1,0 +1,62 @@
+---
+id: ISO268452008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO26845 : 2008 Chemical analysis of refractories. General requirements
+    for wet chemical analysis, atomic absorption spectrometry (AAS) and inductively
+    coupled plasma atomic emission spectrometry (ICP-AES) methods'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO26845 : 2008 Chemical analysis of refractories. General requirements
+    for wet chemical analysis, atomic absorption spectrometry (AAS) and inductively
+    coupled plasma atomic emission spectrometry (ICP-AES) methods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso26845-2008-chemical-analysis-of-refractories-general-requirements-for-wet-chemical-analysis-atomic-absorption-spectrometry-aas-and-inductively-coupled-plasma-atomic-emission-spectrometry-icp-aes-methods
+docidentifier:
+- content: ISO 26845:2008
+  type: BSI
+  primary: true
+docnumber: '26845'
+date:
+- type: published
+  from: '2008-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '81.080'
+    text: Refractories
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 26845

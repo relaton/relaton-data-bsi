@@ -1,0 +1,60 @@
+---
+id: ISO23302002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO2330 : 2002 Fork-lift trucks- Fork arms- Technical characteristics
+    and testing'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO2330 : 2002 Fork-lift trucks- Fork arms- Technical characteristics
+    and testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso2330-2002-fork-lift-trucks-fork-arms-technical-characteristics-and-testing
+docidentifier:
+- content: ISO 2330:2002
+  type: BSI
+  primary: true
+docnumber: '2330'
+date:
+- type: published
+  from: '2002-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 2330

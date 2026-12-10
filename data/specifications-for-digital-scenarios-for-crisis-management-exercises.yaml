@@ -1,0 +1,60 @@
+---
+id: CWA180192023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specifications for Digital Scenarios for Crisis Management Exercises
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for Digital Scenarios for Crisis Management Exercises
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specifications-for-digital-scenarios-for-crisis-management-exercises
+docidentifier:
+- content: CWA 18019:2023
+  type: BSI
+  primary: true
+docnumber: '18019'
+date:
+- type: published
+  from: '2023-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: '35.240'
+    text: Applications of information technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: CWA 18019

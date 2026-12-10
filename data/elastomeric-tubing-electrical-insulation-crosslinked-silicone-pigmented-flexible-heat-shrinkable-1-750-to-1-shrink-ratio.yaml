@@ -1,0 +1,60 @@
+---
+id: SAEAMS3625D2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Elastomeric Tubing, Electrical Insulation Crosslinked Silicone, Pigmented,
+    Flexible, Heat-Shrinkable 1.750 To 1 Shrink Ratio
+  type: title-main
+- language: en
+  script: Latn
+  content: Elastomeric Tubing, Electrical Insulation Crosslinked Silicone, Pigmented,
+    Flexible, Heat-Shrinkable 1.750 To 1 Shrink Ratio
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/elastomeric-tubing-electrical-insulation-crosslinked-silicone-pigmented-flexible-heat-shrinkable-1-750-to-1-shrink-ratio
+docidentifier:
+- content: SAE AMS 3625D:2016
+  type: BSI
+  primary: true
+docnumber: '3625'
+date:
+- type: published
+  from: '2016-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3625D

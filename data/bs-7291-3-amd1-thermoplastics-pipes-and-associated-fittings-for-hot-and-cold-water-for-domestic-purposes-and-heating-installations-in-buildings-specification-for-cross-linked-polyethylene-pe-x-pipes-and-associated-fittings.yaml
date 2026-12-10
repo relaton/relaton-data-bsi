@@ -1,0 +1,83 @@
+---
+id: 2230465277DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS 7291-3 AMD1. Thermoplastics. Pipes and associated fittings for hot and
+    cold water for domestic purposes and heating installations in buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for cross-linked polyethylene (PE-X) pipes and associated
+    fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: BS 7291-3 AMD1. Thermoplastics. Pipes and associated fittings for hot and
+    cold water for domestic purposes and heating installations in buildings - Specification
+    for cross-linked polyethylene (PE-X) pipes and associated fittings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-7291-3-amd1-thermoplastics-pipes-and-associated-fittings-for-hot-and-cold-water-for-domestic-purposes-and-heating-installations-in-buildings-specification-for-cross-linked-polyethylene-pe-x-pipes-and-associated-fittings
+docidentifier:
+- content: 22/30465277 DC
+  type: BSI
+  primary: true
+docnumber: '22'
+date:
+- type: published
+  from: '2022-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  - code: 91.140.60
+    text: Water supply systems
+  structuredidentifier:
+  - project_number:
+      content: 22/30465277 DC

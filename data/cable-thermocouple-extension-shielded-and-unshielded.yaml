@@ -1,0 +1,58 @@
+---
+id: SAEAS5419B2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable, Thermocouple Extension, Shielded And Unshielded
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable, Thermocouple Extension, Shielded And Unshielded
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cable-thermocouple-extension-shielded-and-unshielded
+docidentifier:
+- content: SAE AS 5419B:2020
+  type: BSI
+  primary: true
+docnumber: '5419'
+date:
+- type: published
+  from: '2020-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 5419B

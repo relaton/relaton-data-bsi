@@ -1,0 +1,60 @@
+---
+id: SAEAS4832B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Gland Design: Nominal 3/8 Inch Cross Section For Compression-Type Seals'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Gland Design: Nominal 3/8 Inch Cross Section For Compression-Type Seals'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gland-design-nominal-3-8-inch-cross-section-for-compression-type-seals
+docidentifier:
+- content: SAE AS 4832B:2023
+  type: BSI
+  primary: true
+docnumber: '4832'
+date:
+- type: published
+  from: '2023-06-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  - code: 83.160.20
+    text: Aircraft tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 4832B

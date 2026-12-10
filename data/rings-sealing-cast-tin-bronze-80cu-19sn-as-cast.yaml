@@ -1,0 +1,59 @@
+---
+id: SAEAMS7322H2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rings, Sealing, Cast Tin Bronze, 80Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 19Sn, As Cast
+  type: title-main
+- language: en
+  script: Latn
+  content: Rings, Sealing, Cast Tin Bronze, 80Cu - 19Sn, As Cast
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rings-sealing-cast-tin-bronze-80cu-19sn-as-cast
+docidentifier:
+- content: SAE AMS 7322H:2025
+  type: BSI
+  primary: true
+docnumber: '7322'
+date:
+- type: published
+  from: '2025-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 7322H

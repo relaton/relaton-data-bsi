@@ -1,0 +1,78 @@
+---
+id: PDIECTS627202017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification of units of measurement for computer-based processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification of units of measurement for computer-based processing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/identification-of-units-of-measurement-for-computer-based-processing
+docidentifier:
+- content: PD IEC TS 62720:2017
+  type: BSI
+  primary: true
+docnumber: '62720'
+date:
+- type: published
+  from: '2017-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: '01.060'
+    text: Quantities and units
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: PD IEC/TS 62720

@@ -1,0 +1,58 @@
+---
+id: SAEAS72172023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: O-Rings Molded From Ams7361 Ethylene Propylene Rubber For Static Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: O-Rings Molded From Ams7361 Ethylene Propylene Rubber For Static Applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/o-rings-molded-from-ams7361-ethylene-propylene-rubber-for-static-applications
+docidentifier:
+- content: SAE AS 7217:2023
+  type: BSI
+  primary: true
+docnumber: '7217'
+date:
+- type: published
+  from: '2023-03-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 7217

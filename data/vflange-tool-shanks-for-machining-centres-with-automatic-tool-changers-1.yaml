@@ -1,0 +1,58 @@
+---
+id: ASMEB5501994Errata
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "'V'flange tool shanks for machining centres with automatic tool changers"
+  type: title-main
+- language: en
+  script: Latn
+  content: "'V'flange tool shanks for machining centres with automatic tool changers"
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vflange-tool-shanks-for-machining-centres-with-automatic-tool-changers-1
+docidentifier:
+- content: ASME B5.50:1994 Errata
+  type: BSI
+  primary: true
+docnumber: '5'
+date:
+- type: published
+  from: '1994-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 1994 Errata
+      content: ASME B5.50

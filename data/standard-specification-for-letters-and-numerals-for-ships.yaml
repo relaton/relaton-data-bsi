@@ -1,0 +1,59 @@
+---
+id: ASTMF906852020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Letters and Numerals for Ships
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Letters and Numerals for Ships
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-letters-and-numerals-for-ships
+docidentifier:
+- content: ASTM F906 - 85(2020)
+  type: BSI
+  primary: true
+docnumber: '906'
+date:
+- type: published
+  from: '2020-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  - code: 47.020.01
+    text: General standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      content: ASTM F906 - 85(2020)

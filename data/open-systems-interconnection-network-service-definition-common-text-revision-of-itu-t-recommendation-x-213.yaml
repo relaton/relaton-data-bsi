@@ -1,0 +1,60 @@
+---
+id: ISOIEC83482002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Systems Interconnection. Network Service Definition (Common text revision
+    of ITU-T Recommendation X.213)
+  type: title-main
+- language: en
+  script: Latn
+  content: Open Systems Interconnection. Network Service Definition (Common text revision
+    of ITU-T Recommendation X.213)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/open-systems-interconnection-network-service-definition-common-text-revision-of-itu-t-recommendation-x-213
+docidentifier:
+- content: ISO/IEC 8348:2002
+  type: BSI
+  primary: true
+docnumber: '8348'
+date:
+- type: published
+  from: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.30
+    text: Network layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO/IEC 8348

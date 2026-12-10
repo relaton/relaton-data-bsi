@@ -1,0 +1,61 @@
+---
+id: ASTMF240116
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Security Checkpoint Metal Detector Screening of Persons
+    with Medical Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Security Checkpoint Metal Detector Screening of Persons
+    with Medical Devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-security-checkpoint-metal-detector-screening-of-persons-with-medical-devices
+docidentifier:
+- content: ASTM F2401 - 16
+  type: BSI
+  primary: true
+docnumber: '2401'
+date:
+- type: published
+  from: '2016-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2401 - 16

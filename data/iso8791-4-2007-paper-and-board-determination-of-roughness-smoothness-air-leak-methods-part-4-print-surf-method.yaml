@@ -1,0 +1,64 @@
+---
+id: ISO879142007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8791-4 : 2007 Paper and board. Determination of roughness/smoothness
+    (air leak methods)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 4. Print-surf method
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8791-4 : 2007 Paper and board. Determination of roughness/smoothness
+    (air leak methods) - Part 4. Print-surf method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8791-4-2007-paper-and-board-determination-of-roughness-smoothness-air-leak-methods-part-4-print-surf-method
+docidentifier:
+- content: ISO 8791-4:2007
+  type: BSI
+  primary: true
+docnumber: '8791'
+date:
+- type: published
+  from: '2007-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 8791-4

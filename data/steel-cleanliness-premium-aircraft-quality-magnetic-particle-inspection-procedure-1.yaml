@@ -1,0 +1,60 @@
+---
+id: SAEAMS2300N2026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel Cleanliness, Premium Aircraft-Quality Magnetic Particle Inspection
+    Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel Cleanliness, Premium Aircraft-Quality Magnetic Particle Inspection
+    Procedure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-cleanliness-premium-aircraft-quality-magnetic-particle-inspection-procedure-1
+docidentifier:
+- content: SAE AMS 2300N:2026
+  type: BSI
+  primary: true
+docnumber: '2300'
+date:
+- type: published
+  from: '2026-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: SAE AMS 2300N

@@ -1,0 +1,59 @@
+---
+id: ASTMC63714
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Aggregates for Radiation-Shielding Concrete
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Aggregates for Radiation-Shielding Concrete
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-aggregates-for-radiation-shielding-concrete-1
+docidentifier:
+- content: ASTM C637 - 14
+  type: BSI
+  primary: true
+docnumber: '637'
+date:
+- type: published
+  from: '2014-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      content: ASTM C637 - 14

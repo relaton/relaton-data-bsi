@@ -1,0 +1,84 @@
+---
+id: 2530482087DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 4935 Steel and iron
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of sulfur content
+  type: title-main
+- language: en
+  script: Latn
+  content: Infrared absorption method after combustion in an induction furnace
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN ISO 4935 Steel and iron — Determination of sulfur content — Infrared
+    absorption method after combustion in an induction furnace
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-4935-steel-and-iron-determination-of-sulfur-content-infrared-absorption-method-after-combustion-in-an-induction-furnace
+docidentifier:
+- content: 25/30482087 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-11-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  - code: 77.080.01
+    text: Ferrous metals in general
+  structuredidentifier:
+  - project_number:
+      content: 25/30482087 DC

@@ -1,0 +1,55 @@
+---
+id: SAEEIAIS1152016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cdif Integrated Meta-Model Data Flow Model Subject Area
+  type: title-main
+- language: en
+  script: Latn
+  content: Cdif Integrated Meta-Model Data Flow Model Subject Area
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cdif-integrated-meta-model-data-flow-model-subject-area
+docidentifier:
+- content: SAE EIAIS115:2016
+  type: BSI
+  primary: true
+docnumber: '115'
+date:
+- type: published
+  from: '2016-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE EIAIS115

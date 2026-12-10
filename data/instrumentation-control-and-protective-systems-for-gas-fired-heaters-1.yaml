@@ -1,0 +1,55 @@
+---
+id: APIRP5562011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instrumentation, Control, and Protective Systems for Gas Fired Heaters
+  type: title-main
+- language: en
+  script: Latn
+  content: Instrumentation, Control, and Protective Systems for Gas Fired Heaters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/instrumentation-control-and-protective-systems-for-gas-fired-heaters-1
+docidentifier:
+- content: API RP 556:2011
+  type: BSI
+  primary: true
+docnumber: '556'
+date:
+- type: published
+  from: '2011-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: API RP 556

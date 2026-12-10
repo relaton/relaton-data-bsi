@@ -1,0 +1,67 @@
+---
+id: ISO898022004Cor12006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8980-2 : 2004 Ophthalmic optics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Uncut finished spectacle lenses
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2 : Specifications for progressive power lenses'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO8980-2 : 2004 Ophthalmic optics - Uncut finished spectacle lenses -
+    Part 2 : Specifications for progressive power lenses'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8980-2-2004-ophthalmic-optics-uncut-finished-spectacle-lenses-part-2-specifications-for-progressive-power-lenses
+docidentifier:
+- content: ISO 8980-2:2004/Cor 1:2006
+  type: BSI
+  primary: true
+docnumber: '8980'
+date:
+- type: published
+  from: '2006-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2004/Cor 1
+      content: ISO 8980-2

@@ -1,0 +1,82 @@
+---
+id: BSIEC6280322024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transmitting and receiving equipment for radiocommunication. Frequency
+    response of optical-to-electric conversion device in high-frequency radio-over-fibre
+    systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement method of common-mode rejection ratio of optical coherent…
+  type: title-main
+- language: en
+  script: Latn
+  content: Transmitting and receiving equipment for radiocommunication. Frequency
+    response of optical-to-electric conversion device in high-frequency radio-over-fibre
+    systems - Measurement method of common-mode rejection ratio of optical coherent…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/transmitting-and-receiving-equipment-for-radiocommunication-frequency-response-of-optical-to-electric-conversion-device-in-high-frequency-radio-over-fibre-systems-measurement-method-of-common-mode-rejection-ratio-of-optical-coherent-20
+docidentifier:
+- content: BS IEC 62803-2:2024
+  type: BSI
+  primary: true
+docnumber: '62803'
+date:
+- type: published
+  from: '2024-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: BS IEC 62803-2

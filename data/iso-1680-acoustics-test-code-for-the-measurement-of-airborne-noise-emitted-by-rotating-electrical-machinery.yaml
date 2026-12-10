@@ -1,0 +1,66 @@
+---
+id: ISO16801999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 1680 Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test code for the measurement of airborne noise emitted by rotating electrical
+    machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 1680 Acoustics - Test code for the measurement of airborne noise emitted
+    by rotating electrical machinery
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-1680-acoustics-test-code-for-the-measurement-of-airborne-noise-emitted-by-rotating-electrical-machinery
+docidentifier:
+- content: ISO 1680:1999
+  type: BSI
+  primary: true
+docnumber: '1680'
+date:
+- type: published
+  from: '1999-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 1680

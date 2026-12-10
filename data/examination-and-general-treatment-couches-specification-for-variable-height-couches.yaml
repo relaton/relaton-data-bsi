@@ -1,0 +1,79 @@
+---
+id: BS283821991
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Examination and general treatment couches
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for variable height couches
+  type: title-main
+- language: en
+  script: Latn
+  content: Examination and general treatment couches - Specification for variable
+    height couches
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/examination-and-general-treatment-couches-specification-for-variable-height-couches
+docidentifier:
+- content: BS 2838-2:1991
+  type: BSI
+  primary: true
+docnumber: '2838'
+date:
+- type: published
+  from: '1991-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '11.140'
+    text: Hospital equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: BS 2838-2

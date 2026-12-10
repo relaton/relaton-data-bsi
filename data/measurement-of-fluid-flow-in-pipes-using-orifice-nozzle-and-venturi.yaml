@@ -1,0 +1,57 @@
+---
+id: ASMEMFC3M2004R2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow in Pipes Using Orifice, Nozzle, and Venturi
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow in Pipes Using Orifice, Nozzle, and Venturi
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-fluid-flow-in-pipes-using-orifice-nozzle-and-venturi
+docidentifier:
+- content: ASME MFC-3M-2004 (R2025)
+  type: BSI
+  primary: true
+docnumber: '3'
+date:
+- type: published
+  from: '2004-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME MFC-3M-2004 (R2025)

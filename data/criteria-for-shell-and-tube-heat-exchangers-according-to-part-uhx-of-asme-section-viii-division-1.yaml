@@ -1,0 +1,59 @@
+---
+id: ASMEPTB72014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Criteria for Shell-and-Tube Heat Exchangers According to Part UHX of ASME
+    Section VIII-Division 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Criteria for Shell-and-Tube Heat Exchangers According to Part UHX of ASME
+    Section VIII-Division 1
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/criteria-for-shell-and-tube-heat-exchangers-according-to-part-uhx-of-asme-section-viii-division-1
+docidentifier:
+- content: ASME PTB-7-2014
+  type: BSI
+  primary: true
+docnumber: '7'
+date:
+- type: published
+  from: '2014-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME PTB-7-2014

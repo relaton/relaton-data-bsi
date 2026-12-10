@@ -1,0 +1,64 @@
+---
+id: ISO1344812005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13448-1 : 2005 EDTN1 Acceptance sampling procedures based on the allocation
+    of priorities principle (APP)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Guidlines for the APP approach'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO13448-1 : 2005 EDTN1 Acceptance sampling procedures based on the allocation
+    of priorities principle (APP) - Part 1: Guidlines for the APP approach'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13448-1-2005-edtn1-acceptance-sampling-procedures-based-on-the-allocation-of-priorities-principle-app-part-1-guidlines-for-the-app-approach
+docidentifier:
+- content: ISO 13448-1:2005
+  type: BSI
+  primary: true
+docnumber: '13448'
+date:
+- type: published
+  from: '2005-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 13448-1

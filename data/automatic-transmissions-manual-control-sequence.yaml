@@ -1,0 +1,62 @@
+---
+id: SAEJ915_2017032017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic Transmissions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Manual Control Sequence
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic Transmissions - Manual Control Sequence
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automatic-transmissions-manual-control-sequence
+docidentifier:
+- content: SAE J915_201703:2017
+  type: BSI
+  primary: true
+docnumber: '915'
+date:
+- type: published
+  from: '2009-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE J915_201703

@@ -1,0 +1,63 @@
+---
+id: ISO901512001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welding. Welded joints in metallic materials. Hardness testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hardness test on arc welded joints
+  type: title-main
+- language: en
+  script: Latn
+  content: Welding. Welded joints in metallic materials. Hardness testing - Hardness
+    test on arc welded joints
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/welding-welded-joints-in-metallic-materials-hardness-testing-hardness-test-on-arc-welded-joints
+docidentifier:
+- content: ISO 9015-1:2001
+  type: BSI
+  primary: true
+docnumber: '9015'
+date:
+- type: published
+  from: '2001-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 9015-1

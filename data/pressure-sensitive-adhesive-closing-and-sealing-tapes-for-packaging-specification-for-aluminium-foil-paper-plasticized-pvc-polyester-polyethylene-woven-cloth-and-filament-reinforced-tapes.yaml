@@ -1,0 +1,83 @@
+---
+id: BS388721985
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pressure sensitive adhesive closing and sealing tapes for packaging
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for aluminium foil, paper, plasticized PVC, polyester, polyethylene,
+    woven cloth and filament reinforced tapes
+  type: title-main
+- language: en
+  script: Latn
+  content: Pressure sensitive adhesive closing and sealing tapes for packaging - Specification
+    for aluminium foil, paper, plasticized PVC, polyester, polyethylene, woven cloth
+    and filament reinforced tapes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pressure-sensitive-adhesive-closing-and-sealing-tapes-for-packaging-specification-for-aluminium-foil-paper-plasticized-pvc-polyester-polyethylene-woven-cloth-and-filament-reinforced-tapes
+docidentifier:
+- content: BS 3887-2:1985
+  type: BSI
+  primary: true
+docnumber: '3887'
+date:
+- type: published
+  from: '1985-11-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.040'
+    text: Packaging materials and accessories
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+  - project_number:
+      origyr: '1985'
+      content: BS 3887-2

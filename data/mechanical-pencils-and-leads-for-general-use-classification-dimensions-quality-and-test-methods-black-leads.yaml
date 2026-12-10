@@ -1,0 +1,66 @@
+---
+id: ISO2031822019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical pencils and leads for general use. Classification, dimensions,
+    quality and test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Black leads
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical pencils and leads for general use. Classification, dimensions,
+    quality and test methods - Black leads
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-pencils-and-leads-for-general-use-classification-dimensions-quality-and-test-methods-black-leads
+docidentifier:
+- content: ISO 20318-2:2019
+  type: BSI
+  primary: true
+docnumber: '20318'
+date:
+- type: published
+  from: '2019-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.40
+    text: Drawing equipment
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 20318-2

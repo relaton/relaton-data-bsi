@@ -1,0 +1,61 @@
+---
+id: ASTMF256052015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Chromium-Iron Sealing Alloys with 18 or 28 Percent
+    Chromium
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Chromium-Iron Sealing Alloys with 18 or 28 Percent
+    Chromium
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-chromium-iron-sealing-alloys-with-18-or-28-percent-chromium-1
+docidentifier:
+- content: ASTM F256 - 05(2015)
+  type: BSI
+  primary: true
+docnumber: '256'
+date:
+- type: published
+  from: '2015-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.140'
+    text: Seals, glands
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+  - project_number:
+      content: ASTM F256 - 05(2015)

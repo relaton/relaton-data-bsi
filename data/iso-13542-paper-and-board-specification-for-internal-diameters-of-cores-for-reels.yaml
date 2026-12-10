@@ -1,0 +1,63 @@
+---
+id: ISO135422006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13542 Paper and board
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for internal diameters of cores for reels
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 13542 Paper and board - Specification for internal diameters of cores
+    for reels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13542-paper-and-board-specification-for-internal-diameters-of-cores-for-reels
+docidentifier:
+- content: ISO 13542:2006
+  type: BSI
+  primary: true
+docnumber: '13542'
+date:
+- type: published
+  from: '2006-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 13542

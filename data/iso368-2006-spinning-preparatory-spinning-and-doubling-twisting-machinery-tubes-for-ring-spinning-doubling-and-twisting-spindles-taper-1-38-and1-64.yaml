@@ -1,0 +1,63 @@
+---
+id: ISO3682006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO368 : 2006 Spinning preparatory, spinning and doubling (twisting) machinery'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tubes for ring-spinning, doubling and twisting spindles, taper 1:38 and1:64
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO368 : 2006 Spinning preparatory, spinning and doubling (twisting) machinery
+    - Tubes for ring-spinning, doubling and twisting spindles, taper 1:38 and1:64'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso368-2006-spinning-preparatory-spinning-and-doubling-twisting-machinery-tubes-for-ring-spinning-doubling-and-twisting-spindles-taper-1-38-and1-64
+docidentifier:
+- content: ISO 368:2006
+  type: BSI
+  primary: true
+docnumber: '368'
+date:
+- type: published
+  from: '2006-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 368

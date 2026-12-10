@@ -1,0 +1,58 @@
+---
+id: SAEJ1237_2021112021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metric Thread Rolling Screws
+  type: title-main
+- language: en
+  script: Latn
+  content: Metric Thread Rolling Screws
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/metric-thread-rolling-screws
+docidentifier:
+- content: SAE J1237_202111:2021
+  type: BSI
+  primary: true
+docnumber: '1237'
+date:
+- type: published
+  from: '2021-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J1237_202111

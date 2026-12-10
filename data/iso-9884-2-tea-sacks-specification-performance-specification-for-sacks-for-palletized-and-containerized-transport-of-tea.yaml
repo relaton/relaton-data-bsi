@@ -1,0 +1,70 @@
+---
+id: ISO988421999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 9884-2 Tea sacks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance specification for sacks for palletized and containerized transport
+    of tea
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 9884-2 Tea sacks - Specification - Performance specification for sacks
+    for palletized and containerized transport of tea
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-9884-2-tea-sacks-specification-performance-specification-for-sacks-for-palletized-and-containerized-transport-of-tea
+docidentifier:
+- content: ISO 9884-2:1999
+  type: BSI
+  primary: true
+docnumber: '9884'
+date:
+- type: published
+  from: '1999-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.080'
+    text: Sacks. Bags
+  - code: 67.140.10
+    text: Tea
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 9884-2

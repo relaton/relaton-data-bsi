@@ -1,0 +1,84 @@
+---
+id: 2530510635DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 63567-3 Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance evaluation of semiconductor processing components and inspection
+    equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Nano-scale wafer surface inspection method using UV light'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Draft BS EN 63567-3 Semiconductor devices - Performance evaluation of
+    semiconductor processing components and inspection equipment - Part 3: Nano-scale
+    wafer surface inspection method using UV light'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-63567-3-semiconductor-devices-performance-evaluation-of-semiconductor-processing-components-and-inspection-equipment-part-3-nano-scale-wafer-surface-inspection-method-using-uv-light
+docidentifier:
+- content: 25/30510635 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - project_number:
+      content: 25/30510635 DC

@@ -1,0 +1,67 @@
+---
+id: ISO1278922008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO12789 : 2008 Reference radiation fields'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Simulated workplace neutron fields
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 2:Calibration fundamentals related to the Basic quantities
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO12789 : 2008 Reference radiation fields - Simulated workplace neutron
+    fields - Part 2:Calibration fundamentals related to the Basic quantities'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso12789-2008-reference-radiation-fields-simulated-workplace-neutron-fields-part-2-calibration-fundamentals-related-to-the-basic-quantities
+docidentifier:
+- content: ISO 12789-2:2008
+  type: BSI
+  primary: true
+docnumber: '12789'
+date:
+- type: published
+  from: '2008-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 12789-2

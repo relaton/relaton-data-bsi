@@ -1,0 +1,67 @@
+---
+id: ISO876411999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8764-1 Assembly tools for screws and nuts
+  type: title-intro
+- language: en
+  script: Latn
+  content: screwdrivers for cross recessed head screws
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Driver points'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 8764-1 Assembly tools for screws and nuts - screwdrivers for cross
+    recessed head screws - Part 1: Driver points'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8764-1-assembly-tools-for-screws-and-nuts-screwdrivers-for-cross-recessed-head-screws-part-1-driver-points
+docidentifier:
+- content: ISO 8764-1:1999
+  type: BSI
+  primary: true
+docnumber: '8764'
+date:
+- type: published
+  from: '1999-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 8764-1

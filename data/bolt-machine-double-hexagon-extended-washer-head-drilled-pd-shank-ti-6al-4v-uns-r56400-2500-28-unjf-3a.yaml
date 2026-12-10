@@ -1,0 +1,64 @@
+---
+id: SAEAS9760B2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Machine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Double Hexagon Extended Washer Head, Drilled, Pd Shank, Ti 6Al-4V (Uns
+    R56400), .2500-28 Unjf-3A
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Machine - Double Hexagon Extended Washer Head, Drilled, Pd Shank,
+    Ti 6Al-4V (Uns R56400), .2500-28 Unjf-3A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-machine-double-hexagon-extended-washer-head-drilled-pd-shank-ti-6al-4v-uns-r56400-2500-28-unjf-3a
+docidentifier:
+- content: SAE AS 9760B:2021
+  type: BSI
+  primary: true
+docnumber: '9760'
+date:
+- type: published
+  from: '2021-04-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 9760B

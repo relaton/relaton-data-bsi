@@ -1,0 +1,68 @@
+---
+id: SAEARP63792016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Processes For Application-Specific Qualification Of Electrical, Electronic,
+    And Electromechanical Parts And Sub-Assemblies For Use In Aerospace, Defense,
+    And High Performance Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Processes For Application-Specific Qualification Of Electrical, Electronic,
+    And Electromechanical Parts And Sub-Assemblies For Use In Aerospace, Defense,
+    And High Performance Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/processes-for-application-specific-qualification-of-electrical-electronic-and-electromechanical-parts-and-sub-assemblies-for-use-in-aerospace-defense-and-high-performance-systems
+docidentifier:
+- content: SAE ARP 6379:2016
+  type: BSI
+  primary: true
+docnumber: '6379'
+date:
+- type: published
+  from: '2016-11-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.50
+    text: Production. Production management
+  - code: '31.020'
+    text: Electronic components in general
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE ARP 6379

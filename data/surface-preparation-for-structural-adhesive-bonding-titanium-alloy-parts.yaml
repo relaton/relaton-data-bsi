@@ -1,0 +1,58 @@
+---
+id: SAEARP1843A2005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface Preparation for Structural Adhesive Bonding Titanium Alloy Parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface Preparation for Structural Adhesive Bonding Titanium Alloy Parts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-preparation-for-structural-adhesive-bonding-titanium-alloy-parts
+docidentifier:
+- content: 'SAE ARP1843A: 2005'
+  type: BSI
+  primary: true
+docnumber: '1843'
+date:
+- type: published
+  from: '2006-11-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: " 2005"
+      content: SAE ARP1843A

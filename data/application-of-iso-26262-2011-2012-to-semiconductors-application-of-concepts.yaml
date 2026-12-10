@@ -1,0 +1,78 @@
+---
+id: PDISOPAS1945112016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application of ISO 26262:2011-2012 to semiconductors
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application of concepts
+  type: title-main
+- language: en
+  script: Latn
+  content: Application of ISO 26262:2011-2012 to semiconductors - Application of concepts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/application-of-iso-26262-2011-2012-to-semiconductors-application-of-concepts
+docidentifier:
+- content: PD ISO/PAS 19451-1:2016
+  type: BSI
+  primary: true
+docnumber: '19451'
+date:
+- type: published
+  from: '2018-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: PD ISO/PAS 19451-1

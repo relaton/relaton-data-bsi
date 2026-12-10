@@ -1,0 +1,60 @@
+---
+id: ISO91591988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Nozzle spouts for leaded gasoline and diesel fuel
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Nozzle spouts for leaded gasoline and diesel fuel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-nozzle-spouts-for-leaded-gasoline-and-diesel-fuel
+docidentifier:
+- content: ISO 9159:1988
+  type: BSI
+  primary: true
+docnumber: '9159'
+date:
+- type: published
+  from: '1988-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: ISO 9159

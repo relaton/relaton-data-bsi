@@ -1,0 +1,82 @@
+---
+id: BSIEC62766422017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Consumer terminal function for access to IPTV and open internet multimedia
+    services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Examples of IPTV protocol sequences
+  type: title-main
+- language: en
+  script: Latn
+  content: Consumer terminal function for access to IPTV and open internet multimedia
+    services - Examples of IPTV protocol sequences
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/consumer-terminal-function-for-access-to-iptv-and-open-internet-multimedia-services-examples-of-iptv-protocol-sequences
+docidentifier:
+- content: BS IEC 62766-4-2:2017
+  type: BSI
+  primary: true
+docnumber: '62766'
+date:
+- type: published
+  from: '2017-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  - code: 35.240.95
+    text: Internet applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS IEC 62766-4-2

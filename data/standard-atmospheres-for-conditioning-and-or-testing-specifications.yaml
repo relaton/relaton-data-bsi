@@ -1,0 +1,58 @@
+---
+id: ISO5541976
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard atmospheres for conditioning and/or testing. Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard atmospheres for conditioning and/or testing. Specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-atmospheres-for-conditioning-and-or-testing-specifications
+docidentifier:
+- content: ISO 554:1976
+  type: BSI
+  primary: true
+docnumber: '554'
+date:
+- type: published
+  from: '1976-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: ISO 554

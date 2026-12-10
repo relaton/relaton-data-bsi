@@ -1,0 +1,60 @@
+---
+id: ISO183002016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrically propelled vehicles. Test specifications for lithium-ion battery
+    systems combined with lead acid battery or capacitor
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrically propelled vehicles. Test specifications for lithium-ion battery
+    systems combined with lead acid battery or capacitor
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrically-propelled-vehicles-test-specifications-for-lithium-ion-battery-systems-combined-with-lead-acid-battery-or-capacitor-1
+docidentifier:
+- content: ISO 18300:2016
+  type: BSI
+  primary: true
+docnumber: '18300'
+date:
+- type: published
+  from: '2016-11-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 18300

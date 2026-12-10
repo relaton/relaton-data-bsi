@@ -1,0 +1,67 @@
+---
+id: ISO123332000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 12333 Aerospace
+  type: title-intro
+- language: en
+  script: Latn
+  content: Constant displacement hydraulic motors
+  type: title-main
+- language: en
+  script: Latn
+  content: General specifications for 35 000 kPa systems
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 12333 Aerospace - Constant displacement hydraulic motors - General
+    specifications for 35 000 kPa systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-12333-aerospace-constant-displacement-hydraulic-motors-general-specifications-for-35-000-kpa-systems
+docidentifier:
+- content: ISO 12333:2000
+  type: BSI
+  primary: true
+docnumber: '12333'
+date:
+- type: published
+  from: '2000-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 12333

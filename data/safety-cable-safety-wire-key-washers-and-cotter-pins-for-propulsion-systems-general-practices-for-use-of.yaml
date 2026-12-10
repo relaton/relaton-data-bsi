@@ -1,0 +1,60 @@
+---
+id: SAEAS567L2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Cable, Safety Wire, Key Washers, And Cotter Pins For Propulsion
+    Systems, General Practices For Use Of
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Cable, Safety Wire, Key Washers, And Cotter Pins For Propulsion
+    Systems, General Practices For Use Of
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-cable-safety-wire-key-washers-and-cotter-pins-for-propulsion-systems-general-practices-for-use-of
+docidentifier:
+- content: SAE AS 567L:2021
+  type: BSI
+  primary: true
+docnumber: '567'
+date:
+- type: published
+  from: '2021-09-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 567L

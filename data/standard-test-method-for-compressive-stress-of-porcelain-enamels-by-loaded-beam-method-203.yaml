@@ -1,0 +1,59 @@
+---
+id: ASTMC83924
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Compressive Stress of Porcelain Enamels by Loaded-Beam
+    Method
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Compressive Stress of Porcelain Enamels by Loaded-Beam
+    Method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-compressive-stress-of-porcelain-enamels-by-loaded-beam-method-203
+docidentifier:
+- content: ASTM C839 - 24
+  type: BSI
+  primary: true
+docnumber: '839'
+date:
+- type: published
+  from: '2024-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.50
+    text: Enamels
+  structuredidentifier:
+  - project_number:
+      content: ASTM C839 - 24

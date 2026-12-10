@@ -1,0 +1,76 @@
+---
+id: BSEN154202010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas-fired central heating boilers. Type C boilers of nominal heat input
+    exceeding 70 kW, but not exceeding 1000 kW
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas-fired central heating boilers. Type C boilers of nominal heat input
+    exceeding 70 kW, but not exceeding 1000 kW
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-fired-central-heating-boilers-type-c-boilers-of-nominal-heat-input-exceeding-70-kw-but-not-exceeding-1000-kw
+docidentifier:
+- content: BS EN 15420:2010
+  type: BSI
+  primary: true
+docnumber: '15420'
+date:
+- type: published
+  from: '2010-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.10
+    text: Central heating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN 15420

@@ -1,0 +1,60 @@
+---
+id: SAEAMS3200M2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Elastomer, Acrylonitrile Butadiene Rubber (Nbr) 55-65 Type A Durometer
+    Hardness Petroleum-Base Hydraulic Fluid Resistant
+  type: title-main
+- language: en
+  script: Latn
+  content: Elastomer, Acrylonitrile Butadiene Rubber (Nbr) 55-65 Type A Durometer
+    Hardness Petroleum-Base Hydraulic Fluid Resistant
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/elastomer-acrylonitrile-butadiene-rubber-nbr-55-65-type-a-durometer-hardness-petroleum-base-hydraulic-fluid-resistant
+docidentifier:
+- content: SAE AMS 3200M:2024
+  type: BSI
+  primary: true
+docnumber: '3200'
+date:
+- type: published
+  from: '2024-05-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 3200M

@@ -1,0 +1,72 @@
+---
+id: IEC610100312022CMV
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements for hand-held and hand-manipulated probe assemblies
+    for electrical test and measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use - Safety requirements for hand-held and hand-manipulated probe
+    assemblies for electrical test and measurement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-requirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-safety-requirements-for-hand-held-and-hand-manipulated-probe-assemblies-for-electrical-test-and-measurement-4
+docidentifier:
+- content: IEC 61010-031:2022 CMV
+  type: BSI
+  primary: true
+docnumber: '61010'
+date:
+- type: published
+  from: '2024-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.160'
+    text: Rotating machinery
+  - code: 29.160.01
+    text: Rotating machinery in general
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  - code: 29.220.99
+    text: Other cells and batteries
+  structuredidentifier:
+  - project_number:
+      origyr: 2022 CMV
+      content: IEC 61010-031

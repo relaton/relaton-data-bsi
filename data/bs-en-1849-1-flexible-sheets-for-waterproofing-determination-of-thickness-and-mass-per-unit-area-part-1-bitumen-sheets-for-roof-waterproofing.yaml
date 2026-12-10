@@ -1,0 +1,79 @@
+---
+id: 2630565939DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 1849-1 Flexible sheets for waterproofing. Determination of thickness
+    and mass per unit area
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Bitumen sheets for roof waterproofing'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS EN 1849-1 Flexible sheets for waterproofing. Determination of thickness
+    and mass per unit area - Part 1: Bitumen sheets for roof waterproofing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-1849-1-flexible-sheets-for-waterproofing-determination-of-thickness-and-mass-per-unit-area-part-1-bitumen-sheets-for-roof-waterproofing
+docidentifier:
+- content: 26/30565939 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.50
+    text: Binders. Sealing materials
+  structuredidentifier:
+  - project_number:
+      content: 26/30565939 DC

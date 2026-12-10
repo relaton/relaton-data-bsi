@@ -1,0 +1,62 @@
+---
+id: IECTR628562013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Documentation on design automation subjects. The Bird’s-eye View of Design
+    Languages (BVDL)
+  type: title-main
+- language: en
+  script: Latn
+  content: Documentation on design automation subjects. The Bird’s-eye View of Design
+    Languages (BVDL)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/documentation-on-design-automation-subjects-the-bird-s-eye-view-of-design-languages-bvdl
+docidentifier:
+- content: IEC TR 62856:2013
+  type: BSI
+  primary: true
+docnumber: '62856'
+date:
+- type: published
+  from: '2013-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: IEC TR 62856

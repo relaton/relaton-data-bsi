@@ -1,0 +1,68 @@
+---
+id: ISO1215122003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO12151-2 : 2003 Connections for hydraulic fluid power and general use-
+    Hose fittings'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Hose fittings with ISO8434-1 and ISO8434-4 24 deg cone connector
+    ends with ''O'' rings.'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO12151-2 : 2003 Connections for hydraulic fluid power and general use-
+    Hose fittings - Part 2: Hose fittings with ISO8434-1 and ISO8434-4 24 deg cone
+    connector ends with ''O'' rings.'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso12151-2-2003-connections-for-hydraulic-fluid-power-and-general-use-hose-fittings-part-2-hose-fittings-with-iso8434-1-and-iso8434-4-24-deg-cone-connector-ends-with-o-rings
+docidentifier:
+- content: ISO 12151-2:2003
+  type: BSI
+  primary: true
+docnumber: '12151'
+date:
+- type: published
+  from: '2003-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.70
+    text: Hoses and hose assemblies
+  - code: 23.100.40
+    text: Piping and couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 12151-2

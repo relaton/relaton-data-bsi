@@ -1,0 +1,62 @@
+---
+id: ISO87792001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8779 : 2001 Polyethylene (PE) pipes for irrigation laterals- Specifications'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8779 : 2001 Polyethylene (PE) pipes for irrigation laterals- Specifications'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8779-2001-polyethylene-pe-pipes-for-irrigation-laterals-specifications
+docidentifier:
+- content: ISO 8779:2001
+  type: BSI
+  primary: true
+docnumber: '8779'
+date:
+- type: published
+  from: '2001-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 65.060.35
+    text: Irrigation and drainage equipment
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 8779

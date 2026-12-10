@@ -1,0 +1,55 @@
+---
+id: SAEJ2501_2012092012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Round, Screened And Unscreened, 60 V And 600 V Multi-Core Sheathed Cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Round, Screened And Unscreened, 60 V And 600 V Multi-Core Sheathed Cables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/round-screened-and-unscreened-60-v-and-600-v-multi-core-sheathed-cables
+docidentifier:
+- content: SAE J2501_201209:2012
+  type: BSI
+  primary: true
+docnumber: '2501'
+date:
+- type: published
+  from: '2012-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE J2501_201209

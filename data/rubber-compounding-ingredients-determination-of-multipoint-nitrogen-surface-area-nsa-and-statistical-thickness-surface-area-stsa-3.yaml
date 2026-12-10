@@ -1,0 +1,60 @@
+---
+id: ISO188522015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber compounding ingredients. Determination of multipoint nitrogen surface
+    area (NSA) and statistical thickness surface area (STSA)
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber compounding ingredients. Determination of multipoint nitrogen surface
+    area (NSA) and statistical thickness surface area (STSA)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-compounding-ingredients-determination-of-multipoint-nitrogen-surface-area-nsa-and-statistical-thickness-surface-area-stsa-3
+docidentifier:
+- content: ISO 18852:2015
+  type: BSI
+  primary: true
+docnumber: '18852'
+date:
+- type: published
+  from: '2015-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.20
+    text: Rubber compounding ingredients
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 18852

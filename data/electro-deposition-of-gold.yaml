@@ -1,0 +1,55 @@
+---
+id: SAEAMS03_17A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electro-Deposition Of Gold
+  type: title-main
+- language: en
+  script: Latn
+  content: Electro-Deposition Of Gold
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electro-deposition-of-gold
+docidentifier:
+- content: SAE AMS 03_17A:2018
+  type: BSI
+  primary: true
+docnumber: '03'
+date:
+- type: published
+  from: '2018-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 03_17A

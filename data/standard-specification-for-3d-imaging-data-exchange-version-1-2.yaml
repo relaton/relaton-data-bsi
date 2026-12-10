@@ -1,0 +1,61 @@
+---
+id: ASTME280711
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for 3D Imaging Data Exchange, Version 1.0
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for 3D Imaging Data Exchange, Version 1.0
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-3d-imaging-data-exchange-version-1-2
+docidentifier:
+- content: ASTM E2807 - 11
+  type: BSI
+  primary: true
+docnumber: '2807'
+date:
+- type: published
+  from: '2011-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '35.040'
+    text: Information coding
+  - code: '35.140'
+    text: Computer graphics
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2807 - 11

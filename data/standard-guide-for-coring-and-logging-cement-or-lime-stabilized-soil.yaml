@@ -1,0 +1,63 @@
+---
+id: ASTMD623611
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Coring and Logging Cement
+  type: title-intro
+- language: en
+  script: Latn
+  content: or Lime-Stabilized Soil
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Coring and Logging Cement - or Lime-Stabilized Soil
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-coring-and-logging-cement-or-lime-stabilized-soil
+docidentifier:
+- content: ASTM D6236 - 11
+  type: BSI
+  primary: true
+docnumber: '6236'
+date:
+- type: published
+  from: '2011-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.20
+    text: Physical properties of soils
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - project_number:
+      content: ASTM D6236 - 11

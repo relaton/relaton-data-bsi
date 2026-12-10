@@ -1,0 +1,66 @@
+---
+id: ISOIEC1545952014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Automatic identification and data capture techniques.
+    Unique identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Individual returnable transport items (RTIs)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Automatic identification and data capture techniques.
+    Unique identification - Individual returnable transport items (RTIs)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-automatic-identification-and-data-capture-techniques-unique-identification-individual-returnable-transport-items-rtis-1
+docidentifier:
+- content: ISO/IEC 15459-5:2014
+  type: BSI
+  primary: true
+docnumber: '15459'
+date:
+- type: published
+  from: '2014-11-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/IEC 15459-5

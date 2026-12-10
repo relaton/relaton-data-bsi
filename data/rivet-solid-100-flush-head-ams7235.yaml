@@ -1,0 +1,62 @@
+---
+id: SAEAS9460B2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rivet, Solid
+  type: title-intro
+- language: en
+  script: Latn
+  content: 100° Flush Head, Ams7235
+  type: title-main
+- language: en
+  script: Latn
+  content: Rivet, Solid - 100° Flush Head, Ams7235
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rivet-solid-100-flush-head-ams7235
+docidentifier:
+- content: SAE AS 9460B:2021
+  type: BSI
+  primary: true
+docnumber: '9460'
+date:
+- type: published
+  from: '2021-09-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.60
+    text: Rivets
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 9460B

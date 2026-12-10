@@ -1,0 +1,62 @@
+---
+id: ISO787092020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Control charts
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control charts for stationary processes
+  type: title-main
+- language: en
+  script: Latn
+  content: Control charts - Control charts for stationary processes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/control-charts-control-charts-for-stationary-processes
+docidentifier:
+- content: ISO 7870-9:2020
+  type: BSI
+  primary: true
+docnumber: '7870'
+date:
+- type: published
+  from: '2020-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 7870-9

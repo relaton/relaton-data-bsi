@@ -1,0 +1,62 @@
+---
+id: IECTS62862112018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solar thermal electric plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Solar thermal electric plants - Terminology
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/solar-thermal-electric-plants-terminology
+docidentifier:
+- content: IEC TS 62862-1-1:2018
+  type: BSI
+  primary: true
+docnumber: '62862'
+date:
+- type: published
+  from: '2018-02-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: IEC TS 62862-1-1

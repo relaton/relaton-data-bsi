@@ -1,0 +1,60 @@
+---
+id: ISO11202012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Conveyor belts. Determination of strength of mechanical fastenings. Static
+    test method
+  type: title-main
+- language: en
+  script: Latn
+  content: Conveyor belts. Determination of strength of mechanical fastenings. Static
+    test method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/conveyor-belts-determination-of-strength-of-mechanical-fastenings-static-test-method-2
+docidentifier:
+- content: ISO 1120:2012
+  type: BSI
+  primary: true
+docnumber: '1120'
+date:
+- type: published
+  from: '2012-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.040.20
+    text: Components for conveyors
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 1120

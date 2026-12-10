@@ -1,0 +1,81 @@
+---
+id: 2030414445DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 61000-3-3 AMD2. Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 3-3. Limits. Limitation of voltage changes, voltage fluctuations and
+    flicker in public low-voltage supply systems, for equipment with rated current
+    ≤16 A per phase and not subject…
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 61000-3-3 AMD2. Electromagnetic compatibility (EMC) - Part 3-3. Limits.
+    Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage
+    supply systems, for equipment with rated current ≤16 A per phase and not subject…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-61000-3-3-amd2-electromagnetic-compatibility-emc-part-3-3-limits-limitation-of-voltage-changes-voltage-fluctuations-and-flicker-in-public-low-voltage-supply-systems-for-equipment-with-rated-current-16-a-per-phase-and-not-subject
+docidentifier:
+- content: 20/30414445 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - project_number:
+      content: 20/30414445 DC

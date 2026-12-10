@@ -1,0 +1,58 @@
+---
+id: SAEAIR5320A2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Summary Of Icing Simulation Test Facilities
+  type: title-main
+- language: en
+  script: Latn
+  content: Summary Of Icing Simulation Test Facilities
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/summary-of-icing-simulation-test-facilities
+docidentifier:
+- content: SAE AIR 5320A:2015
+  type: BSI
+  primary: true
+docnumber: '5320'
+date:
+- type: published
+  from: '2015-09-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AIR 5320A

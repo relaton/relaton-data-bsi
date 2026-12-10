@@ -1,0 +1,58 @@
+---
+id: SAEJ1231_2021042021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Beaded Ends For Hose Connections And Hose Fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Beaded Ends For Hose Connections And Hose Fittings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/beaded-ends-for-hose-connections-and-hose-fittings
+docidentifier:
+- content: SAE J1231_202104:2021
+  type: BSI
+  primary: true
+docnumber: '1231'
+date:
+- type: published
+  from: '2021-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.40
+    text: Metal fittings
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J1231_202104

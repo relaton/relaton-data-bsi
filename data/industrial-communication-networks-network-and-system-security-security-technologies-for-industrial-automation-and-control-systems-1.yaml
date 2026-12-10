@@ -1,0 +1,83 @@
+---
+id: PDIECTR62443312009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks. Network and system security
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security technologies for industrial automation and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial communication networks. Network and system security - Security
+    technologies for industrial automation and control systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-communication-networks-network-and-system-security-security-technologies-for-industrial-automation-and-control-systems-1
+docidentifier:
+- content: PD IEC TR 62443-3-1:2009
+  type: BSI
+  primary: true
+docnumber: '62443'
+date:
+- type: published
+  from: '2024-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 33.040.40
+    text: Data communication networks
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: PD IEC/TR 62443-3-1

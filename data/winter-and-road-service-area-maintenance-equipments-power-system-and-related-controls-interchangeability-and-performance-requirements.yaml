@@ -1,0 +1,76 @@
+---
+id: BSEN154312008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Winter and road service area maintenance equipments. Power system and related
+    controls. Interchangeability and performance requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Winter and road service area maintenance equipments. Power system and related
+    controls. Interchangeability and performance requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/winter-and-road-service-area-maintenance-equipments-power-system-and-related-controls-interchangeability-and-performance-requirements
+docidentifier:
+- content: BS EN 15431:2008
+  type: BSI
+  primary: true
+docnumber: '15431'
+date:
+- type: published
+  from: '2008-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: BS EN 15431

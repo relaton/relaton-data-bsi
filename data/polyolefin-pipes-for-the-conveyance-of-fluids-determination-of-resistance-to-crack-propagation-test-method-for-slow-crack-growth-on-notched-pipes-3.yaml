@@ -1,0 +1,67 @@
+---
+id: ISO134792022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Polyolefin pipes for the conveyance of fluids
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of resistance to crack propagation
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for slow crack growth on notched pipes
+  type: title-part
+- language: en
+  script: Latn
+  content: Polyolefin pipes for the conveyance of fluids - Determination of resistance
+    to crack propagation - Test method for slow crack growth on notched pipes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/polyolefin-pipes-for-the-conveyance-of-fluids-determination-of-resistance-to-crack-propagation-test-method-for-slow-crack-growth-on-notched-pipes-3
+docidentifier:
+- content: ISO 13479:2022
+  type: BSI
+  primary: true
+docnumber: '13479'
+date:
+- type: published
+  from: '2022-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 13479

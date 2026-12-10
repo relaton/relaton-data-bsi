@@ -1,0 +1,80 @@
+---
+id: PDIECTR624562007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: An electrochemical reference system for use in different solvent media.
+    The decamethylated ferricinium/ferrocene redox couple
+  type: title-main
+- language: en
+  script: Latn
+  content: An electrochemical reference system for use in different solvent media.
+    The decamethylated ferricinium/ferrocene redox couple
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/an-electrochemical-reference-system-for-use-in-different-solvent-media-the-decamethylated-ferricinium-ferrocene-redox-couple
+docidentifier:
+- content: PD IEC TR 62456:2007
+  type: BSI
+  primary: true
+docnumber: '62456'
+date:
+- type: published
+  from: '2007-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  - code: 71.040.30
+    text: Chemical reagents
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: PD IEC/TR 62456

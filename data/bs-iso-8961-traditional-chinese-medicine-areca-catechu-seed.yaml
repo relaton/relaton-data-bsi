@@ -1,0 +1,77 @@
+---
+id: 2530492916DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 8961 Traditional Chinese Medicine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Areca catechu seed
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 8961 Traditional Chinese Medicine — Areca catechu seed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-8961-traditional-chinese-medicine-areca-catechu-seed
+docidentifier:
+- content: 25/30492916 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-08-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.120.10
+    text: Medicaments
+  structuredidentifier:
+  - project_number:
+      content: 25/30492916 DC

@@ -1,0 +1,62 @@
+---
+id: ISOPAS82352024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Ergonomic aspects of human vehicle interactions. Taxonomy
+    for the classification of adaptive interactive vehicle systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Ergonomic aspects of human vehicle interactions. Taxonomy
+    for the classification of adaptive interactive vehicle systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-ergonomic-aspects-of-human-vehicle-interactions-taxonomy-for-the-classification-of-adaptive-interactive-vehicle-systems-1
+docidentifier:
+- content: ISO/PAS 8235:2024
+  type: BSI
+  primary: true
+docnumber: '8235'
+date:
+- type: published
+  from: '2024-11-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/PAS 8235

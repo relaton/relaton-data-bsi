@@ -1,0 +1,60 @@
+---
+id: ISO115052012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface chemical analysis. General procedures for quantitative compositional
+    depth profiling by glow discharge optical emission spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface chemical analysis. General procedures for quantitative compositional
+    depth profiling by glow discharge optical emission spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-chemical-analysis-general-procedures-for-quantitative-compositional-depth-profiling-by-glow-discharge-optical-emission-spectrometry-3
+docidentifier:
+- content: ISO 11505:2012
+  type: BSI
+  primary: true
+docnumber: '11505'
+date:
+- type: published
+  from: '2012-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 11505

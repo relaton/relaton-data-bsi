@@ -1,0 +1,81 @@
+---
+id: BSENIEC62496252022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical circuit boards. Basic test and measurement procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Flexibility test for flexible opto-electric circuits
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical circuit boards. Basic test and measurement procedures - Flexibility
+    test for flexible opto-electric circuits
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optical-circuit-boards-basic-test-and-measurement-procedures-flexibility-test-for-flexible-opto-electric-circuits
+docidentifier:
+- content: BS EN IEC 62496-2-5:2022
+  type: BSI
+  primary: true
+docnumber: '62496'
+date:
+- type: published
+  from: '2023-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: BS EN IEC 62496-2-5

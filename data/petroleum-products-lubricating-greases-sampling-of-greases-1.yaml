@@ -1,0 +1,58 @@
+---
+id: ISO235722020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum products. Lubricating greases. Sampling of greases
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum products. Lubricating greases. Sampling of greases
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-products-lubricating-greases-sampling-of-greases-1
+docidentifier:
+- content: ISO 23572:2020
+  type: BSI
+  primary: true
+docnumber: '23572'
+date:
+- type: published
+  from: '2020-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 23572

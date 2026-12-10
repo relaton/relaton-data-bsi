@@ -1,0 +1,66 @@
+---
+id: ISO1011012006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optics and optical instruments. Preparation of drawings for optical elements
+    and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: General
+  type: title-main
+- language: en
+  script: Latn
+  content: Optics and optical instruments. Preparation of drawings for optical elements
+    and systems - General
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optics-and-optical-instruments-preparation-of-drawings-for-optical-elements-and-systems-general-1
+docidentifier:
+- content: ISO 10110-1:2006
+  type: BSI
+  primary: true
+docnumber: '10110'
+date:
+- type: published
+  from: '2006-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 10110-1

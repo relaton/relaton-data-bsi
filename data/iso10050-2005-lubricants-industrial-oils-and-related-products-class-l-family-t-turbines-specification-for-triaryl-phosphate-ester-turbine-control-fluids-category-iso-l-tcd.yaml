@@ -1,0 +1,70 @@
+---
+id: ISO100502005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10050 : 2005 Lubricants, industrial oils and related products (class
+    L)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Family T (Turbines)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for triaryl phosphate ester turbine control fluids (category
+    ISO-L-TCD)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO10050 : 2005 Lubricants, industrial oils and related products (class
+    L) - Family T (Turbines) - Specification for triaryl phosphate ester turbine control
+    fluids (category ISO-L-TCD)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10050-2005-lubricants-industrial-oils-and-related-products-class-l-family-t-turbines-specification-for-triaryl-phosphate-ester-turbine-control-fluids-category-iso-l-tcd
+docidentifier:
+- content: ISO 10050:2005
+  type: BSI
+  primary: true
+docnumber: '10050'
+date:
+- type: published
+  from: '2005-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.120'
+    text: Hydraulic fluids
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 10050

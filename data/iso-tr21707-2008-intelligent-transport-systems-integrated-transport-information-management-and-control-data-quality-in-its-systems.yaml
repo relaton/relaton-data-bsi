@@ -1,0 +1,62 @@
+---
+id: ISOTR217072008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TR21707 : 2008 Intelligent transport systems. Integrated transport
+    information, management and control. Data quality in ITS systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TR21707 : 2008 Intelligent transport systems. Integrated transport
+    information, management and control. Data quality in ITS systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr21707-2008-intelligent-transport-systems-integrated-transport-information-management-and-control-data-quality-in-its-systems
+docidentifier:
+- content: ISO/TR 21707:2008
+  type: BSI
+  primary: true
+docnumber: '21707'
+date:
+- type: published
+  from: '2008-05-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/TR 21707

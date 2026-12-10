@@ -1,0 +1,66 @@
+---
+id: ISOIEC2471332009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Biometric profiles for interoperability and data
+    interchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Biometrics-based verification and identification of seafarers
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Biometric profiles for interoperability and data
+    interchange - Biometrics-based verification and identification of seafarers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-biometric-profiles-for-interoperability-and-data-interchange-biometrics-based-verification-and-identification-of-seafarers-1
+docidentifier:
+- content: ISO/IEC 24713-3:2009
+  type: BSI
+  primary: true
+docnumber: '24713'
+date:
+- type: published
+  from: '2009-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO/IEC 24713-3

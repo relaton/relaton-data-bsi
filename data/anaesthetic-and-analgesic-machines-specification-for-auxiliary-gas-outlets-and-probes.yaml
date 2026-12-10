@@ -1,0 +1,87 @@
+---
+id: BS427242018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Anaesthetic and analgesic machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for auxiliary gas outlets and probes
+  type: title-main
+- language: en
+  script: Latn
+  content: Anaesthetic and analgesic machines - Specification for auxiliary gas outlets
+    and probes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/anaesthetic-and-analgesic-machines-specification-for-auxiliary-gas-outlets-and-probes
+docidentifier:
+- content: BS 4272-4:2018
+  type: BSI
+  primary: true
+docnumber: '4272'
+date:
+- type: published
+  from: '2018-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '03.040'
+    text: Labour. Employment
+  - code: '03.080'
+    text: Services
+  - code: 03.080.10
+    text: Maintenance services. Facilities management
+  - code: 03.080.20
+    text: Services for companies
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: BS 4272-4

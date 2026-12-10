@@ -1,0 +1,59 @@
+---
+id: SAEMAP1670A2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Studs, Installation Practice For Interference Fit
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Studs, Installation Practice For Interference Fit - Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/studs-installation-practice-for-interference-fit-metric
+docidentifier:
+- content: SAE MA P1670A:2015
+  type: BSI
+  primary: true
+docnumber: '1670'
+date:
+- type: published
+  from: '2015-08-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA P1670A

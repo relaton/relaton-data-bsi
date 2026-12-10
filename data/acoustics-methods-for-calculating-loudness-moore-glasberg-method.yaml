@@ -1,0 +1,78 @@
+---
+id: BSISO53222017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics. Methods for calculating loudness
+  type: title-intro
+- language: en
+  script: Latn
+  content: Moore-Glasberg method
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics. Methods for calculating loudness - Moore-Glasberg method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acoustics-methods-for-calculating-loudness-moore-glasberg-method
+docidentifier:
+- content: BS ISO 532-2:2017
+  type: BSI
+  primary: true
+docnumber: '532'
+date:
+- type: published
+  from: '2017-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS ISO 532-2

@@ -1,0 +1,60 @@
+---
+id: SAEAS85028C2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connector, Electrical, Rectangular, Individual Contact Sealing, Polarized
+    Center Jackscrew, General Specification For
+  type: title-main
+- language: en
+  script: Latn
+  content: Connector, Electrical, Rectangular, Individual Contact Sealing, Polarized
+    Center Jackscrew, General Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connector-electrical-rectangular-individual-contact-sealing-polarized-center-jackscrew-general-specification-for
+docidentifier:
+- content: SAE AS 85028C:2017
+  type: BSI
+  primary: true
+docnumber: '85028'
+date:
+- type: published
+  from: '2017-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS 85028C

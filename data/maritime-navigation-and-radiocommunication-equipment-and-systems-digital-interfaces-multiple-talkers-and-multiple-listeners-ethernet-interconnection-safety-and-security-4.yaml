@@ -1,0 +1,70 @@
+---
+id: IEC611624602024CMV
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems. Digital
+    interfaces
+  type: title-intro
+- language: en
+  script: Latn
+  content: Multiple talkers and multiple listeners. Ethernet interconnection. Safety
+    and security
+  type: title-main
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems. Digital
+    interfaces - Multiple talkers and multiple listeners. Ethernet interconnection.
+    Safety and security
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/maritime-navigation-and-radiocommunication-equipment-and-systems-digital-interfaces-multiple-talkers-and-multiple-listeners-ethernet-interconnection-safety-and-security-4
+docidentifier:
+- content: IEC 61162-460:2024 CMV
+  type: BSI
+  primary: true
+docnumber: '61162'
+date:
+- type: published
+  from: '2024-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  - code: 29.220.99
+    text: Other cells and batteries
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2024 CMV
+      content: IEC 61162-460

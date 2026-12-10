@@ -1,0 +1,65 @@
+---
+id: ISO1076712015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic fluid power. Determination of pressure ripple levels generated
+    in systems and components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for determining source flow ripple and source impedance of pumps
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power. Determination of pressure ripple levels generated
+    in systems and components - Method for determining source flow ripple and source
+    impedance of pumps
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-fluid-power-determination-of-pressure-ripple-levels-generated-in-systems-and-components-method-for-determining-source-flow-ripple-and-source-impedance-of-pumps-1
+docidentifier:
+- content: ISO 10767-1:2015
+  type: BSI
+  primary: true
+docnumber: '10767'
+date:
+- type: published
+  from: '2015-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.10
+    text: Pumps and motors
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 10767-1

@@ -1,0 +1,67 @@
+---
+id: ISO811822006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8118-2 : 2006 Textile machinery'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Weaving machine temples
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Full-width temples'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO8118-2 : 2006 Textile machinery - Weaving machine temples - Part 2:
+    Full-width temples'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8118-2-2006-textile-machinery-weaving-machine-temples-part-2-full-width-temples
+docidentifier:
+- content: ISO 8118-2:2006
+  type: BSI
+  primary: true
+docnumber: '8118'
+date:
+- type: published
+  from: '2006-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.30
+    text: Looms. Weaving machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 8118-2

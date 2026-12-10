@@ -1,0 +1,61 @@
+---
+id: ASTMF351221
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluating Wind Safety and Durability of Market
+    Umbrellas
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluating Wind Safety and Durability of Market
+    Umbrellas
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-evaluating-wind-safety-and-durability-of-market-umbrellas
+docidentifier:
+- content: ASTM F3512 - 21
+  type: BSI
+  primary: true
+docnumber: '3512'
+date:
+- type: published
+  from: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '61.040'
+    text: Headgear. Clothing accessories. Fastening of clothing
+  - code: 97.130.99
+    text: Other shop fittings
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3512 - 21

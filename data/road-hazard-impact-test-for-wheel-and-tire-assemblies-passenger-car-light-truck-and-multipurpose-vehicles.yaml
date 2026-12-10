@@ -1,0 +1,62 @@
+---
+id: SAEJ1981_2016092016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road Hazard Impact Test For Wheel And Tire Assemblies (Passenger Car, Light
+    Truck, And Multipurpose Vehicles)
+  type: title-main
+- language: en
+  script: Latn
+  content: Road Hazard Impact Test For Wheel And Tire Assemblies (Passenger Car, Light
+    Truck, And Multipurpose Vehicles)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-hazard-impact-test-for-wheel-and-tire-assemblies-passenger-car-light-truck-and-multipurpose-vehicles
+docidentifier:
+- content: SAE J1981_201609:2016
+  type: BSI
+  primary: true
+docnumber: '1981'
+date:
+- type: published
+  from: '1994-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE J1981_201609

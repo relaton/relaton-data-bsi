@@ -1,0 +1,62 @@
+---
+id: ISO229512009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data dictionary and message sets for pre-emption and Prioritization signal
+    systems for emergency and public transport vehicles (PRESTO)
+  type: title-main
+- language: en
+  script: Latn
+  content: Data dictionary and message sets for pre-emption and Prioritization signal
+    systems for emergency and public transport vehicles (PRESTO)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/data-dictionary-and-message-sets-for-pre-emption-and-prioritization-signal-systems-for-emergency-and-public-transport-vehicles-presto
+docidentifier:
+- content: ISO 22951:2009
+  type: BSI
+  primary: true
+docnumber: '22951'
+date:
+- type: published
+  from: '2009-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 22951

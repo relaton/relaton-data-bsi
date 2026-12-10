@@ -1,0 +1,69 @@
+---
+id: ISO19751980
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper and copper alloys. Terms and definitions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods ofprocessing and treatment
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper and copper alloys. Terms and definitions - Methods ofprocessing
+    and treatment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-and-copper-alloys-terms-and-definitions-methods-ofprocessing-and-treatment
+docidentifier:
+- content: ISO 197-5:1980
+  type: BSI
+  primary: true
+docnumber: '197'
+date:
+- type: published
+  from: '1980-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1980'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.77
+    text: Metallurgy (Vocabularies)
+  - code: '77.020'
+    text: Production of metals
+  - code: 77.120.30
+    text: Copper and copper alloys
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1980'
+      content: ISO 197-5

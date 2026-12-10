@@ -1,0 +1,78 @@
+---
+id: BSENISO141291998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre-reinforced plastic composites. Determination of the in-plane shear
+    stress/shear strain response, including the in-plane shear modulus and strength
+    by the ± 45° tension test method
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre-reinforced plastic composites. Determination of the in-plane shear
+    stress/shear strain response, including the in-plane shear modulus and strength
+    by the ± 45° tension test method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fibre-reinforced-plastic-composites-determination-of-the-in-plane-shear-stress-shear-strain-response-including-the-in-plane-shear-modulus-and-strength-by-the-45-tension-test-method
+docidentifier:
+- content: BS EN ISO 14129:1998
+  type: BSI
+  primary: true
+docnumber: '14129'
+date:
+- type: published
+  from: '1998-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS EN ISO 14129

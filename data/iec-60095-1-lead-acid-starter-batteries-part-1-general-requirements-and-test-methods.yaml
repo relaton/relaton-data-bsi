@@ -1,0 +1,65 @@
+---
+id: IEC6009512006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 60095-1 Lead-acid starter batteries
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements and test methods'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC 60095-1 Lead-acid starter batteries - Part 1: General requirements
+    and test methods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-60095-1-lead-acid-starter-batteries-part-1-general-requirements-and-test-methods
+docidentifier:
+- content: IEC 60095-1:2006
+  type: BSI
+  primary: true
+docnumber: '60095'
+date:
+- type: published
+  from: '2006-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: IEC 60095-1

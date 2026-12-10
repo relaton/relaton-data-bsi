@@ -1,0 +1,76 @@
+---
+id: BS15701960
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flanged and butt-welding end steel plug valves for the petroleum industry
+    (excluding well-head and flow-line valves)
+  type: title-main
+- language: en
+  script: Latn
+  content: Flanged and butt-welding end steel plug valves for the petroleum industry
+    (excluding well-head and flow-line valves)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/flanged-and-butt-welding-end-steel-plug-valves-for-the-petroleum-industry-excluding-well-head-and-flow-line-valves-1
+docidentifier:
+- content: BS 1570:1960
+  type: BSI
+  primary: true
+docnumber: '1570'
+date:
+- type: published
+  from: '1960-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1960'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.060.20
+    text: Ball and plug valves
+  structuredidentifier:
+  - project_number:
+      origyr: '1960'
+      content: BS 1570

@@ -1,0 +1,62 @@
+---
+id: ISO162532007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 16253 Watch-cases and accessories
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vapour phase deposited coatings
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 16253 Watch-cases and accessories - Vapour phase deposited coatings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-16253-watch-cases-and-accessories-vapour-phase-deposited-coatings
+docidentifier:
+- content: ISO 16253:2007
+  type: BSI
+  primary: true
+docnumber: '16253'
+date:
+- type: published
+  from: '2007-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 39.040.10
+    text: Watches
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 16253

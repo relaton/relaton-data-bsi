@@ -1,0 +1,60 @@
+---
+id: SAEJ56_1999061999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road Vehicles?Alternators With Regulators?Test Methods And General Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Road Vehicles?Alternators With Regulators?Test Methods And General Requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-alternators-with-regulators-test-methods-and-general-requirements-1
+docidentifier:
+- content: SAE J56_199906:1999
+  type: BSI
+  primary: true
+docnumber: '56'
+date:
+- type: published
+  from: '1978-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1978'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.160.20
+    text: Generators
+  - code: 43.060.50
+    text: Electrical and electronic equipment. Control systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: SAE J56_199906

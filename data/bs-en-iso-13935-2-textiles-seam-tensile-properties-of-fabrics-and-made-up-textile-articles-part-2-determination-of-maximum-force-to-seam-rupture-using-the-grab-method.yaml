@@ -1,0 +1,86 @@
+---
+id: 2530495915DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 13935-2 Textiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Seam tensile properties of fabrics and made-up textile articles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Determination of maximum force to seam rupture using the grab
+    method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN ISO 13935-2 Textiles - Seam tensile properties of fabrics and made-up
+    textile articles - Part 2: Determination of maximum force to seam rupture using
+    the grab method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-13935-2-textiles-seam-tensile-properties-of-fabrics-and-made-up-textile-articles-part-2-determination-of-maximum-force-to-seam-rupture-using-the-grab-method
+docidentifier:
+- content: 25/30495915 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-02-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  - code: '61.020'
+    text: Clothes
+  structuredidentifier:
+  - project_number:
+      content: 25/30495915 DC

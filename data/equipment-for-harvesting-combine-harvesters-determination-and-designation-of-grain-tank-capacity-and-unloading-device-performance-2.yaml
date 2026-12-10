@@ -1,0 +1,60 @@
+---
+id: ISO56872018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Equipment for harvesting. Combine harvesters. Determination and designation
+    of grain tank capacity and unloading device performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment for harvesting. Combine harvesters. Determination and designation
+    of grain tank capacity and unloading device performance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/equipment-for-harvesting-combine-harvesters-determination-and-designation-of-grain-tank-capacity-and-unloading-device-performance-2
+docidentifier:
+- content: ISO 5687:2018
+  type: BSI
+  primary: true
+docnumber: '5687'
+date:
+- type: published
+  from: '2018-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.50
+    text: Harvesting equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 5687

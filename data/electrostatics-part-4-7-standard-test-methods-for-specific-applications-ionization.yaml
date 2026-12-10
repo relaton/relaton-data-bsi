@@ -1,0 +1,65 @@
+---
+id: IEC61340472010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-7: Standard test methods for specific applications. Ionization'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 4-7: Standard test methods for specific applications.
+    Ionization'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrostatics-part-4-7-standard-test-methods-for-specific-applications-ionization
+docidentifier:
+- content: IEC 61340-4-7:2010
+  type: BSI
+  primary: true
+docnumber: '61340'
+date:
+- type: published
+  from: '2010-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.200.99
+    text: Other standards related to thermodynamics
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: IEC 61340-4-7

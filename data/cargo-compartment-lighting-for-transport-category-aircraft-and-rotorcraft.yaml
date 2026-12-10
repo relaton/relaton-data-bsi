@@ -1,0 +1,58 @@
+---
+id: SAEARP1283C2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cargo Compartment Lighting For Transport Category Aircraft And Rotorcraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Cargo Compartment Lighting For Transport Category Aircraft And Rotorcraft
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cargo-compartment-lighting-for-transport-category-aircraft-and-rotorcraft
+docidentifier:
+- content: SAE ARP 1283C:2019
+  type: BSI
+  primary: true
+docnumber: '1283'
+date:
+- type: published
+  from: '2019-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.120'
+    text: Cargo equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE ARP 1283C

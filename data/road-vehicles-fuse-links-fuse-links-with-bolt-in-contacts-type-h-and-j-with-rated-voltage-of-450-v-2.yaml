@@ -1,0 +1,64 @@
+---
+id: ISO882082019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Fuse-links
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fuse-links with bolt-in contacts (Type H and J) with rated voltage of 450
+    V
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Fuse-links - Fuse-links with bolt-in contacts (Type H and
+    J) with rated voltage of 450 V
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-fuse-links-fuse-links-with-bolt-in-contacts-type-h-and-j-with-rated-voltage-of-450-v-2
+docidentifier:
+- content: ISO 8820-8:2019
+  type: BSI
+  primary: true
+docnumber: '8820'
+date:
+- type: published
+  from: '2019-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 8820-8

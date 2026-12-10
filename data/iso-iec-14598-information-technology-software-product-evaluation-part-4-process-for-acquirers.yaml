@@ -1,0 +1,69 @@
+---
+id: ISOIEC1459841999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 14598 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Software product evaluation
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 4 Process for acquirers
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/IEC 14598 Information technology - Software product evaluation - Part
+    4 Process for acquirers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-14598-information-technology-software-product-evaluation-part-4-process-for-acquirers
+docidentifier:
+- content: ISO/IEC 14598-4:1999
+  type: BSI
+  primary: true
+docnumber: '14598'
+date:
+- type: published
+  from: '1999-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/IEC 14598-4

@@ -1,0 +1,58 @@
+---
+id: ISO143462013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Static design procedure for welded hollow-section joints. Recommendations
+  type: title-main
+- language: en
+  script: Latn
+  content: Static design procedure for welded hollow-section joints. Recommendations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/static-design-procedure-for-welded-hollow-section-joints-recommendations-1
+docidentifier:
+- content: ISO 14346:2013
+  type: BSI
+  primary: true
+docnumber: '14346'
+date:
+- type: published
+  from: '2013-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 14346

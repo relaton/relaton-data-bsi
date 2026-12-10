@@ -1,0 +1,62 @@
+---
+id: ISO1024512021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cranes. Limiting and indicating devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: General
+  type: title-main
+- language: en
+  script: Latn
+  content: Cranes. Limiting and indicating devices - General
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cranes-limiting-and-indicating-devices-general-1
+docidentifier:
+- content: ISO 10245-1:2021
+  type: BSI
+  primary: true
+docnumber: '10245'
+date:
+- type: published
+  from: '2021-03-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 10245-1

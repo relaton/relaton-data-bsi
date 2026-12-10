@@ -1,0 +1,76 @@
+---
+id: BS47721988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for ductile iron pipes and fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for ductile iron pipes and fittings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-ductile-iron-pipes-and-fittings
+docidentifier:
+- content: BS 4772:1988
+  type: BSI
+  primary: true
+docnumber: '4772'
+date:
+- type: published
+  from: '1988-04-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  - code: 23.040.40
+    text: Metal fittings
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: BS 4772

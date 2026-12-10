@@ -1,0 +1,60 @@
+---
+id: SAEJ3048_2024022024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Driver-Vehicle Interface Considerations For Lane Keeping Assistance Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Driver-Vehicle Interface Considerations For Lane Keeping Assistance Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/driver-vehicle-interface-considerations-for-lane-keeping-assistance-systems
+docidentifier:
+- content: SAE J3048_202402:2024
+  type: BSI
+  primary: true
+docnumber: '3048'
+date:
+- type: published
+  from: '2016-02-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J3048_202402

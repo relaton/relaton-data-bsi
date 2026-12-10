@@ -1,0 +1,67 @@
+---
+id: ISO940922002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9409-2 : 2002 Manipulating industrial robots'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 2: Shafts"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO9409-2 : 2002 Manipulating industrial robots - Mechanical interfaces
+    - - Part 2: Shafts'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9409-2-2002-manipulating-industrial-robots-mechanical-interfaces-part-2-shafts
+docidentifier:
+- content: ISO 9409-2:2002
+  type: BSI
+  primary: true
+docnumber: '9409'
+date:
+- type: published
+  from: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 9409-2

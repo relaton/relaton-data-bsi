@@ -1,0 +1,57 @@
+---
+id: ASTMC90222
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Pedestrian and Light Traffic Paving Brick
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Pedestrian and Light Traffic Paving Brick
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-pedestrian-and-light-traffic-paving-brick-3
+docidentifier:
+- content: ASTM C902 - 22
+  type: BSI
+  primary: true
+docnumber: '902'
+date:
+- type: published
+  from: '2022-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 93.080.10
+    text: Road construction
+  structuredidentifier:
+  - project_number:
+      content: ASTM C902 - 22

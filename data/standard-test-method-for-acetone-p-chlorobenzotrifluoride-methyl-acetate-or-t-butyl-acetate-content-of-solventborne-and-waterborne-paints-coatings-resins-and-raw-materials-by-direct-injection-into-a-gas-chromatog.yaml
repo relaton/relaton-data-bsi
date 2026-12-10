@@ -1,0 +1,63 @@
+---
+id: ASTMD613324
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Acetone, p-Chlorobenzotrifluoride, Methyl Acetate
+    or t-Butyl Acetate Content of Solventborne and Waterborne Paints, Coatings, Resins,
+    and Raw Materials by Direct Injection Into a Gas Chromatog
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Acetone, p-Chlorobenzotrifluoride, Methyl Acetate
+    or t-Butyl Acetate Content of Solventborne and Waterborne Paints, Coatings, Resins,
+    and Raw Materials by Direct Injection Into a Gas Chromatog
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-acetone-p-chlorobenzotrifluoride-methyl-acetate-or-t-butyl-acetate-content-of-solventborne-and-waterborne-paints-coatings-resins-and-raw-materials-by-direct-injection-into-a-gas-chromatog
+docidentifier:
+- content: ASTM D6133 - 24
+  type: BSI
+  primary: true
+docnumber: '6133'
+date:
+- type: published
+  from: '2024-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  - code: 87.060.01
+    text: Paint ingredients in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM D6133 - 24

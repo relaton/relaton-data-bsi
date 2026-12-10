@@ -1,0 +1,80 @@
+---
+id: PAS354912017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design and installation of telecommunications and broadcast infrastructure
+    within the home. Code of practice
+  type: title-main
+- language: en
+  script: Latn
+  content: Design and installation of telecommunications and broadcast infrastructure
+    within the home. Code of practice
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/design-and-installation-of-telecommunications-and-broadcast-infrastructure-within-the-home-code-of-practice
+docidentifier:
+- content: PAS 35491:2017
+  type: BSI
+  primary: true
+docnumber: '35491'
+date:
+- type: published
+  from: '2017-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  - code: 91.140.99
+    text: Other installations in buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: PAS 35491

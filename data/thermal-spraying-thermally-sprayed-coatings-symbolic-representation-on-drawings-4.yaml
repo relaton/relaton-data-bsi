@@ -1,0 +1,63 @@
+---
+id: ISO126712021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal spraying. Thermally sprayed coatings. Symbolic representation on
+    drawings
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal spraying. Thermally sprayed coatings. Symbolic representation on
+    drawings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermal-spraying-thermally-sprayed-coatings-symbolic-representation-on-drawings-4
+docidentifier:
+- content: ISO 12671:2021
+  type: BSI
+  primary: true
+docnumber: '12671'
+date:
+- type: published
+  from: '2021-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.30
+    text: Graphical symbols for use on mechanical engineering and construction drawings,
+      diagrams, plans, maps and in relevant technical product documentation
+  - code: 25.220.20
+    text: Surface treatment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 12671

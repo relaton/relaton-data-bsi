@@ -1,0 +1,88 @@
+---
+id: BSEN6151122004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Functional safety. Safety instrumented systems for the process industry
+    sector
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for the application of IEC 61511-1
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional safety. Safety instrumented systems for the process industry
+    sector - Guidelines for the application of IEC 61511-1
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/functional-safety-safety-instrumented-systems-for-the-process-industry-sector-guidelines-for-the-application-of-iec-61511-2
+docidentifier:
+- content: BS EN 61511-2:2004
+  type: BSI
+  primary: true
+docnumber: '61511'
+date:
+- type: published
+  from: '2003-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: '13.120'
+    text: Domestic safety
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: 25.140.20
+    text: Electric tools
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS EN 61511-2

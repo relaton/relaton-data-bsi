@@ -1,0 +1,59 @@
+---
+id: ASTMG12220
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluating the Effectiveness of Cleaning Agents
+    and Processes
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluating the Effectiveness of Cleaning Agents
+    and Processes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-evaluating-the-effectiveness-of-cleaning-agents-and-processes
+docidentifier:
+- content: ASTM G122 - 20
+  type: BSI
+  primary: true
+docnumber: '122'
+date:
+- type: published
+  from: '2020-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+  - project_number:
+      content: ASTM G122 - 20

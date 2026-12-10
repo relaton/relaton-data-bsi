@@ -1,0 +1,60 @@
+---
+id: SAEAS1219A2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft Oxygen Replenishment Coupling For Civil Transport Aircraft (Design
+    Standard)
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft Oxygen Replenishment Coupling For Civil Transport Aircraft (Design
+    Standard)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-oxygen-replenishment-coupling-for-civil-transport-aircraft-design-standard
+docidentifier:
+- content: SAE AS 1219A:2020
+  type: BSI
+  primary: true
+docnumber: '1219'
+date:
+- type: published
+  from: '2020-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.120'
+    text: Cargo equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 1219A

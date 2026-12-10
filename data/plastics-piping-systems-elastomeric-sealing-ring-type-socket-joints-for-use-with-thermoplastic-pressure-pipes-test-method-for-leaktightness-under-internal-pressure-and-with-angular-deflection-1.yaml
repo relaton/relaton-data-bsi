@@ -1,0 +1,66 @@
+---
+id: ISO138452015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics piping systems. Elastomeric-sealing-ring-type socket joints for
+    use with thermoplastic pressure pipes. Test method for leaktightness under internal
+    pressure and with angular deflection
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics piping systems. Elastomeric-sealing-ring-type socket joints for
+    use with thermoplastic pressure pipes. Test method for leaktightness under internal
+    pressure and with angular deflection
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-piping-systems-elastomeric-sealing-ring-type-socket-joints-for-use-with-thermoplastic-pressure-pipes-test-method-for-leaktightness-under-internal-pressure-and-with-angular-deflection-1
+docidentifier:
+- content: ISO 13845:2015
+  type: BSI
+  primary: true
+docnumber: '13845'
+date:
+- type: published
+  from: '2015-02-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.01
+    text: Pipeline components and pipelines in general
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 91.140.60
+    text: Water supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 13845

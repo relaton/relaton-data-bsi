@@ -1,0 +1,80 @@
+---
+id: BS779311995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vitreous enamel coatings for use on bolted steel panels
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for coatings on bolted steel panels for use in agricultural
+    slurry tanks
+  type: title-main
+- language: en
+  script: Latn
+  content: Vitreous enamel coatings for use on bolted steel panels - Specification
+    for coatings on bolted steel panels for use in agricultural slurry tanks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vitreous-enamel-coatings-for-use-on-bolted-steel-panels-specification-for-coatings-on-bolted-steel-panels-for-use-in-agricultural-slurry-tanks
+docidentifier:
+- content: BS 7793-1:1995
+  type: BSI
+  primary: true
+docnumber: '7793'
+date:
+- type: published
+  from: '1995-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.50
+    text: Enamels
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS 7793-1

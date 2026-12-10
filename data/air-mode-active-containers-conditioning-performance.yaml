@@ -1,0 +1,58 @@
+---
+id: SAEARP57412010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air Mode Active Containers Conditioning Performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Air Mode Active Containers Conditioning Performance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/air-mode-active-containers-conditioning-performance
+docidentifier:
+- content: SAE ARP 5741:2010
+  type: BSI
+  primary: true
+docnumber: '5741'
+date:
+- type: published
+  from: '2010-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.120'
+    text: Cargo equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: SAE ARP 5741

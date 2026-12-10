@@ -1,0 +1,82 @@
+---
+id: 2430484997DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 14372 Child care articles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cutlery and feeding utensils
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements and tests
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN 14372 Child care articles - Cutlery and feeding utensils - Safety
+    requirements and tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-14372-child-care-articles-cutlery-and-feeding-utensils-safety-requirements-and-tests
+docidentifier:
+- content: 24/30484997 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2025-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.190'
+    text: Equipment for children
+  structuredidentifier:
+  - project_number:
+      content: 24/30484997 DC

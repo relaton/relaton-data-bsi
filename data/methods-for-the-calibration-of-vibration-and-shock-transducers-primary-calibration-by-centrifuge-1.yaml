@@ -1,0 +1,63 @@
+---
+id: ISO16063172016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for the calibration of vibration and shock transducers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Primary calibration by centrifuge
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for the calibration of vibration and shock transducers - Primary
+    calibration by centrifuge
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-the-calibration-of-vibration-and-shock-transducers-primary-calibration-by-centrifuge-1
+docidentifier:
+- content: ISO 16063-17:2016
+  type: BSI
+  primary: true
+docnumber: '16063'
+date:
+- type: published
+  from: '2016-05-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 16063-17

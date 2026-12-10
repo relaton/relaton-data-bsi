@@ -1,0 +1,66 @@
+---
+id: ISO63062023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Structural steels
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical delivery conditions for seismic-proof improved structural steels
+    for building
+  type: title-main
+- language: en
+  script: Latn
+  content: Structural steels - Technical delivery conditions for seismic-proof improved
+    structural steels for building
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/structural-steels-technical-delivery-conditions-for-seismic-proof-improved-structural-steels-for-building-1
+docidentifier:
+- content: ISO 630-6:2023
+  type: BSI
+  primary: true
+docnumber: '630'
+date:
+- type: published
+  from: '2023-11-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.70
+    text: Steel profiles
+  - code: 91.120.25
+    text: Seismic and vibration protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 630-6

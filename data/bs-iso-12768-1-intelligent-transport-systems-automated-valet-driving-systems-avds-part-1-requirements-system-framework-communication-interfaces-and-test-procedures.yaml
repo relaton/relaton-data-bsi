@@ -1,0 +1,86 @@
+---
+id: 2530474574DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 12768-1 Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automated Valet Driving Systems (AVDS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Requirements, System Framework, Communication Interfaces and Test
+    Procedures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 12768-1 Intelligent transport systems - Automated Valet Driving
+    Systems (AVDS) - Part 1: Requirements, System Framework, Communication Interfaces
+    and Test Procedures'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-12768-1-intelligent-transport-systems-automated-valet-driving-systems-avds-part-1-requirements-system-framework-communication-interfaces-and-test-procedures
+docidentifier:
+- content: 25/30474574 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-06-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      content: 25/30474574 DC

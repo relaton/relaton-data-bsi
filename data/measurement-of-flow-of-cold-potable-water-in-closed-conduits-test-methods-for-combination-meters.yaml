@@ -1,0 +1,79 @@
+---
+id: BS572861993
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of flow of cold potable water in closed conduits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for combination meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of flow of cold potable water in closed conduits - Test methods
+    for combination meters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-flow-of-cold-potable-water-in-closed-conduits-test-methods-for-combination-meters
+docidentifier:
+- content: BS 5728-6:1993
+  type: BSI
+  primary: true
+docnumber: '5728'
+date:
+- type: published
+  from: '1993-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: BS 5728-6

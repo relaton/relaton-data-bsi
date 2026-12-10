@@ -1,0 +1,68 @@
+---
+id: ISO238022000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 2380-2 Assembly tools for screws and nuts
+  type: title-intro
+- language: en
+  script: Latn
+  content: Screwdrivers for slotted head screws
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements,lengths of blades and marking of hand operated screwdrivers
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 2380-2 Assembly tools for screws and nuts - Screwdrivers for slotted
+    head screws - General requirements,lengths of blades and marking of hand operated
+    screwdrivers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-2380-2-assembly-tools-for-screws-and-nuts-screwdrivers-for-slotted-head-screws-general-requirements-lengths-of-blades-and-marking-of-hand-operated-screwdrivers
+docidentifier:
+- content: ISO 2380-2:2000
+  type: BSI
+  primary: true
+docnumber: '2380'
+date:
+- type: published
+  from: '2000-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 2380-2

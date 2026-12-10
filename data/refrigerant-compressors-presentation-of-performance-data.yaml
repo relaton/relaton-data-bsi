@@ -1,0 +1,60 @@
+---
+id: ISO93091989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Refrigerant compressors. Presentation of performance data
+  type: title-main
+- language: en
+  script: Latn
+  content: Refrigerant compressors. Presentation of performance data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/refrigerant-compressors-presentation-of-performance-data
+docidentifier:
+- content: ISO 9309:1989
+  type: BSI
+  primary: true
+docnumber: '9309'
+date:
+- type: published
+  from: '1989-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.200'
+    text: Refrigerating technology
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 9309

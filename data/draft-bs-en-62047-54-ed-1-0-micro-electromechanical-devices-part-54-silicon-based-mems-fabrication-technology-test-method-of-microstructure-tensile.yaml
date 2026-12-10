@@ -1,0 +1,82 @@
+---
+id: 2630510433DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 62047-54 Ed.1.0 Micro-electromechanical devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 54: Silicon based MEMS fabrication technology'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method of microstructure tensile
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Draft BS EN 62047-54 Ed.1.0 Micro-electromechanical devices - Part 54:
+    Silicon based MEMS fabrication technology - Test method of microstructure tensile'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-62047-54-ed-1-0-micro-electromechanical-devices-part-54-silicon-based-mems-fabrication-technology-test-method-of-microstructure-tensile
+docidentifier:
+- content: 26/30510433 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - project_number:
+      content: 26/30510433 DC

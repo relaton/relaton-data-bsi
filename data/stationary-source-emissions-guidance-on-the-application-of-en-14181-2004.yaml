@@ -1,0 +1,74 @@
+---
+id: PDCENTR159832010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stationary source emissions. Guidance on the application of EN 14181:2004
+  type: title-main
+- language: en
+  script: Latn
+  content: Stationary source emissions. Guidance on the application of EN 14181:2004
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stationary-source-emissions-guidance-on-the-application-of-en-14181-2004
+docidentifier:
+- content: PD CEN/TR 15983:2010
+  type: BSI
+  primary: true
+docnumber: '15983'
+date:
+- type: published
+  from: '2010-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: PD CEN/TR 15983

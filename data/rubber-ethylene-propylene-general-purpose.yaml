@@ -1,0 +1,55 @@
+---
+id: SAEAMSR83285A2011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber, Ethylene-Propylene, General Purpose
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber, Ethylene-Propylene, General Purpose
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-ethylene-propylene-general-purpose
+docidentifier:
+- content: SAE AMS R83285A:2011
+  type: BSI
+  primary: true
+docnumber: '83285'
+date:
+- type: published
+  from: '2011-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE AMS R83285A

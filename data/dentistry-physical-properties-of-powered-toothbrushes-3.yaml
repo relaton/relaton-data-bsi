@@ -1,0 +1,58 @@
+---
+id: ISO201272020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry. Physical properties of powered toothbrushes
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry. Physical properties of powered toothbrushes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dentistry-physical-properties-of-powered-toothbrushes-3
+docidentifier:
+- content: ISO 20127:2020
+  type: BSI
+  primary: true
+docnumber: '20127'
+date:
+- type: published
+  from: '2020-08-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.170'
+    text: Body care equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 20127

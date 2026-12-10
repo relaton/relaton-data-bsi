@@ -1,0 +1,62 @@
+---
+id: ISO1223412025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital imaging. Image storage
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: Reference model"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Digital imaging. Image storage — - Part 1: Reference model'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/digital-imaging-image-storage-part-1-reference-model
+docidentifier:
+- content: ISO 12234-1:2025
+  type: BSI
+  primary: true
+docnumber: '12234'
+date:
+- type: published
+  from: '2025-07-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.99
+    text: Other standards related to photography
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 12234-1

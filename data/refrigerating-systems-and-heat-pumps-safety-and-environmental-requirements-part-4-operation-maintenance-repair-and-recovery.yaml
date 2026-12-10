@@ -1,0 +1,65 @@
+---
+id: ISO514942022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Refrigerating systems and heat pumps. Safety and environmental requirements.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4: Operation, maintenance, repair and recovery'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Refrigerating systems and heat pumps. Safety and environmental requirements.
+    - Part 4: Operation, maintenance, repair and recovery'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/refrigerating-systems-and-heat-pumps-safety-and-environmental-requirements-part-4-operation-maintenance-repair-and-recovery
+docidentifier:
+- content: ISO 5149-4:2022
+  type: BSI
+  primary: true
+docnumber: '5149'
+date:
+- type: published
+  from: '2022-11-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.080'
+    text: Heat pumps
+  - code: '27.200'
+    text: Refrigerating technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 5149-4

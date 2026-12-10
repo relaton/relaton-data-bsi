@@ -1,0 +1,65 @@
+---
+id: ISO2904252010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery. Evaluation of the emission of airborne hazardous substances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test bench method for the measurement of the separation efficiency by mass
+    of air cleaning systems with unducted outlet
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery. Evaluation of the emission of airborne hazardous substances
+    - Test bench method for the measurement of the separation efficiency by mass of
+    air cleaning systems with unducted outlet
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-of-machinery-evaluation-of-the-emission-of-airborne-hazardous-substances-test-bench-method-for-the-measurement-of-the-separation-efficiency-by-mass-of-air-cleaning-systems-with-unducted-outlet
+docidentifier:
+- content: ISO 29042-5:2010
+  type: BSI
+  primary: true
+docnumber: '29042'
+date:
+- type: published
+  from: '2010-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 29042-5

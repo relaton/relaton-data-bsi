@@ -1,0 +1,63 @@
+---
+id: ISOIEC882442002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Abstract syntax notation one (ASN.1)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Parameterization of ASN.1 Specifications (ITU-T X.683)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Abstract syntax notation one (ASN.1) - Parameterization
+    of ASN.1 Specifications (ITU-T X.683)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-abstract-syntax-notation-one-asn-1-parameterization-of-asn-1-specifications-itu-t-x-683
+docidentifier:
+- content: ISO/IEC 8824-4:2002
+  type: BSI
+  primary: true
+docnumber: '8824'
+date:
+- type: published
+  from: '2003-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.60
+    text: Presentation layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO/IEC 8824-4

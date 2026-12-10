@@ -1,0 +1,61 @@
+---
+id: ASMEPTC1212015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Closed Feedwater Heaters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance Test Codes
+  type: title-main
+- language: en
+  script: Latn
+  content: Closed Feedwater Heaters - Performance Test Codes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/closed-feedwater-heaters-performance-test-codes
+docidentifier:
+- content: ASME PTC 12.1-2015
+  type: BSI
+  primary: true
+docnumber: '12'
+date:
+- type: published
+  from: '2016-06-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME PTC 12.1-2015

@@ -1,0 +1,62 @@
+---
+id: ISO148952000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14895 Small Craft
+  type: title-intro
+- language: en
+  script: Latn
+  content: Liquid fuelled Galley Stoves
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 14895 Small Craft - Liquid fuelled Galley Stoves
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14895-small-craft-liquid-fuelled-galley-stoves
+docidentifier:
+- content: ISO 14895:2000
+  type: BSI
+  primary: true
+docnumber: '14895'
+date:
+- type: published
+  from: '2000-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 14895

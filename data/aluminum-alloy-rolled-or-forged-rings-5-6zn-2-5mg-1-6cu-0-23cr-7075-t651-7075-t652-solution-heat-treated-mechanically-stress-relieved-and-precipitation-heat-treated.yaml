@@ -1,0 +1,69 @@
+---
+id: SAEAMS4310F2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Rolled Or Forged Rings 5.6Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.5Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.6Cu -- 0.23Cr (7075-T651, 7075-T652) Solution Heat Treated, Mechanically
+    Stress Relieved, And Precipitation Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Rolled Or Forged Rings 5.6Zn - 2.5Mg - 1.6Cu - 0.23Cr (7075-T651,
+    7075-T652) Solution Heat Treated, Mechanically Stress Relieved, And Precipitation
+    Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-rolled-or-forged-rings-5-6zn-2-5mg-1-6cu-0-23cr-7075-t651-7075-t652-solution-heat-treated-mechanically-stress-relieved-and-precipitation-heat-treated
+docidentifier:
+- content: SAE AMS 4310F:2020
+  type: BSI
+  primary: true
+docnumber: '4310'
+date:
+- type: published
+  from: '2020-12-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AMS 4310F

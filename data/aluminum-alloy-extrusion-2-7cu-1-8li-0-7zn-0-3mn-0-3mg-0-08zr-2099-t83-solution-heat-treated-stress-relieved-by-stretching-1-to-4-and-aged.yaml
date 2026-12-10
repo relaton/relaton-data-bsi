@@ -1,0 +1,65 @@
+---
+id: SAEAMS4287C2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extrusion, 2.7Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.8Li
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.7Zn -- 0.3Mn -- 0.3Mg -- 0.08Zr (2099-T83), Solution Heat Treated, Stress
+    Relieved By Stretching 1 To 4% And Aged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extrusion, 2.7Cu - 1.8Li - 0.7Zn - 0.3Mn - 0.3Mg - 0.08Zr
+    (2099-T83), Solution Heat Treated, Stress Relieved By Stretching 1 To 4% And Aged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-extrusion-2-7cu-1-8li-0-7zn-0-3mn-0-3mg-0-08zr-2099-t83-solution-heat-treated-stress-relieved-by-stretching-1-to-4-and-aged
+docidentifier:
+- content: SAE AMS 4287C:2025
+  type: BSI
+  primary: true
+docnumber: '4287'
+date:
+- type: published
+  from: '2025-02-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 4287C

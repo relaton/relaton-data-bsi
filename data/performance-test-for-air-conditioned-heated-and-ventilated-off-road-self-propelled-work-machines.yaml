@@ -1,0 +1,60 @@
+---
+id: SAEJ1503_2021092021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Performance Test For Air-Conditioned, Heated, And Ventilated Off-Road,
+    Self-Propelled Work Machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance Test For Air-Conditioned, Heated, And Ventilated Off-Road,
+    Self-Propelled Work Machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/performance-test-for-air-conditioned-heated-and-ventilated-off-road-self-propelled-work-machines
+docidentifier:
+- content: SAE J1503_202109:2021
+  type: BSI
+  primary: true
+docnumber: '1503'
+date:
+- type: published
+  from: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J1503_202109

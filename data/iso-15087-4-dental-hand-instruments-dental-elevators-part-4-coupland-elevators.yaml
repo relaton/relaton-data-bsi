@@ -1,0 +1,67 @@
+---
+id: ISO1508742000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 15087-4 Dental hand instruments
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dental elevators
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Coupland elevators'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 15087-4 Dental hand instruments - Dental elevators - Part 4: Coupland
+    elevators'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-15087-4-dental-hand-instruments-dental-elevators-part-4-coupland-elevators
+docidentifier:
+- content: ISO 15087-4:2000
+  type: BSI
+  primary: true
+docnumber: '15087'
+date:
+- type: published
+  from: '2000-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.20
+    text: Dental equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 15087-4

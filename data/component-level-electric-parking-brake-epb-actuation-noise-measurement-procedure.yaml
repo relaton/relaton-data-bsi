@@ -1,0 +1,62 @@
+---
+id: SAEJ3165_2022102022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Component Level Electric Parking Brake (Epb) Actuation Noise Measurement
+    Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Component Level Electric Parking Brake (Epb) Actuation Noise Measurement
+    Procedure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/component-level-electric-parking-brake-epb-actuation-noise-measurement-procedure
+docidentifier:
+- content: SAE J3165_202210:2022
+  type: BSI
+  primary: true
+docnumber: '3165'
+date:
+- type: published
+  from: '2022-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J3165_202210

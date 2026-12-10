@@ -1,0 +1,80 @@
+---
+id: BSENIEC635452026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Horticultural lighting. Luminaires for horticultural lighting. Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Horticultural lighting. Luminaires for horticultural lighting. Safety
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/horticultural-lighting-luminaires-for-horticultural-lighting-safety-1
+docidentifier:
+- content: BS EN IEC 63545:2026
+  type: BSI
+  primary: true
+docnumber: '63545'
+date:
+- type: published
+  from: '2026-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.140.40
+    text: Luminaires
+  - code: '65.020'
+    text: Farming and forestry
+  - code: '65.060'
+    text: Agricultural machines, implements and equipment
+  - code: 65.060.40
+    text: Plant care equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: BS EN IEC 63545

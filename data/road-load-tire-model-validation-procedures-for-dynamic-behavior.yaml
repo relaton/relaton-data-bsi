@@ -1,0 +1,60 @@
+---
+id: SAEJ2812_2023032023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road Load Tire Model Validation Procedures For Dynamic Behavior
+  type: title-main
+- language: en
+  script: Latn
+  content: Road Load Tire Model Validation Procedures For Dynamic Behavior
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-load-tire-model-validation-procedures-for-dynamic-behavior
+docidentifier:
+- content: SAE J2812_202303:2023
+  type: BSI
+  primary: true
+docnumber: '2812'
+date:
+- type: published
+  from: '2014-02-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J2812_202303

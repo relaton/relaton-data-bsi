@@ -1,0 +1,58 @@
+---
+id: SAEMA2027B2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting, Tee, Thin Wall, Flareless, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting, Tee, Thin Wall, Flareless, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-tee-thin-wall-flareless-metric
+docidentifier:
+- content: SAE MA 2027B:2015
+  type: BSI
+  primary: true
+docnumber: '2027'
+date:
+- type: published
+  from: '1979-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1979'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 2027B

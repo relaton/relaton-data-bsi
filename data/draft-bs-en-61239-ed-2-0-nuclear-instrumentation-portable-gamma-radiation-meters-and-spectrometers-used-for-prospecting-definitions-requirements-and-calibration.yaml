@@ -1,0 +1,85 @@
+---
+id: 2630546296DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 61239 Ed.2.0 "Nuclear instrumentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Portable gamma radiation meters and spectrometers used for prospecting
+  type: title-main
+- language: en
+  script: Latn
+  content: Definitions, requirements and calibration"
+  type: title-part
+- language: en
+  script: Latn
+  content: Draft BS EN 61239 Ed.2.0 "Nuclear instrumentation - Portable gamma radiation
+    meters and spectrometers used for prospecting - Definitions, requirements and
+    calibration"
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-61239-ed-2-0-nuclear-instrumentation-portable-gamma-radiation-meters-and-spectrometers-used-for-prospecting-definitions-requirements-and-calibration
+docidentifier:
+- content: 26/30546296 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  - code: 27.120.99
+    text: Other standards related to nuclear energy
+  structuredidentifier:
+  - project_number:
+      content: 26/30546296 DC

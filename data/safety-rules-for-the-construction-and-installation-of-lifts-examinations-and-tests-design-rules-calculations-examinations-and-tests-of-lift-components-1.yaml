@@ -1,0 +1,80 @@
+---
+id: BSEN81502020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety rules for the construction and installation of lifts. Examinations
+    and tests
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design rules, calculations, examinations and tests of lift components
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety rules for the construction and installation of lifts. Examinations
+    and tests - Design rules, calculations, examinations and tests of lift components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-rules-for-the-construction-and-installation-of-lifts-examinations-and-tests-design-rules-calculations-examinations-and-tests-of-lift-components-1
+docidentifier:
+- content: BS EN 81-50:2020
+  type: BSI
+  primary: true
+docnumber: '81'
+date:
+- type: published
+  from: '2020-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: BS EN 81-50

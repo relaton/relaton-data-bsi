@@ -1,0 +1,76 @@
+---
+id: BSS5191956
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 75-ton chromium-molybdenum steel sheets and strips (65 ton 0.1 per cent
+    proof stress) (suitable for welding)
+  type: title-main
+- language: en
+  script: Latn
+  content: 75-ton chromium-molybdenum steel sheets and strips (65 ton 0.1 per cent
+    proof stress) (suitable for welding)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/75-ton-chromium-molybdenum-steel-sheets-and-strips-65-ton-0-1-per-cent-proof-stress-suitable-for-welding
+docidentifier:
+- content: BS S 519:1956
+  type: BSI
+  primary: true
+docnumber: '519'
+date:
+- type: published
+  from: '1956-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1956'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '1956'
+      content: BS S 519

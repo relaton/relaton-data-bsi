@@ -1,0 +1,78 @@
+---
+id: DDIECPAS623382002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Screened balanced cables. Coupling attenuation measurement, triaxial method
+  type: title-main
+- language: en
+  script: Latn
+  content: Screened balanced cables. Coupling attenuation measurement, triaxial method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/screened-balanced-cables-coupling-attenuation-measurement-triaxial-method
+docidentifier:
+- content: DD IEC PAS 62338:2002
+  type: BSI
+  primary: true
+docnumber: '62338'
+date:
+- type: published
+  from: '2003-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.060.10
+    text: Wires
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: DD IEC/PAS 62338

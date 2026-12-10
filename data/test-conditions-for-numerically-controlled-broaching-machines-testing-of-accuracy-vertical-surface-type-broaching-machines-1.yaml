@@ -1,0 +1,62 @@
+---
+id: ISO197442020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test conditions for numerically controlled broaching machines. Testing
+    of accuracy. Vertical surface type broaching machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Test conditions for numerically controlled broaching machines. Testing
+    of accuracy. Vertical surface type broaching machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-conditions-for-numerically-controlled-broaching-machines-testing-of-accuracy-vertical-surface-type-broaching-machines-1
+docidentifier:
+- content: ISO 19744:2020
+  type: BSI
+  primary: true
+docnumber: '19744'
+date:
+- type: published
+  from: '2020-02-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  - code: 25.080.30
+    text: Broaching machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 19744

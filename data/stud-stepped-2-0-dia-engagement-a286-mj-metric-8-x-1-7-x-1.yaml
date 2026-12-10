@@ -1,0 +1,63 @@
+---
+id: SAEMA3390A2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stud, Stepped
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.0 Dia Engagement, A286, Mj Metric 8 X 1
+  type: title-main
+- language: en
+  script: Latn
+  content: 7 X 1
+  type: title-part
+- language: en
+  script: Latn
+  content: Stud, Stepped - 2.0 Dia Engagement, A286, Mj Metric 8 X 1 - 7 X 1
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stud-stepped-2-0-dia-engagement-a286-mj-metric-8-x-1-7-x-1
+docidentifier:
+- content: SAE MA 3390A:2015
+  type: BSI
+  primary: true
+docnumber: '3390'
+date:
+- type: published
+  from: '1990-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 3390A

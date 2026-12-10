@@ -1,0 +1,66 @@
+---
+id: ISO5161999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 516 Photography
+  type: title-intro
+- language: en
+  script: Latn
+  content: Camera shutters
+  type: title-main
+- language: en
+  script: Latn
+  content: Timing
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 516 Photography - Camera shutters - Timing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-516-photography-camera-shutters-timing
+docidentifier:
+- content: ISO 516:1999
+  type: BSI
+  primary: true
+docnumber: '516'
+date:
+- type: published
+  from: '1999-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 516

@@ -1,0 +1,63 @@
+---
+id: ISO883521999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8835-2 Inhalational anaesthesia systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Anaesthetic breathing systems for adults'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO 8835-2 Inhalational anaesthesia systems - Part 2: Anaesthetic breathing
+    systems for adults'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8835-2-inhalational-anaesthesia-systems-part-2-anaesthetic-breathing-systems-for-adults
+docidentifier:
+- content: ISO 8835-2:1999
+  type: BSI
+  primary: true
+docnumber: '8835'
+date:
+- type: published
+  from: '1999-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 8835-2

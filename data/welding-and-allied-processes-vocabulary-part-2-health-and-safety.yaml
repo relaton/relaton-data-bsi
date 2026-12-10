@@ -1,0 +1,66 @@
+---
+id: ISO2590122022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welding and allied processes. Vocabulary.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Health and safety'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Welding and allied processes. Vocabulary. - Part 2: Health and safety'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/welding-and-allied-processes-vocabulary-part-2-health-and-safety
+docidentifier:
+- content: ISO 25901-2:2022
+  type: BSI
+  primary: true
+docnumber: '25901'
+date:
+- type: published
+  from: '2022-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 25901-2

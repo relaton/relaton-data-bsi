@@ -1,0 +1,67 @@
+---
+id: ISO1495191999COR12000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'International Standard ISO 14951-9: 1999 TC 1 Space systems'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fluid characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 9: Argon"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'International Standard ISO 14951-9: 1999 TC 1 Space systems - Fluid characteristics
+    - - Part 9: Argon'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-standard-iso-14951-9-1999-tc-1-space-systems-fluid-characteristics-part-9-argon
+docidentifier:
+- content: ISO 14951-9:1999/COR 1:2000
+  type: BSI
+  primary: true
+docnumber: '14951'
+date:
+- type: published
+  from: '2000-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: 1999/COR 1
+      content: ISO 14951-9

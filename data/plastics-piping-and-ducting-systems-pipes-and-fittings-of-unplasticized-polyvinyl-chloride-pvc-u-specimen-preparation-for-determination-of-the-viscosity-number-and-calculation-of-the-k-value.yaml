@@ -1,0 +1,80 @@
+---
+id: BSEN9221995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics piping and ducting systems. Pipes and fittings of unplasticized
+    poly(vinyl chloride) (PVC-U). Specimen preparation for determination of the viscosity
+    number and calculation of the k-value
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics piping and ducting systems. Pipes and fittings of unplasticized
+    poly(vinyl chloride) (PVC-U). Specimen preparation for determination of the viscosity
+    number and calculation of the k-value
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-piping-and-ducting-systems-pipes-and-fittings-of-unplasticized-polyvinyl-chloride-pvc-u-specimen-preparation-for-determination-of-the-viscosity-number-and-calculation-of-the-k-value
+docidentifier:
+- content: BS EN 922:1995
+  type: BSI
+  primary: true
+docnumber: '922'
+date:
+- type: published
+  from: '1995-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS EN 922

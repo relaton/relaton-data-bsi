@@ -1,0 +1,79 @@
+---
+id: BS3G19821997
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sleeves for aircraft electric cables and equipment wires
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for slip-on sleeves for identification purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Sleeves for aircraft electric cables and equipment wires - Specification
+    for slip-on sleeves for identification purposes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sleeves-for-aircraft-electric-cables-and-equipment-wires-specification-for-slip-on-sleeves-for-identification-purposes
+docidentifier:
+- content: BS 3G 198-2:1997
+  type: BSI
+  primary: true
+docnumber: '3'
+date:
+- type: published
+  from: '1997-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: BS 3G 198-2

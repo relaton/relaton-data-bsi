@@ -1,0 +1,59 @@
+---
+id: ASTMF65503
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Test Carpets and Pads for Vacuum Cleaner Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Test Carpets and Pads for Vacuum Cleaner Testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-test-carpets-and-pads-for-vacuum-cleaner-testing-5
+docidentifier:
+- content: ASTM F655 - 03
+  type: BSI
+  primary: true
+docnumber: '655'
+date:
+- type: published
+  from: '2003-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.080'
+    text: Cleaning appliances
+  - code: '97.150'
+    text: Floor coverings
+  structuredidentifier:
+  - project_number:
+      content: ASTM F655 - 03

@@ -1,0 +1,58 @@
+---
+id: ISO53022003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vacuum technology. Turbomolecular pumps. Measurement of performance characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Vacuum technology. Turbomolecular pumps. Measurement of performance characteristics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vacuum-technology-turbomolecular-pumps-measurement-of-performance-characteristics
+docidentifier:
+- content: ISO 5302:2003
+  type: BSI
+  primary: true
+docnumber: '5302'
+date:
+- type: published
+  from: '2003-07-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.160'
+    text: Vacuum technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 5302

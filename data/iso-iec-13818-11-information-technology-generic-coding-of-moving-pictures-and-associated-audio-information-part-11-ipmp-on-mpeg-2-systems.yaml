@@ -1,0 +1,69 @@
+---
+id: ISOIEC13818112004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC 13818-11: Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Generic coding of moving pictures and associated audio information
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 11: IPMP on MPEG-2 systems"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC 13818-11: Information technology - Generic coding of moving pictures
+    and associated audio information - - Part 11: IPMP on MPEG-2 systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-13818-11-information-technology-generic-coding-of-moving-pictures-and-associated-audio-information-part-11-ipmp-on-mpeg-2-systems
+docidentifier:
+- content: ISO/IEC 13818-11:2004
+  type: BSI
+  primary: true
+docnumber: '13818'
+date:
+- type: published
+  from: '2004-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/IEC 13818-11

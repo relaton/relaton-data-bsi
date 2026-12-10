@@ -1,0 +1,65 @@
+---
+id: SAEAMS5659H900A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion-Resistant, Bars, Wire, Forgings, Rings, And Extrusions
+    15Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 4.5Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.30Cb (Nb) -- 3.5Cu Solution And Precipitation Heat Treated (H900A)
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Corrosion-Resistant, Bars, Wire, Forgings, Rings, And Extrusions
+    15Cr - 4.5Ni - 0.30Cb (Nb) - 3.5Cu Solution And Precipitation Heat Treated (H900A)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-resistant-bars-wire-forgings-rings-and-extrusions-15cr-4-5ni-0-30cb-nb-3-5cu-solution-and-precipitation-heat-treated-h900a
+docidentifier:
+- content: SAE AMS 5659/H900A:2023
+  type: BSI
+  primary: true
+docnumber: '5659'
+date:
+- type: published
+  from: '2023-01-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 5659/H900A

@@ -1,0 +1,63 @@
+---
+id: ISO2192012021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS). Surface texture: Profile'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Indication of surface texture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS). Surface texture: Profile - Indication
+    of surface texture'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geometrical-product-specifications-gps-surface-texture-profile-indication-of-surface-texture-1
+docidentifier:
+- content: ISO 21920-1:2021
+  type: BSI
+  primary: true
+docnumber: '21920'
+date:
+- type: published
+  from: '2021-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 21920-1

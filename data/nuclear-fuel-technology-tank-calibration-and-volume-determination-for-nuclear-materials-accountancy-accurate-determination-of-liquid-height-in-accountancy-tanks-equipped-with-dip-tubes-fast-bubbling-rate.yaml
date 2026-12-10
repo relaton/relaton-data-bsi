@@ -1,0 +1,66 @@
+---
+id: ISO1821352008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear fuel technology. Tank calibration and volume determination for
+    nuclear materials accountancy
+  type: title-intro
+- language: en
+  script: Latn
+  content: Accurate determination of liquid height in accountancy tanks equipped with
+    dip tubes, fast bubbling rate
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear fuel technology. Tank calibration and volume determination for
+    nuclear materials accountancy - Accurate determination of liquid height in accountancy
+    tanks equipped with dip tubes, fast bubbling rate
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuclear-fuel-technology-tank-calibration-and-volume-determination-for-nuclear-materials-accountancy-accurate-determination-of-liquid-height-in-accountancy-tanks-equipped-with-dip-tubes-fast-bubbling-rate
+docidentifier:
+- content: ISO 18213-5:2008
+  type: BSI
+  primary: true
+docnumber: '18213'
+date:
+- type: published
+  from: '2008-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 18213-5

@@ -1,0 +1,58 @@
+---
+id: ISO98442006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9844 : 2006 Oil of bitter orange (Citrus aurantium L.)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9844 : 2006 Oil of bitter orange (Citrus aurantium L.)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9844-2006-oil-of-bitter-orange-citrus-aurantium-l
+docidentifier:
+- content: ISO 9844:2006
+  type: BSI
+  primary: true
+docnumber: '9844'
+date:
+- type: published
+  from: '2006-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 9844

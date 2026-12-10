@@ -1,0 +1,84 @@
+---
+id: 2630492274DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 14451-4 Pyrotechnic articles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pyrotechnic articles for vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Requirements and categorization for micro gas generators'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN ISO 14451-4 Pyrotechnic articles — Pyrotechnic articles for vehicles
+    - Part 4: Requirements and categorization for micro gas generators'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-14451-4-pyrotechnic-articles-pyrotechnic-articles-for-vehicles-part-4-requirements-and-categorization-for-micro-gas-generators
+docidentifier:
+- content: 26/30492274 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.80
+    text: Crash protection and restraint systems
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+  - project_number:
+      content: 26/30492274 DC

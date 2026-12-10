@@ -1,0 +1,70 @@
+---
+id: CWA16926772023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Extensions for Financial Services (XFS) interface specification Release
+    3.50
+  type: title-intro
+- language: en
+  script: Latn
+  content: Item Processing Module Device Class Interface. Programmer's Reference.
+    Migration from Version 3.40 (CWA 16926:2020) to Version 3.50 (this CWA)
+  type: title-main
+- language: en
+  script: Latn
+  content: Extensions for Financial Services (XFS) interface specification Release
+    3.50 - Item Processing Module Device Class Interface. Programmer's Reference.
+    Migration from Version 3.40 (CWA 16926:2020) to Version 3.50 (this CWA)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/extensions-for-financial-services-xfs-interface-specification-release-3-50-item-processing-module-device-class-interface-programmers-reference-migration-from-version-3-40-cwa-16926-2020-to-version-3-50-this-cwa
+docidentifier:
+- content: CWA 16926-77:2023
+  type: BSI
+  primary: true
+docnumber: '16926'
+date:
+- type: published
+  from: '2023-01-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  - code: 35.240.40
+    text: IT applications in banking
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: CWA 16926-77

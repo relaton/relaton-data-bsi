@@ -1,0 +1,62 @@
+---
+id: IECPAS62326202011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Printed boards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic circuit board for high-brightness LEDs
+  type: title-main
+- language: en
+  script: Latn
+  content: Printed boards - Electronic circuit board for high-brightness LEDs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/printed-boards-electronic-circuit-board-for-high-brightness-leds
+docidentifier:
+- content: IEC PAS 62326-20:2011
+  type: BSI
+  primary: true
+docnumber: '62326'
+date:
+- type: published
+  from: '2011-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: IEC PAS 62326-20

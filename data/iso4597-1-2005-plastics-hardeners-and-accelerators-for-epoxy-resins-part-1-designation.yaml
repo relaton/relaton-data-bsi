@@ -1,0 +1,63 @@
+---
+id: ISO459712005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4597-1 : 2005 Plastics. Hardeners and accelerators for epoxy resins.'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Designation'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO4597-1 : 2005 Plastics. Hardeners and accelerators for epoxy resins.
+    - Part 1: Designation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4597-1-2005-plastics-hardeners-and-accelerators-for-epoxy-resins-part-1-designation
+docidentifier:
+- content: ISO 4597-1:2005
+  type: BSI
+  primary: true
+docnumber: '4597'
+date:
+- type: published
+  from: '2005-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 4597-1

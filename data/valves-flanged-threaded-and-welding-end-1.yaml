@@ -1,0 +1,58 @@
+---
+id: ASMEOMASG2001Addenda
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Valves Flanged, Threaded and Welding End
+  type: title-main
+- language: en
+  script: Latn
+  content: Valves Flanged, Threaded and Welding End
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/valves-flanged-threaded-and-welding-end-1
+docidentifier:
+- content: ASME OMA-S/G:2001 Addenda
+  type: BSI
+  primary: true
+docnumber: '2001'
+date:
+- type: published
+  from: '2002-02-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 2001 Addenda
+      content: ASME OMA-S/G

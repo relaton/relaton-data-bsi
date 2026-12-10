@@ -1,0 +1,68 @@
+---
+id: ISO220362008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of trace elements in extracts of soil by inductively coupled
+    plasma
+  type: title-main
+- language: en
+  script: Latn
+  content: atomic emission spectrometry (ICP-AES)
+  type: title-part
+- language: en
+  script: Latn
+  content: Soil quality - Determination of trace elements in extracts of soil by inductively
+    coupled plasma - atomic emission spectrometry (ICP-AES)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-determination-of-trace-elements-in-extracts-of-soil-by-inductively-coupled-plasma-atomic-emission-spectrometry-icp-aes-1
+docidentifier:
+- content: ISO 22036:2008
+  type: BSI
+  primary: true
+docnumber: '22036'
+date:
+- type: published
+  from: '2008-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 22036

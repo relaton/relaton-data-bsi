@@ -1,0 +1,59 @@
+---
+id: ASMEB30182016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stacker Cranes (Top or Under Running Bridge, Multiple Girder with Top or
+    Under Running Trolley Hoist)
+  type: title-main
+- language: en
+  script: Latn
+  content: Stacker Cranes (Top or Under Running Bridge, Multiple Girder with Top or
+    Under Running Trolley Hoist)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stacker-cranes-top-or-under-running-bridge-multiple-girder-with-top-or-under-running-trolley-hoist
+docidentifier:
+- content: ASME B30.18-2016
+  type: BSI
+  primary: true
+docnumber: '30'
+date:
+- type: published
+  from: '2016-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B30.18-2016

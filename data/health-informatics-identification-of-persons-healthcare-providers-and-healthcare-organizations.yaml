@@ -1,0 +1,76 @@
+---
+id: PDISOTS222202026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. Identification of persons, healthcare providers and
+    healthcare organizations
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. Identification of persons, healthcare providers and
+    healthcare organizations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-identification-of-persons-healthcare-providers-and-healthcare-organizations
+docidentifier:
+- content: PD ISO/TS 22220:2026
+  type: BSI
+  primary: true
+docnumber: '22220'
+date:
+- type: published
+  from: '2026-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: PD ISO/TS 22220

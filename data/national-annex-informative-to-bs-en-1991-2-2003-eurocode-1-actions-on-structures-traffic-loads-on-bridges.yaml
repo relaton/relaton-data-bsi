@@ -1,0 +1,82 @@
+---
+id: NAA12020toBSEN199122003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'National Annex (informative) to BS EN 1991-2:2003, Eurocode 1: Actions
+    on structures'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Traffic loads on bridges
+  type: title-main
+- language: en
+  script: Latn
+  content: 'National Annex (informative) to BS EN 1991-2:2003, Eurocode 1: Actions
+    on structures - Traffic loads on bridges'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/national-annex-informative-to-bs-en-1991-2-2003-eurocode-1-actions-on-structures-traffic-loads-on-bridges
+docidentifier:
+- content: NA+A1:2020 to BS EN 1991-2:2003
+  type: BSI
+  primary: true
+docnumber: '1'
+date:
+- type: published
+  from: '2020-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: '93.040'
+    text: Bridge construction
+  structuredidentifier:
+  - project_number:
+      origyr: 2020 to BS EN 1991-2
+      content: NA+A1

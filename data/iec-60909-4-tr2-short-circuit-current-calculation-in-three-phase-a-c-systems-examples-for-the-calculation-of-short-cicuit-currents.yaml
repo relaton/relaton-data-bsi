@@ -1,0 +1,65 @@
+---
+id: IECTR6090942000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 60909-4 TR2 Short-circuit current calculation in three-phase a.c. systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Examples for the calculation of short cicuit currents
+  type: title-main
+- language: en
+  script: Latn
+  content: IEC 60909-4 TR2 Short-circuit current calculation in three-phase a.c. systems
+    - Examples for the calculation of short cicuit currents
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-60909-4-tr2-short-circuit-current-calculation-in-three-phase-a-c-systems-examples-for-the-calculation-of-short-cicuit-currents
+docidentifier:
+- content: IEC TR 60909-4:2000
+  type: BSI
+  primary: true
+docnumber: '60909'
+date:
+- type: published
+  from: '2000-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: IEC TR 60909-4

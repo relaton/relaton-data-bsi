@@ -1,0 +1,66 @@
+---
+id: IEC624552007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IEC 62455:2007 Internet protocol (IP) and transport stream (TS) based service
+    access
+  type: title-main
+- language: en
+  script: Latn
+  content: IEC 62455:2007 Internet protocol (IP) and transport stream (TS) based service
+    access
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-62455-2007-internet-protocol-ip-and-transport-stream-ts-based-service-access
+docidentifier:
+- content: IEC 62455:2007
+  type: BSI
+  primary: true
+docnumber: '62455'
+date:
+- type: published
+  from: '2007-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC 62455

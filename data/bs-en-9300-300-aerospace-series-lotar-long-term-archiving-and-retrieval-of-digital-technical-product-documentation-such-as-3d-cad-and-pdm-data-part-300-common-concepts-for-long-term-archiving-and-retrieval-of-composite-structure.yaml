@@ -1,0 +1,89 @@
+---
+id: 2630557123DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 9300-300 Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR
+  type: title-main
+- language: en
+  script: Latn
+  content: 'LOng Term Archiving and Retrieval of digital technical product documentation
+    such as 3D, CAD and PDM data -- Part 300: Common concepts for Long term archiving
+    and retrieval of Composite Structure'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 9300-300 Aerospace series - LOTAR - LOng Term Archiving and Retrieval
+    of digital technical product documentation such as 3D, CAD and PDM data - Part
+    300: Common concepts for Long term archiving and retrieval of Composite Structure'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-9300-300-aerospace-series-lotar-long-term-archiving-and-retrieval-of-digital-technical-product-documentation-such-as-3d-cad-and-pdm-data-part-300-common-concepts-for-long-term-archiving-and-retrieval-of-composite-structure
+docidentifier:
+- content: 26/30557123 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      content: 26/30557123 DC

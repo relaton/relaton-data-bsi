@@ -1,0 +1,67 @@
+---
+id: SAEAMS4298B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Alclad Sheet 3.8Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.0Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.30Mn -- 0.60Zn (Alclad 2056-T3) Solution Heat Treated And Cold Worked
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Alclad Sheet 3.8Cu - 1.0Mg - 0.30Mn - 0.60Zn (Alclad 2056-T3)
+    Solution Heat Treated And Cold Worked
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-alclad-sheet-3-8cu-1-0mg-0-30mn-0-60zn-alclad-2056-t3-solution-heat-treated-and-cold-worked
+docidentifier:
+- content: SAE AMS 4298B:2024
+  type: BSI
+  primary: true
+docnumber: '4298'
+date:
+- type: published
+  from: '2024-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4298B

@@ -1,0 +1,60 @@
+---
+id: ISO43092004AMD12008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4309 : 2004 Cranes. Wire ropes. Care, maintenance, installation, examination
+    and discard'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO4309 : 2004 Cranes. Wire ropes. Care, maintenance, installation, examination
+    and discard'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4309-2004-cranes-wire-ropes-care-maintenance-installation-examination-and-discard
+docidentifier:
+- content: ISO 4309:2004/AMD 1:2008
+  type: BSI
+  primary: true
+docnumber: '4309'
+date:
+- type: published
+  from: '2008-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.30
+    text: Accessories for lifting equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2004/AMD 1
+      content: ISO 4309

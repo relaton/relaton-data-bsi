@@ -1,0 +1,60 @@
+---
+id: ISOTS133532002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Diesel fuel and petrol filters for internal combustion engines. Initialefficiency
+    by particle counting
+  type: title-main
+- language: en
+  script: Latn
+  content: Diesel fuel and petrol filters for internal combustion engines. Initialefficiency
+    by particle counting
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/diesel-fuel-and-petrol-filters-for-internal-combustion-engines-initialefficiency-by-particle-counting
+docidentifier:
+- content: ISO/TS 13353:2002
+  type: BSI
+  primary: true
+docnumber: '13353'
+date:
+- type: published
+  from: '2002-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO/TS 13353

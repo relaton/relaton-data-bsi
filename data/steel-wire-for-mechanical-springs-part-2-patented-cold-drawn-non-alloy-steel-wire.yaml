@@ -1,0 +1,63 @@
+---
+id: ISO845822026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel wire for mechanical springs
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 2: Patented cold-drawn non-alloy steel wire"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Steel wire for mechanical springs — - Part 2: Patented cold-drawn non-alloy
+    steel wire'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-wire-for-mechanical-springs-part-2-patented-cold-drawn-non-alloy-steel-wire
+docidentifier:
+- content: ISO 8458-2:2026
+  type: BSI
+  primary: true
+docnumber: '8458'
+date:
+- type: published
+  from: '2026-01-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.25
+    text: Spring steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 8458-2

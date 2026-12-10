@@ -1,0 +1,60 @@
+---
+id: SAEJ3178_2020052020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Adhesives, Sealants, And Heat Transfer Materials In Battery Systems: A
+    Primer On Materials, Applications, And End-Use Performance Requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Adhesives, Sealants, And Heat Transfer Materials In Battery Systems: A
+    Primer On Materials, Applications, And End-Use Performance Requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/adhesives-sealants-and-heat-transfer-materials-in-battery-systems-a-primer-on-materials-applications-and-end-use-performance-requirements
+docidentifier:
+- content: SAE J3178_202005:2020
+  type: BSI
+  primary: true
+docnumber: '3178'
+date:
+- type: published
+  from: '2020-05-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.01
+    text: Galvanic cells and batteries in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J3178_202005

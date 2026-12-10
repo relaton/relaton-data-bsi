@@ -1,0 +1,59 @@
+---
+id: ASTMD683517
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Classification System for Thermoplastic Elastomer-Ether-Ester
+    Molding and Extrusion Materials (TEEE)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Classification System for Thermoplastic Elastomer-Ether-Ester
+    Molding and Extrusion Materials (TEEE)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-classification-system-for-thermoplastic-elastomer-ether-ester-molding-and-extrusion-materials-teee
+docidentifier:
+- content: ASTM D6835 - 17
+  type: BSI
+  primary: true
+docnumber: '6835'
+date:
+- type: published
+  from: '2017-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+  - project_number:
+      content: ASTM D6835 - 17

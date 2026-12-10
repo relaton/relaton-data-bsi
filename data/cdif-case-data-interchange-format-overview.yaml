@@ -1,0 +1,63 @@
+---
+id: SAEEIAIS1062016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cdif
+  type: title-intro
+- language: en
+  script: Latn
+  content: Case Data Interchange Format
+  type: title-main
+- language: en
+  script: Latn
+  content: Overview
+  type: title-part
+- language: en
+  script: Latn
+  content: Cdif - Case Data Interchange Format - Overview
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cdif-case-data-interchange-format-overview
+docidentifier:
+- content: SAE EIAIS106:2016
+  type: BSI
+  primary: true
+docnumber: '106'
+date:
+- type: published
+  from: '2016-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE EIAIS106

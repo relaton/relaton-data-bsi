@@ -1,0 +1,82 @@
+---
+id: PDIECTR61000182019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-intro
+- language: en
+  script: Latn
+  content: General. Phase angles of harmonic current emissions and voltages in the
+    public supply networks. Future expectations
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility - General. Phase angles of harmonic current
+    emissions and voltages in the public supply networks. Future expectations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electromagnetic-compatibility-general-phase-angles-of-harmonic-current-emissions-and-voltages-in-the-public-supply-networks-future-expectations
+docidentifier:
+- content: PD IEC TR 61000-1-8:2019
+  type: BSI
+  primary: true
+docnumber: '61000'
+date:
+- type: published
+  from: '2019-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: PD IEC TR 61000-1-8

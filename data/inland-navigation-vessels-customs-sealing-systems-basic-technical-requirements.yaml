@@ -1,0 +1,60 @@
+---
+id: ISO62051988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Inland navigation vessels. Customs sealing systems. Basic technical requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Inland navigation vessels. Customs sealing systems. Basic technical requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/inland-navigation-vessels-customs-sealing-systems-basic-technical-requirements
+docidentifier:
+- content: ISO 6205:1988
+  type: BSI
+  primary: true
+docnumber: '6205'
+date:
+- type: published
+  from: '1988-03-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '47.060'
+    text: Inland navigation vessels
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: ISO 6205

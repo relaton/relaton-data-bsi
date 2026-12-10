@@ -1,0 +1,64 @@
+---
+id: ISO1751212008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Avoidance test for determining the quality of soils and effects
+    of chemicals on behaviour
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test with earthworms (Eisenia fetida and Eisenia andrei)
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Avoidance test for determining the quality of soils and effects
+    of chemicals on behaviour - Test with earthworms (Eisenia fetida and Eisenia andrei)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-avoidance-test-for-determining-the-quality-of-soils-and-effects-of-chemicals-on-behaviour-test-with-earthworms-eisenia-fetida-and-eisenia-andrei
+docidentifier:
+- content: ISO 17512-1:2008
+  type: BSI
+  primary: true
+docnumber: '17512'
+date:
+- type: published
+  from: '2008-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.30
+    text: Biological properties of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 17512-1

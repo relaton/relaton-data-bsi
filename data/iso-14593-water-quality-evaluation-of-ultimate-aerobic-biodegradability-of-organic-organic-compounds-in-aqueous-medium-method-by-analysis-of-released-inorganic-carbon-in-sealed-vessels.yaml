@@ -1,0 +1,69 @@
+---
+id: ISO145931999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14593 Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation of ultimate aerobic biodegradability of organic organic compounds
+    in aqueous medium
+  type: title-main
+- language: en
+  script: Latn
+  content: Method by analysis of released inorganic carbon in sealed vessels
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 14593 Water quality - Evaluation of ultimate aerobic biodegradability
+    of organic organic compounds in aqueous medium - Method by analysis of released
+    inorganic carbon in sealed vessels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14593-water-quality-evaluation-of-ultimate-aerobic-biodegradability-of-organic-organic-compounds-in-aqueous-medium-method-by-analysis-of-released-inorganic-carbon-in-sealed-vessels
+docidentifier:
+- content: ISO 14593:1999
+  type: BSI
+  primary: true
+docnumber: '14593'
+date:
+- type: published
+  from: '1999-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 14593

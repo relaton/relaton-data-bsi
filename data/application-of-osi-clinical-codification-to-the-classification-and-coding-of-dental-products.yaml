@@ -1,0 +1,60 @@
+---
+id: ISOTR153002001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application of OSI clinical codification to the classification and coding
+    of dental products
+  type: title-main
+- language: en
+  script: Latn
+  content: Application of OSI clinical codification to the classification and coding
+    of dental products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/application-of-osi-clinical-codification-to-the-classification-and-coding-of-dental-products
+docidentifier:
+- content: ISO/TR 15300:2001
+  type: BSI
+  primary: true
+docnumber: '15300'
+date:
+- type: published
+  from: '2001-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.01
+    text: Dentistry in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO/TR 15300

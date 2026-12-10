@@ -1,0 +1,58 @@
+---
+id: IECTR627122011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Professional tape-less camera recorder
+  type: title-main
+- language: en
+  script: Latn
+  content: Professional tape-less camera recorder
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/professional-tape-less-camera-recorder
+docidentifier:
+- content: IEC TR 62712:2011
+  type: BSI
+  primary: true
+docnumber: '62712'
+date:
+- type: published
+  from: '2011-10-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: IEC TR 62712

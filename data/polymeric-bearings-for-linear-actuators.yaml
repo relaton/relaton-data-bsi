@@ -1,0 +1,60 @@
+---
+id: SAEARP72042023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Polymeric Bearings For Linear Actuators
+  type: title-main
+- language: en
+  script: Latn
+  content: Polymeric Bearings For Linear Actuators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/polymeric-bearings-for-linear-actuators
+docidentifier:
+- content: SAE ARP 7204:2023
+  type: BSI
+  primary: true
+docnumber: '7204'
+date:
+- type: published
+  from: '2023-06-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE ARP 7204

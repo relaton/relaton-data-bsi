@@ -1,0 +1,63 @@
+---
+id: ASTMD830519
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for The Determination of Total Aromatic Hydrocarbons
+    and Total Polynuclear Aromatic Hydrocarbons in Aviation Turbine Fuels and other
+    Kerosene Range Fuels by Supercritical Fluid Chromatography
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for The Determination of Total Aromatic Hydrocarbons
+    and Total Polynuclear Aromatic Hydrocarbons in Aviation Turbine Fuels and other
+    Kerosene Range Fuels by Supercritical Fluid Chromatography
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-the-determination-of-total-aromatic-hydrocarbons-and-total-polynuclear-aromatic-hydrocarbons-in-aviation-turbine-fuels-and-other-kerosene-range-fuels-by-supercritical-fluid-chromatography
+docidentifier:
+- content: ASTM D8305 - 19
+  type: BSI
+  primary: true
+docnumber: '8305'
+date:
+- type: published
+  from: '2019-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      content: ASTM D8305 - 19

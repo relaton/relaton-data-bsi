@@ -1,0 +1,62 @@
+---
+id: IEC609032014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Live working. Electrical insulating gloves
+  type: title-main
+- language: en
+  script: Latn
+  content: Live working. Electrical insulating gloves
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/live-working-electrical-insulating-gloves
+docidentifier:
+- content: IEC 60903:2014
+  type: BSI
+  primary: true
+docnumber: '60903'
+date:
+- type: published
+  from: '2014-07-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock. Live working
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  - code: 29.260.99
+    text: Other electrical equipment for working in special conditions
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: IEC 60903

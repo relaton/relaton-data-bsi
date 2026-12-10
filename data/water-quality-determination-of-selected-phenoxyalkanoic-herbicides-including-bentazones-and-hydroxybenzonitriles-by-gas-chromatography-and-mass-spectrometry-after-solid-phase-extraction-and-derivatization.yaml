@@ -1,0 +1,78 @@
+---
+id: BSENISO159132003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Determination of selected phenoxyalkanoic herbicides, including
+    bentazones and hydroxybenzonitriles by gas chromatography and mass spectrometry
+    after solid phase extraction and derivatization
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Determination of selected phenoxyalkanoic herbicides, including
+    bentazones and hydroxybenzonitriles by gas chromatography and mass spectrometry
+    after solid phase extraction and derivatization
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-selected-phenoxyalkanoic-herbicides-including-bentazones-and-hydroxybenzonitriles-by-gas-chromatography-and-mass-spectrometry-after-solid-phase-extraction-and-derivatization
+docidentifier:
+- content: BS EN ISO 15913:2003
+  type: BSI
+  primary: true
+docnumber: '15913'
+date:
+- type: published
+  from: '2000-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN ISO 15913

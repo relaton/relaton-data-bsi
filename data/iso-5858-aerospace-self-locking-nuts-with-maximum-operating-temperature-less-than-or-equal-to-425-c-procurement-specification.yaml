@@ -1,0 +1,68 @@
+---
+id: ISO58581999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 5858 Aerospace
+  type: title-intro
+- language: en
+  script: Latn
+  content: Self-locking nuts with maximum operating temperature less than or equal
+    to 425°C
+  type: title-main
+- language: en
+  script: Latn
+  content: Procurement specification
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 5858 Aerospace - Self-locking nuts with maximum operating temperature
+    less than or equal to 425°C - Procurement specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-5858-aerospace-self-locking-nuts-with-maximum-operating-temperature-less-than-or-equal-to-425-c-procurement-specification
+docidentifier:
+- content: ISO 5858:1999
+  type: BSI
+  primary: true
+docnumber: '5858'
+date:
+- type: published
+  from: '1999-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 5858

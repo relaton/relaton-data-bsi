@@ -1,0 +1,80 @@
+---
+id: BS329731982
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Post insulators of ceramic material or glass for nominal voltages greater
+    than 1000 V
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide to insulator practice
+  type: title-main
+- language: en
+  script: Latn
+  content: Post insulators of ceramic material or glass for nominal voltages greater
+    than 1000 V - Guide to insulator practice
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/post-insulators-of-ceramic-material-or-glass-for-nominal-voltages-greater-than-1000-v-guide-to-insulator-practice
+docidentifier:
+- content: BS 3297-3:1982
+  type: BSI
+  primary: true
+docnumber: '3297'
+date:
+- type: published
+  from: '1982-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1982'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  structuredidentifier:
+  - project_number:
+      origyr: '1982'
+      content: BS 3297-3

@@ -1,0 +1,78 @@
+---
+id: BS348221991
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of test for desiccants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of moisture content
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of test for desiccants - Determination of moisture content
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-test-for-desiccants-determination-of-moisture-content
+docidentifier:
+- content: BS 3482-2:1991
+  type: BSI
+  primary: true
+docnumber: '3482'
+date:
+- type: published
+  from: '1991-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.99
+    text: Other products of the chemical industry
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: BS 3482-2

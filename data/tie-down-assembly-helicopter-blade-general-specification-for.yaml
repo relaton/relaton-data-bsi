@@ -1,0 +1,58 @@
+---
+id: SAEAS850752017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tie Down Assembly, Helicopter Blade, General Specification For
+  type: title-main
+- language: en
+  script: Latn
+  content: Tie Down Assembly, Helicopter Blade, General Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tie-down-assembly-helicopter-blade-general-specification-for
+docidentifier:
+- content: SAE AS 85075:2017
+  type: BSI
+  primary: true
+docnumber: '85075'
+date:
+- type: published
+  from: '2000-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.120'
+    text: Cargo equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS 85075

@@ -1,0 +1,63 @@
+---
+id: ISOIEC1651222008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC16512-2 : 2008 Information technology – Relayed multicast protocol:'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Specification for simplex group applications'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC16512-2 : 2008 Information technology – Relayed multicast protocol:
+    - Part 2: Specification for simplex group applications'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec16512-2-2008-information-technology-relayed-multicast-protocol-part-2-specification-for-simplex-group-applications
+docidentifier:
+- content: ISO/IEC 16512-2:2008
+  type: BSI
+  primary: true
+docnumber: '16512'
+date:
+- type: published
+  from: '2008-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/IEC 16512-2

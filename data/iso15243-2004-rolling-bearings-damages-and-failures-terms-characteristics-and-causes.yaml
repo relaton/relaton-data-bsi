@@ -1,0 +1,67 @@
+---
+id: ISO152432004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15243 : 2004 Rolling bearings'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Damages and failures
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms, characteristics and causes
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15243 : 2004 Rolling bearings - Damages and failures - Terms, characteristics
+    and causes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15243-2004-rolling-bearings-damages-and-failures-terms-characteristics-and-causes
+docidentifier:
+- content: ISO 15243:2004
+  type: BSI
+  primary: true
+docnumber: '15243'
+date:
+- type: published
+  from: '2004-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 15243

@@ -1,0 +1,60 @@
+---
+id: ISO134782007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13478 : 2007 Thermoplastics pipes for the conveyance of fluids. Determination
+    of resistance to rapid crack propagation (RCP). Full-scale test (FST)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO13478 : 2007 Thermoplastics pipes for the conveyance of fluids. Determination
+    of resistance to rapid crack propagation (RCP). Full-scale test (FST)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13478-2007-thermoplastics-pipes-for-the-conveyance-of-fluids-determination-of-resistance-to-rapid-crack-propagation-rcp-full-scale-test-fst
+docidentifier:
+- content: ISO 13478:2007
+  type: BSI
+  primary: true
+docnumber: '13478'
+date:
+- type: published
+  from: '2007-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 13478

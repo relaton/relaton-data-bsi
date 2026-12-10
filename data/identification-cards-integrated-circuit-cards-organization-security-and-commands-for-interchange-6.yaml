@@ -1,0 +1,63 @@
+---
+id: ISOIEC781642020Amd12023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification cards. Integrated circuit cards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Organization, security and commands for interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification cards. Integrated circuit cards - Organization, security
+    and commands for interchange
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/identification-cards-integrated-circuit-cards-organization-security-and-commands-for-interchange-6
+docidentifier:
+- content: ISO/IEC 7816-4:2020/Amd 1:2023
+  type: BSI
+  primary: true
+docnumber: '7816'
+date:
+- type: published
+  from: '2023-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: 2020/Amd. 1
+      content: ISO/IEC 7816-4

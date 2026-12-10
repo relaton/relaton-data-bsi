@@ -1,0 +1,69 @@
+---
+id: IEC60749262003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC60749-26 : 2003 semiconductor devices'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 26: Electostatic discharge (ESD) sensivity testing -- Human body
+    model (HBM)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC60749-26 : 2003 semiconductor devices - Mechanical and climatic test
+    methods - Part 26: Electostatic discharge (ESD) sensivity testing - Human body
+    model (HBM)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec60749-26-2003-semiconductor-devices-mechanical-and-climatic-test-methods-part-26-electostatic-discharge-esd-sensivity-testing-human-body-model-hbm
+docidentifier:
+- content: IEC 60749-26:2003
+  type: BSI
+  primary: true
+docnumber: '60749'
+date:
+- type: published
+  from: '2003-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: IEC 60749-26

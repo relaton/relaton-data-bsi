@@ -1,0 +1,64 @@
+---
+id: ISO1571212005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building acoustics. Estimation of acoustic performance of buildings from
+    the performance of elelments.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Airbourne sound insulation between rooms
+  type: title-main
+- language: en
+  script: Latn
+  content: Building acoustics. Estimation of acoustic performance of buildings from
+    the performance of elelments. - Airbourne sound insulation between rooms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-acoustics-estimation-of-acoustic-performance-of-buildings-from-the-performance-of-elelments-airbourne-sound-insulation-between-rooms
+docidentifier:
+- content: ISO 15712-1:2005
+  type: BSI
+  primary: true
+docnumber: '15712'
+date:
+- type: published
+  from: '2005-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.120.20
+    text: Acoustics in building. Sound insulation
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 15712-1

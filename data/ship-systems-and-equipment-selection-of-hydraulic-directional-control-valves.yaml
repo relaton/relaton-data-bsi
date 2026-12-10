@@ -1,0 +1,65 @@
+---
+id: SAEJ1783_2013052013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ship Systems And Equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Selection Of Hydraulic Directional Control Valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Ship Systems And Equipment - Selection Of Hydraulic Directional Control
+    Valves
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ship-systems-and-equipment-selection-of-hydraulic-directional-control-valves
+docidentifier:
+- content: SAE J1783_201305:2013
+  type: BSI
+  primary: true
+docnumber: '1783'
+date:
+- type: published
+  from: '1993-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.50
+    text: Control components
+  - code: 47.020.05
+    text: Materials and components for shipbuilding
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE J1783_201305

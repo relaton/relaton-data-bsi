@@ -1,0 +1,62 @@
+---
+id: SAEMA3423A2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut, Plain Hex
+  type: title-intro
+- language: en
+  script: Latn
+  content: Drld, Uns S66286, Silver Plate, Mj Thread, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut, Plain Hex - Drld, Uns S66286, Silver Plate, Mj Thread, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-plain-hex-drld-uns-s66286-silver-plate-mj-thread-metric
+docidentifier:
+- content: SAE MA 3423A:2015
+  type: BSI
+  primary: true
+docnumber: '3423'
+date:
+- type: published
+  from: '1966-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1966'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 3423A

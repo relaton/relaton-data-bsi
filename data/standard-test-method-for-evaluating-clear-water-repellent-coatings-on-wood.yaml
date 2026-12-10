@@ -1,0 +1,59 @@
+---
+id: ASTMD5401032014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluating Clear Water Repellent Coatings on Wood
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluating Clear Water Repellent Coatings on Wood
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-evaluating-clear-water-repellent-coatings-on-wood
+docidentifier:
+- content: ASTM D5401 - 03(2014)
+  type: BSI
+  primary: true
+docnumber: '5401'
+date:
+- type: published
+  from: '2014-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.50
+    text: Wood-protecting chemicals
+  - code: '79.040'
+    text: Wood, sawlogs and sawn timber
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5401 - 03(2014)

@@ -1,0 +1,67 @@
+---
+id: ISO2461012006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO24610-1 : 2006 Language resources management'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Feature structures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1 : Feature structure representation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO24610-1 : 2006 Language resources management - Feature structures -
+    Part 1 : Feature structure representation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso24610-1-2006-language-resources-management-feature-structures-part-1-feature-structure-representation
+docidentifier:
+- content: ISO 24610-1:2006
+  type: BSI
+  primary: true
+docnumber: '24610'
+date:
+- type: published
+  from: '2006-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 24610-1

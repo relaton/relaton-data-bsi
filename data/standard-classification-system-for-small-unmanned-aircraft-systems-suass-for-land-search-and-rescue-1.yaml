@@ -1,0 +1,59 @@
+---
+id: ASTMF3262172025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Classification System for Small Unmanned Aircraft Systems (sUASs)
+    for Land Search and Rescue
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Classification System for Small Unmanned Aircraft Systems (sUASs)
+    for Land Search and Rescue
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-classification-system-for-small-unmanned-aircraft-systems-suass-for-land-search-and-rescue-1
+docidentifier:
+- content: ASTM F3262 - 17(2025)
+  type: BSI
+  primary: true
+docnumber: '3262'
+date:
+- type: published
+  from: '2025-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3262 - 17(2025)

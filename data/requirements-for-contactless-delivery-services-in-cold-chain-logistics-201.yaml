@@ -1,0 +1,60 @@
+---
+id: ISO315112024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements for contactless delivery services in cold chain logistics
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for contactless delivery services in cold chain logistics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/requirements-for-contactless-delivery-services-in-cold-chain-logistics-201
+docidentifier:
+- content: ISO 31511:2024
+  type: BSI
+  primary: true
+docnumber: '31511'
+date:
+- type: published
+  from: '2024-11-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.10
+    text: Purchasing. Procurement. Logistics
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 31511

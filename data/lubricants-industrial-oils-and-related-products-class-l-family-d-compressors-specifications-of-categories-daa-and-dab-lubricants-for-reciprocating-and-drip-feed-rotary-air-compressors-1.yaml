@@ -1,0 +1,65 @@
+---
+id: ISO652112019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (Class L). Family D (compressors)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications of categories DAA and DAB (lubricants for reciprocating
+    and drip feed rotary air compressors)
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (Class L). Family D (compressors)
+    - Specifications of categories DAA and DAB (lubricants for reciprocating and drip
+    feed rotary air compressors)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lubricants-industrial-oils-and-related-products-class-l-family-d-compressors-specifications-of-categories-daa-and-dab-lubricants-for-reciprocating-and-drip-feed-rotary-air-compressors-1
+docidentifier:
+- content: ISO 6521-1:2019
+  type: BSI
+  primary: true
+docnumber: '6521'
+date:
+- type: published
+  from: '2019-05-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 6521-1

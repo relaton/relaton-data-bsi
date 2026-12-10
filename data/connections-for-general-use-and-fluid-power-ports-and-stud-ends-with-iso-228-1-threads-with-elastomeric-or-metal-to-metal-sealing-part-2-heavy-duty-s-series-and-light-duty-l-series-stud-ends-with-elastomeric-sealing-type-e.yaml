@@ -1,0 +1,67 @@
+---
+id: ISO117922022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connections for general use and fluid power. Ports and stud ends with ISO
+    228-1 threads with elastomeric or metal-to-metal sealing.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Heavy-duty (S series) and light-duty (L series) stud ends with
+    elastomeric sealing (type E)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connections for general use and fluid power. Ports and stud ends with
+    ISO 228-1 threads with elastomeric or metal-to-metal sealing. - Part 2: Heavy-duty
+    (S series) and light-duty (L series) stud ends with elastomeric sealing (type
+    E)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connections-for-general-use-and-fluid-power-ports-and-stud-ends-with-iso-228-1-threads-with-elastomeric-or-metal-to-metal-sealing-part-2-heavy-duty-s-series-and-light-duty-l-series-stud-ends-with-elastomeric-sealing-type-e
+docidentifier:
+- content: ISO 1179-2:2022
+  type: BSI
+  primary: true
+docnumber: '1179'
+date:
+- type: published
+  from: '2022-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 1179-2

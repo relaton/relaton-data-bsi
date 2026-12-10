@@ -1,0 +1,62 @@
+---
+id: SAEAS1414A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Propeller Shaft End
+  type: title-intro
+- language: en
+  script: Latn
+  content: Flanged 5.125(130.175) Bolt Circle
+  type: title-main
+- language: en
+  script: Latn
+  content: Propeller Shaft End - Flanged 5.125(130.175) Bolt Circle
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/propeller-shaft-end-flanged-5-125130-175-bolt-circle
+docidentifier:
+- content: SAE AS 1414A:2018
+  type: BSI
+  primary: true
+docnumber: '1414'
+date:
+- type: published
+  from: '2018-05-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 1414A

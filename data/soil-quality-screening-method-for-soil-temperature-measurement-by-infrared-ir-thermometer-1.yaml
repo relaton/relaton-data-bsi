@@ -1,0 +1,60 @@
+---
+id: ISO183862025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Screening method for soil temperature. Measurement by infrared
+    (IR) thermometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Screening method for soil temperature. Measurement by infrared
+    (IR) thermometer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-screening-method-for-soil-temperature-measurement-by-infrared-ir-thermometer-1
+docidentifier:
+- content: ISO 18386:2025
+  type: BSI
+  primary: true
+docnumber: '18386'
+date:
+- type: published
+  from: '2025-06-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.05
+    text: Examination of soils in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 18386

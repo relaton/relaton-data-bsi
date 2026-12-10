@@ -1,0 +1,59 @@
+---
+id: ASTMB223082018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Modulus of Elasticity of Thermostat Metals (Cantilever
+    Beam Method)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Modulus of Elasticity of Thermostat Metals (Cantilever
+    Beam Method)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-modulus-of-elasticity-of-thermostat-metals-cantilever-beam-method
+docidentifier:
+- content: ASTM B223 - 08(2018)
+  type: BSI
+  primary: true
+docnumber: '223'
+date:
+- type: published
+  from: '2018-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.01
+    text: Non-ferrous metals in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM B223 - 08(2018)

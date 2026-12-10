@@ -1,0 +1,65 @@
+---
+id: IEC600923532024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations in ships
+  type: title-intro
+- language: en
+  script: Latn
+  content: Power cables for rated voltages 1 kV and 3 kV
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations in ships - Power cables for rated voltages 1 kV
+    and 3 kV
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-installations-in-ships-power-cables-for-rated-voltages-1-kv-and-3-kv-2
+docidentifier:
+- content: IEC 60092-353:2024
+  type: BSI
+  primary: true
+docnumber: '60092'
+date:
+- type: published
+  from: '2024-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.47
+    text: Shipbuilding and marine structures (Vocabularies)
+  - code: 47.020.60
+    text: Electrical equipment of ships and of marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: IEC 60092-353

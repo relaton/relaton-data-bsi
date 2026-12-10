@@ -1,0 +1,63 @@
+---
+id: ISO2008812016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of the resistance to cryogenic spillage of insulation materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Liquid phase
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the resistance to cryogenic spillage of insulation materials
+    - Liquid phase
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-the-resistance-to-cryogenic-spillage-of-insulation-materials-liquid-phase
+docidentifier:
+- content: ISO 20088-1:2016
+  type: BSI
+  primary: true
+docnumber: '20088'
+date:
+- type: published
+  from: '2016-09-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 20088-1

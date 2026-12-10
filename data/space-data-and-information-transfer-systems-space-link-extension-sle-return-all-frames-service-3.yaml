@@ -1,0 +1,60 @@
+---
+id: ISO226692013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space data and information transfer systems. Space link extension (SLE).
+    Return-all-frames service
+  type: title-main
+- language: en
+  script: Latn
+  content: Space data and information transfer systems. Space link extension (SLE).
+    Return-all-frames service
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-data-and-information-transfer-systems-space-link-extension-sle-return-all-frames-service-3
+docidentifier:
+- content: ISO 22669:2013
+  type: BSI
+  primary: true
+docnumber: '22669'
+date:
+- type: published
+  from: '2013-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 22669

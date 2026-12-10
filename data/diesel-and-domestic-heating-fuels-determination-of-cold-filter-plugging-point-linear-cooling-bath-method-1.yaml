@@ -1,0 +1,76 @@
+---
+id: BSEN163292022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Diesel and domestic heating fuels. Determination of cold filter plugging
+    point. Linear cooling bath method
+  type: title-main
+- language: en
+  script: Latn
+  content: Diesel and domestic heating fuels. Determination of cold filter plugging
+    point. Linear cooling bath method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/diesel-and-domestic-heating-fuels-determination-of-cold-filter-plugging-point-linear-cooling-bath-method-1
+docidentifier:
+- content: BS EN 16329:2022
+  type: BSI
+  primary: true
+docnumber: '16329'
+date:
+- type: published
+  from: '2022-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: BS EN 16329

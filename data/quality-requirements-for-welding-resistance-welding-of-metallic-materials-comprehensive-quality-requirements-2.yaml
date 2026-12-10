@@ -1,0 +1,63 @@
+---
+id: ISO1455412013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quality requirements for welding. Resistance welding of metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Comprehensive quality requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality requirements for welding. Resistance welding of metallic materials
+    - Comprehensive quality requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/quality-requirements-for-welding-resistance-welding-of-metallic-materials-comprehensive-quality-requirements-2
+docidentifier:
+- content: ISO 14554-1:2013
+  type: BSI
+  primary: true
+docnumber: '14554'
+date:
+- type: published
+  from: '2013-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 14554-1

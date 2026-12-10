@@ -1,0 +1,63 @@
+---
+id: ISO154842008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15484 : 2008 Road vehicles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Brake lining friction materials. Product definition and quality assurance
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15484 : 2008 Road vehicles - Brake lining friction materials. Product
+    definition and quality assurance'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15484-2008-road-vehicles-brake-lining-friction-materials-product-definition-and-quality-assurance
+docidentifier:
+- content: ISO 15484:2008
+  type: BSI
+  primary: true
+docnumber: '15484'
+date:
+- type: published
+  from: '2008-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 15484

@@ -1,0 +1,61 @@
+---
+id: ASTME1008032009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Installation, Inspection, and Maintenance of Valve-body
+    Pressure-relief Methods for Geothermal and Other High-Temperature Liquid Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Installation, Inspection, and Maintenance of Valve-body
+    Pressure-relief Methods for Geothermal and Other High-Temperature Liquid Applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-installation-inspection-and-maintenance-of-valve-body-pressure-relief-methods-for-geothermal-and-other-high-temperature-liquid-applications
+docidentifier:
+- content: ASTM E1008 - 03(2009)
+  type: BSI
+  primary: true
+docnumber: '1008'
+date:
+- type: published
+  from: '2009-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: 23.060.40
+    text: Pressure regulators
+  structuredidentifier:
+  - project_number:
+      content: ASTM E1008 - 03(2009)

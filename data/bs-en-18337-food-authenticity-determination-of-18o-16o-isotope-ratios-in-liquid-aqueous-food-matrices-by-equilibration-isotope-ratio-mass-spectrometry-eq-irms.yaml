@@ -1,0 +1,84 @@
+---
+id: 2630554396DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 18337 Food authenticity
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of 18O/16O isotope ratios in liquid aqueous food matrices
+    by Equilibration
+  type: title-main
+- language: en
+  script: Latn
+  content: Isotope Ratio Mass Spectrometry (Eq-IRMS)
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN 18337 Food authenticity - Determination of 18O/16O isotope ratios
+    in liquid aqueous food matrices by Equilibration - Isotope Ratio Mass Spectrometry
+    (Eq-IRMS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-18337-food-authenticity-determination-of-18o-16o-isotope-ratios-in-liquid-aqueous-food-matrices-by-equilibration-isotope-ratio-mass-spectrometry-eq-irms
+docidentifier:
+- content: 26/30554396 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  structuredidentifier:
+  - project_number:
+      content: 26/30554396 DC

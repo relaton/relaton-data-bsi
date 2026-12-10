@@ -1,0 +1,64 @@
+---
+id: SAEAS91101D2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Machine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Double Hexagon Extended Washer Head, Close Tolerance Shank, Uns S66286,
+    130 Ksi Min, .1900-32 Unjf-3A
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Machine - Double Hexagon Extended Washer Head, Close Tolerance Shank,
+    Uns S66286, 130 Ksi Min, .1900-32 Unjf-3A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-machine-double-hexagon-extended-washer-head-close-tolerance-shank-uns-s66286-130-ksi-min-1900-32-unjf-3a
+docidentifier:
+- content: SAE AS 91101D:2022
+  type: BSI
+  primary: true
+docnumber: '91101'
+date:
+- type: published
+  from: '2022-08-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 91101D

@@ -1,0 +1,78 @@
+---
+id: BSEN505532012A22020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications. Requirements for running capability in case of fire
+    on board of rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications. Requirements for running capability in case of fire
+    on board of rolling stock
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/railway-applications-requirements-for-running-capability-in-case-of-fire-on-board-of-rolling-stock
+docidentifier:
+- content: BS EN 50553:2012+A2:2020
+  type: BSI
+  primary: true
+docnumber: '50553'
+date:
+- type: published
+  from: '2020-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2012+A2
+      content: BS EN 50553

@@ -1,0 +1,58 @@
+---
+id: SAEJ28472_2023092023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication Between Plug-In Vehicles And Off-Board Dc Chargers
+  type: title-main
+- language: en
+  script: Latn
+  content: Communication Between Plug-In Vehicles And Off-Board Dc Chargers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/communication-between-plug-in-vehicles-and-off-board-dc-chargers
+docidentifier:
+- content: SAE J2847/2_202309:2023
+  type: BSI
+  primary: true
+docnumber: '2847'
+date:
+- type: published
+  from: '2011-10-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J2847/2_202309

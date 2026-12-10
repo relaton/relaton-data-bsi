@@ -1,0 +1,60 @@
+---
+id: ISO50002005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO5000 : 2005 Continuous hot-dip aluminium-silicon-coated cold-reduced
+    carbon steel sheet of commercial and drawing qualities'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO5000 : 2005 Continuous hot-dip aluminium-silicon-coated cold-reduced
+    carbon steel sheet of commercial and drawing qualities'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso5000-2005-continuous-hot-dip-aluminium-silicon-coated-cold-reduced-carbon-steel-sheet-of-commercial-and-drawing-qualities
+docidentifier:
+- content: ISO 5000:2005
+  type: BSI
+  primary: true
+docnumber: '5000'
+date:
+- type: published
+  from: '2005-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 5000

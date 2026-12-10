@@ -1,0 +1,84 @@
+---
+id: 2430451355DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 15118-21 Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle to grid communication interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 21: Common 2nd generation network layer and application layer requirements
+    conformance test plan'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN ISO 15118-21 Road vehicles — Vehicle to grid communication interface
+    - Part 21: Common 2nd generation network layer and application layer requirements
+    conformance test plan'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-15118-21-road-vehicles-vehicle-to-grid-communication-interface-part-21-common-2nd-generation-network-layer-and-application-layer-requirements-conformance-test-plan
+docidentifier:
+- content: 24/30451355 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      content: 24/30451355 DC

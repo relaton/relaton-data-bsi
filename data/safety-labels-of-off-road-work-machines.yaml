@@ -1,0 +1,60 @@
+---
+id: SAEJ115_2024012024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Labels Of Off-Road Work Machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Labels Of Off-Road Work Machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-labels-of-off-road-work-machines
+docidentifier:
+- content: SAE J115_202401:2024
+  type: BSI
+  primary: true
+docnumber: '115'
+date:
+- type: published
+  from: '2024-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J115_202401

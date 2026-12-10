@@ -1,0 +1,58 @@
+---
+id: ISO121491999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolted Bonnet Steel Globe Valves for General Purpose Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolted Bonnet Steel Globe Valves for General Purpose Applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolted-bonnet-steel-globe-valves-for-general-purpose-applications
+docidentifier:
+- content: ISO 12149:1999
+  type: BSI
+  primary: true
+docnumber: '12149'
+date:
+- type: published
+  from: '1999-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.060.10
+    text: Globe valves
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 12149

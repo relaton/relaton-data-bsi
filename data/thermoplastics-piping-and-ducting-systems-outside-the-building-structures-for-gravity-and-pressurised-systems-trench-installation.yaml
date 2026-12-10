@@ -1,0 +1,82 @@
+---
+id: PDCENTS10462021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermoplastics piping and ducting systems. Outside the building structures
+    for gravity and pressurised systems. Trench installation
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermoplastics piping and ducting systems. Outside the building structures
+    for gravity and pressurised systems. Trench installation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermoplastics-piping-and-ducting-systems-outside-the-building-structures-for-gravity-and-pressurised-systems-trench-installation
+docidentifier:
+- content: PD CEN/TS 1046:2021
+  type: BSI
+  primary: true
+docnumber: '1046'
+date:
+- type: published
+  from: '2021-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 23.040.05
+    text: Pipelines and its parts for external sewage systems
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  - code: '93.030'
+    text: External sewage systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD CEN/TS 1046

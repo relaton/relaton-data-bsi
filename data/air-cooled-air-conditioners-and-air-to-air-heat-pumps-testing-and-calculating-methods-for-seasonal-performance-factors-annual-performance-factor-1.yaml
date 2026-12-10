@@ -1,0 +1,66 @@
+---
+id: ISO1635832013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air-cooled air conditioners and air-to-air heat pumps. Testing and calculating
+    methods for seasonal performance factors
+  type: title-intro
+- language: en
+  script: Latn
+  content: Annual performance factor
+  type: title-main
+- language: en
+  script: Latn
+  content: Air-cooled air conditioners and air-to-air heat pumps. Testing and calculating
+    methods for seasonal performance factors - Annual performance factor
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/air-cooled-air-conditioners-and-air-to-air-heat-pumps-testing-and-calculating-methods-for-seasonal-performance-factors-annual-performance-factor-1
+docidentifier:
+- content: ISO 16358-3:2013
+  type: BSI
+  primary: true
+docnumber: '16358'
+date:
+- type: published
+  from: '2013-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  - code: '27.080'
+    text: Heat pumps
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 16358-3

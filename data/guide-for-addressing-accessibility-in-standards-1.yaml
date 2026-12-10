@@ -1,0 +1,62 @@
+---
+id: ISOIECGuide712014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for addressing accessibility in standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for addressing accessibility in standards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guide-for-addressing-accessibility-in-standards-1
+docidentifier:
+- content: ISO/IEC Guide 71:2014
+  type: BSI
+  primary: true
+docnumber: '71'
+date:
+- type: published
+  from: '2014-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  - code: 11.180.01
+    text: Aids for disabled and handicapped persons in general
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/IEC Guide 71

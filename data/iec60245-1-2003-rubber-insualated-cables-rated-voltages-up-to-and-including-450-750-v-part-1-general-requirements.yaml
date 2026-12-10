@@ -1,0 +1,66 @@
+---
+id: IEC6024512003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC60245-1 : 2003 Rubber insualated cables. Rated voltages up to and including
+    450/750 V'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1. General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC60245-1 : 2003 Rubber insualated cables. Rated voltages up to and including
+    450/750 V - Part 1. General requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec60245-1-2003-rubber-insualated-cables-rated-voltages-up-to-and-including-450-750-v-part-1-general-requirements
+docidentifier:
+- content: IEC 60245-1:2003
+  type: BSI
+  primary: true
+docnumber: '60245'
+date:
+- type: published
+  from: '2003-12-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: IEC 60245-1

@@ -1,0 +1,82 @@
+---
+id: DDIECPAS617553322007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic connector optical interfaces
+  type: title-intro
+- language: en
+  script: Latn
+  content: Optical interface. 8 degrees angled-PC end-face thermoset rectangular ferrule,
+    single mode fibres
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre optic connector optical interfaces - Optical interface. 8 degrees
+    angled-PC end-face thermoset rectangular ferrule, single mode fibres
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fibre-optic-connector-optical-interfaces-optical-interface-8-degrees-angled-pc-end-face-thermoset-rectangular-ferrule-single-mode-fibres
+docidentifier:
+- content: DD IEC PAS 61755-3-32:2007
+  type: BSI
+  primary: true
+docnumber: '61755'
+date:
+- type: published
+  from: '2007-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.040.30
+    text: Thermistors
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: DD IEC/PAS 61755-3-32

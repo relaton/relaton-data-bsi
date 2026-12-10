@@ -1,0 +1,84 @@
+---
+id: 2330483833DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 4128 Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Bolts, normal hexagonal head, coarse tolerance shank, short thread, in
+    heat resisting nickel base alloy, aluminium IVD coated
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Classification: 1 250 Mpa (at ambient temperature) / 425 °C'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 4128 Aerospace series - Bolts, normal hexagonal head, coarse tolerance
+    shank, short thread, in heat resisting nickel base alloy, aluminium IVD coated
+    - Classification: 1 250 Mpa (at ambient temperature) / 425 °C'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-4128-aerospace-series-bolts-normal-hexagonal-head-coarse-tolerance-shank-short-thread-in-heat-resisting-nickel-base-alloy-aluminium-ivd-coated-classification-1-250-mpa-at-ambient-temperature-425-c
+docidentifier:
+- content: 23/30483833 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      content: 23/30483833 DC

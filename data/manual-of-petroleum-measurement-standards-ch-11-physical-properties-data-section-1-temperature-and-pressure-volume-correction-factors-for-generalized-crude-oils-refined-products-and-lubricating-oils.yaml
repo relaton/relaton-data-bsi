@@ -1,0 +1,59 @@
+---
+id: APIMPMSCH1112004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manual of Petroleum Measurement Standards Ch. 11-Physical Properties Data
+    Section 1-Temperature and Pressure Volume Correction Factors for Generalized Crude
+    Oils, Refined Products, and Lubricating Oils
+  type: title-main
+- language: en
+  script: Latn
+  content: Manual of Petroleum Measurement Standards Ch. 11-Physical Properties Data
+    Section 1-Temperature and Pressure Volume Correction Factors for Generalized Crude
+    Oils, Refined Products, and Lubricating Oils
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/manual-of-petroleum-measurement-standards-ch-11-physical-properties-data-section-1-temperature-and-pressure-volume-correction-factors-for-generalized-crude-oils-refined-products-and-lubricating-oils
+docidentifier:
+- content: API MPMS CH.11.1:2004
+  type: BSI
+  primary: true
+docnumber: '11'
+date:
+- type: published
+  from: '2026-01-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: API MPMS CH.11.1

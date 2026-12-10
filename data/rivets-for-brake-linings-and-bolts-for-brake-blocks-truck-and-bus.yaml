@@ -1,0 +1,62 @@
+---
+id: SAEJ663_2013062013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rivets For Brake Linings And Bolts For Brake Blocks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Truck And Bus
+  type: title-main
+- language: en
+  script: Latn
+  content: Rivets For Brake Linings And Bolts For Brake Blocks - Truck And Bus
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rivets-for-brake-linings-and-bolts-for-brake-blocks-truck-and-bus
+docidentifier:
+- content: SAE J663_201306:2013
+  type: BSI
+  primary: true
+docnumber: '663'
+date:
+- type: published
+  from: '2013-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE J663_201306

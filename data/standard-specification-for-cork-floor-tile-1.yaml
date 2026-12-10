@@ -1,0 +1,57 @@
+---
+id: ASTMF300813E1
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Cork Floor Tile
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Cork Floor Tile
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-cork-floor-tile-1
+docidentifier:
+- content: ASTM F3008 - 13E1
+  type: BSI
+  primary: true
+docnumber: '3008'
+date:
+- type: published
+  from: '2016-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '79.100'
+    text: Cork and cork products
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3008 - 13E1

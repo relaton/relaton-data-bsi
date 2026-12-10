@@ -1,0 +1,58 @@
+---
+id: ISO299042013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire chemistry. Generation and measurement of aerosols
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire chemistry. Generation and measurement of aerosols
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-chemistry-generation-and-measurement-of-aerosols
+docidentifier:
+- content: ISO 29904:2013
+  type: BSI
+  primary: true
+docnumber: '29904'
+date:
+- type: published
+  from: '2013-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 29904

@@ -1,0 +1,67 @@
+---
+id: ISOTS2002252004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO20022-5 : 200 Financial services'
+  type: title-intro
+- language: en
+  script: Latn
+  content: UNIversal Financial Industry message scheme
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 5: ISO 20022 Reverse Engineering"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO20022-5 : 200 Financial services - UNIversal Financial Industry message
+    scheme - - Part 5: ISO 20022 Reverse Engineering'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso20022-5-200-financial-services-universal-financial-industry-message-scheme-part-5-iso-20022-reverse-engineering
+docidentifier:
+- content: ISO/TS 20022-5:2004
+  type: BSI
+  primary: true
+docnumber: '20022'
+date:
+- type: published
+  from: '2004-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/TS 20022-5

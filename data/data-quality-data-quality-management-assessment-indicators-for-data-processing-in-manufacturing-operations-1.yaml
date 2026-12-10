@@ -1,0 +1,64 @@
+---
+id: ISO8000662021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Data quality management: Assessment indicators for data processing in
+    manufacturing operations'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Data quality - Data quality management: Assessment indicators for data
+    processing in manufacturing operations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/data-quality-data-quality-management-assessment-indicators-for-data-processing-in-manufacturing-operations-1
+docidentifier:
+- content: ISO 8000-66:2021
+  type: BSI
+  primary: true
+docnumber: '8000'
+date:
+- type: published
+  from: '2021-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 8000-66

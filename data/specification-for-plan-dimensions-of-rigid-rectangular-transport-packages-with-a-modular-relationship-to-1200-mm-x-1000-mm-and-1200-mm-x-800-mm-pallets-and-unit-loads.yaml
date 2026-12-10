@@ -1,0 +1,78 @@
+---
+id: BS68371987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for plan dimensions of rigid rectangular transport packages
+    with a modular relationship to 1200 mm x 1000 mm and 1200 mm x 800 mm pallets
+    and unit loads
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for plan dimensions of rigid rectangular transport packages
+    with a modular relationship to 1200 mm x 1000 mm and 1200 mm x 800 mm pallets
+    and unit loads
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-plan-dimensions-of-rigid-rectangular-transport-packages-with-a-modular-relationship-to-1200-mm-x-1000-mm-and-1200-mm-x-800-mm-pallets-and-unit-loads
+docidentifier:
+- content: BS 6837:1987
+  type: BSI
+  primary: true
+docnumber: '6837'
+date:
+- type: published
+  from: '1987-05-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: BS 6837

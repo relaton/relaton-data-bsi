@@ -1,0 +1,84 @@
+---
+id: BSENIEC624792010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assessment of the compliance of low power electronic and electrical equipment
+    with the basic restrictions related to human exposure to electromagnetic fields
+    (10 MHz to 300 GHz)
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment of the compliance of low power electronic and electrical equipment
+    with the basic restrictions related to human exposure to electromagnetic fields
+    (10 MHz to 300 GHz)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/assessment-of-the-compliance-of-low-power-electronic-and-electrical-equipment-with-the-basic-restrictions-related-to-human-exposure-to-electromagnetic-fields-10-mhz-to-300-ghz
+docidentifier:
+- content: BS EN IEC 62479:2010
+  type: BSI
+  primary: true
+docnumber: '62479'
+date:
+- type: published
+  from: '2010-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 33.070.01
+    text: Mobile services in general
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN 62479

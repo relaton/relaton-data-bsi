@@ -1,0 +1,58 @@
+---
+id: SAEARP1923B2013R18
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Qualification and Certification of Etch Inspectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Qualification and Certification of Etch Inspectors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/qualification-and-certification-of-etch-inspectors
+docidentifier:
+- content: SAE ARP1923B:2013 (R18)
+  type: BSI
+  primary: true
+docnumber: '1923'
+date:
+- type: published
+  from: '2013-05-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: 2013 (R18)
+      content: SAE ARP1923B

@@ -1,0 +1,82 @@
+---
+id: 2530512405DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN 61582 Ed.2.0 Radiation protection instrumentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Portable, transportable or installed equipment for in vivo measurement
+    of photon emitting radionuclides
+  type: title-main
+- language: en
+  script: Latn
+  content: Draft BS EN 61582 Ed.2.0 Radiation protection instrumentation - Portable,
+    transportable or installed equipment for in vivo measurement of photon emitting
+    radionuclides
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-61582-ed-2-0-radiation-protection-instrumentation-portable-transportable-or-installed-equipment-for-in-vivo-measurement-of-photon-emitting-radionuclides
+docidentifier:
+- content: 25/30512405 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - project_number:
+      content: 25/30512405 DC

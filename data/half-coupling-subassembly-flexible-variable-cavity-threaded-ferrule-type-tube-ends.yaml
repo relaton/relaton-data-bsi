@@ -1,0 +1,60 @@
+---
+id: SAEAS1713D2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Half Coupling Subassembly, Flexible, Variable Cavity, Threaded Ferrule
+    Type Tube Ends
+  type: title-main
+- language: en
+  script: Latn
+  content: Half Coupling Subassembly, Flexible, Variable Cavity, Threaded Ferrule
+    Type Tube Ends
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/half-coupling-subassembly-flexible-variable-cavity-threaded-ferrule-type-tube-ends
+docidentifier:
+- content: SAE AS 1713D:2024
+  type: BSI
+  primary: true
+docnumber: '1713'
+date:
+- type: published
+  from: '2024-06-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 1713D

@@ -1,0 +1,64 @@
+---
+id: ISO2186612020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plain bearings. Automotive engine bearing test rig using actual connecting
+    rods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test rig
+  type: title-main
+- language: en
+  script: Latn
+  content: Plain bearings. Automotive engine bearing test rig using actual connecting
+    rods - Test rig
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plain-bearings-automotive-engine-bearing-test-rig-using-actual-connecting-rods-test-rig-1
+docidentifier:
+- content: ISO 21866-1:2020
+  type: BSI
+  primary: true
+docnumber: '21866'
+date:
+- type: published
+  from: '2020-10-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 21866-1

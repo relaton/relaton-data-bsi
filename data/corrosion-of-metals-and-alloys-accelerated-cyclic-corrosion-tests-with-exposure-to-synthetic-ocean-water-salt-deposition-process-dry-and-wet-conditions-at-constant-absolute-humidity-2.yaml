@@ -1,0 +1,62 @@
+---
+id: ISO165392013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys. Accelerated cyclic corrosion tests with
+    exposure to synthetic ocean water salt-deposition process. “Dry” and “wet” conditions
+    at constant absolute humidity
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys. Accelerated cyclic corrosion tests with
+    exposure to synthetic ocean water salt-deposition process. “Dry” and “wet” conditions
+    at constant absolute humidity
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/corrosion-of-metals-and-alloys-accelerated-cyclic-corrosion-tests-with-exposure-to-synthetic-ocean-water-salt-deposition-process-dry-and-wet-conditions-at-constant-absolute-humidity-2
+docidentifier:
+- content: ISO 16539:2013
+  type: BSI
+  primary: true
+docnumber: '16539'
+date:
+- type: published
+  from: '2013-02-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 16539

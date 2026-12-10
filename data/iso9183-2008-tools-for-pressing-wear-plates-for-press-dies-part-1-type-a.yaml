@@ -1,0 +1,67 @@
+---
+id: ISO918312008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9183 : 2008 Tools for pressing'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wear plates for press dies
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 1:Type A
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO9183 : 2008 Tools for pressing — Wear plates for press dies - Part
+    1:Type A'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9183-2008-tools-for-pressing-wear-plates-for-press-dies-part-1-type-a
+docidentifier:
+- content: ISO 9183-1:2008
+  type: BSI
+  primary: true
+docnumber: '9183'
+date:
+- type: published
+  from: '2008-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.120.10
+    text: Forging equipment. Presses. Shears
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 9183-1

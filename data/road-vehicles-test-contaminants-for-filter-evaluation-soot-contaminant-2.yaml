@@ -1,0 +1,64 @@
+---
+id: ISOTS1210332023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Test contaminants for filter evaluation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Soot contaminant
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Test contaminants for filter evaluation - Soot contaminant
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-test-contaminants-for-filter-evaluation-soot-contaminant-2
+docidentifier:
+- content: ISO/TS 12103-3:2023
+  type: BSI
+  primary: true
+docnumber: '12103'
+date:
+- type: published
+  from: '2023-01-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.20
+    text: Pressure charging and air/exhaust gas ducting systems
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/TS 12103-3

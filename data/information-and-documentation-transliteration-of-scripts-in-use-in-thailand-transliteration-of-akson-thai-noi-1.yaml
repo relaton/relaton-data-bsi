@@ -1,0 +1,63 @@
+---
+id: ISO2067412019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation. Transliteration of scripts in use in Thailand
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transliteration of Akson-Thai-Noi
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation. Transliteration of scripts in use in Thailand
+    - Transliteration of Akson-Thai-Noi
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-documentation-transliteration-of-scripts-in-use-in-thailand-transliteration-of-akson-thai-noi-1
+docidentifier:
+- content: ISO 20674-1:2019
+  type: BSI
+  primary: true
+docnumber: '20674'
+date:
+- type: published
+  from: '2019-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.10
+    text: Writing and transliteration
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 20674-1

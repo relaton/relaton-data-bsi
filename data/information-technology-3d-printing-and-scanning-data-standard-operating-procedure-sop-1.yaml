@@ -1,0 +1,60 @@
+---
+id: ISOIEC88012026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. 3D printing and scanning. Data standard operating
+    procedure (SOP)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. 3D printing and scanning. Data standard operating
+    procedure (SOP)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-3d-printing-and-scanning-data-standard-operating-procedure-sop-1
+docidentifier:
+- content: ISO/IEC 8801:2026
+  type: BSI
+  primary: true
+docnumber: '8801'
+date:
+- type: published
+  from: '2026-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO/IEC 8801

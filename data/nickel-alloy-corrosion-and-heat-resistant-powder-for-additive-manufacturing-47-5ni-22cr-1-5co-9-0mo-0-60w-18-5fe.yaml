@@ -1,0 +1,68 @@
+---
+id: SAEAMS70082019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion And Heat-Resistant, Powder For Additive Manufacturing,
+    47.5Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 22Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.5Co -- 9.0Mo -- 0.60W -- 18.5Fe
+  type: title-part
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion And Heat-Resistant, Powder For Additive Manufacturing,
+    47.5Ni - 22Cr - 1.5Co - 9.0Mo - 0.60W - 18.5Fe
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-alloy-corrosion-and-heat-resistant-powder-for-additive-manufacturing-47-5ni-22cr-1-5co-9-0mo-0-60w-18-5fe
+docidentifier:
+- content: SAE AMS 7008:2019
+  type: BSI
+  primary: true
+docnumber: '7008'
+date:
+- type: published
+  from: '2019-03-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.40
+    text: Nickel, chromium and their alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS 7008

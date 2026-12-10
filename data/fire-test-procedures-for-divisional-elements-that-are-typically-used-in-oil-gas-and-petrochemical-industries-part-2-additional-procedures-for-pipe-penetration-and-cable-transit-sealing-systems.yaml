@@ -1,0 +1,66 @@
+---
+id: ISO2090222023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire test procedures for divisional elements that are typically used in
+    oil, gas and petrochemical industries.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Additional procedures for pipe penetration and cable transit sealing
+    systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fire test procedures for divisional elements that are typically used in
+    oil, gas and petrochemical industries. - Part 2: Additional procedures for pipe
+    penetration and cable transit sealing systems'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-test-procedures-for-divisional-elements-that-are-typically-used-in-oil-gas-and-petrochemical-industries-part-2-additional-procedures-for-pipe-penetration-and-cable-transit-sealing-systems
+docidentifier:
+- content: ISO 20902-2:2023
+  type: BSI
+  primary: true
+docnumber: '20902'
+date:
+- type: published
+  from: '2023-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 20902-2

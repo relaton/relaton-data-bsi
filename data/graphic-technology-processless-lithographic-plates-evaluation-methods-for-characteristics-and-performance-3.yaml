@@ -1,0 +1,63 @@
+---
+id: ISO2448712021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphic technology. Processless lithographic plates
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation methods for characteristics and performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphic technology. Processless lithographic plates - Evaluation methods
+    for characteristics and performance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphic-technology-processless-lithographic-plates-evaluation-methods-for-characteristics-and-performance-3
+docidentifier:
+- content: ISO 24487-1:2021
+  type: BSI
+  primary: true
+docnumber: '24487'
+date:
+- type: published
+  from: '2021-11-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 24487-1

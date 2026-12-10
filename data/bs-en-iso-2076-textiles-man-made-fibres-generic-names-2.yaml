@@ -1,0 +1,83 @@
+---
+id: 2630568846DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 2076 Textiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Man-made fibres
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic names
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN ISO 2076 Textiles - Man-made fibres - Generic names
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-2076-textiles-man-made-fibres-generic-names-2
+docidentifier:
+- content: 26/30568846 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.59
+    text: Textile and leather technology (Vocabularies)
+  - code: 59.060.20
+    text: Man-made fibres
+  structuredidentifier:
+  - project_number:
+      content: 26/30568846 DC

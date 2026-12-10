@@ -1,0 +1,64 @@
+---
+id: SAEAMS3356F2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Silicone (Vmq) Rubber Lubricating Oil And Compression Set Resistant, Electrical
+    Grade 55
+  type: title-intro
+- language: en
+  script: Latn
+  content: '65'
+  type: title-main
+- language: en
+  script: Latn
+  content: Silicone (Vmq) Rubber Lubricating Oil And Compression Set Resistant, Electrical
+    Grade 55 - 65
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/silicone-vmq-rubber-lubricating-oil-and-compression-set-resistant-electrical-grade-55-65
+docidentifier:
+- content: SAE AMS 3356F:2014
+  type: BSI
+  primary: true
+docnumber: '3356'
+date:
+- type: published
+  from: '2014-05-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AMS 3356F

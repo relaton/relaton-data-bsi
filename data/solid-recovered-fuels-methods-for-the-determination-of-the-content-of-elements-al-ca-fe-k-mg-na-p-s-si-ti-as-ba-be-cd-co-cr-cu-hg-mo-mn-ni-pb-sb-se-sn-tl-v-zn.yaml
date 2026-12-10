@@ -1,0 +1,62 @@
+---
+id: ISO38842025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid recovered fuels. Methods for the determination of the content of
+    elements (Al, Ca, Fe, K, Mg, Na, P, S, Si, Ti, As, Ba, Be, Cd, Co, Cr, Cu, Hg,
+    Mo, Mn, Ni, Pb, Sb, Se, Sn, Tl, V, Zn)
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid recovered fuels. Methods for the determination of the content of
+    elements (Al, Ca, Fe, K, Mg, Na, P, S, Si, Ti, As, Ba, Be, Cd, Co, Cr, Cu, Hg,
+    Mo, Mn, Ni, Pb, Sb, Se, Sn, Tl, V, Zn)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/solid-recovered-fuels-methods-for-the-determination-of-the-content-of-elements-al-ca-fe-k-mg-na-p-s-si-ti-as-ba-be-cd-co-cr-cu-hg-mo-mn-ni-pb-sb-se-sn-tl-v-zn
+docidentifier:
+- content: ISO 3884:2025
+  type: BSI
+  primary: true
+docnumber: '3884'
+date:
+- type: published
+  from: '2025-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.10
+    text: Solid fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 3884

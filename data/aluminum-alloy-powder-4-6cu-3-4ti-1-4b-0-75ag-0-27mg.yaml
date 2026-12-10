@@ -1,0 +1,66 @@
+---
+id: SAEAMS70332021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy Powder 4.6Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 3.4Ti
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.4B -- 0.75Ag -- 0.27Mg
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy Powder 4.6Cu - 3.4Ti - 1.4B - 0.75Ag - 0.27Mg
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-powder-4-6cu-3-4ti-1-4b-0-75ag-0-27mg
+docidentifier:
+- content: SAE AMS 7033:2021
+  type: BSI
+  primary: true
+docnumber: '7033'
+date:
+- type: published
+  from: '2021-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 7033

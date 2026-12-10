@@ -1,0 +1,60 @@
+---
+id: SAEAMS3821C2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cloth, Type "E" Glass, "B" Stage Epoxy-Resin-Impregnated 7781 Style Fabric,
+    Flame Resistant
+  type: title-main
+- language: en
+  script: Latn
+  content: Cloth, Type "E" Glass, "B" Stage Epoxy-Resin-Impregnated 7781 Style Fabric,
+    Flame Resistant
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cloth-type-e-glass-b-stage-epoxy-resin-impregnated-7781-style-fabric-flame-resistant
+docidentifier:
+- content: SAE AMS 3821C:2015
+  type: BSI
+  primary: true
+docnumber: '3821'
+date:
+- type: published
+  from: '2015-07-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AMS 3821C

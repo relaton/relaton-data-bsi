@@ -1,0 +1,78 @@
+---
+id: PDCENTR103642018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steels and cast irons. Determination of substances listed in the directives
+    2011/65/EU (RoHS) and 2000/53/EC (ELV). Limitations
+  type: title-main
+- language: en
+  script: Latn
+  content: Steels and cast irons. Determination of substances listed in the directives
+    2011/65/EU (RoHS) and 2000/53/EC (ELV). Limitations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steels-and-cast-irons-determination-of-substances-listed-in-the-directives-2011-65-eu-rohs-and-2000-53-ec-elv-limitations
+docidentifier:
+- content: PD CEN/TR 10364:2018
+  type: BSI
+  primary: true
+docnumber: '10364'
+date:
+- type: published
+  from: '2018-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 77.040.30
+    text: Chemical analysis of metals
+  - code: 77.080.01
+    text: Ferrous metals in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: PD CEN/TR 10364

@@ -1,0 +1,76 @@
+---
+id: PD75052005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Skills for knowledge working. A guide to good practice
+  type: title-main
+- language: en
+  script: Latn
+  content: Skills for knowledge working. A guide to good practice
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/skills-for-knowledge-working-a-guide-to-good-practice
+docidentifier:
+- content: PD 7505:2005
+  type: BSI
+  primary: true
+docnumber: '7505'
+date:
+- type: published
+  from: '2005-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  - code: 03.100.99
+    text: Other standards related to company organization and management
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: PD 7505

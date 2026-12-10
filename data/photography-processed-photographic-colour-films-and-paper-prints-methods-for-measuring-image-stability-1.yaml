@@ -1,0 +1,76 @@
+---
+id: BSISO189092022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photography. Processed photographic colour films and paper prints. Methods
+    for measuring image stability
+  type: title-main
+- language: en
+  script: Latn
+  content: Photography. Processed photographic colour films and paper prints. Methods
+    for measuring image stability
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/photography-processed-photographic-colour-films-and-paper-prints-methods-for-measuring-image-stability-1
+docidentifier:
+- content: BS ISO 18909:2022
+  type: BSI
+  primary: true
+docnumber: '18909'
+date:
+- type: published
+  from: '2022-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: BS ISO 18909

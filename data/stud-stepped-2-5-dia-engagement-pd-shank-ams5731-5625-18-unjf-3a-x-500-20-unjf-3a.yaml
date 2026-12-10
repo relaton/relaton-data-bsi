@@ -1,0 +1,60 @@
+---
+id: SAEAS3144B2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stud, Stepped, 2.5 Dia Engagement, Pd Shank, Ams5731, .5625-18 Unjf-3A
+    X .500-20 Unjf-3A
+  type: title-main
+- language: en
+  script: Latn
+  content: Stud, Stepped, 2.5 Dia Engagement, Pd Shank, Ams5731, .5625-18 Unjf-3A
+    X .500-20 Unjf-3A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stud-stepped-2-5-dia-engagement-pd-shank-ams5731-5625-18-unjf-3a-x-500-20-unjf-3a
+docidentifier:
+- content: SAE AS 3144B:2022
+  type: BSI
+  primary: true
+docnumber: '3144'
+date:
+- type: published
+  from: '2022-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 3144B

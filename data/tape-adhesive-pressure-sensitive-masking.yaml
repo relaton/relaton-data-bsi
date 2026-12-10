@@ -1,0 +1,58 @@
+---
+id: SAEAMS3808B2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tape, Adhesive, Pressure-Sensitive Masking
+  type: title-main
+- language: en
+  script: Latn
+  content: Tape, Adhesive, Pressure-Sensitive Masking
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tape-adhesive-pressure-sensitive-masking
+docidentifier:
+- content: SAE AMS 3808B:2015
+  type: BSI
+  primary: true
+docnumber: '3808'
+date:
+- type: published
+  from: '2015-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AMS 3808B

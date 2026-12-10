@@ -1,0 +1,59 @@
+---
+id: ASTMD811120a
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluation of Automotive Engine Oils in the Sequence
+    IIIH, Spark-Ignition Engine
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluation of Automotive Engine Oils in the Sequence
+    IIIH, Spark-Ignition Engine
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-evaluation-of-automotive-engine-oils-in-the-sequence-iiih-spark-ignition-engine-10
+docidentifier:
+- content: ASTM D8111 - 20a
+  type: BSI
+  primary: true
+docnumber: '8111'
+date:
+- type: published
+  from: '2020-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      content: ASTM D8111 - 20a

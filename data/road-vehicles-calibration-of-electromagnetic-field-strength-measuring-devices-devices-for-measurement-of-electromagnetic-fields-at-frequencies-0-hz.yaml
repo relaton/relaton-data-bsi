@@ -1,0 +1,64 @@
+---
+id: ISOTR1030512003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Calibration of electromagnetic field strength measuring
+    devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Devices for measurement of electromagnetic fields at frequencies 0 Hz
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Calibration of electromagnetic field strength measuring
+    devices - Devices for measurement of electromagnetic fields at frequencies 0 Hz
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-calibration-of-electromagnetic-field-strength-measuring-devices-devices-for-measurement-of-electromagnetic-fields-at-frequencies-0-hz
+docidentifier:
+- content: ISO/TR 10305-1:2003
+  type: BSI
+  primary: true
+docnumber: '10305'
+date:
+- type: published
+  from: '2003-02-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO/TR 10305-1

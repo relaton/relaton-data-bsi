@@ -1,0 +1,64 @@
+---
+id: ISO454862012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of test for full-flow lubricating oil filters for internal combustion
+    engines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Static burst pressure test
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of test for full-flow lubricating oil filters for internal combustion
+    engines - Static burst pressure test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-test-for-full-flow-lubricating-oil-filters-for-internal-combustion-engines-static-burst-pressure-test-2
+docidentifier:
+- content: ISO 4548-6:2012
+  type: BSI
+  primary: true
+docnumber: '4548'
+date:
+- type: published
+  from: '2012-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 4548-6

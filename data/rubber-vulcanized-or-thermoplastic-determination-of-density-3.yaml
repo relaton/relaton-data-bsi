@@ -1,0 +1,58 @@
+---
+id: ISO27812008Amd12010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber, vulcanized or thermoplastic. Determination of density
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber, vulcanized or thermoplastic. Determination of density
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-vulcanized-or-thermoplastic-determination-of-density-3
+docidentifier:
+- content: ISO 2781:2008/Amd 1:2010
+  type: BSI
+  primary: true
+docnumber: '2781'
+date:
+- type: published
+  from: '2010-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: 2008/Amd 1
+      content: ISO 2781

@@ -1,0 +1,62 @@
+---
+id: ISOIEC301632021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Internet of Things (IoT). System requirements of IoT and sensor network
+    technology-based integrated platform for chattel asset monitoring
+  type: title-main
+- language: en
+  script: Latn
+  content: Internet of Things (IoT). System requirements of IoT and sensor network
+    technology-based integrated platform for chattel asset monitoring
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/internet-of-things-iot-system-requirements-of-iot-and-sensor-network-technology-based-integrated-platform-for-chattel-asset-monitoring-1
+docidentifier:
+- content: ISO/IEC 30163:2021
+  type: BSI
+  primary: true
+docnumber: '30163'
+date:
+- type: published
+  from: '2021-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  - code: 35.240.40
+    text: IT applications in banking
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/IEC 30163

@@ -1,0 +1,60 @@
+---
+id: ISO115962021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Jewellery and precious metals. Sampling of precious metals and precious
+    metal alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Jewellery and precious metals. Sampling of precious metals and precious
+    metal alloys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/jewellery-and-precious-metals-sampling-of-precious-metals-and-precious-metal-alloys-2
+docidentifier:
+- content: ISO 11596:2021
+  type: BSI
+  primary: true
+docnumber: '11596'
+date:
+- type: published
+  from: '2021-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '39.060'
+    text: Jewellery
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 11596

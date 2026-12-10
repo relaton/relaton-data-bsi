@@ -1,0 +1,78 @@
+---
+id: BS279021973
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shell boilers of welded construction (other than water-tube boilers). Class
+    II and class III welded construction
+  type: title-main
+- language: en
+  script: Latn
+  content: Shell boilers of welded construction (other than water-tube boilers). Class
+    II and class III welded construction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/shell-boilers-of-welded-construction-other-than-water-tube-boilers-class-ii-and-class-iii-welded-construction
+docidentifier:
+- content: BS 2790-2:1973
+  type: BSI
+  primary: true
+docnumber: '2790'
+date:
+- type: published
+  from: '1977-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1977'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.01
+    text: Fluid storage devices in general
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '1973'
+      content: BS 2790-2

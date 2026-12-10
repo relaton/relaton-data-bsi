@@ -1,0 +1,66 @@
+---
+id: ISO280012007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO28001 : 2007 Security management systems for the supply chain. Best
+    practices for implementing supply chain security, assessments and plans. Requirements
+    and guidance'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO28001 : 2007 Security management systems for the supply chain. Best
+    practices for implementing supply chain security, assessments and plans. Requirements
+    and guidance'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso28001-2007-security-management-systems-for-the-supply-chain-best-practices-for-implementing-supply-chain-security-assessments-and-plans-requirements-and-guidance
+docidentifier:
+- content: ISO 28001:2007
+  type: BSI
+  primary: true
+docnumber: '28001'
+date:
+- type: published
+  from: '2007-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: 03.100.70
+    text: Management systems
+  - code: 47.020.99
+    text: Other standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 28001

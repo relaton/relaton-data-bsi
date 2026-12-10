@@ -1,0 +1,62 @@
+---
+id: ISO1482422012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Grout for prestressing tendons
+  type: title-intro
+- language: en
+  script: Latn
+  content: Grouting procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: Grout for prestressing tendons - Grouting procedures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/grout-for-prestressing-tendons-grouting-procedures-3
+docidentifier:
+- content: ISO 14824-2:2012
+  type: BSI
+  primary: true
+docnumber: '14824'
+date:
+- type: published
+  from: '2012-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 14824-2

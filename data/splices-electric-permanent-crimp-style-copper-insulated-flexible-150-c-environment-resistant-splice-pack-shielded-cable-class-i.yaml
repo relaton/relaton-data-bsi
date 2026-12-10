@@ -1,0 +1,60 @@
+---
+id: SAEAS81824152024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Splices, Electric, Permanent, Crimp Style, Copper, Insulated, Flexible,
+    150 °C, Environment Resistant, Splice Pack, Shielded Cable, Class I
+  type: title-main
+- language: en
+  script: Latn
+  content: Splices, Electric, Permanent, Crimp Style, Copper, Insulated, Flexible,
+    150 °C, Environment Resistant, Splice Pack, Shielded Cable, Class I
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/splices-electric-permanent-crimp-style-copper-insulated-flexible-150-c-environment-resistant-splice-pack-shielded-cable-class-i
+docidentifier:
+- content: SAE AS 81824/15:2024
+  type: BSI
+  primary: true
+docnumber: '81824'
+date:
+- type: published
+  from: '2024-10-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 81824/15

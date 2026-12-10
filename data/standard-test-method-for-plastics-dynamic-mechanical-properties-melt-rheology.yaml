@@ -1,0 +1,61 @@
+---
+id: ASTMD444015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Standard Test Method for Plastics: Dynamic Mechanical Properties Melt
+    Rheology'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Standard Test Method for Plastics: Dynamic Mechanical Properties Melt
+    Rheology'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-plastics-dynamic-mechanical-properties-melt-rheology
+docidentifier:
+- content: ASTM D4440 - 15
+  type: BSI
+  primary: true
+docnumber: '4440'
+date:
+- type: published
+  from: '2015-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+  - project_number:
+      content: ASTM D4440 - 15

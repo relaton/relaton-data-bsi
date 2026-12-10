@@ -1,0 +1,62 @@
+---
+id: ISO164582004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16458 : 2004 Space systems'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Unmanned spacecraft transportation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO16458 : 2004 Space systems - Unmanned spacecraft transportation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16458-2004-space-systems-unmanned-spacecraft-transportation
+docidentifier:
+- content: ISO 16458:2004
+  type: BSI
+  primary: true
+docnumber: '16458'
+date:
+- type: published
+  from: '2004-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 16458

@@ -1,0 +1,65 @@
+---
+id: ISO175912002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO17591 : 2002 Machinery for forestry'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Knuckleboom log loaders- Identification, terminology and component nomenclature
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO17591 : 2002 Machinery for forestry - Knuckleboom log loaders- Identification,
+    terminology and component nomenclature'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso17591-2002-machinery-for-forestry-knuckleboom-log-loaders-identification-terminology-and-component-nomenclature
+docidentifier:
+- content: ISO 17591:2002
+  type: BSI
+  primary: true
+docnumber: '17591'
+date:
+- type: published
+  from: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.30
+    text: Sowing and planting equipment
+  - code: 65.060.80
+    text: Forestry equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 17591

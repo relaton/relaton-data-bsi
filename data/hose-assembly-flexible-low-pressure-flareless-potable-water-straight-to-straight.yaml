@@ -1,0 +1,60 @@
+---
+id: SAEAS1473C2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose Assembly, Flexible, Low Pressure, Flareless, Potable Water, Straight
+    To Straight
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose Assembly, Flexible, Low Pressure, Flareless, Potable Water, Straight
+    To Straight
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-assembly-flexible-low-pressure-flareless-potable-water-straight-to-straight
+docidentifier:
+- content: SAE AS 1473C:2024
+  type: BSI
+  primary: true
+docnumber: '1473'
+date:
+- type: published
+  from: '2024-01-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 1473C

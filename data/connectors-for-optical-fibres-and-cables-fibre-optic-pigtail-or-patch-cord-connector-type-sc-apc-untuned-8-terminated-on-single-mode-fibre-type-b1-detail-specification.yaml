@@ -1,0 +1,65 @@
+---
+id: IEC6087414101999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for optical fibres and cables
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fibre optic pigtail or patch cord connector type SC-APC untuned 8 terminated
+    on single mode fibre type B1. Detail specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors for optical fibres and cables - Fibre optic pigtail or patch
+    cord connector type SC-APC untuned 8 terminated on single mode fibre type B1.
+    Detail specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connectors-for-optical-fibres-and-cables-fibre-optic-pigtail-or-patch-cord-connector-type-sc-apc-untuned-8-terminated-on-single-mode-fibre-type-b1-detail-specification
+docidentifier:
+- content: IEC 60874-14-10:1999
+  type: BSI
+  primary: true
+docnumber: '60874'
+date:
+- type: published
+  from: '1999-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: IEC 60874-14-10

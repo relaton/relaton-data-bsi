@@ -1,0 +1,79 @@
+---
+id: BSEN13631122004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Explosives for civil uses. High explosives
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications of boosters with different initiating capability
+  type: title-main
+- language: en
+  script: Latn
+  content: Explosives for civil uses. High explosives - Specifications of boosters
+    with different initiating capability
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/explosives-for-civil-uses-high-explosives-specifications-of-boosters-with-different-initiating-capability
+docidentifier:
+- content: BS EN 13631-12:2004
+  type: BSI
+  primary: true
+docnumber: '13631'
+date:
+- type: published
+  from: '2004-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.30
+    text: Explosives. Pyrotechnics and fireworks
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS EN 13631-12

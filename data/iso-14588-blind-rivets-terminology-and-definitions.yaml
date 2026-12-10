@@ -1,0 +1,64 @@
+---
+id: ISO145882000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 14588 Blind rivets
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminology and definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 14588 Blind rivets - Terminology and definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-14588-blind-rivets-terminology-and-definitions
+docidentifier:
+- content: ISO 14588:2000
+  type: BSI
+  primary: true
+docnumber: '14588'
+date:
+- type: published
+  from: '2000-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.21
+    text: Mechanical systems and components for general use (Vocabularies)
+  - code: 21.060.40
+    text: Rivets
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 14588

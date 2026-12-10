@@ -1,0 +1,60 @@
+---
+id: SAEAS8504934C2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connector Accessories, Electrical, Backshell, Non-Environmental, Threaded
+    Adapter, Category 7 (For Mil-Dtl-26482 Series 1 Jam Nut Receptacle Connector)
+  type: title-main
+- language: en
+  script: Latn
+  content: Connector Accessories, Electrical, Backshell, Non-Environmental, Threaded
+    Adapter, Category 7 (For Mil-Dtl-26482 Series 1 Jam Nut Receptacle Connector)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connector-accessories-electrical-backshell-non-environmental-threaded-adapter-category-7-for-mil-dtl-26482-series-1-jam-nut-receptacle-connector
+docidentifier:
+- content: SAE AS 85049/34C:2021
+  type: BSI
+  primary: true
+docnumber: '85049'
+date:
+- type: published
+  from: '2012-04-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 85049/34C

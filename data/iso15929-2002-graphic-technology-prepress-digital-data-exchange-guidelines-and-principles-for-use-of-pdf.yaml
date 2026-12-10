@@ -1,0 +1,62 @@
+---
+id: ISO159292002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15929 : 2002 Graphic technology- Prepress digital data exchange- Guidelines
+    and principles for use of PDF'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15929 : 2002 Graphic technology- Prepress digital data exchange- Guidelines
+    and principles for use of PDF'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15929-2002-graphic-technology-prepress-digital-data-exchange-guidelines-and-principles-for-use-of-pdf
+docidentifier:
+- content: ISO 15929:2002
+  type: BSI
+  primary: true
+docnumber: '15929'
+date:
+- type: published
+  from: '2002-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: 37.100.99
+    text: Other standards related to graphic technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 15929

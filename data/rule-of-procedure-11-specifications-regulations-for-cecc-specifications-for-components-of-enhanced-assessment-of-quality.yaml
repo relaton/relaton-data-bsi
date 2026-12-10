@@ -1,0 +1,80 @@
+---
+id: BSCECC0011121991
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rule of Procedure 11. Specifications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Regulations for CECC Specifications for components of enhanced assessment
+    of quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Rule of Procedure 11. Specifications - Regulations for CECC Specifications
+    for components of enhanced assessment of quality
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rule-of-procedure-11-specifications-regulations-for-cecc-specifications-for-components-of-enhanced-assessment-of-quality
+docidentifier:
+- content: BS CECC 00111-2:1991
+  type: BSI
+  primary: true
+docnumber: '00111'
+date:
+- type: published
+  from: '1991-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: BS CECC 00111-2

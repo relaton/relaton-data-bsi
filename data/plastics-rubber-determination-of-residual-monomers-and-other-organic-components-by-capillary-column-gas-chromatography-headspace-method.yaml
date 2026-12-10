@@ -1,0 +1,82 @@
+---
+id: BSISO1374122026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics/rubber. Determination of residual monomers and other organic components
+    by capillary-column gas chromatography
+  type: title-intro
+- language: en
+  script: Latn
+  content: Headspace method
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics/rubber. Determination of residual monomers and other organic components
+    by capillary-column gas chromatography - Headspace method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-rubber-determination-of-residual-monomers-and-other-organic-components-by-capillary-column-gas-chromatography-headspace-method
+docidentifier:
+- content: BS ISO 13741-2:2026
+  type: BSI
+  primary: true
+docnumber: '13741'
+date:
+- type: published
+  from: '2026-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.10
+    text: Latex and raw rubber
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: BS ISO 13741-2

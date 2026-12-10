@@ -1,0 +1,76 @@
+---
+id: BSENIEC611101992
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: System Omega and differential Omega receivers for ships. Operational and
+    performance requirements. Methods of testing and required test results
+  type: title-main
+- language: en
+  script: Latn
+  content: System Omega and differential Omega receivers for ships. Operational and
+    performance requirements. Methods of testing and required test results
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/system-omega-and-differential-omega-receivers-for-ships-operational-and-performance-requirements-methods-of-testing-and-required-test-results
+docidentifier:
+- content: BS EN IEC 61110:1992
+  type: BSI
+  primary: true
+docnumber: '61110'
+date:
+- type: published
+  from: '1992-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: BS EN 61110

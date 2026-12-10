@@ -1,0 +1,62 @@
+---
+id: ISO45822007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of testing plastics. Optical and colour properties, weathering.
+    Determination of changes in colour and variations in properties after exposure
+    to daylight under glass, natural weathering or laboratory light sources
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of testing plastics. Optical and colour properties, weathering.
+    Determination of changes in colour and variations in properties after exposure
+    to daylight under glass, natural weathering or laboratory light sources
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-testing-plastics-optical-and-colour-properties-weathering-determination-of-changes-in-colour-and-variations-in-properties-after-exposure-to-daylight-under-glass-natural-weathering-or-laboratory-light-sources-1
+docidentifier:
+- content: ISO 4582:2007
+  type: BSI
+  primary: true
+docnumber: '4582'
+date:
+- type: published
+  from: '2007-07-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 4582

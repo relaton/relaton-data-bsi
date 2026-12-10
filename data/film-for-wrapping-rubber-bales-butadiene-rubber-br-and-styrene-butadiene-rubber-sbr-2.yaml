@@ -1,0 +1,63 @@
+---
+id: ISO2029912015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Film for wrapping rubber bales
+  type: title-intro
+- language: en
+  script: Latn
+  content: Butadiene rubber (BR) and styrene-butadiene rubber (SBR)
+  type: title-main
+- language: en
+  script: Latn
+  content: Film for wrapping rubber bales - Butadiene rubber (BR) and styrene-butadiene
+    rubber (SBR)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/film-for-wrapping-rubber-bales-butadiene-rubber-br-and-styrene-butadiene-rubber-sbr-2
+docidentifier:
+- content: ISO 20299-1:2015
+  type: BSI
+  primary: true
+docnumber: '20299'
+date:
+- type: published
+  from: '2015-09-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.01
+    text: Raw materials for rubber and plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 20299-1

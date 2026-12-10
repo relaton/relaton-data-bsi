@@ -1,0 +1,82 @@
+---
+id: BS785431998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical vibration. Evaluation of machine vibration by measurements on
+    non-rotating parts
+  type: title-intro
+- language: en
+  script: Latn
+  content: Industrial machines with nominal power above 15 kW and nominal speeds between
+    120 r/min and 15000 r/min when measured in situ
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration. Evaluation of machine vibration by measurements on
+    non-rotating parts - Industrial machines with nominal power above 15 kW and nominal
+    speeds between 120 r/min and 15000 r/min when measured in situ
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-vibration-evaluation-of-machine-vibration-by-measurements-on-non-rotating-parts-industrial-machines-with-nominal-power-above-15-kw-and-nominal-speeds-between-120-r-min-and-15000-r-min-when-measured-in-situ
+docidentifier:
+- content: BS 7854-3:1998
+  type: BSI
+  primary: true
+docnumber: '7854'
+date:
+- type: published
+  from: '1998-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS 7854-3

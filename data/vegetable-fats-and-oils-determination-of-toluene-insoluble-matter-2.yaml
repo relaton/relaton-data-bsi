@@ -1,0 +1,58 @@
+---
+id: ISO281982018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vegetable fats and oils. Determination of toluene insoluble matter
+  type: title-main
+- language: en
+  script: Latn
+  content: Vegetable fats and oils. Determination of toluene insoluble matter
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vegetable-fats-and-oils-determination-of-toluene-insoluble-matter-2
+docidentifier:
+- content: ISO 28198:2018
+  type: BSI
+  primary: true
+docnumber: '28198'
+date:
+- type: published
+  from: '2018-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 28198

@@ -1,0 +1,60 @@
+---
+id: SAEAMS5865B2011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel Sheet And Strip, Corrosion And Heat Resistant Thoria Dispersion
+    Strengthened 2.2Tho2
+  type: title-main
+- language: en
+  script: Latn
+  content: Nickel Sheet And Strip, Corrosion And Heat Resistant Thoria Dispersion
+    Strengthened 2.2Tho2
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-sheet-and-strip-corrosion-and-heat-resistant-thoria-dispersion-strengthened-2-2tho2
+docidentifier:
+- content: SAE AMS 5865B:2011
+  type: BSI
+  primary: true
+docnumber: '5865'
+date:
+- type: published
+  from: '2011-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE AMS 5865B

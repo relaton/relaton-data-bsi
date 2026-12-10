@@ -1,0 +1,64 @@
+---
+id: ISO183342023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles. Quantitative chemical analysis.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4: Mixtures of certain protein fibres with certain other fibres (method
+    using hypochlorite)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Textiles. Quantitative chemical analysis. - Part 4: Mixtures of certain
+    protein fibres with certain other fibres (method using hypochlorite)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-quantitative-chemical-analysis-part-4-mixtures-of-certain-protein-fibres-with-certain-other-fibres-method-using-hypochlorite
+docidentifier:
+- content: ISO 1833-4:2023
+  type: BSI
+  primary: true
+docnumber: '1833'
+date:
+- type: published
+  from: '2023-09-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.060.01
+    text: Textile fibres in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 1833-4

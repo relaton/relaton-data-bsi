@@ -1,0 +1,55 @@
+---
+id: APIRP10072001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Loading and Unloading of MC 306/DOT 406 Cargo Tank Motor Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Loading and Unloading of MC 306/DOT 406 Cargo Tank Motor Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/loading-and-unloading-of-mc-306-dot-406-cargo-tank-motor-vehicles
+docidentifier:
+- content: API RP 1007:2001
+  type: BSI
+  primary: true
+docnumber: '1007'
+date:
+- type: published
+  from: '2026-03-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: API RP 1007

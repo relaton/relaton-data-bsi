@@ -1,0 +1,72 @@
+---
+id: IEC6115862000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: DIGITAL DATA COMMUNICATIONS FOR MEASUREMENT AND CONTROL-FIELDBUS FOR USE
+    IN INDUSTRIAL CONTROL SYSTEMS-
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'PART 6: APPLICATION LAYER PROTOCOL SPECIFICATION'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'DIGITAL DATA COMMUNICATIONS FOR MEASUREMENT AND CONTROL-FIELDBUS FOR USE
+    IN INDUSTRIAL CONTROL SYSTEMS- - PART 6: APPLICATION LAYER PROTOCOL SPECIFICATION'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/digital-data-communications-for-measurement-and-control-fieldbus-for-use-in-industrial-control-systems-part-6-application-layer-protocol-specification
+docidentifier:
+- content: IEC 61158-6:2000
+  type: BSI
+  primary: true
+docnumber: '61158'
+date:
+- type: published
+  from: '2000-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.100.70
+    text: Application layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: IEC 61158-6

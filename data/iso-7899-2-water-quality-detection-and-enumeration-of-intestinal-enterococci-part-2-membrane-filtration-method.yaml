@@ -1,0 +1,67 @@
+---
+id: ISO789922000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 7899-2 Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Detection and enumeration of intestinal enterococci
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Membrane filtration method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 7899-2 Water quality - Detection and enumeration of intestinal enterococci
+    - Part 2: Membrane filtration method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-7899-2-water-quality-detection-and-enumeration-of-intestinal-enterococci-part-2-membrane-filtration-method
+docidentifier:
+- content: ISO 7899-2:2000
+  type: BSI
+  primary: true
+docnumber: '7899'
+date:
+- type: published
+  from: '2000-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 7899-2

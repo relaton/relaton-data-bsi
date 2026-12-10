@@ -1,0 +1,60 @@
+---
+id: ISO45042023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Polyethylene (PE). Determination of co-monomer content by solution
+    state 13C-NMR spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Polyethylene (PE). Determination of co-monomer content by solution
+    state 13C-NMR spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-polyethylene-pe-determination-of-co-monomer-content-by-solution-state-13c-nmr-spectrometry-1
+docidentifier:
+- content: ISO 4504:2023
+  type: BSI
+  primary: true
+docnumber: '4504'
+date:
+- type: published
+  from: '2023-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 4504

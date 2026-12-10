@@ -1,0 +1,60 @@
+---
+id: SAEMA4147A2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Spline Drive, Extended Washer, Reduced Shank, Ams5662 (Uns N07718)
+    1275 Mpa Uts, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Spline Drive, Extended Washer, Reduced Shank, Ams5662 (Uns N07718)
+    1275 Mpa Uts, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-spline-drive-extended-washer-reduced-shank-ams5662-uns-n07718-1275-mpa-uts-metric
+docidentifier:
+- content: SAE MA 4147A:2019
+  type: BSI
+  primary: true
+docnumber: '4147'
+date:
+- type: published
+  from: '2019-12-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE MA 4147A

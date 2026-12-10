@@ -1,0 +1,81 @@
+---
+id: BSEN5012511999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications. Environmental conditions for equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment on board rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications. Environmental conditions for equipment - Equipment
+    on board rolling stock
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/railway-applications-environmental-conditions-for-equipment-equipment-on-board-rolling-stock-1
+docidentifier:
+- content: BS EN 50125-1:1999
+  type: BSI
+  primary: true
+docnumber: '50125'
+date:
+- type: published
+  from: '1999-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS EN 50125-1

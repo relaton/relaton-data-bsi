@@ -1,0 +1,65 @@
+---
+id: IEC62841382024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric motor-operated hand-held tools, transportable tools and lawn and
+    garden machinery. Safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements for transportable single spindle vertical moulders
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric motor-operated hand-held tools, transportable tools and lawn and
+    garden machinery. Safety - Particular requirements for transportable single spindle
+    vertical moulders
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-transportable-single-spindle-vertical-moulders
+docidentifier:
+- content: IEC 62841-3-8:2024
+  type: BSI
+  primary: true
+docnumber: '62841'
+date:
+- type: published
+  from: '2024-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.20
+    text: Electric tools
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: IEC 62841-3-8

@@ -1,0 +1,60 @@
+---
+id: ISO169932016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid biofuels. Conversion of analytical results from one basis to another
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid biofuels. Conversion of analytical results from one basis to another
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/solid-biofuels-conversion-of-analytical-results-from-one-basis-to-another-4
+docidentifier:
+- content: ISO 16993:2016
+  type: BSI
+  primary: true
+docnumber: '16993'
+date:
+- type: published
+  from: '2016-06-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.190'
+    text: Biological sources and alternative sources of energy
+  - code: 75.160.10
+    text: Solid fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 16993

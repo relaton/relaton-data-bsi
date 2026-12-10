@@ -1,0 +1,64 @@
+---
+id: ISO887152005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8871-5 : 2005 Elastomeric parts for parenterals and for devices for
+    pharmaceutical use'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5: Functional requirements and testing'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8871-5 : 2005 Elastomeric parts for parenterals and for devices for
+    pharmaceutical use - Part 5: Functional requirements and testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8871-5-2005-elastomeric-parts-for-parenterals-and-for-devices-for-pharmaceutical-use-part-5-functional-requirements-and-testing
+docidentifier:
+- content: ISO 8871-5:2005
+  type: BSI
+  primary: true
+docnumber: '8871'
+date:
+- type: published
+  from: '2005-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.20
+    text: Transfusion, infusion and injection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 8871-5

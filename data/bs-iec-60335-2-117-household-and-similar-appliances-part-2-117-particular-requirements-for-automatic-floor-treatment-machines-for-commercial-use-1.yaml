@@ -1,0 +1,85 @@
+---
+id: 1930402597DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS IEC 60335-2-117. Household and similar appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2-117. Particular requirements for automatic floor treatment machines
+    for commercial use
+  type: title-main
+- language: en
+  script: Latn
+  content: BS IEC 60335-2-117. Household and similar appliances - Part 2-117. Particular
+    requirements for automatic floor treatment machines for commercial use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iec-60335-2-117-household-and-similar-appliances-part-2-117-particular-requirements-for-automatic-floor-treatment-machines-for-commercial-use-1
+docidentifier:
+- content: 19/30402597 DC
+  type: BSI
+  primary: true
+docnumber: '19'
+date:
+- type: published
+  from: '2019-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  - code: '23.080'
+    text: Pumps
+  - code: 91.140.65
+    text: Water heating equipment
+  - code: '97.080'
+    text: Cleaning appliances
+  structuredidentifier:
+  - project_number:
+      content: 19/30402597 DC

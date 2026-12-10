@@ -1,0 +1,65 @@
+---
+id: ISO781712024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building information modelling. Level of information need
+  type: title-intro
+- language: en
+  script: Latn
+  content: Concepts and principles
+  type: title-main
+- language: en
+  script: Latn
+  content: Building information modelling. Level of information need - Concepts and
+    principles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-information-modelling-level-of-information-need-concepts-and-principles-1
+docidentifier:
+- content: ISO 7817-1:2024
+  type: BSI
+  primary: true
+docnumber: '7817'
+date:
+- type: published
+  from: '2024-06-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 7817-1

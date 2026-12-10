@@ -1,0 +1,76 @@
+---
+id: BSM851995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air cargo equipment. Identification of double-stud tie-down fittings having
+    an omnidirectional rated load capacity of 22 250 N (5 000 lbf) or above
+  type: title-main
+- language: en
+  script: Latn
+  content: Air cargo equipment. Identification of double-stud tie-down fittings having
+    an omnidirectional rated load capacity of 22 250 N (5 000 lbf) or above
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/air-cargo-equipment-identification-of-double-stud-tie-down-fittings-having-an-omnidirectional-rated-load-capacity-of-22-250-n-5-000-lbf-or-above
+docidentifier:
+- content: BS M 85:1995
+  type: BSI
+  primary: true
+docnumber: '85'
+date:
+- type: published
+  from: '1995-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.120'
+    text: Cargo equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS M 85

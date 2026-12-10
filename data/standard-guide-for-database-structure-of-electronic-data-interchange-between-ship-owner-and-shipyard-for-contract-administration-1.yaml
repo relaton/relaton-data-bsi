@@ -1,0 +1,59 @@
+---
+id: ASTMF2017152022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Database Structure of Electronic Data Interchange Between
+    Ship Owner and Shipyard for Contract Administration
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Database Structure of Electronic Data Interchange Between
+    Ship Owner and Shipyard for Contract Administration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-database-structure-of-electronic-data-interchange-between-ship-owner-and-shipyard-for-contract-administration-1
+docidentifier:
+- content: ASTM F2017 - 15(2022)
+  type: BSI
+  primary: true
+docnumber: '2017'
+date:
+- type: published
+  from: '2022-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2017 - 15(2022)

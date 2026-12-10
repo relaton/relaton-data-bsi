@@ -1,0 +1,68 @@
+---
+id: ISOTS129281999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TS 12928 Lubricants, industrial oils and related products (class L)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Family R (fluids for temporary protection against corrosion)
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for establishing specifications
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/TS 12928 Lubricants, industrial oils and related products (class L)
+    - Family R (fluids for temporary protection against corrosion) - Guidelines for
+    establishing specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-ts-12928-lubricants-industrial-oils-and-related-products-class-l-family-r-fluids-for-temporary-protection-against-corrosion-guidelines-for-establishing-specifications
+docidentifier:
+- content: ISO/TS 12928:1999
+  type: BSI
+  primary: true
+docnumber: '12928'
+date:
+- type: published
+  from: '1999-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/TS 12928

@@ -1,0 +1,58 @@
+---
+id: SAEARP4768B2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic Test Equipment, Relays Not Fully Rated 25 Amperes Or Greater
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic Test Equipment, Relays Not Fully Rated 25 Amperes Or Greater
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automatic-test-equipment-relays-not-fully-rated-25-amperes-or-greater
+docidentifier:
+- content: SAE ARP 4768B:2013
+  type: BSI
+  primary: true
+docnumber: '4768'
+date:
+- type: published
+  from: '2013-02-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE ARP 4768B

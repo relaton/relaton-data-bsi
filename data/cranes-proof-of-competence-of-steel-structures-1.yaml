@@ -1,0 +1,58 @@
+---
+id: ISO203322008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cranes. Proof of competence of steel structures
+  type: title-main
+- language: en
+  script: Latn
+  content: Cranes. Proof of competence of steel structures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cranes-proof-of-competence-of-steel-structures-1
+docidentifier:
+- content: ISO 20332:2008
+  type: BSI
+  primary: true
+docnumber: '20332'
+date:
+- type: published
+  from: '2008-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 20332

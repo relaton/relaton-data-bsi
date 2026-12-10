@@ -1,0 +1,65 @@
+---
+id: ISO92413052008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9241-304 : 2008 Ergonomics of human-system interaction'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 305: Optical laboratory test methods for electronic visual displays'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9241-304 : 2008 Ergonomics of human-system interaction - Part 305:
+    Optical laboratory test methods for electronic visual displays'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9241-304-2008-ergonomics-of-human-system-interaction-part-305-optical-laboratory-test-methods-for-electronic-visual-displays
+docidentifier:
+- content: ISO 9241-305:2008
+  type: BSI
+  primary: true
+docnumber: '9241'
+date:
+- type: published
+  from: '2008-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 9241-305

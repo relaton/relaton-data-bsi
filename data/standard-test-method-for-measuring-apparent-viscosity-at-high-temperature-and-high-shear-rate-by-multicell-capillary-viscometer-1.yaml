@@ -1,0 +1,61 @@
+---
+id: ASTMD548113
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Measuring Apparent Viscosity at High-Temperature
+    and High-Shear Rate by Multicell Capillary Viscometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Measuring Apparent Viscosity at High-Temperature
+    and High-Shear Rate by Multicell Capillary Viscometer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-measuring-apparent-viscosity-at-high-temperature-and-high-shear-rate-by-multicell-capillary-viscometer-1
+docidentifier:
+- content: ASTM D5481 - 13
+  type: BSI
+  primary: true
+docnumber: '5481'
+date:
+- type: published
+  from: '2013-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5481 - 13

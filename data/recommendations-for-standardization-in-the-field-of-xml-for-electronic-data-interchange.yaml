@@ -1,0 +1,60 @@
+---
+id: CWA139922000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recommendations for standardization in the field of XML for electronic
+    data interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Recommendations for standardization in the field of XML for electronic
+    data interchange
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/recommendations-for-standardization-in-the-field-of-xml-for-electronic-data-interchange
+docidentifier:
+- content: CWA 13992:2000
+  type: BSI
+  primary: true
+docnumber: '13992'
+date:
+- type: published
+  from: '2000-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: CWA 13992

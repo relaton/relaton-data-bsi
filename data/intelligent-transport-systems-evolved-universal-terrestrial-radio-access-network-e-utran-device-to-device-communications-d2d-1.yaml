@@ -1,0 +1,66 @@
+---
+id: ISO1751522020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Evolved universal terrestrial radio access
+    network (E-UTRAN)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device to device communications (D2D)
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Evolved universal terrestrial radio access
+    network (E-UTRAN) - Device to device communications (D2D)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-evolved-universal-terrestrial-radio-access-network-e-utran-device-to-device-communications-d2d-1
+docidentifier:
+- content: ISO 17515-2:2020
+  type: BSI
+  primary: true
+docnumber: '17515'
+date:
+- type: published
+  from: '2020-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 17515-2

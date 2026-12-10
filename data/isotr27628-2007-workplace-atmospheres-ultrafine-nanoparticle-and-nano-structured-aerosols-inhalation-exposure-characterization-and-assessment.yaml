@@ -1,0 +1,67 @@
+---
+id: ISOTR276282007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISOTR27628 : 2007 Workplace atmospheres'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ultrafine, nanoparticle and nano-structured aerosols
+  type: title-main
+- language: en
+  script: Latn
+  content: Inhalation exposure characterization and assessment
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISOTR27628 : 2007 Workplace atmospheres - Ultrafine, nanoparticle and
+    nano-structured aerosols - Inhalation exposure characterization and assessment'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/isotr27628-2007-workplace-atmospheres-ultrafine-nanoparticle-and-nano-structured-aerosols-inhalation-exposure-characterization-and-assessment
+docidentifier:
+- content: ISO/TR 27628:2007
+  type: BSI
+  primary: true
+docnumber: '27628'
+date:
+- type: published
+  from: '2007-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/TR 27628

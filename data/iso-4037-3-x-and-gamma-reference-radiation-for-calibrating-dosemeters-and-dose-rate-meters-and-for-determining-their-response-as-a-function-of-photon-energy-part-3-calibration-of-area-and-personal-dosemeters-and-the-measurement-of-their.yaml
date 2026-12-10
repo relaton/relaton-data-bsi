@@ -1,0 +1,68 @@
+---
+id: ISO403731999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 4037-3 X and gamma reference radiation for calibrating dosemeters and
+    dose rate meters and for determining their response as a function of photon energy
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 3 Calibration of area and personal dosemeters and the measurement
+    of their…
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 4037-3 X and gamma reference radiation for calibrating dosemeters and
+    dose rate meters and for determining their response as a function of photon energy
+    - Part 3 Calibration of area and personal dosemeters and the measurement of their…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-4037-3-x-and-gamma-reference-radiation-for-calibrating-dosemeters-and-dose-rate-meters-and-for-determining-their-response-as-a-function-of-photon-energy-part-3-calibration-of-area-and-personal-dosemeters-and-the-measurement-of-their
+docidentifier:
+- content: ISO 4037-3:1999
+  type: BSI
+  primary: true
+docnumber: '4037'
+date:
+- type: published
+  from: '1999-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 4037-3

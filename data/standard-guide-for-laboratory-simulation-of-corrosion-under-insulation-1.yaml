@@ -1,0 +1,59 @@
+---
+id: ASTMG189072013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Laboratory Simulation of Corrosion Under Insulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Laboratory Simulation of Corrosion Under Insulation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-laboratory-simulation-of-corrosion-under-insulation-1
+docidentifier:
+- content: ASTM G189 - 07(2013)
+  type: BSI
+  primary: true
+docnumber: '189'
+date:
+- type: published
+  from: '2013-01-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.99
+    text: Other pipeline components
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+  - project_number:
+      content: ASTM G189 - 07(2013)

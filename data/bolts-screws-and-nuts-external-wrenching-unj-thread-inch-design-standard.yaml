@@ -1,0 +1,69 @@
+---
+id: SAEAS1132K2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolts, Screws, And Nuts
+  type: title-intro
+- language: en
+  script: Latn
+  content: External Wrenching Unj Thread, Inch
+  type: title-main
+- language: en
+  script: Latn
+  content: Design Standard
+  type: title-part
+- language: en
+  script: Latn
+  content: Bolts, Screws, And Nuts - External Wrenching Unj Thread, Inch - Design
+    Standard
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolts-screws-and-nuts-external-wrenching-unj-thread-inch-design-standard
+docidentifier:
+- content: SAE AS 1132K:2021
+  type: BSI
+  primary: true
+docnumber: '1132'
+date:
+- type: published
+  from: '2021-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.10
+    text: Screw threads
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 1132K

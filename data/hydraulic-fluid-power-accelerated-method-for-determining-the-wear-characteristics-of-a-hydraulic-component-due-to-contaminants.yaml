@@ -1,0 +1,64 @@
+---
+id: SAEJ2890_2010062010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic Fluid Power
+  type: title-intro
+- language: en
+  script: Latn
+  content: Accelerated Method For Determining The Wear Characteristics Of A Hydraulic
+    Component Due To Contaminants
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic Fluid Power - Accelerated Method For Determining The Wear Characteristics
+    Of A Hydraulic Component Due To Contaminants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-fluid-power-accelerated-method-for-determining-the-wear-characteristics-of-a-hydraulic-component-due-to-contaminants
+docidentifier:
+- content: SAE J2890_201006:2010
+  type: BSI
+  primary: true
+docnumber: '2890'
+date:
+- type: published
+  from: '2010-06-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: SAE J2890_201006

@@ -1,0 +1,62 @@
+---
+id: ISO280172018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber hoses and hose assemblies, wire or textile reinforced, for dredging
+    applications. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber hoses and hose assemblies, wire or textile reinforced, for dredging
+    applications. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-hoses-and-hose-assemblies-wire-or-textile-reinforced-for-dredging-applications-specification-5
+docidentifier:
+- content: ISO 28017:2018
+  type: BSI
+  primary: true
+docnumber: '28017'
+date:
+- type: published
+  from: '2018-02-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.70
+    text: Hoses and hose assemblies
+  - code: 83.140.40
+    text: Hoses
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 28017

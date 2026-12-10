@@ -1,0 +1,81 @@
+---
+id: NAtoBSEN19931122007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: UK National Annex to Eurocode 3. Design of steel structures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Additional rules for the extension of EN 1993 up to steel grades S 700
+  type: title-main
+- language: en
+  script: Latn
+  content: UK National Annex to Eurocode 3. Design of steel structures - Additional
+    rules for the extension of EN 1993 up to steel grades S 700
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/uk-national-annex-to-eurocode-3-design-of-steel-structures-additional-rules-for-the-extension-of-en-1993-up-to-steel-grades-s-700
+docidentifier:
+- content: NA to BS EN 1993-1-12:2007
+  type: BSI
+  primary: true
+docnumber: '1993'
+date:
+- type: published
+  from: '2008-05-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 91.080.10
+    text: Metal structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: NA to BS EN 1993-1-12

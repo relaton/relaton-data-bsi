@@ -1,0 +1,69 @@
+---
+id: ISO105A082001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 105-A08 Textiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests for colour fastness
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary used in colour measurement s tests
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 105-A08 Textiles - Tests for colour fastness - Vocabulary used in colour
+    measurement s tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-105-a08-textiles-tests-for-colour-fastness-vocabulary-used-in-colour-measurement-s-tests
+docidentifier:
+- content: ISO 105-A08:2001
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '2001-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.59
+    text: Textile and leather technology (Vocabularies)
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 105-A08

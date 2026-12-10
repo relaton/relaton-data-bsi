@@ -1,0 +1,60 @@
+---
+id: ISO168172012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building environment design. Indoor environment. Design process for visual
+    environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Building environment design. Indoor environment. Design process for visual
+    environment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-environment-design-indoor-environment-design-process-for-visual-environment-1
+docidentifier:
+- content: ISO 16817:2012
+  type: BSI
+  primary: true
+docnumber: '16817'
+date:
+- type: published
+  from: '2012-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 16817

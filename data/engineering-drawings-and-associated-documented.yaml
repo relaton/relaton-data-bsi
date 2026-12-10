@@ -1,0 +1,58 @@
+---
+id: ASMEY1435M1997R08
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engineering Drawings And Associated Documented
+  type: title-main
+- language: en
+  script: Latn
+  content: Engineering Drawings And Associated Documented
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/engineering-drawings-and-associated-documented
+docidentifier:
+- content: ASME Y14.35M:1997 (R08)
+  type: BSI
+  primary: true
+docnumber: '14'
+date:
+- type: published
+  from: '1997-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 1997 (R08)
+      content: ASME Y14.35M

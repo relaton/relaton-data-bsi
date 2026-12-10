@@ -1,0 +1,60 @@
+---
+id: SAEJ19395_2020062020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Marine Stern Drive And Inboard Spark-Ignition Engine On-Board Diagnostics
+    Implementation Guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine Stern Drive And Inboard Spark-Ignition Engine On-Board Diagnostics
+    Implementation Guide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/marine-stern-drive-and-inboard-spark-ignition-engine-on-board-diagnostics-implementation-guide-1
+docidentifier:
+- content: SAE J1939-5_202006:2020
+  type: BSI
+  primary: true
+docnumber: '1939'
+date:
+- type: published
+  from: '2008-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J1939-5_202006

@@ -1,0 +1,63 @@
+---
+id: ISO721122024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles. Methods for analysis of woven fabrics construction
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of number of threads per unit length
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles. Methods for analysis of woven fabrics construction - Determination
+    of number of threads per unit length
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-methods-for-analysis-of-woven-fabrics-construction-determination-of-number-of-threads-per-unit-length-3
+docidentifier:
+- content: ISO 7211-2:2024
+  type: BSI
+  primary: true
+docnumber: '7211'
+date:
+- type: published
+  from: '2024-08-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 7211-2

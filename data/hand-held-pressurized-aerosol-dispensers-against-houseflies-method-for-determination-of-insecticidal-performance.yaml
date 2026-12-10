@@ -1,0 +1,81 @@
+---
+id: BS417221999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hand-held pressurized aerosol dispensers against houseflies
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for determination of insecticidal performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Hand-held pressurized aerosol dispensers against houseflies - Method for
+    determination of insecticidal performance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hand-held-pressurized-aerosol-dispensers-against-houseflies-method-for-determination-of-insecticidal-performance
+docidentifier:
+- content: BS 4172-2:1999
+  type: BSI
+  primary: true
+docnumber: '4172'
+date:
+- type: published
+  from: '1999-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.130'
+    text: Aerosol containers
+  - code: 65.100.10
+    text: Insecticides
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS 4172-2

@@ -1,0 +1,76 @@
+---
+id: BS4656181973
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Accuracy of machine tools and methods of test. Specification for broaching
+    machines, horizontal internal type
+  type: title-main
+- language: en
+  script: Latn
+  content: Accuracy of machine tools and methods of test. Specification for broaching
+    machines, horizontal internal type
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/accuracy-of-machine-tools-and-methods-of-test-specification-for-broaching-machines-horizontal-internal-type-1
+docidentifier:
+- content: BS 4656-18:1973
+  type: BSI
+  primary: true
+docnumber: '4656'
+date:
+- type: published
+  from: '1973-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1973'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.080.20
+    text: Boring and milling machines
+  structuredidentifier:
+  - project_number:
+      origyr: '1973'
+      content: BS 4656-18

@@ -1,0 +1,64 @@
+---
+id: SAEJ2204_2019112019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tire Size Differential
+  type: title-intro
+- language: en
+  script: Latn
+  content: Articulated Wheel Loader
+  type: title-main
+- language: en
+  script: Latn
+  content: Tire Size Differential - Articulated Wheel Loader
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tire-size-differential-articulated-wheel-loader
+docidentifier:
+- content: SAE J2204_201911:2019
+  type: BSI
+  primary: true
+docnumber: '2204'
+date:
+- type: published
+  from: '2019-11-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  - code: 83.160.30
+    text: Tyres for agricultural machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE J2204_201911

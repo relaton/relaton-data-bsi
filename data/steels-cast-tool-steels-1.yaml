@@ -1,0 +1,58 @@
+---
+id: ISO106792019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steels. Cast tool steels
+  type: title-main
+- language: en
+  script: Latn
+  content: Steels. Cast tool steels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steels-cast-tool-steels-1
+docidentifier:
+- content: ISO 10679:2019
+  type: BSI
+  primary: true
+docnumber: '10679'
+date:
+- type: published
+  from: '2019-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 10679

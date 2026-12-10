@@ -1,0 +1,66 @@
+---
+id: ISOTS1490712010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics. Electronic fee collection. Test
+    procedures for user and fixed equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Description of test procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics. Electronic fee collection. Test
+    procedures for user and fixed equipment - Description of test procedures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-transport-and-traffic-telematics-electronic-fee-collection-test-procedures-for-user-and-fixed-equipment-description-of-test-procedures-1
+docidentifier:
+- content: ISO/TS 14907-1:2010
+  type: BSI
+  primary: true
+docnumber: '14907'
+date:
+- type: published
+  from: '2010-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO/TS 14907-1

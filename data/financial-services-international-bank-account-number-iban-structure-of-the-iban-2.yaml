@@ -1,0 +1,63 @@
+---
+id: ISO1361612020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Financial services. International bank account number (IBAN)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Structure of the IBAN
+  type: title-main
+- language: en
+  script: Latn
+  content: Financial services. International bank account number (IBAN) - Structure
+    of the IBAN
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/financial-services-international-bank-account-number-iban-structure-of-the-iban-2
+docidentifier:
+- content: ISO 13616-1:2020
+  type: BSI
+  primary: true
+docnumber: '13616'
+date:
+- type: published
+  from: '2020-09-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 13616-1

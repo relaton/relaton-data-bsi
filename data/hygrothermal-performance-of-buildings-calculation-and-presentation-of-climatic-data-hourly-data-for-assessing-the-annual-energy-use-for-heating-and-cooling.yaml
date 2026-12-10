@@ -1,0 +1,83 @@
+---
+id: BSENISO1592742005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hygrothermal performance of buildings. Calculation and presentation of
+    climatic data
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hourly data for assessing the annual energy use for heating and cooling
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygrothermal performance of buildings. Calculation and presentation of
+    climatic data - Hourly data for assessing the annual energy use for heating and
+    cooling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hygrothermal-performance-of-buildings-calculation-and-presentation-of-climatic-data-hourly-data-for-assessing-the-annual-energy-use-for-heating-and-cooling
+docidentifier:
+- content: BS EN ISO 15927-4:2005
+  type: BSI
+  primary: true
+docnumber: '15927'
+date:
+- type: published
+  from: '2005-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS EN ISO 15927-4

@@ -1,0 +1,60 @@
+---
+id: SAEARP9090A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements For Industry Standard E-Tool To Collaborate Quality Assurance
+    Activities Among Customers And Suppliers
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements For Industry Standard E-Tool To Collaborate Quality Assurance
+    Activities Among Customers And Suppliers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/requirements-for-industry-standard-e-tool-to-collaborate-quality-assurance-activities-among-customers-and-suppliers
+docidentifier:
+- content: SAE ARP 9090A:2014
+  type: BSI
+  primary: true
+docnumber: '9090'
+date:
+- type: published
+  from: '2014-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE ARP 9090A

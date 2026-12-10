@@ -1,0 +1,64 @@
+---
+id: ISOTS1046512007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TS 10465-1:2007 Underground installation of flexible glass-reinforced
+    pipes based on unsaturated polyester resin (GRP-UP)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Installation procedures'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TS 10465-1:2007 Underground installation of flexible glass-reinforced
+    pipes based on unsaturated polyester resin (GRP-UP) - Part 1: Installation procedures'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-ts-10465-1-2007-underground-installation-of-flexible-glass-reinforced-pipes-based-on-unsaturated-polyester-resin-grp-up-part-1-installation-procedures
+docidentifier:
+- content: ISO/TS 10465-1:2007
+  type: BSI
+  primary: true
+docnumber: '10465'
+date:
+- type: published
+  from: '2007-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.01
+    text: Pipeline components and pipelines in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO/TS 10465-1

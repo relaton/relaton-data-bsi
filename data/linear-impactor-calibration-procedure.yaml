@@ -1,0 +1,62 @@
+---
+id: SAEJ3095_2023052023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Linear Impactor Calibration Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Linear Impactor Calibration Procedure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/linear-impactor-calibration-procedure
+docidentifier:
+- content: SAE J3095_202305:2023
+  type: BSI
+  primary: true
+docnumber: '3095'
+date:
+- type: published
+  from: '2016-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.060'
+    text: Mechanical testing
+  - code: 43.040.60
+    text: Bodies and body components
+  - code: 43.040.80
+    text: Crash protection and restraint systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J3095_202305

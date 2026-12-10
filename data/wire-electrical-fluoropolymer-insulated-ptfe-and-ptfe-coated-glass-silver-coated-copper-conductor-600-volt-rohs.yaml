@@ -1,0 +1,62 @@
+---
+id: SAEAS227591A2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wire, Electrical, Fluoropolymer-Insulated, PTFE and PTFE-Coated Glass,
+    Silver-Coated Copper Conductor, 600 Volt, ROHS
+  type: title-main
+- language: en
+  script: Latn
+  content: Wire, Electrical, Fluoropolymer-Insulated, PTFE and PTFE-Coated Glass,
+    Silver-Coated Copper Conductor, 600 Volt, ROHS
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wire-electrical-fluoropolymer-insulated-ptfe-and-ptfe-coated-glass-silver-coated-copper-conductor-600-volt-rohs
+docidentifier:
+- content: SAE AS22759/1A:2017
+  type: BSI
+  primary: true
+docnumber: '22759'
+date:
+- type: published
+  from: '2017-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.10
+    text: Wires
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS22759/1A

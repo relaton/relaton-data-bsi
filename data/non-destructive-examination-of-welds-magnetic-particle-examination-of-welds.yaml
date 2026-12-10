@@ -1,0 +1,76 @@
+---
+id: BSEN12901998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive examination of welds. Magnetic particle examination of
+    welds
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-destructive examination of welds. Magnetic particle examination of
+    welds
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/non-destructive-examination-of-welds-magnetic-particle-examination-of-welds
+docidentifier:
+- content: BS EN 1290:1998
+  type: BSI
+  primary: true
+docnumber: '1290'
+date:
+- type: published
+  from: '1998-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS EN 1290

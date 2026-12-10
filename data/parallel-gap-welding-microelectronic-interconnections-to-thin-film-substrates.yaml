@@ -1,0 +1,58 @@
+---
+id: SAEAMS2690D2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Parallel Gap Welding Microelectronic Interconnections To Thin Film Substrates
+  type: title-main
+- language: en
+  script: Latn
+  content: Parallel Gap Welding Microelectronic Interconnections To Thin Film Substrates
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/parallel-gap-welding-microelectronic-interconnections-to-thin-film-substrates
+docidentifier:
+- content: SAE AMS 2690D:2017
+  type: BSI
+  primary: true
+docnumber: '2690'
+date:
+- type: published
+  from: '2017-09-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 2690D

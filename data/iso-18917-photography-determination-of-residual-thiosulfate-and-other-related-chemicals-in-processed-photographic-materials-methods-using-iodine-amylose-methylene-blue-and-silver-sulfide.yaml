@@ -1,0 +1,69 @@
+---
+id: ISO189171999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 18917 Photography
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of residual thiosulfate and other related chemicals in processed
+    photographic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods using iodine- amylose, methylene blue and silver sulfide
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 18917 Photography - Determination of residual thiosulfate and other
+    related chemicals in processed photographic materials - Methods using iodine-
+    amylose, methylene blue and silver sulfide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-18917-photography-determination-of-residual-thiosulfate-and-other-related-chemicals-in-processed-photographic-materials-methods-using-iodine-amylose-methylene-blue-and-silver-sulfide
+docidentifier:
+- content: ISO 18917:1999
+  type: BSI
+  primary: true
+docnumber: '18917'
+date:
+- type: published
+  from: '1999-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 18917

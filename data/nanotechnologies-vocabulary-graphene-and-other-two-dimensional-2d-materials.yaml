@@ -1,0 +1,67 @@
+---
+id: ISOTS80004132024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nanotechnologies. Vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: Graphene and other two-dimensional (2D) materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Nanotechnologies. Vocabulary - Graphene and other two-dimensional (2D)
+    materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nanotechnologies-vocabulary-graphene-and-other-two-dimensional-2d-materials
+docidentifier:
+- content: ISO/TS 80004-13:2024
+  type: BSI
+  primary: true
+docnumber: '80004'
+date:
+- type: published
+  from: '2024-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.07
+    text: Natural and applied sciences (Vocabularies)
+  - code: '07.100'
+    text: Microbiology
+  - code: '07.120'
+    text: Nanotechnologies
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/TS 80004-13

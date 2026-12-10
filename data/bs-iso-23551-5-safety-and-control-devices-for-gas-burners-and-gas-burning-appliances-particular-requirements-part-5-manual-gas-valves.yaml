@@ -1,0 +1,79 @@
+---
+id: 1930381327DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 23551-5. Safety and control devices for gas burners and gas-burning
+    appliances. Particular requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 5. Manual gas valves
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 23551-5. Safety and control devices for gas burners and gas-burning
+    appliances. Particular requirements - Part 5. Manual gas valves
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-23551-5-safety-and-control-devices-for-gas-burners-and-gas-burning-appliances-particular-requirements-part-5-manual-gas-valves
+docidentifier:
+- content: 19/30381327 DC
+  type: BSI
+  primary: true
+docnumber: '19'
+date:
+- type: published
+  from: '2019-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.20
+    text: Gas fuel burners
+  structuredidentifier:
+  - project_number:
+      content: 19/30381327 DC

@@ -1,0 +1,58 @@
+---
+id: SAEAS714A1994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft Hydraulic Start Motor
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft Hydraulic Start Motor
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-hydraulic-start-motor
+docidentifier:
+- content: SAE AS 714A:1994
+  type: BSI
+  primary: true
+docnumber: '714'
+date:
+- type: published
+  from: '1994-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: SAE AS 714A

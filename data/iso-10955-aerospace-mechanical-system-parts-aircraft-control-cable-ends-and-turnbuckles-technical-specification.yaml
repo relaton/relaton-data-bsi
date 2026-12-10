@@ -1,0 +1,67 @@
+---
+id: ISO109551999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 10955 Aerospace
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical system parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft control cable ends and turnbuckles -- Technical specification.
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 10955 Aerospace - Mechanical system parts - Aircraft control cable
+    ends and turnbuckles - Technical specification.
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-10955-aerospace-mechanical-system-parts-aircraft-control-cable-ends-and-turnbuckles-technical-specification
+docidentifier:
+- content: ISO 10955:1999
+  type: BSI
+  primary: true
+docnumber: '10955'
+date:
+- type: published
+  from: '1999-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 10955

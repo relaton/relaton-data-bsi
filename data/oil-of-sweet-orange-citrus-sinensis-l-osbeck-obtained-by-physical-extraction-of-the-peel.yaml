@@ -1,0 +1,60 @@
+---
+id: ISO31402011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Oil of sweet orange [Citrus sinensis (L.) Osbeck], obtained by physical
+    extraction of the peel
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil of sweet orange [Citrus sinensis (L.) Osbeck], obtained by physical
+    extraction of the peel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/oil-of-sweet-orange-citrus-sinensis-l-osbeck-obtained-by-physical-extraction-of-the-peel
+docidentifier:
+- content: ISO 3140:2011
+  type: BSI
+  primary: true
+docnumber: '3140'
+date:
+- type: published
+  from: '2011-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 3140

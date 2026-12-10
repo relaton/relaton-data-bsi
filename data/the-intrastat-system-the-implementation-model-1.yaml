@@ -1,0 +1,64 @@
+---
+id: CWA1472912005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Intrastat system
+  type: title-intro
+- language: en
+  script: Latn
+  content: The implementation model
+  type: title-main
+- language: en
+  script: Latn
+  content: The Intrastat system - The implementation model
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/the-intrastat-system-the-implementation-model-1
+docidentifier:
+- content: CWA 14729-1:2005
+  type: BSI
+  primary: true
+docnumber: '14729'
+date:
+- type: published
+  from: '2005-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: CWA 14729-1

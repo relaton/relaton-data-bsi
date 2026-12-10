@@ -1,0 +1,78 @@
+---
+id: BS34911985
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for sizes, quantity packaging and labelling of film for medical
+    radiography
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for sizes, quantity packaging and labelling of film for medical
+    radiography
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-sizes-quantity-packaging-and-labelling-of-film-for-medical-radiography
+docidentifier:
+- content: BS 3491:1985
+  type: BSI
+  primary: true
+docnumber: '3491'
+date:
+- type: published
+  from: '1985-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '1985'
+      content: BS 3491

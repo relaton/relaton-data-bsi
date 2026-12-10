@@ -1,0 +1,63 @@
+---
+id: SAEAIR5478A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: U.S. Government Document Retention Status And Non-Government Document Replacement
+  type: title-intro
+- language: en
+  script: Latn
+  content: Aerospace Couplings, Fittings, Hoses, And Tube Supports
+  type: title-main
+- language: en
+  script: Latn
+  content: U.S. Government Document Retention Status And Non-Government Document Replacement
+    - Aerospace Couplings, Fittings, Hoses, And Tube Supports
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/u-s-government-document-retention-status-and-non-government-document-replacement-aerospace-couplings-fittings-hoses-and-tube-supports
+docidentifier:
+- content: SAE AIR 5478A:2014
+  type: BSI
+  primary: true
+docnumber: '5478'
+date:
+- type: published
+  from: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AIR 5478A

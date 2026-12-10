@@ -1,0 +1,58 @@
+---
+id: ISO51172023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic steam traps. Production and performance characteristic tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Automatic steam traps. Production and performance characteristic tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automatic-steam-traps-production-and-performance-characteristic-tests
+docidentifier:
+- content: ISO 5117:2023
+  type: BSI
+  primary: true
+docnumber: '5117'
+date:
+- type: published
+  from: '2023-06-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.060.01
+    text: Valves in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 5117

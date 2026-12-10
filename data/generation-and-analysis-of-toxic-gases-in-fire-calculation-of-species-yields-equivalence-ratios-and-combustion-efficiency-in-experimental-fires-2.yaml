@@ -1,0 +1,60 @@
+---
+id: ISO197032018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Generation and analysis of toxic gases in fire. Calculation of species
+    yields, equivalence ratios and combustion efficiency in experimental fires
+  type: title-main
+- language: en
+  script: Latn
+  content: Generation and analysis of toxic gases in fire. Calculation of species
+    yields, equivalence ratios and combustion efficiency in experimental fires
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/generation-and-analysis-of-toxic-gases-in-fire-calculation-of-species-yields-equivalence-ratios-and-combustion-efficiency-in-experimental-fires-2
+docidentifier:
+- content: ISO 19703:2018
+  type: BSI
+  primary: true
+docnumber: '19703'
+date:
+- type: published
+  from: '2018-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 19703

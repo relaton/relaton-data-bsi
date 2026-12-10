@@ -1,0 +1,64 @@
+---
+id: SAEJ695_2024012024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Turning Ability And Off Tracking
+  type: title-intro
+- language: en
+  script: Latn
+  content: Motor Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Turning Ability And Off Tracking - Motor Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/turning-ability-and-off-tracking-motor-vehicles
+docidentifier:
+- content: SAE J695_202401:2024
+  type: BSI
+  primary: true
+docnumber: '695'
+date:
+- type: published
+  from: '1990-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.50
+    text: Control components
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J695_202401

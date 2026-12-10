@@ -1,0 +1,79 @@
+---
+id: BSISO14520102000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gaseous fire-extinguishing systems. Physical properties and system design
+  type: title-intro
+- language: en
+  script: Latn
+  content: HFC 23 extinguishant
+  type: title-main
+- language: en
+  script: Latn
+  content: Gaseous fire-extinguishing systems. Physical properties and system design
+    - HFC 23 extinguishant
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gaseous-fire-extinguishing-systems-physical-properties-and-system-design-hfc-23-extinguishant-1
+docidentifier:
+- content: BS ISO 14520-10:2000
+  type: BSI
+  primary: true
+docnumber: '14520'
+date:
+- type: published
+  from: '2001-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS ISO 14520-10

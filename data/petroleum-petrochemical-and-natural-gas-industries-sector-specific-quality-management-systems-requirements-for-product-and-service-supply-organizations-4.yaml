@@ -1,0 +1,64 @@
+---
+id: ISO290012020Amd12024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum, petrochemical and natural gas industries. Sector-specific quality
+    management systems. Requirements for product and service supply organizations
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum, petrochemical and natural gas industries. Sector-specific quality
+    management systems. Requirements for product and service supply organizations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-petrochemical-and-natural-gas-industries-sector-specific-quality-management-systems-requirements-for-product-and-service-supply-organizations-4
+docidentifier:
+- content: ISO 29001:2020/Amd 1:2024
+  type: BSI
+  primary: true
+docnumber: '29001'
+date:
+- type: published
+  from: '2024-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: '75.020'
+    text: Extraction and processing of petroleum and natural gas
+  structuredidentifier:
+  - project_number:
+      origyr: 2020/Amd.1
+      content: ISO 29001

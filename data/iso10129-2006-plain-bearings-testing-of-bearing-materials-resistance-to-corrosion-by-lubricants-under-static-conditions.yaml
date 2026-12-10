@@ -1,0 +1,67 @@
+---
+id: ISO101292006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10129 : 2006 Plain bearings'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing of bearing materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Resistance to corrosion by lubricants under static conditions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO10129 : 2006 Plain bearings - Testing of bearing materials - Resistance
+    to corrosion by lubricants under static conditions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10129-2006-plain-bearings-testing-of-bearing-materials-resistance-to-corrosion-by-lubricants-under-static-conditions
+docidentifier:
+- content: ISO 10129:2006
+  type: BSI
+  primary: true
+docnumber: '10129'
+date:
+- type: published
+  from: '2006-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 10129

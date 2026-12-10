@@ -1,0 +1,60 @@
+---
+id: ISO219802020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space systems. Evaluation of radiation effects on Commercial-Off-The-Shelf
+    (COTS) parts for use on low-orbit satellite
+  type: title-main
+- language: en
+  script: Latn
+  content: Space systems. Evaluation of radiation effects on Commercial-Off-The-Shelf
+    (COTS) parts for use on low-orbit satellite
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-systems-evaluation-of-radiation-effects-on-commercial-off-the-shelf-cots-parts-for-use-on-low-orbit-satellite-1
+docidentifier:
+- content: ISO 21980:2020
+  type: BSI
+  primary: true
+docnumber: '21980'
+date:
+- type: published
+  from: '2020-01-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 21980

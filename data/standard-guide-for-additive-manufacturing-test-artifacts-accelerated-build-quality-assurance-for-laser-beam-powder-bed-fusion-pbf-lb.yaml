@@ -1,0 +1,66 @@
+---
+id: ASTMF362623
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Additive Manufacturing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test Artifacts
+  type: title-main
+- language: en
+  script: Latn
+  content: Accelerated Build Quality Assurance for Laser Beam Powder Bed Fusion (PBF-LB)
+  type: title-part
+- language: en
+  script: Latn
+  content: Standard Guide for Additive Manufacturing — Test Artifacts — Accelerated
+    Build Quality Assurance for Laser Beam Powder Bed Fusion (PBF-LB)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-additive-manufacturing-test-artifacts-accelerated-build-quality-assurance-for-laser-beam-powder-bed-fusion-pbf-lb
+docidentifier:
+- content: ASTM F3626 - 23
+  type: BSI
+  primary: true
+docnumber: '3626'
+date:
+- type: published
+  from: '2023-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3626 - 23

@@ -1,0 +1,68 @@
+---
+id: SAEAMS4409A2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Plate 4.0Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.0Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.32Mn (7019-T651) Solution Heat Treated, Stress Relieved, And Artificially
+    Aged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Plate 4.0Zn - 2.0Mg - 0.32Mn (7019-T651) Solution Heat
+    Treated, Stress Relieved, And Artificially Aged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-plate-4-0zn-2-0mg-0-32mn-7019-t651-solution-heat-treated-stress-relieved-and-artificially-aged
+docidentifier:
+- content: SAE AMS 4409A:2021
+  type: BSI
+  primary: true
+docnumber: '4409'
+date:
+- type: published
+  from: '2021-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 4409A

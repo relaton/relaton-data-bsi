@@ -1,0 +1,76 @@
+---
+id: BS56081986
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for preformed rigid polyurethane (PUR) and polyisocyanurate
+    (PIR) foams for thermal insulation of pipework and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for preformed rigid polyurethane (PUR) and polyisocyanurate
+    (PIR) foams for thermal insulation of pipework and equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-preformed-rigid-polyurethane-pur-and-polyisocyanurate-pir-foams-for-thermal-insulation-of-pipework-and-equipment-1
+docidentifier:
+- content: BS 5608:1986
+  type: BSI
+  primary: true
+docnumber: '5608'
+date:
+- type: published
+  from: '1986-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.100'
+    text: Cellular materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: BS 5608

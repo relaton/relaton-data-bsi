@@ -1,0 +1,61 @@
+---
+id: ASTMD4128062012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Identification and Quantitation of Organic Compounds
+    in Water by Combined Gas Chromatography and Electron Impact Mass Spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Identification and Quantitation of Organic Compounds
+    in Water by Combined Gas Chromatography and Electron Impact Mass Spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-identification-and-quantitation-of-organic-compounds-in-water-by-combined-gas-chromatography-and-electron-impact-mass-spectrometry-1
+docidentifier:
+- content: ASTM D4128 - 06(2012)
+  type: BSI
+  primary: true
+docnumber: '4128'
+date:
+- type: published
+  from: '2012-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      content: ASTM D4128 - 06(2012)

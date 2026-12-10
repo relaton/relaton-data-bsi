@@ -1,0 +1,64 @@
+---
+id: SAEAMS4985E2014R18
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy, Investment Castings 6Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 4V 130 UTS, 120 YS, 6% EL Hot Isostatically Pressed Anneal Optional or
+    When Specified
+  type: title-main
+- language: en
+  script: Latn
+  content: Titanium Alloy, Investment Castings 6Al - 4V 130 UTS, 120 YS, 6% EL Hot
+    Isostatically Pressed Anneal Optional or When Specified
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-investment-castings-6al-4v-130-uts-120-ys-6-el-hot-isostatically-pressed-anneal-optional-or-when-specified
+docidentifier:
+- content: SAE AMS 4985E:2014 (R18)
+  type: BSI
+  primary: true
+docnumber: '4985'
+date:
+- type: published
+  from: '2014-04-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: 2014 (R18)
+      content: SAE AMS 4985E

@@ -1,0 +1,61 @@
+---
+id: ASTMB226112016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Cored, Annular, Concentric-Lay-Stranded Copper
+    Conductors
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Cored, Annular, Concentric-Lay-Stranded Copper
+    Conductors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-cored-annular-concentric-lay-stranded-copper-conductors
+docidentifier:
+- content: ASTM B226 - 11(2016)
+  type: BSI
+  primary: true
+docnumber: '226'
+date:
+- type: published
+  from: '2016-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.10
+    text: Wires
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - project_number:
+      content: ASTM B226 - 11(2016)

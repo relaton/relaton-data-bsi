@@ -1,0 +1,60 @@
+---
+id: ISO137781999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13778 Plain bearings-Quality assurance of thin-walled half bearings-Selective
+    assembly of crankshaft bearings to achieve a narrow clearance range
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 13778 Plain bearings-Quality assurance of thin-walled half bearings-Selective
+    assembly of crankshaft bearings to achieve a narrow clearance range
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13778-plain-bearings-quality-assurance-of-thin-walled-half-bearings-selective-assembly-of-crankshaft-bearings-to-achieve-a-narrow-clearance-range
+docidentifier:
+- content: ISO 13778:1999
+  type: BSI
+  primary: true
+docnumber: '13778'
+date:
+- type: published
+  from: '1999-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 13778

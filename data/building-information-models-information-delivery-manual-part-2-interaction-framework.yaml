@@ -1,0 +1,63 @@
+---
+id: ISO2948122025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building information models. Information delivery manual
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 2: Interaction framework"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Building information models. Information delivery manual — - Part 2: Interaction
+    framework'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-information-models-information-delivery-manual-part-2-interaction-framework
+docidentifier:
+- content: ISO 29481-2:2025
+  type: BSI
+  primary: true
+docnumber: '29481'
+date:
+- type: published
+  from: '2025-12-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 29481-2

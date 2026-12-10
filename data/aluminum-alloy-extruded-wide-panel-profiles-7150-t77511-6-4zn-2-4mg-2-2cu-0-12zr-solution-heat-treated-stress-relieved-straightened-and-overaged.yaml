@@ -1,0 +1,65 @@
+---
+id: SAEAMS4325B2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extruded Wide Panel Profiles (7150-T77511) 6.4Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.4Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 2.2Cu -- 0.12Zr Solution Heat Treated, Stress-Relieved, Straightened And
+    Overaged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Extruded Wide Panel Profiles (7150-T77511) 6.4Zn - 2.4Mg
+    - 2.2Cu - 0.12Zr Solution Heat Treated, Stress-Relieved, Straightened And Overaged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-extruded-wide-panel-profiles-7150-t77511-6-4zn-2-4mg-2-2cu-0-12zr-solution-heat-treated-stress-relieved-straightened-and-overaged
+docidentifier:
+- content: SAE AMS 4325B:2025
+  type: BSI
+  primary: true
+docnumber: '4325'
+date:
+- type: published
+  from: '2025-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 4325B

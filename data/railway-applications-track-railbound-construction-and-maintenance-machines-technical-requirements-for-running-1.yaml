@@ -1,0 +1,81 @@
+---
+id: BSEN1403312017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications. Track. Railbound construction and maintenance machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical requirements for running
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications. Track. Railbound construction and maintenance machines
+    - Technical requirements for running
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/railway-applications-track-railbound-construction-and-maintenance-machines-technical-requirements-for-running-1
+docidentifier:
+- content: BS EN 14033-1:2017
+  type: BSI
+  primary: true
+docnumber: '14033'
+date:
+- type: published
+  from: '2018-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '45.120'
+    text: Equipment for railway/cableway construction and maintenance
+  - code: '93.100'
+    text: Construction of railways
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS EN 14033-1

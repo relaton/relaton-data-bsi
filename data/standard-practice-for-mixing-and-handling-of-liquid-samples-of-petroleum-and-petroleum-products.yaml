@@ -1,0 +1,61 @@
+---
+id: ASTMD585419a
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Mixing and Handling of Liquid Samples of Petroleum
+    and Petroleum Products
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Mixing and Handling of Liquid Samples of Petroleum
+    and Petroleum Products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-mixing-and-handling-of-liquid-samples-of-petroleum-and-petroleum-products
+docidentifier:
+- content: ASTM D5854 - 19a
+  type: BSI
+  primary: true
+docnumber: '5854'
+date:
+- type: published
+  from: '2019-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5854 - 19a

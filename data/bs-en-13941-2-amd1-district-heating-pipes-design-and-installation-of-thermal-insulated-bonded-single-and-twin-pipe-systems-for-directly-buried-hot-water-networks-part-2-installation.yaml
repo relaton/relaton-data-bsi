@@ -1,0 +1,85 @@
+---
+id: 2130432850DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 13941-2 AMD1. District heating pipes. Design and installation of
+    thermal insulated bonded single and twin pipe systems for directly buried hot
+    water networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2. Installation
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 13941-2 AMD1. District heating pipes. Design and installation of
+    thermal insulated bonded single and twin pipe systems for directly buried hot
+    water networks - Part 2. Installation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-13941-2-amd1-district-heating-pipes-design-and-installation-of-thermal-insulated-bonded-single-and-twin-pipe-systems-for-directly-buried-hot-water-networks-part-2-installation
+docidentifier:
+- content: 21/30432850 DC
+  type: BSI
+  primary: true
+docnumber: '21'
+date:
+- type: published
+  from: '2021-04-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.07
+    text: Pipelines and its parts for district heat
+  - code: 23.040.10
+    text: Iron and steel pipes
+  - code: 91.140.10
+    text: Central heating systems
+  structuredidentifier:
+  - project_number:
+      content: 21/30432850 DC

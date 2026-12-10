@@ -1,0 +1,58 @@
+---
+id: SAEAIR62372016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Loss-Of-Control Mishaps In Revenue Airline Service
+  type: title-main
+- language: en
+  script: Latn
+  content: Loss-Of-Control Mishaps In Revenue Airline Service
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/loss-of-control-mishaps-in-revenue-airline-service
+docidentifier:
+- content: SAE AIR 6237:2016
+  type: BSI
+  primary: true
+docnumber: '6237'
+date:
+- type: published
+  from: '2016-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.50
+    text: Air transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AIR 6237

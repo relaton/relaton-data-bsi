@@ -1,0 +1,69 @@
+---
+id: IEC600923512004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC60092-351 : 2004 Electrical installation in ships'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 351 : Insulating material for shipboard mobile, and fixed offshore
+    units, power, telecommunication and control data cables'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC60092-351 : 2004 Electrical installation in ships - Part 351 : Insulating
+    material for shipboard mobile, and fixed offshore units, power, telecommunication
+    and control data cables'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec60092-351-2004-electrical-installation-in-ships-part-351-insulating-material-for-shipboard-mobile-and-fixed-offshore-units-power-telecommunication-and-control-data-cables
+docidentifier:
+- content: IEC 60092-351:2004
+  type: BSI
+  primary: true
+docnumber: '60092'
+date:
+- type: published
+  from: '2004-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.035.01
+    text: Insulating materials in general
+  - code: 29.060.20
+    text: Cables
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: IEC 60092-351

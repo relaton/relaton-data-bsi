@@ -1,0 +1,60 @@
+---
+id: ISO81172003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8117 : 2003 Textile machinery- Knitting machines- Nominal diameters
+    of circular machines'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8117 : 2003 Textile machinery- Knitting machines- Nominal diameters
+    of circular machines'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8117-2003-textile-machinery-knitting-machines-nominal-diameters-of-circular-machines
+docidentifier:
+- content: ISO 8117:2003
+  type: BSI
+  primary: true
+docnumber: '8117'
+date:
+- type: published
+  from: '2003-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.40
+    text: Knitting machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 8117

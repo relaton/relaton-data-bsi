@@ -1,0 +1,60 @@
+---
+id: ISO107622015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic fluid power. Mounting dimensions for cylinders, 10 MPa (100 bar)
+    series
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power. Mounting dimensions for cylinders, 10 MPa (100 bar)
+    series
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-fluid-power-mounting-dimensions-for-cylinders-10-mpa-100-bar-series-1
+docidentifier:
+- content: ISO 10762:2015
+  type: BSI
+  primary: true
+docnumber: '10762'
+date:
+- type: published
+  from: '2015-04-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.20
+    text: Cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 10762

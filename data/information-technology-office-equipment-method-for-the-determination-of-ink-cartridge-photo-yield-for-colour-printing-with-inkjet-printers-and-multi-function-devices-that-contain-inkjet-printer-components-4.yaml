@@ -1,0 +1,62 @@
+---
+id: ISOIEC291022011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Office equipment. Method for the determination
+    of ink cartridge photo yield for colour printing with inkjet printers and multi-function
+    devices that contain inkjet printer components
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Office equipment. Method for the determination
+    of ink cartridge photo yield for colour printing with inkjet printers and multi-function
+    devices that contain inkjet printer components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-office-equipment-method-for-the-determination-of-ink-cartridge-photo-yield-for-colour-printing-with-inkjet-printers-and-multi-function-devices-that-contain-inkjet-printer-components-4
+docidentifier:
+- content: ISO/IEC 29102:2011
+  type: BSI
+  primary: true
+docnumber: '29102'
+date:
+- type: published
+  from: '2011-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO/IEC 29102

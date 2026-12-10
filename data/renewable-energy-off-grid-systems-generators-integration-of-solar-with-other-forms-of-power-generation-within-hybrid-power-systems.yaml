@@ -1,0 +1,80 @@
+---
+id: PDIECTS622573012025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Renewable energy off-grid systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Generators. Integration of solar with other forms of power generation within
+    hybrid power systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Renewable energy off-grid systems - Generators. Integration of solar with
+    other forms of power generation within hybrid power systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/renewable-energy-off-grid-systems-generators-integration-of-solar-with-other-forms-of-power-generation-within-hybrid-power-systems
+docidentifier:
+- content: PD IEC TS 62257-301:2025
+  type: BSI
+  primary: true
+docnumber: '62257'
+date:
+- type: published
+  from: '2025-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: PD IEC TS 62257-301

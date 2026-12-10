@@ -1,0 +1,60 @@
+---
+id: SAEAIR61902017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Provisions Of Medical Oxygen For Aircraft Occupants
+  type: title-main
+- language: en
+  script: Latn
+  content: Provisions Of Medical Oxygen For Aircraft Occupants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/provisions-of-medical-oxygen-for-aircraft-occupants
+docidentifier:
+- content: SAE AIR 6190:2017
+  type: BSI
+  primary: true
+docnumber: '6190'
+date:
+- type: published
+  from: '2017-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  - code: '49.095'
+    text: Passenger and cabin equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AIR 6190

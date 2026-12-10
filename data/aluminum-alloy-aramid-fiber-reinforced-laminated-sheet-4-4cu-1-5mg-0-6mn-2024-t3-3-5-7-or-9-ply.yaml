@@ -1,0 +1,67 @@
+---
+id: SAEAMS4254C2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Aramid Fiber Reinforced, Laminated Sheet 4.4Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.5Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.6Mn (2024-T3) 3, 5, 7, Or 9 Ply
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Aramid Fiber Reinforced, Laminated Sheet 4.4Cu - 1.5Mg
+    - 0.6Mn (2024-T3) 3, 5, 7, Or 9 Ply
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-aramid-fiber-reinforced-laminated-sheet-4-4cu-1-5mg-0-6mn-2024-t3-3-5-7-or-9-ply
+docidentifier:
+- content: SAE AMS 4254C:2017
+  type: BSI
+  primary: true
+docnumber: '4254'
+date:
+- type: published
+  from: '2017-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 4254C

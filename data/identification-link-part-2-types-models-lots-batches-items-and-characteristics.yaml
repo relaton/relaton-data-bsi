@@ -1,0 +1,70 @@
+---
+id: IEC6140622024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification link.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Types/models, lots/batches, items and characteristics'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Identification link. - Part 2: Types/models, lots/batches, items and characteristics'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/identification-link-part-2-types-models-lots-batches-items-and-characteristics
+docidentifier:
+- content: IEC 61406-2:2024
+  type: BSI
+  primary: true
+docnumber: '61406'
+date:
+- type: published
+  from: '2024-05-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.10
+    text: Writing and transliteration
+  - code: 01.140.40
+    text: Publishing
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  - code: 35.240.01
+    text: Application of information technology in general
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: IEC 61406-2

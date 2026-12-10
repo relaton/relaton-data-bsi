@@ -1,0 +1,60 @@
+---
+id: SAEAMS396122015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 350 °F Autoclave Cure, Low Flow Toughened Epoxy Prepregs, Type 35, Class
+    1, Grade 190, Fiber 2
+  type: title-main
+- language: en
+  script: Latn
+  content: 350 °F Autoclave Cure, Low Flow Toughened Epoxy Prepregs, Type 35, Class
+    1, Grade 190, Fiber 2
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/350-f-autoclave-cure-low-flow-toughened-epoxy-prepregs-type-35-class-1-grade-190-fiber-2
+docidentifier:
+- content: SAE AMS 3961/2:2015
+  type: BSI
+  primary: true
+docnumber: '3961'
+date:
+- type: published
+  from: '2015-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AMS 3961/2

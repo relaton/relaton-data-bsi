@@ -1,0 +1,83 @@
+---
+id: 2330477070DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60704-2-10. Household and similar electrical appliances. Test
+    code for the determination of airborne acoustical noise
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2-10. Particular requirements for ranges, ovens, steam ovens, grills
+    and microwave ovens
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 60704-2-10. Household and similar electrical appliances. Test
+    code for the determination of airborne acoustical noise - Part 2-10. Particular
+    requirements for ranges, ovens, steam ovens, grills and microwave ovens
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60704-2-10-household-and-similar-electrical-appliances-test-code-for-the-determination-of-airborne-acoustical-noise-part-2-10-particular-requirements-for-ranges-ovens-steam-ovens-grills-and-microwave-ovens
+docidentifier:
+- content: 23/30477070 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: 97.040.20
+    text: Cooking ranges, working tables, ovens and similar appliances
+  structuredidentifier:
+  - project_number:
+      content: 23/30477070 DC

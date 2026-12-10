@@ -1,0 +1,64 @@
+---
+id: SAEAS94900A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vehicle Management Systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Flight Control Function, Design, Installation And Test Of Piloted Military
+    Aircraft, General Specification For
+  type: title-main
+- language: en
+  script: Latn
+  content: Vehicle Management Systems - Flight Control Function, Design, Installation
+    And Test Of Piloted Military Aircraft, General Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vehicle-management-systems-flight-control-function-design-installation-and-test-of-piloted-military-aircraft-general-specification-for
+docidentifier:
+- content: SAE AS 94900A:2018
+  type: BSI
+  primary: true
+docnumber: '94900'
+date:
+- type: published
+  from: '2018-08-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 94900A

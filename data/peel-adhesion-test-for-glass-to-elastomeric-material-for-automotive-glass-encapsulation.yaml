@@ -1,0 +1,60 @@
+---
+id: SAEJ1907_2021012021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Peel Adhesion Test For Glass To Elastomeric Material For Automotive Glass
+    Encapsulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Peel Adhesion Test For Glass To Elastomeric Material For Automotive Glass
+    Encapsulation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/peel-adhesion-test-for-glass-to-elastomeric-material-for-automotive-glass-encapsulation
+docidentifier:
+- content: SAE J1907_202101:2021
+  type: BSI
+  primary: true
+docnumber: '1907'
+date:
+- type: published
+  from: '1988-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.65
+    text: Glazing and wiper systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J1907_202101

@@ -1,0 +1,86 @@
+---
+id: PDCR1369512000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging. Requirements for measuring and verifying the four heavy metals
+    and other dangerous substances present in packaging and their release into the
+    environment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for measuring and verifying the four heavy metals present
+    in…
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging. Requirements for measuring and verifying the four heavy metals
+    and other dangerous substances present in packaging and their release into the
+    environment - Requirements for measuring and verifying the four heavy metals present
+    in…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-requirements-for-measuring-and-verifying-the-four-heavy-metals-and-other-dangerous-substances-present-in-packaging-and-their-release-into-the-environment-requirements-for-measuring-and-verifying-the-four-heavy-metals-present-in
+docidentifier:
+- content: PD CR 13695-1:2000
+  type: BSI
+  primary: true
+docnumber: '13695'
+date:
+- type: published
+  from: '2010-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.020.01
+    text: Environment and environmental protection in general
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: PD CR 13695-1

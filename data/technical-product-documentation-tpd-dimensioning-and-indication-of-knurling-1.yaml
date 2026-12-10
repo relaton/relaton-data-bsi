@@ -1,0 +1,58 @@
+---
+id: ISO134442012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical product documentation (TPD). Dimensioning and indication of knurling
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical product documentation (TPD). Dimensioning and indication of knurling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/technical-product-documentation-tpd-dimensioning-and-indication-of-knurling-1
+docidentifier:
+- content: ISO 13444:2012
+  type: BSI
+  primary: true
+docnumber: '13444'
+date:
+- type: published
+  from: '2012-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 13444

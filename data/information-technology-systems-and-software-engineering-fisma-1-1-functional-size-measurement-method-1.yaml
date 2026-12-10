@@ -1,0 +1,62 @@
+---
+id: ISOIEC298812010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Systems and software engineering. FiSMA 1.1 functional
+    size measurement method
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Systems and software engineering. FiSMA 1.1 functional
+    size measurement method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-systems-and-software-engineering-fisma-1-1-functional-size-measurement-method-1
+docidentifier:
+- content: ISO/IEC 29881:2010
+  type: BSI
+  primary: true
+docnumber: '29881'
+date:
+- type: published
+  from: '2010-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO/IEC 29881

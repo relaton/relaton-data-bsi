@@ -1,0 +1,60 @@
+---
+id: SAEAS60703B2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable, High Speed Data Quad, 24 Awg Copper Alloy, 110 Ohm, 200 °C
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable, High Speed Data Quad, 24 Awg Copper Alloy, 110 Ohm, 200 °C
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cable-high-speed-data-quad-24-awg-copper-alloy-110-ohm-200-c
+docidentifier:
+- content: SAE AS 6070/3B:2022
+  type: BSI
+  primary: true
+docnumber: '6070'
+date:
+- type: published
+  from: '2022-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 6070/3B

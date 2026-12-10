@@ -1,0 +1,60 @@
+---
+id: ISOTR78612003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Frontal collision protection. Performance criteria of biomechanical
+    origin
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Frontal collision protection. Performance criteria of biomechanical
+    origin
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-frontal-collision-protection-performance-criteria-of-biomechanical-origin
+docidentifier:
+- content: ISO/TR 7861:2003
+  type: BSI
+  primary: true
+docnumber: '7861'
+date:
+- type: published
+  from: '2003-05-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO/TR 7861

@@ -1,0 +1,82 @@
+---
+id: PDIECTR61967412005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuits. Measurement of electromagnetic emissions, 150 kHz
+    to 1 GHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of conducted emissions. 1 Ohm/150 Ohm direct coupling method.
+    Application guidance to IEC 61967-4
+  type: title-main
+- language: en
+  script: Latn
+  content: Integrated circuits. Measurement of electromagnetic emissions, 150 kHz
+    to 1 GHz - Measurement of conducted emissions. 1 Ohm/150 Ohm direct coupling method.
+    Application guidance to IEC 61967-4
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/integrated-circuits-measurement-of-electromagnetic-emissions-150-khz-to-1-ghz-measurement-of-conducted-emissions-1-ohm-150-ohm-direct-coupling-method-application-guidance-to-iec-61967-4
+docidentifier:
+- content: PD IEC TR 61967-4-1:2005
+  type: BSI
+  primary: true
+docnumber: '61967'
+date:
+- type: published
+  from: '2006-01-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: PD IEC/TR 61967-4-1

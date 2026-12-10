@@ -1,0 +1,59 @@
+---
+id: ASTMC155824
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Development of Standard Data Records for Computerization
+    of Thermal Transmission Test Data for Thermal Insulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Development of Standard Data Records for Computerization
+    of Thermal Transmission Test Data for Thermal Insulation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-development-of-standard-data-records-for-computerization-of-thermal-transmission-test-data-for-thermal-insulation-1
+docidentifier:
+- content: ASTM C1558 - 24
+  type: BSI
+  primary: true
+docnumber: '1558'
+date:
+- type: published
+  from: '2024-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1558 - 24

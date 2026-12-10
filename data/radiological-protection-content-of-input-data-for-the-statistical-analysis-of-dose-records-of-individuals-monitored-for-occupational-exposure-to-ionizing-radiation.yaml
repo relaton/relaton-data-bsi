@@ -1,0 +1,80 @@
+---
+id: BSISO244262023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiological protection. Content of input data for the statistical analysis
+    of dose records of individuals monitored for occupational exposure to ionizing
+    radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiological protection. Content of input data for the statistical analysis
+    of dose records of individuals monitored for occupational exposure to ionizing
+    radiation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radiological-protection-content-of-input-data-for-the-statistical-analysis-of-dose-records-of-individuals-monitored-for-occupational-exposure-to-ionizing-radiation
+docidentifier:
+- content: BS ISO 24426:2023
+  type: BSI
+  primary: true
+docnumber: '24426'
+date:
+- type: published
+  from: '2024-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS ISO 24426

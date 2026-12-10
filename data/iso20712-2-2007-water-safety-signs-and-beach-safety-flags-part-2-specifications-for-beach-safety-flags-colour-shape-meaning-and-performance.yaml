@@ -1,0 +1,64 @@
+---
+id: ISO2071222007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO20712-2 : 2007 Water safety signs and beach safety flags'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Specifications for beach safety flags. Colour, shape, meaning
+    and performance'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO20712-2 : 2007 Water safety signs and beach safety flags - Part 2:
+    Specifications for beach safety flags. Colour, shape, meaning and performance'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso20712-2-2007-water-safety-signs-and-beach-safety-flags-part-2-specifications-for-beach-safety-flags-colour-shape-meaning-and-performance
+docidentifier:
+- content: ISO 20712-2:2007
+  type: BSI
+  primary: true
+docnumber: '20712'
+date:
+- type: published
+  from: '2007-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 20712-2

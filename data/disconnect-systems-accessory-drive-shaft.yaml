@@ -1,0 +1,58 @@
+---
+id: SAEAIR853A2001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Disconnect Systems, Accessory Drive Shaft
+  type: title-main
+- language: en
+  script: Latn
+  content: Disconnect Systems, Accessory Drive Shaft
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/disconnect-systems-accessory-drive-shaft
+docidentifier:
+- content: SAE AIR 853A:2001
+  type: BSI
+  primary: true
+docnumber: '853'
+date:
+- type: published
+  from: '2001-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: SAE AIR 853A

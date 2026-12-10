@@ -1,0 +1,58 @@
+---
+id: SAEAMSS6758B2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Chrome-Molybdenum (4130) Bars and Reforging Stock (Aircraft Quality)
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel, Chrome-Molybdenum (4130) Bars and Reforging Stock (Aircraft Quality)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-chrome-molybdenum-4130-bars-and-reforging-stock-aircraft-quality
+docidentifier:
+- content: SAE AMS S6758B:2017
+  type: BSI
+  primary: true
+docnumber: '6758'
+date:
+- type: published
+  from: '2017-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS S6758B

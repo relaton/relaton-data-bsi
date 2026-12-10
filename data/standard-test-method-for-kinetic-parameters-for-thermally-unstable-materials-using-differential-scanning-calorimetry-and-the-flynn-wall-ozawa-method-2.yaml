@@ -1,0 +1,59 @@
+---
+id: ASTME69816
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Kinetic Parameters for Thermally Unstable Materials
+    Using Differential Scanning Calorimetry and the Flynn/Wall/Ozawa Method
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Kinetic Parameters for Thermally Unstable Materials
+    Using Differential Scanning Calorimetry and the Flynn/Wall/Ozawa Method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-kinetic-parameters-for-thermally-unstable-materials-using-differential-scanning-calorimetry-and-the-flynn-wall-ozawa-method-2
+docidentifier:
+- content: ASTM E698 - 16
+  type: BSI
+  primary: true
+docnumber: '698'
+date:
+- type: published
+  from: '2016-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+  - project_number:
+      content: ASTM E698 - 16

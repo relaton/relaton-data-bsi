@@ -1,0 +1,82 @@
+---
+id: BSEN6261042013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical structures for electronic equipment. Thermal management for
+    cabinets in accordance with IEC 60297 and IEC 60917 series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cooling performance tests for water supplied heat exchangers in electronic
+    cabinets
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical structures for electronic equipment. Thermal management for
+    cabinets in accordance with IEC 60297 and IEC 60917 series - Cooling performance
+    tests for water supplied heat exchangers in electronic cabinets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-structures-for-electronic-equipment-thermal-management-for-cabinets-in-accordance-with-iec-60297-and-iec-60917-series-cooling-performance-tests-for-water-supplied-heat-exchangers-in-electronic-cabinets
+docidentifier:
+- content: BS EN 62610-4:2013
+  type: BSI
+  primary: true
+docnumber: '62610'
+date:
+- type: published
+  from: '2013-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: BS EN 62610-4

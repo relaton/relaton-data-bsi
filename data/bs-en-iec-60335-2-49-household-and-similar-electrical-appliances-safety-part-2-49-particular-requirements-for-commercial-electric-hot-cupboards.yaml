@@ -1,0 +1,82 @@
+---
+id: 2130429140DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60335-2-49. Household and similar electrical appliances. Safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2-49. Particular requirements for commercial electric hot cupboards
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 60335-2-49. Household and similar electrical appliances. Safety
+    - Part 2-49. Particular requirements for commercial electric hot cupboards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60335-2-49-household-and-similar-electrical-appliances-safety-part-2-49-particular-requirements-for-commercial-electric-hot-cupboards
+docidentifier:
+- content: 21/30429140 DC
+  type: BSI
+  primary: true
+docnumber: '21'
+date:
+- type: published
+  from: '2021-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  structuredidentifier:
+  - project_number:
+      content: 21/30429140 DC

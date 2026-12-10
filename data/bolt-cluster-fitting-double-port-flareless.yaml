@@ -1,0 +1,58 @@
+---
+id: SAEAS21940B2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Cluster Fitting, Double Port Flareless
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Cluster Fitting, Double Port Flareless
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-cluster-fitting-double-port-flareless
+docidentifier:
+- content: SAE AS 21940B:2024
+  type: BSI
+  primary: true
+docnumber: '21940'
+date:
+- type: published
+  from: '2024-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 21940B

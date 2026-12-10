@@ -1,0 +1,58 @@
+---
+id: ISO4961973
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Driving and driven machines. Shaft heights
+  type: title-main
+- language: en
+  script: Latn
+  content: Driving and driven machines. Shaft heights
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/driving-and-driven-machines-shaft-heights
+docidentifier:
+- content: ISO 496:1973
+  type: BSI
+  primary: true
+docnumber: '496'
+date:
+- type: published
+  from: '1973-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1973'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.120.10
+    text: Shafts
+  structuredidentifier:
+  - project_number:
+      origyr: '1973'
+      content: ISO 496

@@ -1,0 +1,58 @@
+---
+id: SAEAS80072023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Minimum Safe Performance Over Speed Warning Instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum Safe Performance Over Speed Warning Instruments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/minimum-safe-performance-over-speed-warning-instruments
+docidentifier:
+- content: SAE AS 8007:2023
+  type: BSI
+  primary: true
+docnumber: '8007'
+date:
+- type: published
+  from: '1978-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1978'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 8007

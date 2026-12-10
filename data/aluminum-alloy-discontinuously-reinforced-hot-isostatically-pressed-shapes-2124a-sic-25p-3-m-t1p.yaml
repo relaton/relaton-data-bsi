@@ -1,0 +1,57 @@
+---
+id: SAEAMS4355A2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy Discontinuously Reinforced Hot Isostatically Pressed Shapes
+    2124A/Sic/25P (3 ?m) (T1P)
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminum Alloy Discontinuously Reinforced Hot Isostatically Pressed Shapes
+    2124A/Sic/25P (3 ?m) (T1P)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-discontinuously-reinforced-hot-isostatically-pressed-shapes-2124a-sic-25p-3-m-t1p
+docidentifier:
+- content: SAE AMS 4355A:2025
+  type: BSI
+  primary: true
+docnumber: '4355'
+date:
+- type: published
+  from: '2025-04-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 4355A

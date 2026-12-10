@@ -1,0 +1,76 @@
+---
+id: PDISOIECGuide412018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging. Recommendations for addressing consumer needs
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging. Recommendations for addressing consumer needs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-recommendations-for-addressing-consumer-needs
+docidentifier:
+- content: PD ISO/IEC Guide 41:2018
+  type: BSI
+  primary: true
+docnumber: '41'
+date:
+- type: published
+  from: '2018-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: PD ISO/IEC GUIDE 41

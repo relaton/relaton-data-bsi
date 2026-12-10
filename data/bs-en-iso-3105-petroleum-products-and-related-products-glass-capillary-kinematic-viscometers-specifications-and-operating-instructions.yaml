@@ -1,0 +1,82 @@
+---
+id: 2630528510DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 3105 Petroleum products and related products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Glass capillary kinematic viscometers
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications and operating instructions
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN ISO 3105 Petroleum products and related products — Glass capillary
+    kinematic viscometers — Specifications and operating instructions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-3105-petroleum-products-and-related-products-glass-capillary-kinematic-viscometers-specifications-and-operating-instructions
+docidentifier:
+- content: 26/30528510 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-07-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.060'
+    text: Measurement of volume, mass, density, viscosity
+  structuredidentifier:
+  - project_number:
+      content: 26/30528510 DC

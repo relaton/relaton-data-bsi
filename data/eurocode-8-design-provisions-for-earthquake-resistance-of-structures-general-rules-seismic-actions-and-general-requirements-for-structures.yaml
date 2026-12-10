@@ -1,0 +1,79 @@
+---
+id: DDENV1998111996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Eurocode 8: Design provisions for earthquake resistance of structures'
+  type: title-intro
+- language: en
+  script: Latn
+  content: General rules. Seismic actions and general requirements for structures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Eurocode 8: Design provisions for earthquake resistance of structures
+    - General rules. Seismic actions and general requirements for structures'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/eurocode-8-design-provisions-for-earthquake-resistance-of-structures-general-rules-seismic-actions-and-general-requirements-for-structures
+docidentifier:
+- content: DD ENV 1998-1-1:1996
+  type: BSI
+  primary: true
+docnumber: '1998'
+date:
+- type: published
+  from: '1996-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 91.120.25
+    text: Seismic and vibration protection
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: DD ENV 1998-1-1

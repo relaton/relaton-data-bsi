@@ -1,0 +1,60 @@
+---
+id: SAEAS3585B2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pin And Plug, Expansion, Set Of Parts Cres, 416 Or 416Se, Std And .010
+    Oversize Diameters, Short, Uns S41600/Uns S41623
+  type: title-main
+- language: en
+  script: Latn
+  content: Pin And Plug, Expansion, Set Of Parts Cres, 416 Or 416Se, Std And .010
+    Oversize Diameters, Short, Uns S41600/Uns S41623
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pin-and-plug-expansion-set-of-parts-cres-416-or-416se-std-and-010-oversize-diameters-short-uns-s41600-uns-s41623
+docidentifier:
+- content: SAE AS 3585B:2020
+  type: BSI
+  primary: true
+docnumber: '3585'
+date:
+- type: published
+  from: '2020-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.99
+    text: Other fasteners
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 3585B

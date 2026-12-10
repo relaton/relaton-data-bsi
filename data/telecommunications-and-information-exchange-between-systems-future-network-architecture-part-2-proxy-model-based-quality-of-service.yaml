@@ -1,0 +1,64 @@
+---
+id: ISOIEC2155822023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Telecommunications and information exchange between systems. Future network
+    architecture.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Proxy model based quality of service'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Telecommunications and information exchange between systems. Future network
+    architecture. - Part 2: Proxy model based quality of service'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/telecommunications-and-information-exchange-between-systems-future-network-architecture-part-2-proxy-model-based-quality-of-service
+docidentifier:
+- content: ISO/IEC 21558-2:2023
+  type: BSI
+  primary: true
+docnumber: '21558'
+date:
+- type: published
+  from: '2023-01-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.30
+    text: Network layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/IEC 21558-2

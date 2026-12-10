@@ -1,0 +1,60 @@
+---
+id: ISO107952011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space systems. Programme management and quality. Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Space systems. Programme management and quality. Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-systems-programme-management-and-quality-vocabulary-2
+docidentifier:
+- content: ISO 10795:2011
+  type: BSI
+  primary: true
+docnumber: '10795'
+date:
+- type: published
+  from: '2011-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.49
+    text: Aircraft and space vehicle engineering (Vocabularies)
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 10795

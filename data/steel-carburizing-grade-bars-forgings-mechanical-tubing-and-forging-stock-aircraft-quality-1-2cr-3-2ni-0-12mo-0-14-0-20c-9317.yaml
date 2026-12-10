@@ -1,0 +1,68 @@
+---
+id: SAEAMS6264N2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Carburizing Grade, Bars, Forgings, Mechanical Tubing And Forging
+    Stock, Aircraft Quality, 1.2Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 3.2Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.12Mo (0.14 -- 0.20C) (9317)
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Carburizing Grade, Bars, Forgings, Mechanical Tubing And Forging
+    Stock, Aircraft Quality, 1.2Cr - 3.2Ni - 0.12Mo (0.14 - 0.20C) (9317)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-carburizing-grade-bars-forgings-mechanical-tubing-and-forging-stock-aircraft-quality-1-2cr-3-2ni-0-12mo-0-14-0-20c-9317
+docidentifier:
+- content: SAE AMS 6264N:2024
+  type: BSI
+  primary: true
+docnumber: '6264'
+date:
+- type: published
+  from: '2024-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 6264N

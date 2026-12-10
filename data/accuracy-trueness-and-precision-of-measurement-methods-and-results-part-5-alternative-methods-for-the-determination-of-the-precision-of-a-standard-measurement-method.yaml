@@ -1,0 +1,66 @@
+---
+id: ISO572552025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Accuracy (trueness and precision) of measurement methods and results
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 5: Alternative methods for the determination of the precision of a standard measurement method"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Accuracy (trueness and precision) of measurement methods and results —
+    - Part 5: Alternative methods for the determination of the precision of a standard
+    measurement method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/accuracy-trueness-and-precision-of-measurement-methods-and-results-part-5-alternative-methods-for-the-determination-of-the-precision-of-a-standard-measurement-method
+docidentifier:
+- content: ISO 5725-5:2025
+  type: BSI
+  primary: true
+docnumber: '5725'
+date:
+- type: published
+  from: '2025-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 5725-5

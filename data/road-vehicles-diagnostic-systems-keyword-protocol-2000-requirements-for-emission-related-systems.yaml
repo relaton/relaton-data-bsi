@@ -1,0 +1,63 @@
+---
+id: ISO1423042000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Diagnostic systems. Keyword Protocol 2000
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for emission related systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Diagnostic systems. Keyword Protocol 2000 - Requirements
+    for emission related systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-diagnostic-systems-keyword-protocol-2000-requirements-for-emission-related-systems
+docidentifier:
+- content: ISO 14230-4:2000
+  type: BSI
+  primary: true
+docnumber: '14230'
+date:
+- type: published
+  from: '2000-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 14230-4

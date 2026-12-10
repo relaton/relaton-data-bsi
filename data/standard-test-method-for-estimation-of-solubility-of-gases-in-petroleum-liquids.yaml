@@ -1,0 +1,59 @@
+---
+id: ASTMD2779922020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Estimation of Solubility of Gases in Petroleum
+    Liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Estimation of Solubility of Gases in Petroleum
+    Liquids
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-estimation-of-solubility-of-gases-in-petroleum-liquids
+docidentifier:
+- content: ASTM D2779 - 92(2020)
+  type: BSI
+  primary: true
+docnumber: '2779'
+date:
+- type: published
+  from: '2020-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+  - project_number:
+      content: ASTM D2779 - 92(2020)

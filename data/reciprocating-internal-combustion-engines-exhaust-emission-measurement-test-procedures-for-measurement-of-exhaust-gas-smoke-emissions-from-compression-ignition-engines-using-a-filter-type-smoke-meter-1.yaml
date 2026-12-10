@@ -1,0 +1,67 @@
+---
+id: ISO817832019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines. Exhaust emission measurement
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test procedures for measurement of exhaust gas smoke emissions from compression
+    ignition engines using a filter type smoke meter
+  type: title-main
+- language: en
+  script: Latn
+  content: Reciprocating internal combustion engines. Exhaust emission measurement
+    - Test procedures for measurement of exhaust gas smoke emissions from compression
+    ignition engines using a filter type smoke meter
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reciprocating-internal-combustion-engines-exhaust-emission-measurement-test-procedures-for-measurement-of-exhaust-gas-smoke-emissions-from-compression-ignition-engines-using-a-filter-type-smoke-meter-1
+docidentifier:
+- content: ISO 8178-3:2019
+  type: BSI
+  primary: true
+docnumber: '8178'
+date:
+- type: published
+  from: '2019-01-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  - code: '27.020'
+    text: Internal combustion engines
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 8178-3

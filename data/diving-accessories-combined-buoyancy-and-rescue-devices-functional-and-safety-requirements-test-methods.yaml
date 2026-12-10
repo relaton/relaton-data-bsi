@@ -1,0 +1,78 @@
+---
+id: BSEN126281999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Diving accessories. Combined buoyancy and rescue devices. Functional and
+    safety requirements, test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Diving accessories. Combined buoyancy and rescue devices. Functional and
+    safety requirements, test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/diving-accessories-combined-buoyancy-and-rescue-devices-functional-and-safety-requirements-test-methods
+docidentifier:
+- content: BS EN 12628:1999
+  type: BSI
+  primary: true
+docnumber: '12628'
+date:
+- type: published
+  from: '1999-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  - code: 97.220.40
+    text: Outdoor and water sports equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS EN 12628

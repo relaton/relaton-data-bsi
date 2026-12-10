@@ -1,0 +1,76 @@
+---
+id: BSISO241732024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbeam analysis. Guidelines for orientation measurement using electron
+    backscatter diffraction
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbeam analysis. Guidelines for orientation measurement using electron
+    backscatter diffraction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microbeam-analysis-guidelines-for-orientation-measurement-using-electron-backscatter-diffraction-1
+docidentifier:
+- content: BS ISO 24173:2024
+  type: BSI
+  primary: true
+docnumber: '24173'
+date:
+- type: published
+  from: '2024-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.50
+    text: Physicochemical methods of analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: BS ISO 24173

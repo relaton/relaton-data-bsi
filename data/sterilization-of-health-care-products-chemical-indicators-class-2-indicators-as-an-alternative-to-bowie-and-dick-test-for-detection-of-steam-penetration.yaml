@@ -1,0 +1,64 @@
+---
+id: ANSIAAMIISO1114042007R2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sterilization of health care products. Chemical indicators
+  type: title-intro
+- language: en
+  script: Latn
+  content: Class 2 indicators as an alternative to Bowie and Dick test for detection
+    of steam penetration
+  type: title-main
+- language: en
+  script: Latn
+  content: Sterilization of health care products. Chemical indicators - Class 2 indicators
+    as an alternative to Bowie and Dick test for detection of steam penetration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sterilization-of-health-care-products-chemical-indicators-class-2-indicators-as-an-alternative-to-bowie-and-dick-test-for-detection-of-steam-penetration
+docidentifier:
+- content: ANSI/AAMI/ISO 11140-4:2007/(R)2025
+  type: BSI
+  primary: true
+docnumber: '11140'
+date:
+- type: published
+  from: '2007-04-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2007/(R)2025
+      content: ANSI/AAMI/ISO 11140-4

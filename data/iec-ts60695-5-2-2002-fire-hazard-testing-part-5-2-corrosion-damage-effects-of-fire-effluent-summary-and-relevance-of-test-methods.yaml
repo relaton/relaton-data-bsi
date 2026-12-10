@@ -1,0 +1,71 @@
+---
+id: IECTS60695522002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC/TS60695-5-2 : 2002 Fire hazard testing'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-2: Corrosion damage effects of fire effluent'
+  type: title-main
+- language: en
+  script: Latn
+  content: Summary and relevance of test methods
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC/TS60695-5-2 : 2002 Fire hazard testing - Part 5-2: Corrosion damage
+    effects of fire effluent - Summary and relevance of test methods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-ts60695-5-2-2002-fire-hazard-testing-part-5-2-corrosion-damage-effects-of-fire-effluent-summary-and-relevance-of-test-methods
+docidentifier:
+- content: IEC TS 60695-5-2:2002
+  type: BSI
+  primary: true
+docnumber: '60695'
+date:
+- type: published
+  from: '2002-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.99
+    text: Other standards related to protection against fire
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: IEC TS 60695-5-2

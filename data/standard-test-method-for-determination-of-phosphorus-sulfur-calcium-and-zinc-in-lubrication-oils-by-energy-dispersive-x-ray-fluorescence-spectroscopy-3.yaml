@@ -1,0 +1,61 @@
+---
+id: ASTMD648114
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Determination of Phosphorus, Sulfur, Calcium,
+    and Zinc in Lubrication Oils by Energy Dispersive X-ray Fluorescence Spectroscopy
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Determination of Phosphorus, Sulfur, Calcium,
+    and Zinc in Lubrication Oils by Energy Dispersive X-ray Fluorescence Spectroscopy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-determination-of-phosphorus-sulfur-calcium-and-zinc-in-lubrication-oils-by-energy-dispersive-x-ray-fluorescence-spectroscopy-3
+docidentifier:
+- content: ASTM D6481 - 14
+  type: BSI
+  primary: true
+docnumber: '6481'
+date:
+- type: published
+  from: '2014-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      content: ASTM D6481 - 14

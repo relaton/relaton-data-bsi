@@ -1,0 +1,62 @@
+---
+id: SAEAMS2453A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low Stress Grinding Of Steel Parts Heat Treated To 180 Ksi Or Over, And
+    Low Stress Grinding Of Chrome Plating Applied To Steel Parts Heat Treated To 180
+    Ksi Or Over
+  type: title-main
+- language: en
+  script: Latn
+  content: Low Stress Grinding Of Steel Parts Heat Treated To 180 Ksi Or Over, And
+    Low Stress Grinding Of Chrome Plating Applied To Steel Parts Heat Treated To 180
+    Ksi Or Over
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/low-stress-grinding-of-steel-parts-heat-treated-to-180-ksi-or-over-and-low-stress-grinding-of-chrome-plating-applied-to-steel-parts-heat-treated-to-180-ksi-or-over
+docidentifier:
+- content: SAE AMS 2453A:2022
+  type: BSI
+  primary: true
+docnumber: '2453'
+date:
+- type: published
+  from: '2022-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 2453A

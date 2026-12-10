@@ -1,0 +1,59 @@
+---
+id: ASTMD115312
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Methyl Isobutyl Ketone1, 2
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Methyl Isobutyl Ketone1, 2
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-methyl-isobutyl-ketone1-2
+docidentifier:
+- content: ASTM D1153 - 12
+  type: BSI
+  primary: true
+docnumber: '1153'
+date:
+- type: published
+  from: '2012-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.080.80
+    text: Aldehydes and ketones
+  - code: 87.060.30
+    text: Solvents
+  structuredidentifier:
+  - project_number:
+      content: ASTM D1153 - 12

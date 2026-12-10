@@ -1,0 +1,67 @@
+---
+id: ISOIEC141651142005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC14165-114 : 2005 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fibre Channel
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 114: 100 MB/s balanced copper physical interface (FC-100-DF-EL-S)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC14165-114 : 2005 Information technology - Fibre Channel - Part
+    114: 100 MB/s balanced copper physical interface (FC-100-DF-EL-S)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec14165-114-2005-information-technology-fibre-channel-part-114-100-mb-s-balanced-copper-physical-interface-fc-100-df-el-s
+docidentifier:
+- content: ISO/IEC 14165-114:2005
+  type: BSI
+  primary: true
+docnumber: '14165'
+date:
+- type: published
+  from: '2005-04-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/IEC 14165-114

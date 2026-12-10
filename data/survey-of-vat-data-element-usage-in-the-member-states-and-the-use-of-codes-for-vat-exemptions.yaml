@@ -1,0 +1,60 @@
+---
+id: CWA155782006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Survey of VAT data element usage in the Member States and the use of codes
+    for VAT Exemptions
+  type: title-main
+- language: en
+  script: Latn
+  content: Survey of VAT data element usage in the Member States and the use of codes
+    for VAT Exemptions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/survey-of-vat-data-element-usage-in-the-member-states-and-the-use-of-codes-for-vat-exemptions
+docidentifier:
+- content: CWA 15578:2006
+  type: BSI
+  primary: true
+docnumber: '15578'
+date:
+- type: published
+  from: '2006-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: CWA 15578

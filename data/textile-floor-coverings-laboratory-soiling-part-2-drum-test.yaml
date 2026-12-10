@@ -1,0 +1,62 @@
+---
+id: ISO1137822026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textile floor coverings. Laboratory soiling
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 2: Drum test"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Textile floor coverings. Laboratory soiling — - Part 2: Drum test'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textile-floor-coverings-laboratory-soiling-part-2-drum-test
+docidentifier:
+- content: ISO 11378-2:2026
+  type: BSI
+  primary: true
+docnumber: '11378'
+date:
+- type: published
+  from: '2026-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.150'
+    text: Floor coverings
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 11378-2

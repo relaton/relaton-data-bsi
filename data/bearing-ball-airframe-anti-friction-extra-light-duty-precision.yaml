@@ -1,0 +1,58 @@
+---
+id: SAEAS21428E2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bearing, Ball, Airframe Anti-Friction, Extra Light Duty Precision
+  type: title-main
+- language: en
+  script: Latn
+  content: Bearing, Ball, Airframe Anti-Friction, Extra Light Duty Precision
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bearing-ball-airframe-anti-friction-extra-light-duty-precision
+docidentifier:
+- content: SAE AS 21428E:2019
+  type: BSI
+  primary: true
+docnumber: '21428'
+date:
+- type: published
+  from: '2019-05-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 21428E

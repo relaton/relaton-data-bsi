@@ -1,0 +1,75 @@
+---
+id: 2130434693DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 3421. Petroleum and natural gas industries. Drilling and production
+    equipment. Offshore conductor design, setting depth, and installation
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 3421. Petroleum and natural gas industries. Drilling and production
+    equipment. Offshore conductor design, setting depth, and installation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-3421-petroleum-and-natural-gas-industries-drilling-and-production-equipment-offshore-conductor-design-setting-depth-and-installation
+docidentifier:
+- content: 21/30434693 DC
+  type: BSI
+  primary: true
+docnumber: '21'
+date:
+- type: published
+  from: '2021-04-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      content: 21/30434693 DC

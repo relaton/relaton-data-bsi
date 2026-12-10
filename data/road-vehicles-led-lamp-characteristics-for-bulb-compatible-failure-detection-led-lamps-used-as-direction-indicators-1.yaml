@@ -1,0 +1,65 @@
+---
+id: ISO1320712012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. LED lamp characteristics for bulb compatible failure detection
+  type: title-intro
+- language: en
+  script: Latn
+  content: LED lamps used as direction indicators
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. LED lamp characteristics for bulb compatible failure detection
+    - LED lamps used as direction indicators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-led-lamp-characteristics-for-bulb-compatible-failure-detection-led-lamps-used-as-direction-indicators-1
+docidentifier:
+- content: ISO 13207-1:2012
+  type: BSI
+  primary: true
+docnumber: '13207'
+date:
+- type: published
+  from: '2012-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  - code: 43.040.30
+    text: Indicating and control devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 13207-1

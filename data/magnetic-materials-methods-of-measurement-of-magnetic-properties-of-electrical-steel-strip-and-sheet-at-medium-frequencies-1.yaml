@@ -1,0 +1,64 @@
+---
+id: IEC60404102016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnetic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods of measurement of magnetic properties of electrical steel strip
+    and sheet at medium frequencies
+  type: title-main
+- language: en
+  script: Latn
+  content: Magnetic materials - Methods of measurement of magnetic properties of electrical
+    steel strip and sheet at medium frequencies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/magnetic-materials-methods-of-measurement-of-magnetic-properties-of-electrical-steel-strip-and-sheet-at-medium-frequencies-1
+docidentifier:
+- content: IEC 60404-10:2016
+  type: BSI
+  primary: true
+docnumber: '60404'
+date:
+- type: published
+  from: '2016-10-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.030'
+    text: Magnetic materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: IEC 60404-10

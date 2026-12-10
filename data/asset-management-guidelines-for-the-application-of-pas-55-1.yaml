@@ -1,0 +1,78 @@
+---
+id: PAS5522003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Asset management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for the application of PAS 55-1
+  type: title-main
+- language: en
+  script: Latn
+  content: Asset management - Guidelines for the application of PAS 55-1
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/asset-management-guidelines-for-the-application-of-pas-55-1
+docidentifier:
+- content: PAS 55-2:2003
+  type: BSI
+  primary: true
+docnumber: '55'
+date:
+- type: published
+  from: '2004-04-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: PAS 55-2

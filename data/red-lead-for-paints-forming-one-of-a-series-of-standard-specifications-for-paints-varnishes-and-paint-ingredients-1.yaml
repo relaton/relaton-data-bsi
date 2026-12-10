@@ -1,0 +1,76 @@
+---
+id: BS2171926
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Red lead for paints (forming one of a series of standard specifications
+    for paints varnishes and paint ingredients)
+  type: title-main
+- language: en
+  script: Latn
+  content: Red lead for paints (forming one of a series of standard specifications
+    for paints varnishes and paint ingredients)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/red-lead-for-paints-forming-one-of-a-series-of-standard-specifications-for-paints-varnishes-and-paint-ingredients-1
+docidentifier:
+- content: BS 217:1926
+  type: BSI
+  primary: true
+docnumber: '217'
+date:
+- type: published
+  from: '1931-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1931'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 87.060.10
+    text: Pigments and extenders
+  structuredidentifier:
+  - project_number:
+      origyr: '1926'
+      content: BS 217

@@ -1,0 +1,62 @@
+---
+id: SAEJ960_2024092024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Marine Control Cable Connection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Engine Clutch Lever
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine Control Cable Connection - Engine Clutch Lever
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/marine-control-cable-connection-engine-clutch-lever
+docidentifier:
+- content: SAE J960_202409:2024
+  type: BSI
+  primary: true
+docnumber: '960'
+date:
+- type: published
+  from: '1996-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J960_202409

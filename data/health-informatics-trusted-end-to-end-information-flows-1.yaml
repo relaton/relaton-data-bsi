@@ -1,0 +1,58 @@
+---
+id: ISOTR210892004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. Trusted end-to-end information flows
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. Trusted end-to-end information flows
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-trusted-end-to-end-information-flows-1
+docidentifier:
+- content: ISO/TR 21089:2004
+  type: BSI
+  primary: true
+docnumber: '21089'
+date:
+- type: published
+  from: '2004-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/TR 21089

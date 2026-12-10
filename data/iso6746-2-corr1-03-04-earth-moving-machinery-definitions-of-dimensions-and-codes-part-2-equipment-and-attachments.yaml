@@ -1,0 +1,67 @@
+---
+id: ISO674622003COR12004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO6746-2 CORR1 (03/04) Earth-moving machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Definitions of dimensions and codes
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Equipment and attachments'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO6746-2 CORR1 (03/04) Earth-moving machinery - Definitions of dimensions
+    and codes - Part 2: Equipment and attachments'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso6746-2-corr1-03-04-earth-moving-machinery-definitions-of-dimensions-and-codes-part-2-equipment-and-attachments
+docidentifier:
+- content: ISO 6746-2:2003/COR 1:2004
+  type: BSI
+  primary: true
+docnumber: '6746'
+date:
+- type: published
+  from: '2004-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: 2003/COR 1
+      content: ISO 6746-2

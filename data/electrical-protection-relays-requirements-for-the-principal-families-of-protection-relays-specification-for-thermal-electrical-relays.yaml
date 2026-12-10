@@ -1,0 +1,80 @@
+---
+id: BS1422231991
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical protection relays. Requirements for the principal families of
+    protection relays
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for thermal electrical relays
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical protection relays. Requirements for the principal families of
+    protection relays - Specification for thermal electrical relays
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-protection-relays-requirements-for-the-principal-families-of-protection-relays-specification-for-thermal-electrical-relays
+docidentifier:
+- content: BS 142-2-2.3:1991
+  type: BSI
+  primary: true
+docnumber: '142'
+date:
+- type: published
+  from: '1991-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: BS 142-2-2.3

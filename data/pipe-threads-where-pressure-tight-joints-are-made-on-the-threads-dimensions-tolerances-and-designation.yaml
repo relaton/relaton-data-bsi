@@ -1,0 +1,63 @@
+---
+id: ISO711994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pipe threads where pressure-tight joints are made on the threads
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dimensions, tolerances and designation
+  type: title-main
+- language: en
+  script: Latn
+  content: Pipe threads where pressure-tight joints are made on the threads - Dimensions,
+    tolerances and designation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pipe-threads-where-pressure-tight-joints-are-made-on-the-threads-dimensions-tolerances-and-designation
+docidentifier:
+- content: ISO 7-1:1994
+  type: BSI
+  primary: true
+docnumber: '7'
+date:
+- type: published
+  from: '1994-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.040.30
+    text: Special screw threads
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: ISO 7-1

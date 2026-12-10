@@ -1,0 +1,57 @@
+---
+id: ASTMA689972018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Carbon and Alloy Steel Bars for Springs
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Carbon and Alloy Steel Bars for Springs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-carbon-and-alloy-steel-bars-for-springs
+docidentifier:
+- content: ASTM A689 - 97(2018)
+  type: BSI
+  primary: true
+docnumber: '689'
+date:
+- type: published
+  from: '2018-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.25
+    text: Spring steels
+  structuredidentifier:
+  - project_number:
+      content: ASTM A689 - 97(2018)

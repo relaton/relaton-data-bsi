@@ -1,0 +1,59 @@
+---
+id: ASTME1066E1066M12
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Ammonia Colorimetric LeakTesting
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Ammonia Colorimetric LeakTesting
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-ammonia-colorimetric-leaktesting
+docidentifier:
+- content: ASTM E1066/E1066M - 12
+  type: BSI
+  primary: true
+docnumber: '1066'
+date:
+- type: published
+  from: '2012-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      content: ASTM E1066/E1066M - 12

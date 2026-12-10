@@ -1,0 +1,62 @@
+---
+id: SAEJ1492_2023112023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement Of Light Vehicle Stationary Exhaust System Sound Level Engine
+    Speed Sweep Method
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement Of Light Vehicle Stationary Exhaust System Sound Level Engine
+    Speed Sweep Method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-light-vehicle-stationary-exhaust-system-sound-level-engine-speed-sweep-method
+docidentifier:
+- content: SAE J1492_202311:2023
+  type: BSI
+  primary: true
+docnumber: '1492'
+date:
+- type: published
+  from: '2023-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  - code: '43.100'
+    text: Passenger cars. Caravans and light trailers
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J1492_202311

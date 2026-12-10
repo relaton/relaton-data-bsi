@@ -1,0 +1,58 @@
+---
+id: ISO223222022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security and resilience. Emergency management. Guidelines for public warning
+  type: title-main
+- language: en
+  script: Latn
+  content: Security and resilience. Emergency management. Guidelines for public warning
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/security-and-resilience-emergency-management-guidelines-for-public-warning-2
+docidentifier:
+- content: ISO 22322:2022
+  type: BSI
+  primary: true
+docnumber: '22322'
+date:
+- type: published
+  from: '2022-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 22322

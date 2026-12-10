@@ -1,0 +1,62 @@
+---
+id: ISO2180122022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cognitive accessibility.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Reporting'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cognitive accessibility. - Part 2: Reporting'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cognitive-accessibility-part-2-reporting
+docidentifier:
+- content: ISO 21801-2:2022
+  type: BSI
+  primary: true
+docnumber: '21801'
+date:
+- type: published
+  from: '2022-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.180.01
+    text: Aids for disabled and handicapped persons in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 21801-2

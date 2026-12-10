@@ -1,0 +1,62 @@
+---
+id: IEC6259912010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Environmental test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Alarm systems - Environmental test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alarm-systems-environmental-test-methods
+docidentifier:
+- content: IEC 62599-1:2010
+  type: BSI
+  primary: true
+docnumber: '62599'
+date:
+- type: published
+  from: '2010-05-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: IEC 62599-1

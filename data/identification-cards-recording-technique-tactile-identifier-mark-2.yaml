@@ -1,0 +1,62 @@
+---
+id: ISOIEC781192015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification cards. Recording technique
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tactile identifier mark
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification cards. Recording technique - Tactile identifier mark
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/identification-cards-recording-technique-tactile-identifier-mark-2
+docidentifier:
+- content: ISO/IEC 7811-9:2015
+  type: BSI
+  primary: true
+docnumber: '7811'
+date:
+- type: published
+  from: '2015-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO/IEC 7811-9

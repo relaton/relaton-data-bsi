@@ -1,0 +1,66 @@
+---
+id: IEC6333012024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Repurposing of secondary batteries.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Repurposing of secondary batteries. - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/repurposing-of-secondary-batteries-part-1-general-requirements
+docidentifier:
+- content: IEC 63330-1:2024
+  type: BSI
+  primary: true
+docnumber: '63330'
+date:
+- type: published
+  from: '2024-06-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: IEC 63330-1

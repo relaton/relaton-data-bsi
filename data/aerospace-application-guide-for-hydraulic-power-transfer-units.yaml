@@ -1,0 +1,62 @@
+---
+id: SAEARP1280B2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application Guide For Hydraulic Power Transfer Units
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace - Application Guide For Hydraulic Power Transfer Units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-application-guide-for-hydraulic-power-transfer-units
+docidentifier:
+- content: SAE ARP 1280B:2014
+  type: BSI
+  primary: true
+docnumber: '1280'
+date:
+- type: published
+  from: '2014-11-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE ARP 1280B

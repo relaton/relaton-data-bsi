@@ -1,0 +1,71 @@
+---
+id: ISO359712003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3597-1: 2003 Textile- glass- reinforced plastics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of mechanical properties on rods made ofroving-reinforced
+    resin
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 1: General considerations and preparation of rods"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO3597-1: 2003 Textile- glass- reinforced plastics - Determination of
+    mechanical properties on rods made ofroving-reinforced resin - - Part 1: General
+    considerations and preparation of rods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3597-1-2003-textile-glass-reinforced-plastics-determination-of-mechanical-properties-on-rods-made-ofroving-reinforced-resin-part-1-general-considerations-and-preparation-of-rods
+docidentifier:
+- content: ISO 3597-1:2003
+  type: BSI
+  primary: true
+docnumber: '3597'
+date:
+- type: published
+  from: '2003-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.100.10
+    text: Textile glass materials
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 3597-1

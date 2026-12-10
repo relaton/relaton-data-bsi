@@ -1,0 +1,62 @@
+---
+id: ISO330222022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber. Tolerances for products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geometrical tolerances
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber. Tolerances for products - Geometrical tolerances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-tolerances-for-products-geometrical-tolerances-2
+docidentifier:
+- content: ISO 3302-2:2022
+  type: BSI
+  primary: true
+docnumber: '3302'
+date:
+- type: published
+  from: '2022-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.01
+    text: Rubber and plastics products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 3302-2

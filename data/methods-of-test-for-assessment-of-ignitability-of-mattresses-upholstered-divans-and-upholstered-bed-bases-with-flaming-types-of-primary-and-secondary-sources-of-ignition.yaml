@@ -1,0 +1,80 @@
+---
+id: BS68072006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of test for assessment of ignitability of mattresses, upholstered
+    divans and upholstered bed bases with flaming types of primary and secondary sources
+    of ignition
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of test for assessment of ignitability of mattresses, upholstered
+    divans and upholstered bed bases with flaming types of primary and secondary sources
+    of ignition
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-test-for-assessment-of-ignitability-of-mattresses-upholstered-divans-and-upholstered-bed-bases-with-flaming-types-of-primary-and-secondary-sources-of-ignition
+docidentifier:
+- content: BS 6807:2006
+  type: BSI
+  primary: true
+docnumber: '6807'
+date:
+- type: published
+  from: '2006-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: BS 6807

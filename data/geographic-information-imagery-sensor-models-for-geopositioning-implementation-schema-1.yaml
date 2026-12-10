@@ -1,0 +1,63 @@
+---
+id: ISOTS1913032022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information. Imagery sensor models for geopositioning
+  type: title-intro
+- language: en
+  script: Latn
+  content: Implementation schema
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information. Imagery sensor models for geopositioning - Implementation
+    schema
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geographic-information-imagery-sensor-models-for-geopositioning-implementation-schema-1
+docidentifier:
+- content: ISO/TS 19130-3:2022
+  type: BSI
+  primary: true
+docnumber: '19130'
+date:
+- type: published
+  from: '2022-03-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO/TS 19130-3

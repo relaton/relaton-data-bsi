@@ -1,0 +1,68 @@
+---
+id: ISO965242000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Masconry
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part4: Test methods'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Masconry - Part4: Test methods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/masconry-part4-test-methods
+docidentifier:
+- content: ISO 9652-4:2000
+  type: BSI
+  primary: true
+docnumber: '9652'
+date:
+- type: published
+  from: '2000-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.40
+    text: Hydrological properties of soils
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  - code: 65.060.80
+    text: Forestry equipment
+  - code: 91.080.30
+    text: Masonry
+  structuredidentifier:
+  - project_number:
+      origyr: 2000 Ed 1
+      content: ISO 9652-4

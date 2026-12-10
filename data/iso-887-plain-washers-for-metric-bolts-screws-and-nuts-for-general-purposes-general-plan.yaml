@@ -1,0 +1,63 @@
+---
+id: ISO8872000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 887 Plain washers for metric bolts, screws and nuts for general purposes
+  type: title-intro
+- language: en
+  script: Latn
+  content: General plan
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 887 Plain washers for metric bolts, screws and nuts for general purposes
+    - General plan
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-887-plain-washers-for-metric-bolts-screws-and-nuts-for-general-purposes-general-plan
+docidentifier:
+- content: ISO 887:2000
+  type: BSI
+  primary: true
+docnumber: '887'
+date:
+- type: published
+  from: '2000-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.30
+    text: Washers, locking elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 887

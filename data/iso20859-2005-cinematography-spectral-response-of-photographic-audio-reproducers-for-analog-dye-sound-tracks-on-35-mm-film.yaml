@@ -1,0 +1,64 @@
+---
+id: ISO208592005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO20859 : 2005 Cinematography'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spectral response of photographic audio reproducers for analog dye sound
+    tracks on 35 mm film
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO20859 : 2005 Cinematography - Spectral response of photographic audio
+    reproducers for analog dye sound tracks on 35 mm film'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso20859-2005-cinematography-spectral-response-of-photographic-audio-reproducers-for-analog-dye-sound-tracks-on-35-mm-film
+docidentifier:
+- content: ISO 20859:2005
+  type: BSI
+  primary: true
+docnumber: '20859'
+date:
+- type: published
+  from: '2005-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 20859

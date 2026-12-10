@@ -1,0 +1,63 @@
+---
+id: ISO118331999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: PLASTICS-METHODS FOR DETERMINING THE DENSITY OF NON-CELLULAR PLASTICS.
+  type: title-intro
+- language: en
+  script: Latn
+  content: GAS PYKNOMETER METHOD
+  type: title-main
+- language: en
+  script: Latn
+  content: PLASTICS-METHODS FOR DETERMINING THE DENSITY OF NON-CELLULAR PLASTICS.
+    - GAS PYKNOMETER METHOD
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-methods-for-determining-the-density-of-non-cellular-plastics-gas-pyknometer-method-1
+docidentifier:
+- content: ISO 1183-3:1999
+  type: BSI
+  primary: true
+docnumber: '1183'
+date:
+- type: published
+  from: '1999-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 1183-3

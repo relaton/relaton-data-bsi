@@ -1,0 +1,60 @@
+---
+id: CWA140872000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: European call centre standards for training and qualification. Customer
+    contact representatives
+  type: title-main
+- language: en
+  script: Latn
+  content: European call centre standards for training and qualification. Customer
+    contact representatives
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/european-call-centre-standards-for-training-and-qualification-customer-contact-representatives
+docidentifier:
+- content: CWA 14087:2000
+  type: BSI
+  primary: true
+docnumber: '14087'
+date:
+- type: published
+  from: '2000-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.080.30
+    text: Services for consumers
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: CWA 14087

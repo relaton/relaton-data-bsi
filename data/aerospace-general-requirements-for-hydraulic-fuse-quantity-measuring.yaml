@@ -1,0 +1,66 @@
+---
+id: SAEAS54662024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace
+  type: title-intro
+- language: en
+  script: Latn
+  content: General Requirements For Hydraulic Fuse
+  type: title-main
+- language: en
+  script: Latn
+  content: Quantity Measuring
+  type: title-part
+- language: en
+  script: Latn
+  content: Aerospace - General Requirements For Hydraulic Fuse - Quantity Measuring
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-general-requirements-for-hydraulic-fuse-quantity-measuring
+docidentifier:
+- content: SAE AS 5466:2024
+  type: BSI
+  primary: true
+docnumber: '5466'
+date:
+- type: published
+  from: '2024-06-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 5466

@@ -1,0 +1,59 @@
+---
+id: ASTMF262012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Heat Fusion Joining of Polyethylene Pipe and Fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Heat Fusion Joining of Polyethylene Pipe and Fittings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-heat-fusion-joining-of-polyethylene-pipe-and-fittings-5
+docidentifier:
+- content: ASTM F2620 - 12
+  type: BSI
+  primary: true
+docnumber: '2620'
+date:
+- type: published
+  from: '2012-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2620 - 12

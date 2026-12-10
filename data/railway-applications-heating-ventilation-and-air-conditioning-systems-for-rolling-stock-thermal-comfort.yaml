@@ -1,0 +1,80 @@
+---
+id: BSISO1965922020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications. Heating, ventilation and air conditioning systems
+    for rolling stock
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal comfort
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications. Heating, ventilation and air conditioning systems
+    for rolling stock - Thermal comfort
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/railway-applications-heating-ventilation-and-air-conditioning-systems-for-rolling-stock-thermal-comfort
+docidentifier:
+- content: BS ISO 19659-2:2020
+  type: BSI
+  primary: true
+docnumber: '19659'
+date:
+- type: published
+  from: '2020-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: BS ISO 19659-2

@@ -1,0 +1,58 @@
+---
+id: SAEAS1369C2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting, Plug, Flared Tube, For Seal Ring
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting, Plug, Flared Tube, For Seal Ring
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-plug-flared-tube-for-seal-ring
+docidentifier:
+- content: SAE AS 1369C:2024
+  type: BSI
+  primary: true
+docnumber: '1369'
+date:
+- type: published
+  from: '2024-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 1369C

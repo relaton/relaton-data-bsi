@@ -1,0 +1,76 @@
+---
+id: BSISO450062023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Occupational health and safety management. Guidelines for organizations
+    on preventing, controlling and managing infectious diseases
+  type: title-main
+- language: en
+  script: Latn
+  content: Occupational health and safety management. Guidelines for organizations
+    on preventing, controlling and managing infectious diseases
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/occupational-health-and-safety-management-guidelines-for-organizations-on-preventing-controlling-and-managing-infectious-diseases
+docidentifier:
+- content: BS ISO 45006:2023
+  type: BSI
+  primary: true
+docnumber: '45006'
+date:
+- type: published
+  from: '2023-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS ISO 45006

@@ -1,0 +1,57 @@
+---
+id: SAEAMSR7362A2012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nitrile Rubber, Synthetic, Solid, Sheet, Strip And Fabricated Parts, Synthetic
+    Oil Resistant
+  type: title-main
+- language: en
+  script: Latn
+  content: Nitrile Rubber, Synthetic, Solid, Sheet, Strip And Fabricated Parts, Synthetic
+    Oil Resistant
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nitrile-rubber-synthetic-solid-sheet-strip-and-fabricated-parts-synthetic-oil-resistant
+docidentifier:
+- content: SAE AMS R7362A:2012
+  type: BSI
+  primary: true
+docnumber: '7362'
+date:
+- type: published
+  from: '2012-11-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE AMS R7362A

@@ -1,0 +1,79 @@
+---
+id: BSENISO1052422006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pressure regulators for use with medical gases
+  type: title-intro
+- language: en
+  script: Latn
+  content: Manifold and line pressure regulators
+  type: title-main
+- language: en
+  script: Latn
+  content: Pressure regulators for use with medical gases - Manifold and line pressure
+    regulators
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pressure-regulators-for-use-with-medical-gases-manifold-and-line-pressure-regulators-2
+docidentifier:
+- content: BS EN ISO 10524-2:2006
+  type: BSI
+  primary: true
+docnumber: '10524'
+date:
+- type: published
+  from: '2007-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: BS EN ISO 10524-2

@@ -1,0 +1,61 @@
+---
+id: ASTMA882A882M20
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Filled Epoxy-Coated Seven-Wire Steel Prestressing
+    Strand
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Filled Epoxy-Coated Seven-Wire Steel Prestressing
+    Strand
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-filled-epoxy-coated-seven-wire-steel-prestressing-strand
+docidentifier:
+- content: ASTM A882/A882M - 20
+  type: BSI
+  primary: true
+docnumber: '882'
+date:
+- type: published
+  from: '2020-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.60
+    text: Organic coatings
+  - code: 77.140.15
+    text: Steels for reinforcement of concrete
+  structuredidentifier:
+  - project_number:
+      content: ASTM A882/A882M - 20

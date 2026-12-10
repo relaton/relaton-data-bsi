@@ -1,0 +1,66 @@
+---
+id: SAEJ1024_2011112011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fuel-Fired Heaters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Air Heating
+  type: title-main
+- language: en
+  script: Latn
+  content: For Construction And Industrial Machinery
+  type: title-part
+- language: en
+  script: Latn
+  content: Fuel-Fired Heaters - Air Heating - For Construction And Industrial Machinery
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fuel-fired-heaters-air-heating-for-construction-and-industrial-machinery
+docidentifier:
+- content: SAE J1024_201111:2011
+  type: BSI
+  primary: true
+docnumber: '1024'
+date:
+- type: published
+  from: '2011-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.080.99
+    text: Other commercial vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J1024_201111

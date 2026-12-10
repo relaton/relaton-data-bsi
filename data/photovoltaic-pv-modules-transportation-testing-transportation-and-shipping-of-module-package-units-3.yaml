@@ -1,0 +1,67 @@
+---
+id: IEC6275912022CMV
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) modules. Transportation testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transportation and shipping of module package units
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) modules. Transportation testing - Transportation and
+    shipping of module package units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/photovoltaic-pv-modules-transportation-testing-transportation-and-shipping-of-module-package-units-3
+docidentifier:
+- content: IEC 62759-1:2022 CMV
+  type: BSI
+  primary: true
+docnumber: '62759'
+date:
+- type: published
+  from: '2024-08-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  - code: 29.220.99
+    text: Other cells and batteries
+  structuredidentifier:
+  - project_number:
+      origyr: 2022 CMV
+      content: IEC 62759-1

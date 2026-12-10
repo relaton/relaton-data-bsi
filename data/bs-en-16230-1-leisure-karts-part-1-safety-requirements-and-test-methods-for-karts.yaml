@@ -1,0 +1,78 @@
+---
+id: 2630557211DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 16230-1 Leisure karts
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Safety requirements and test methods for karts'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS EN 16230-1 Leisure karts - Part 1: Safety requirements and test methods
+    for karts'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-16230-1-leisure-karts-part-1-safety-requirements-and-test-methods-for-karts
+docidentifier:
+- content: 26/30557211 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-06-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.100'
+    text: Passenger cars. Caravans and light trailers
+  structuredidentifier:
+  - project_number:
+      content: 26/30557211 DC

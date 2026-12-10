@@ -1,0 +1,62 @@
+---
+id: ASMEB13M1992
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Screw Thread Gaging Systems for Dimensional Acceptability
+  type: title-intro
+- language: en
+  script: Latn
+  content: Inch Metric Screw Threads (UN UNR UNJ, M & MJ]
+  type: title-main
+- language: en
+  script: Latn
+  content: Screw Thread Gaging Systems for Dimensional Acceptability - Inch Metric
+    Screw Threads (UN UNR UNJ, M & MJ]
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/screw-thread-gaging-systems-for-dimensional-acceptability-inch-metric-screw-threads-un-unr-unj-m-mj
+docidentifier:
+- content: ASME B1.3M-1992
+  type: BSI
+  primary: true
+docnumber: '1'
+date:
+- type: published
+  from: '1993-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B1.3M-1992

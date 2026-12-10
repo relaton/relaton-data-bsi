@@ -1,0 +1,58 @@
+---
+id: SAEAS1260A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Equivalent Sections Of Certain Shapes To Round Bars
+  type: title-main
+- language: en
+  script: Latn
+  content: Equivalent Sections Of Certain Shapes To Round Bars
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/equivalent-sections-of-certain-shapes-to-round-bars
+docidentifier:
+- content: SAE AS 1260A:2014
+  type: BSI
+  primary: true
+docnumber: '1260'
+date:
+- type: published
+  from: '2014-11-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 1260A

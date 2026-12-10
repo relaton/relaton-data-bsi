@@ -1,0 +1,64 @@
+---
+id: ISO6743992002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO6743-99 : 2002 Lubricants, industrial oils and related products (class
+    L)- Classification'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 99: General'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO6743-99 : 2002 Lubricants, industrial oils and related products (class
+    L)- Classification - Part 99: General'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso6743-99-2002-lubricants-industrial-oils-and-related-products-class-l-classification-part-99-general
+docidentifier:
+- content: ISO 6743-99:2002
+  type: BSI
+  primary: true
+docnumber: '6743'
+date:
+- type: published
+  from: '2002-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 6743-99

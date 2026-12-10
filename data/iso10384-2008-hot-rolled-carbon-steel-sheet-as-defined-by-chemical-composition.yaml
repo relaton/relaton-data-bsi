@@ -1,0 +1,58 @@
+---
+id: ISO103842008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10384 : 2008 Hot-rolled carbon steel sheet as defined by chemical composition'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO10384 : 2008 Hot-rolled carbon steel sheet as defined by chemical composition'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10384-2008-hot-rolled-carbon-steel-sheet-as-defined-by-chemical-composition
+docidentifier:
+- content: ISO 10384:2008
+  type: BSI
+  primary: true
+docnumber: '10384'
+date:
+- type: published
+  from: '2008-08-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 10384

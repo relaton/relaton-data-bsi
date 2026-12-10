@@ -1,0 +1,63 @@
+---
+id: IECPAS6191012007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment. Radiation dose documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for radiography and radioscopy
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electrical equipment. Radiation dose documentation - Equipment
+    for radiography and radioscopy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/medical-electrical-equipment-radiation-dose-documentation-equipment-for-radiography-and-radioscopy
+docidentifier:
+- content: IEC PAS 61910-1:2007
+  type: BSI
+  primary: true
+docnumber: '61910'
+date:
+- type: published
+  from: '2007-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC PAS 61910-1

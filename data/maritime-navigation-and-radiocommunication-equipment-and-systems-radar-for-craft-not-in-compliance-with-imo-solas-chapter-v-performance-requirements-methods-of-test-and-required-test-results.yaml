@@ -1,0 +1,78 @@
+---
+id: BSENIEC622522004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems. Radar
+    for craft not in compliance with IMO SOLAS Chapter V. Performance requirements
+    methods of test and required test results
+  type: title-main
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems. Radar
+    for craft not in compliance with IMO SOLAS Chapter V. Performance requirements
+    methods of test and required test results
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/maritime-navigation-and-radiocommunication-equipment-and-systems-radar-for-craft-not-in-compliance-with-imo-solas-chapter-v-performance-requirements-methods-of-test-and-required-test-results
+docidentifier:
+- content: BS EN IEC 62252:2004
+  type: BSI
+  primary: true
+docnumber: '62252'
+date:
+- type: published
+  from: '2004-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS EN 62252

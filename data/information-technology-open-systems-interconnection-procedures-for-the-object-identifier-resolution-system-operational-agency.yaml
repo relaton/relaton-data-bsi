@@ -1,0 +1,63 @@
+---
+id: ISOIEC2916822011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Open systems interconnection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Procedures for the object identifier resolution system operational agency
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Open systems interconnection - Procedures for the
+    object identifier resolution system operational agency
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-open-systems-interconnection-procedures-for-the-object-identifier-resolution-system-operational-agency
+docidentifier:
+- content: ISO/IEC 29168-2:2011
+  type: BSI
+  primary: true
+docnumber: '29168'
+date:
+- type: published
+  from: '2011-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO/IEC 29168-2

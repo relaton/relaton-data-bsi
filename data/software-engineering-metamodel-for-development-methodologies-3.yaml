@@ -1,0 +1,58 @@
+---
+id: ISOIEC247442007AMD12010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Software Engineering. Metamodel for Development Methodologies
+  type: title-main
+- language: en
+  script: Latn
+  content: Software Engineering. Metamodel for Development Methodologies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/software-engineering-metamodel-for-development-methodologies-3
+docidentifier:
+- content: ISO/IEC 24744:2007/AMD 1:2010
+  type: BSI
+  primary: true
+docnumber: '24744'
+date:
+- type: published
+  from: '2010-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: 2007/AMD 1
+      content: ISO/IEC 24744

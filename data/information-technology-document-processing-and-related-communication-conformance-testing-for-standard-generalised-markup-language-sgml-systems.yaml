@@ -1,0 +1,62 @@
+---
+id: ISOIEC136732000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: INFORMATION TECHNOLOGY-DOCUMENT PROCESSING AND RELATED COMMUNICATION CONFORMANCE
+    TESTING FOR STANDARD GENERALISED MARKUP LANGUAGE (SGML) SYSTEMS
+  type: title-main
+- language: en
+  script: Latn
+  content: INFORMATION TECHNOLOGY-DOCUMENT PROCESSING AND RELATED COMMUNICATION CONFORMANCE
+    TESTING FOR STANDARD GENERALISED MARKUP LANGUAGE (SGML) SYSTEMS
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-document-processing-and-related-communication-conformance-testing-for-standard-generalised-markup-language-sgml-systems
+docidentifier:
+- content: ISO/IEC 13673:2000
+  type: BSI
+  primary: true
+docnumber: '13673'
+date:
+- type: published
+  from: '2000-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.40
+    text: Hydrological properties of soils
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - project_number:
+      origyr: 2000 Ed 1
+      content: ISO/IEC 13673

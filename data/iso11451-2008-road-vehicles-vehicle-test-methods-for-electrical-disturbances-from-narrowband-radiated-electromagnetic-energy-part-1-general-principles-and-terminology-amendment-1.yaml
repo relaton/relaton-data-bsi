@@ -1,0 +1,71 @@
+---
+id: ISO1145112005Amd12008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11451 : 2008 Road vehicles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle test methods for electrical disturbances from narrowband radiated
+    electromagnetic energy
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 1:General principles and terminology. Amendment 1
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO11451 : 2008 Road vehicles - Vehicle test methods for electrical disturbances
+    from narrowband radiated electromagnetic energy - Part 1:General principles and
+    terminology. Amendment 1'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11451-2008-road-vehicles-vehicle-test-methods-for-electrical-disturbances-from-narrowband-radiated-electromagnetic-energy-part-1-general-principles-and-terminology-amendment-1
+docidentifier:
+- content: ISO 11451-1:2005/Amd 1:2008
+  type: BSI
+  primary: true
+docnumber: '11451'
+date:
+- type: published
+  from: '2008-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2005/Amd 1
+      content: ISO 11451-1

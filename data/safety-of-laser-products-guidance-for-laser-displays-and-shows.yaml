@@ -1,0 +1,80 @@
+---
+id: PDIECTR6082532008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of laser products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidance for laser displays and shows
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of laser products - Guidance for laser displays and shows
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-of-laser-products-guidance-for-laser-displays-and-shows
+docidentifier:
+- content: PD IEC TR 60825-3:2008
+  type: BSI
+  primary: true
+docnumber: '60825'
+date:
+- type: published
+  from: '2008-03-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: PD IEC/TR 60825-3

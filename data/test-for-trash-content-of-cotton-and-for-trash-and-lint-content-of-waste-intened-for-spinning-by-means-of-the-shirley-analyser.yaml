@@ -1,0 +1,76 @@
+---
+id: BS28891957
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test for trash content of cotton and for trash and lint content of waste
+    intened for spinning by means of the shirley analyser
+  type: title-main
+- language: en
+  script: Latn
+  content: Test for trash content of cotton and for trash and lint content of waste
+    intened for spinning by means of the shirley analyser
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-for-trash-content-of-cotton-and-for-trash-and-lint-content-of-waste-intened-for-spinning-by-means-of-the-shirley-analyser
+docidentifier:
+- content: BS 2889:1957
+  type: BSI
+  primary: true
+docnumber: '2889'
+date:
+- type: published
+  from: '1957-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1957'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.060.10
+    text: Natural fibres
+  structuredidentifier:
+  - project_number:
+      origyr: '1957'
+      content: BS 2889

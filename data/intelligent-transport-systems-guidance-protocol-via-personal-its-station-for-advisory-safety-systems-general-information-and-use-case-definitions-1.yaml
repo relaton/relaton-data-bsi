@@ -1,0 +1,66 @@
+---
+id: ISOTR1318412013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Guidance protocol via personal ITS station
+    for advisory safety systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: General information and use case definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Guidance protocol via personal ITS station
+    for advisory safety systems - General information and use case definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-guidance-protocol-via-personal-its-station-for-advisory-safety-systems-general-information-and-use-case-definitions-1
+docidentifier:
+- content: ISO/TR 13184-1:2013
+  type: BSI
+  primary: true
+docnumber: '13184'
+date:
+- type: published
+  from: '2013-03-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO/TR 13184-1

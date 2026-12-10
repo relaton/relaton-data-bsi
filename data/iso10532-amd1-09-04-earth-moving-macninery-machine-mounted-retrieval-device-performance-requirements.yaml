@@ -1,0 +1,67 @@
+---
+id: ISO105321995AMD12004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO10532 AMD1 (09/04) Earth-moving macninery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Machine-mounted retrieval device
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO10532 AMD1 (09/04) Earth-moving macninery - Machine-mounted retrieval
+    device - Performance requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10532-amd1-09-04-earth-moving-macninery-machine-mounted-retrieval-device-performance-requirements
+docidentifier:
+- content: ISO 10532:1995/AMD 1:2004
+  type: BSI
+  primary: true
+docnumber: '10532'
+date:
+- type: published
+  from: '2004-09-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: 1995/AMD 1
+      content: ISO 10532

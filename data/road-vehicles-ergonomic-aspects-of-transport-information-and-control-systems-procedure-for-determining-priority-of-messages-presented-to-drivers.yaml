@@ -1,0 +1,64 @@
+---
+id: ISOTS169512004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Ergonomic aspects of transport information and control systems.
+    Procedure for determining priority of messages presented to drivers
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Ergonomic aspects of transport information and control systems.
+    Procedure for determining priority of messages presented to drivers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-ergonomic-aspects-of-transport-information-and-control-systems-procedure-for-determining-priority-of-messages-presented-to-drivers
+docidentifier:
+- content: ISO/TS 16951:2004
+  type: BSI
+  primary: true
+docnumber: '16951'
+date:
+- type: published
+  from: '2004-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/TS 16951

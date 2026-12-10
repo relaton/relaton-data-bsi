@@ -1,0 +1,67 @@
+---
+id: SAEAMS4242C2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Castings 4.7Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.60Ag
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.35Mn -- 0.25Mg -- 0.25Ti (B201.0-T7) Solution Heat Treated And Overaged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Castings 4.7Cu - 0.60Ag - 0.35Mn - 0.25Mg - 0.25Ti (B201.0-T7)
+    Solution Heat Treated And Overaged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-castings-4-7cu-0-60ag-0-35mn-0-25mg-0-25ti-b201-0-t7-solution-heat-treated-and-overaged
+docidentifier:
+- content: SAE AMS 4242C:2015
+  type: BSI
+  primary: true
+docnumber: '4242'
+date:
+- type: published
+  from: '2015-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AMS 4242C

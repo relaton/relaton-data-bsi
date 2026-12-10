@@ -1,0 +1,64 @@
+---
+id: ISO372732003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO3727-3 : 2003 Butter- Determination of moisture, non-fat solids and
+    fat contents'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Determination of fat content'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO3727-3 : 2003 Butter- Determination of moisture, non-fat solids and
+    fat contents - Part 3: Determination of fat content'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso3727-3-2003-butter-determination-of-moisture-non-fat-solids-and-fat-contents-part-3-determination-of-fat-content
+docidentifier:
+- content: ISO 3727-3:2003
+  type: BSI
+  primary: true
+docnumber: '3727'
+date:
+- type: published
+  from: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.20
+    text: Butter
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 3727-3

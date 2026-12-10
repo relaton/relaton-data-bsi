@@ -1,0 +1,59 @@
+---
+id: ASTMB50714
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Design of Articles to Be Electroplated on Racks
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Design of Articles to Be Electroplated on Racks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-design-of-articles-to-be-electroplated-on-racks-1
+docidentifier:
+- content: ASTM B507 - 14
+  type: BSI
+  primary: true
+docnumber: '507'
+date:
+- type: published
+  from: '2014-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  - code: 25.220.20
+    text: Surface treatment
+  structuredidentifier:
+  - project_number:
+      content: ASTM B507 - 14

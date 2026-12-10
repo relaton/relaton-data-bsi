@@ -1,0 +1,80 @@
+---
+id: PDCENISOTR92413932022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction
+  type: title-intro
+- language: en
+  script: Latn
+  content: Structured literature review of visually induced motion sickness during
+    watching electronic images
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction - Structured literature review of
+    visually induced motion sickness during watching electronic images
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ergonomics-of-human-system-interaction-structured-literature-review-of-visually-induced-motion-sickness-during-watching-electronic-images-2
+docidentifier:
+- content: PD CEN ISO/TR 9241-393:2022
+  type: BSI
+  primary: true
+docnumber: '9241'
+date:
+- type: published
+  from: '2022-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: PD CEN ISO/TR 9241-393

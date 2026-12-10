@@ -1,0 +1,65 @@
+---
+id: ISOIEC71842024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Office equipment. Security requirements for hard copy devices (HCDs)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Definition of the basic requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Office equipment. Security requirements for hard copy devices (HCDs) -
+    Definition of the basic requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/office-equipment-security-requirements-for-hard-copy-devices-hcds-definition-of-the-basic-requirements-1
+docidentifier:
+- content: ISO/IEC 7184:2024
+  type: BSI
+  primary: true
+docnumber: '7184'
+date:
+- type: published
+  from: '2024-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.050.30
+    text: Equipment for telex, teletext, telefax
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/IEC 7184

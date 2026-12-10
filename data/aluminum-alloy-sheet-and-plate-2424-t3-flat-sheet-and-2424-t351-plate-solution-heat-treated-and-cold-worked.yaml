@@ -1,0 +1,60 @@
+---
+id: SAEAMS4273D2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Sheet And Plate (2424-T3 Flat Sheet And 2424-T351 Plate)
+    Solution Heat Treated And Cold Worked
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Sheet And Plate (2424-T3 Flat Sheet And 2424-T351 Plate)
+    Solution Heat Treated And Cold Worked
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-sheet-and-plate-2424-t3-flat-sheet-and-2424-t351-plate-solution-heat-treated-and-cold-worked
+docidentifier:
+- content: SAE AMS 4273D:2016
+  type: BSI
+  primary: true
+docnumber: '4273'
+date:
+- type: published
+  from: '2016-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 4273D

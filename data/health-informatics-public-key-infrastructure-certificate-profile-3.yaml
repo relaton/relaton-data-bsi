@@ -1,0 +1,62 @@
+---
+id: ISO1709022015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. Public key infrastructure
+  type: title-intro
+- language: en
+  script: Latn
+  content: Certificate profile
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. Public key infrastructure - Certificate profile
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-public-key-infrastructure-certificate-profile-3
+docidentifier:
+- content: ISO 17090-2:2015
+  type: BSI
+  primary: true
+docnumber: '17090'
+date:
+- type: published
+  from: '2015-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 17090-2

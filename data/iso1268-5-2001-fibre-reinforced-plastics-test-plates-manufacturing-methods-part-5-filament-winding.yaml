@@ -1,0 +1,69 @@
+---
+id: ISO126852001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO1268-5 : 2001 Fibre-reinforced plastics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test plates manufacturing methods
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 5: Filament winding"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO1268-5 : 2001 Fibre-reinforced plastics - Test plates manufacturing
+    methods - - Part 5: Filament winding'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso1268-5-2001-fibre-reinforced-plastics-test-plates-manufacturing-methods-part-5-filament-winding
+docidentifier:
+- content: ISO 1268-5:2001
+  type: BSI
+  primary: true
+docnumber: '1268'
+date:
+- type: published
+  from: '2001-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 1268-5

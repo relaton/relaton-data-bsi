@@ -1,0 +1,65 @@
+---
+id: IEC606012332022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-33: Particular requirements for the basic safety and essential
+    performance of magnetic resonance equipment for medical diagnosis'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment. - Part 2-33: Particular requirements for
+    the basic safety and essential performance of magnetic resonance equipment for
+    medical diagnosis'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/medical-electrical-equipment-part-2-33-particular-requirements-for-the-basic-safety-and-essential-performance-of-magnetic-resonance-equipment-for-medical-diagnosis
+docidentifier:
+- content: IEC 60601-2-33:2022
+  type: BSI
+  primary: true
+docnumber: '60601'
+date:
+- type: published
+  from: '2022-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.55
+    text: Diagnostic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: IEC 60601-2-33

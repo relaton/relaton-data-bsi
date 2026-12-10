@@ -1,0 +1,76 @@
+---
+id: BS2S1361977
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for 1% carbon-chromium steel (vacuum arc remelted) billets,
+    bars, forgings and parts (limiting ruling section 25 mm)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for 1% carbon-chromium steel (vacuum arc remelted) billets,
+    bars, forgings and parts (limiting ruling section 25 mm)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-1-carbon-chromium-steel-vacuum-arc-remelted-billets-bars-forgings-and-parts-limiting-ruling-section-25-mm
+docidentifier:
+- content: BS 2S 136:1977
+  type: BSI
+  primary: true
+docnumber: '2'
+date:
+- type: published
+  from: '1977-04-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1977'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '1977'
+      content: BS 2S 136

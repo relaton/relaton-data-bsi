@@ -1,0 +1,80 @@
+---
+id: 2330435297DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 6323-1. Workplace air. Determination of arsenic and arsenic compounds
+    by electrothermal atomic absorption spectrometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1. Arsenic and arsenic compounds, except arsine by ET-AAS
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 6323-1. Workplace air. Determination of arsenic and arsenic compounds
+    by electrothermal atomic absorption spectrometry - Part 1. Arsenic and arsenic
+    compounds, except arsine by ET-AAS
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-6323-1-workplace-air-determination-of-arsenic-and-arsenic-compounds-by-electrothermal-atomic-absorption-spectrometry-part-1-arsenic-and-arsenic-compounds-except-arsine-by-et-aas
+docidentifier:
+- content: 23/30435297 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-05-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.30
+    text: Workplace atmospheres
+  structuredidentifier:
+  - project_number:
+      content: 23/30435297 DC

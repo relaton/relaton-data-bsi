@@ -1,0 +1,83 @@
+---
+id: BSISO572522019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Accuracy (trueness and precision) of measurement methods and results
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic method for the determination of repeatability and reproducibility
+    of a standard measurement method
+  type: title-main
+- language: en
+  script: Latn
+  content: Accuracy (trueness and precision) of measurement methods and results -
+    Basic method for the determination of repeatability and reproducibility of a standard
+    measurement method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/accuracy-trueness-and-precision-of-measurement-methods-and-results-basic-method-for-the-determination-of-repeatability-and-reproducibility-of-a-standard-measurement-method
+docidentifier:
+- content: BS ISO 5725-2:2019
+  type: BSI
+  primary: true
+docnumber: '5725'
+date:
+- type: published
+  from: '2019-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS ISO 5725-2

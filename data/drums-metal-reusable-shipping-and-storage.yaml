@@ -1,0 +1,58 @@
+---
+id: SAEAS243472017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Drums, Metal, Reusable Shipping And Storage
+  type: title-main
+- language: en
+  script: Latn
+  content: Drums, Metal, Reusable Shipping And Storage
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/drums-metal-reusable-shipping-and-storage
+docidentifier:
+- content: SAE AS 24347:2017
+  type: BSI
+  primary: true
+docnumber: '24347'
+date:
+- type: published
+  from: '2017-11-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.140'
+    text: Barrels. Drums. Canisters
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS 24347

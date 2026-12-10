@@ -1,0 +1,58 @@
+---
+id: SAEAS848A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Attachment Points, Engine, Remote Trimming Main Fuel Control
+  type: title-main
+- language: en
+  script: Latn
+  content: Attachment Points, Engine, Remote Trimming Main Fuel Control
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/attachment-points-engine-remote-trimming-main-fuel-control
+docidentifier:
+- content: SAE AS 848A:2018
+  type: BSI
+  primary: true
+docnumber: '848'
+date:
+- type: published
+  from: '2018-02-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 848A

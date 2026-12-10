@@ -1,0 +1,79 @@
+---
+id: BS167371969
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of testing raw rubber and unvulcanized compounded rubber
+  type: title-intro
+- language: en
+  script: Latn
+  content: Chemical analysis of acrylonitrile-butadiene rubber (NBR)
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of testing raw rubber and unvulcanized compounded rubber - Chemical
+    analysis of acrylonitrile-butadiene rubber (NBR)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-testing-raw-rubber-and-unvulcanized-compounded-rubber-chemical-analysis-of-acrylonitrile-butadiene-rubber-nbr
+docidentifier:
+- content: BS 1673-7:1969
+  type: BSI
+  primary: true
+docnumber: '1673'
+date:
+- type: published
+  from: '1969-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1969'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '1969'
+      content: BS 1673-7

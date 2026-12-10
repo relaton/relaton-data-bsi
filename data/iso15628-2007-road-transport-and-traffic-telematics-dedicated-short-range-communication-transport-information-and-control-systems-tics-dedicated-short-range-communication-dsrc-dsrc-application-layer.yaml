@@ -1,0 +1,67 @@
+---
+id: ISO156282007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15628 : 2007 Road transport and traffic telematics. Dedicated short
+    range communication Transport information and control systems (TICS)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dedicated Short-Range Communication (DSRC) DSRC Application Layer
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15628 : 2007 Road transport and traffic telematics. Dedicated short
+    range communication Transport information and control systems (TICS) - Dedicated
+    Short-Range Communication (DSRC) DSRC Application Layer'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15628-2007-road-transport-and-traffic-telematics-dedicated-short-range-communication-transport-information-and-control-systems-tics-dedicated-short-range-communication-dsrc-dsrc-application-layer
+docidentifier:
+- content: ISO 15628:2007
+  type: BSI
+  primary: true
+docnumber: '15628'
+date:
+- type: published
+  from: '2007-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 15628

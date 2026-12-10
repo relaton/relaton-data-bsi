@@ -1,0 +1,69 @@
+---
+id: SAEAMS6453D2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Welding Wire 0.30Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.8Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.40Mo -- (0.23-0.28C) Vacuum Melted, Environment Controlled Packaging
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Welding Wire 0.30Cr - 1.8Ni - 0.40Mo - (0.23-0.28C) Vacuum Melted,
+    Environment Controlled Packaging
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-welding-wire-0-30cr-1-8ni-0-40mo-0-23-0-28c-vacuum-melted-environment-controlled-packaging
+docidentifier:
+- content: SAE AMS 6453D:2018
+  type: BSI
+  primary: true
+docnumber: '6453'
+date:
+- type: published
+  from: '2018-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 6453D

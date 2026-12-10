@@ -1,0 +1,65 @@
+---
+id: ISO1937612025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Jewellery and precious metals. Vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: Precious metals and units"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Jewellery and precious metals. Vocabulary — - Part 1: Precious metals
+    and units'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/jewellery-and-precious-metals-vocabulary-part-1-precious-metals-and-units
+docidentifier:
+- content: ISO 19376-1:2025
+  type: BSI
+  primary: true
+docnumber: '19376'
+date:
+- type: published
+  from: '2025-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.39
+    text: Precision mechanics. Jewellery (Vocabularies)
+  - code: '39.060'
+    text: Jewellery
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 19376-1

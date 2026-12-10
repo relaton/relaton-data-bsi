@@ -1,0 +1,69 @@
+---
+id: ISO972742007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 9727-4 Cylindrical cork stoppers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Physical tests
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Determination of dimensionel recovery after compression'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 9727-4 Cylindrical cork stoppers - Physical tests - Part 4: Determination
+    of dimensionel recovery after compression'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-9727-4-cylindrical-cork-stoppers-physical-tests-part-4-determination-of-dimensionel-recovery-after-compression
+docidentifier:
+- content: ISO 9727-4:2007
+  type: BSI
+  primary: true
+docnumber: '9727'
+date:
+- type: published
+  from: '2007-05-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.100'
+    text: Bottles. Pots. Jars
+  - code: '79.100'
+    text: Cork and cork products
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 9727-4

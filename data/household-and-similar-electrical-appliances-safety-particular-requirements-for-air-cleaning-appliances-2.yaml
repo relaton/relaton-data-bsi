@@ -1,0 +1,63 @@
+---
+id: IEC603352652023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances. Safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements for air-cleaning appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances. Safety - Particular requirements
+    for air-cleaning appliances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/household-and-similar-electrical-appliances-safety-particular-requirements-for-air-cleaning-appliances-2
+docidentifier:
+- content: IEC 60335-2-65:2023
+  type: BSI
+  primary: true
+docnumber: '60335'
+date:
+- type: published
+  from: '2023-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: IEC 60335-2-65

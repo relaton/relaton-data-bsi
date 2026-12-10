@@ -1,0 +1,57 @@
+---
+id: ASTME237416
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Acoustic Emission System Performance Verification
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Acoustic Emission System Performance Verification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-acoustic-emission-system-performance-verification
+docidentifier:
+- content: ASTM E2374 - 16
+  type: BSI
+  primary: true
+docnumber: '2374'
+date:
+- type: published
+  from: '2016-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM E2374 - 16

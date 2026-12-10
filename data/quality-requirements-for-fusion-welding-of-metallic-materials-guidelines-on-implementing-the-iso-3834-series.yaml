@@ -1,0 +1,63 @@
+---
+id: ISO383462024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quality requirements for fusion welding of metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines on implementing the ISO 3834 series
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality requirements for fusion welding of metallic materials - Guidelines
+    on implementing the ISO 3834 series
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/quality-requirements-for-fusion-welding-of-metallic-materials-guidelines-on-implementing-the-iso-3834-series
+docidentifier:
+- content: ISO 3834-6:2024
+  type: BSI
+  primary: true
+docnumber: '3834'
+date:
+- type: published
+  from: '2024-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 3834-6

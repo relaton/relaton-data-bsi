@@ -1,0 +1,84 @@
+---
+id: 2630556306DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 3241 Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Nut, self-locking, clip, in heat resisting steel FE-PA 92 HT (A 286), silver
+    coated
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Classification: 1 100 MPa (at ambient temperature) / 425 °C'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 3241 Aerospace series — Nut, self-locking, clip, in heat resisting
+    steel FE-PA 92 HT (A 286), silver coated — Classification: 1 100 MPa (at ambient
+    temperature) / 425 °C'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-3241-aerospace-series-nut-self-locking-clip-in-heat-resisting-steel-fe-pa-92-ht-a-286-silver-coated-classification-1-100-mpa-at-ambient-temperature-425-c
+docidentifier:
+- content: 26/30556306 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      content: 26/30556306 DC

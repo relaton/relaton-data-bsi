@@ -1,0 +1,63 @@
+---
+id: ISO243472005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO24347 : 2005 Agricultural vehicles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical connections between towed and towing vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO24347 : 2005 Agricultural vehicles - Mechanical connections between
+    towed and towing vehicles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso24347-2005-agricultural-vehicles-mechanical-connections-between-towed-and-towing-vehicles
+docidentifier:
+- content: ISO 24347:2005
+  type: BSI
+  primary: true
+docnumber: '24347'
+date:
+- type: published
+  from: '2005-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 24347

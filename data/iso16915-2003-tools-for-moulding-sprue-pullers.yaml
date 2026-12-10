@@ -1,0 +1,58 @@
+---
+id: ISO169152003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16915 : 2003 Tools for moulding Sprue pullers'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO16915 : 2003 Tools for moulding Sprue pullers'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16915-2003-tools-for-moulding-sprue-pullers
+docidentifier:
+- content: ISO 16915:2003
+  type: BSI
+  primary: true
+docnumber: '16915'
+date:
+- type: published
+  from: '2003-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.120.30
+    text: Moulding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 16915

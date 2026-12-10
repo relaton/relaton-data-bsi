@@ -1,0 +1,64 @@
+---
+id: ISO41161986
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air cargo equipment. Ground equipment requirements for compatibility with
+    aircraft unit load devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Air cargo equipment. Ground equipment requirements for compatibility with
+    aircraft unit load devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/air-cargo-equipment-ground-equipment-requirements-for-compatibility-with-aircraft-unit-load-devices
+docidentifier:
+- content: ISO 4116:1986
+  type: BSI
+  primary: true
+docnumber: '4116'
+date:
+- type: published
+  from: '1986-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  - code: '49.120'
+    text: Cargo equipment
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: ISO 4116

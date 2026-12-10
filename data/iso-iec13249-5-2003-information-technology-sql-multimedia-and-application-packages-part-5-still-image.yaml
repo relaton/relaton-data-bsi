@@ -1,0 +1,67 @@
+---
+id: ISOIEC1324952003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC13249-5 : 2003 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: SQL multimedia and application packages
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5 : Still image'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC13249-5 : 2003 Information technology - SQL multimedia and application
+    packages - Part 5 : Still image'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec13249-5-2003-information-technology-sql-multimedia-and-application-packages-part-5-still-image
+docidentifier:
+- content: ISO/IEC 13249-5:2003
+  type: BSI
+  primary: true
+docnumber: '13249'
+date:
+- type: published
+  from: '2003-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO/IEC 13249-5

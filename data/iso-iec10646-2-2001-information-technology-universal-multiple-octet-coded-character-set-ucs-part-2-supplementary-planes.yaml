@@ -1,0 +1,66 @@
+---
+id: ISOIEC1064622001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC10646-2 : 2001 Information technology- Universal Multiple-Octet
+    Coded Character Set (UCS)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Supplementary Planes'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC10646-2 : 2001 Information technology- Universal Multiple-Octet
+    Coded Character Set (UCS) - Part 2: Supplementary Planes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec10646-2-2001-information-technology-universal-multiple-octet-coded-character-set-ucs-part-2-supplementary-planes
+docidentifier:
+- content: ISO/IEC 10646-2:2001
+  type: BSI
+  primary: true
+docnumber: '10646'
+date:
+- type: published
+  from: '2001-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.040.10
+    text: Coding of character sets
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO/IEC 10646-2

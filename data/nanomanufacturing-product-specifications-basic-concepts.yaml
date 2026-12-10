@@ -1,0 +1,62 @@
+---
+id: IECTS6256512023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nanomanufacturing. Product specifications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic concepts
+  type: title-main
+- language: en
+  script: Latn
+  content: Nanomanufacturing. Product specifications - Basic concepts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nanomanufacturing-product-specifications-basic-concepts
+docidentifier:
+- content: IEC TS 62565-1:2023
+  type: BSI
+  primary: true
+docnumber: '62565'
+date:
+- type: published
+  from: '2023-05-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.120'
+    text: Nanotechnologies
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: IEC/TS 62565-1

@@ -1,0 +1,76 @@
+---
+id: BSEN501062008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances. Particular rules
+    for routine tests referring to appliances under the scope of EN 60335-1
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances. Particular rules
+    for routine tests referring to appliances under the scope of EN 60335-1
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-of-household-and-similar-electrical-appliances-particular-rules-for-routine-tests-referring-to-appliances-under-the-scope-of-en-60335-1
+docidentifier:
+- content: BS EN 50106:2008
+  type: BSI
+  primary: true
+docnumber: '50106'
+date:
+- type: published
+  from: '2009-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: BS EN 50106

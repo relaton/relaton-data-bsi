@@ -1,0 +1,60 @@
+---
+id: SAEMA3449A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Spline Drive Extended Washer Head, Reduced Head, Retainer Locked,
+    Pd Shank, Ams5708, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Spline Drive Extended Washer Head, Reduced Head, Retainer Locked,
+    Pd Shank, Ams5708, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-spline-drive-extended-washer-head-reduced-head-retainer-locked-pd-shank-ams5708-metric
+docidentifier:
+- content: SAE MA 3449A:2022
+  type: BSI
+  primary: true
+docnumber: '3449'
+date:
+- type: published
+  from: '1989-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.01
+    text: Fasteners in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE MA 3449A

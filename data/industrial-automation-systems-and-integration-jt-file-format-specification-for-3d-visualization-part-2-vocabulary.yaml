@@ -1,0 +1,66 @@
+---
+id: ISO1430622024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. JT file format specification
+    for 3D visualization
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Vocabulary'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial automation systems and integration. JT file format specification
+    for 3D visualization - Part 2: Vocabulary'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-jt-file-format-specification-for-3d-visualization-part-2-vocabulary
+docidentifier:
+- content: ISO 14306-2:2024
+  type: BSI
+  primary: true
+docnumber: '14306'
+date:
+- type: published
+  from: '2024-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 14306-2

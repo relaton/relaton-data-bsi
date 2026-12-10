@@ -1,0 +1,66 @@
+---
+id: ISO38422001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 3842 Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fifth wheels
+  type: title-main
+- language: en
+  script: Latn
+  content: Interchangeability
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 3842 Road vehicles - Fifth wheels - Interchangeability
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-3842-road-vehicles-fifth-wheels-interchangeability
+docidentifier:
+- content: ISO 3842:2001
+  type: BSI
+  primary: true
+docnumber: '3842'
+date:
+- type: published
+  from: '2001-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.70
+    text: Couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 3842

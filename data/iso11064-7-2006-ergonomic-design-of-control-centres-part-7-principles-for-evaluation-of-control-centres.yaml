@@ -1,0 +1,63 @@
+---
+id: ISO1106472006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11064-7 : 2006 Ergonomic design of control centres'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7: Principles for evaluation of control centres'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO11064-7 : 2006 Ergonomic design of control centres - Part 7: Principles
+    for evaluation of control centres'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11064-7-2006-ergonomic-design-of-control-centres-part-7-principles-for-evaluation-of-control-centres
+docidentifier:
+- content: ISO 11064-7:2006
+  type: BSI
+  primary: true
+docnumber: '11064'
+date:
+- type: published
+  from: '2006-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 11064-7

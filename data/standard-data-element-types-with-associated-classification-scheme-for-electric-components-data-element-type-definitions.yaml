@@ -1,0 +1,86 @@
+---
+id: BSEN6136041997
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard data element types with associated classification scheme for electric
+    components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data element type definitions
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard data element types with associated classification scheme for electric
+    components - Data element type definitions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-data-element-types-with-associated-classification-scheme-for-electric-components-data-element-type-definitions
+docidentifier:
+- content: BS EN 61360-4:1997
+  type: BSI
+  primary: true
+docnumber: '61360'
+date:
+- type: published
+  from: '1997-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: 01.040.31
+    text: Electronics (Vocabularies)
+  - code: 29.100.20
+    text: Electric and electromechanical components
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: BS EN 61360-4

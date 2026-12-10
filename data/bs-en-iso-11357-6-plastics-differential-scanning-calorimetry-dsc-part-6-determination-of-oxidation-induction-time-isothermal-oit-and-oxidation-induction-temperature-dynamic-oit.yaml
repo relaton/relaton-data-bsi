@@ -1,0 +1,84 @@
+---
+id: 2430482199DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 11357-6 Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Differential scanning calorimetry (DSC)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Determination of oxidation induction time (isothermal OIT) and
+    oxidation induction temperature (dynamic OIT)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN ISO 11357-6 Plastics - Differential scanning calorimetry (DSC) -
+    Part 6: Determination of oxidation induction time (isothermal OIT) and oxidation
+    induction temperature (dynamic OIT)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-11357-6-plastics-differential-scanning-calorimetry-dsc-part-6-determination-of-oxidation-induction-time-isothermal-oit-and-oxidation-induction-temperature-dynamic-oit
+docidentifier:
+- content: 24/30482199 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-02-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      content: 24/30482199 DC

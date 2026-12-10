@@ -1,0 +1,60 @@
+---
+id: SAEARP54532006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Training Pilots Prior To Simultaneous Instrument Landing System (Ils) Precision
+    Runway Monitor (Prm) Approaches To Closely-Spaced Parallel Runways
+  type: title-main
+- language: en
+  script: Latn
+  content: Training Pilots Prior To Simultaneous Instrument Landing System (Ils) Precision
+    Runway Monitor (Prm) Approaches To Closely-Spaced Parallel Runways
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/training-pilots-prior-to-simultaneous-instrument-landing-system-ils-precision-runway-monitor-prm-approaches-to-closely-spaced-parallel-runways
+docidentifier:
+- content: SAE ARP 5453:2006
+  type: BSI
+  primary: true
+docnumber: '5453'
+date:
+- type: published
+  from: '2006-08-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: SAE ARP 5453

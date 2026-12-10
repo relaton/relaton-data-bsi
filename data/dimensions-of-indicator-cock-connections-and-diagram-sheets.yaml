@@ -1,0 +1,74 @@
+---
+id: BS4121931
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dimensions of indicator cock connections and diagram sheets
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions of indicator cock connections and diagram sheets
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dimensions-of-indicator-cock-connections-and-diagram-sheets
+docidentifier:
+- content: BS 412:1931
+  type: BSI
+  primary: true
+docnumber: '412'
+date:
+- type: published
+  from: '1931-04-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1931'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.060'
+    text: Mechanical testing
+  structuredidentifier:
+  - project_number:
+      origyr: '1931'
+      content: BS 412

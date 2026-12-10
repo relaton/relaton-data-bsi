@@ -1,0 +1,60 @@
+---
+id: SAEAMS390113B2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Yarn, Organic Fiber (Para-Aramid), High Modulus 2450 (2720 D Tex) Denier,
+    0.6% Finish
+  type: title-main
+- language: en
+  script: Latn
+  content: Yarn, Organic Fiber (Para-Aramid), High Modulus 2450 (2720 D Tex) Denier,
+    0.6% Finish
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/yarn-organic-fiber-para-aramid-high-modulus-2450-2720-d-tex-denier-0-6-finish
+docidentifier:
+- content: SAE AMS 3901/13B:2014
+  type: BSI
+  primary: true
+docnumber: '3901'
+date:
+- type: published
+  from: '2014-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AMS 3901/13B

@@ -1,0 +1,60 @@
+---
+id: ISO218982004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO21898 : 2004 Packaging -- Flexible intermediate bulk containers (FIBCs)
+    for non-dangerous goods'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO21898 : 2004 Packaging -- Flexible intermediate bulk containers (FIBCs)
+    for non-dangerous goods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso21898-2004-packaging-flexible-intermediate-bulk-containers-fibcs-for-non-dangerous-goods
+docidentifier:
+- content: ISO 21898:2004
+  type: BSI
+  primary: true
+docnumber: '21898'
+date:
+- type: published
+  from: '2004-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 55.180.99
+    text: Other standards related to freight distribution of goods
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 21898

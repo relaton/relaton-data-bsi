@@ -1,0 +1,64 @@
+---
+id: ISO1370322023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Oil and gas industries including lower carbon energy. Piping systems on
+    offshore platforms and onshore plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil and gas industries including lower carbon energy. Piping systems on
+    offshore platforms and onshore plants - Materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/oil-and-gas-industries-including-lower-carbon-energy-piping-systems-on-offshore-platforms-and-onshore-plants-materials
+docidentifier:
+- content: ISO 13703-2:2023
+  type: BSI
+  primary: true
+docnumber: '13703'
+date:
+- type: published
+  from: '2023-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 13703-2

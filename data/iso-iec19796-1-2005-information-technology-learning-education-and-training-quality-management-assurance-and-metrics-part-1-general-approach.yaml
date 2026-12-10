@@ -1,0 +1,72 @@
+---
+id: ISOIEC1979612005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC19796-1 : 2005 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Learning, education and training -- Quality Management, Assurance, and
+    Metrics
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 1: General Approach"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC19796-1 : 2005 Information technology - Learning, education and
+    training -- Quality Management, Assurance, and Metrics - - Part 1: General Approach'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec19796-1-2005-information-technology-learning-education-and-training-quality-management-assurance-and-metrics-part-1-general-approach
+docidentifier:
+- content: ISO/IEC 19796-1:2005
+  type: BSI
+  primary: true
+docnumber: '19796'
+date:
+- type: published
+  from: '2005-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: 35.240.90
+    text: IT applications in education
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/IEC 19796-1

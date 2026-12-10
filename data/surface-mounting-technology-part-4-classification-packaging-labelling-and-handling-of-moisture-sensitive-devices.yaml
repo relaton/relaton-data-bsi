@@ -1,0 +1,64 @@
+---
+id: IEC6176042026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface mounting technology.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4: Classification, packaging, labelling and handling of moisture
+    sensitive devices'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Surface mounting technology. - Part 4: Classification, packaging, labelling
+    and handling of moisture sensitive devices'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-mounting-technology-part-4-classification-packaging-labelling-and-handling-of-moisture-sensitive-devices
+docidentifier:
+- content: IEC 61760-4:2026
+  type: BSI
+  primary: true
+docnumber: '61760'
+date:
+- type: published
+  from: '2026-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: IEC 61760-4

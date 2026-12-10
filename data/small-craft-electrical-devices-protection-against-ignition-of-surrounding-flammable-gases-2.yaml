@@ -1,0 +1,60 @@
+---
+id: ISO88462025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Small craft. Electrical devices. Protection against ignition of surrounding
+    flammable gases
+  type: title-main
+- language: en
+  script: Latn
+  content: Small craft. Electrical devices. Protection against ignition of surrounding
+    flammable gases
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/small-craft-electrical-devices-protection-against-ignition-of-surrounding-flammable-gases-2
+docidentifier:
+- content: ISO 8846:2025
+  type: BSI
+  primary: true
+docnumber: '8846'
+date:
+- type: published
+  from: '2025-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 8846

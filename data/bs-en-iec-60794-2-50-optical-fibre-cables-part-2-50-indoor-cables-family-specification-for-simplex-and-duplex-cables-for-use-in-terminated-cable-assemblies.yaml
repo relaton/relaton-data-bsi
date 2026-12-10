@@ -1,0 +1,80 @@
+---
+id: 2130447633DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60794-2-50. Optical fibre cables
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2-50. Indoor cables. Family specification for simplex and duplex cables
+    for use in terminated cable assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 60794-2-50. Optical fibre cables - Part 2-50. Indoor cables.
+    Family specification for simplex and duplex cables for use in terminated cable
+    assemblies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60794-2-50-optical-fibre-cables-part-2-50-indoor-cables-family-specification-for-simplex-and-duplex-cables-for-use-in-terminated-cable-assemblies
+docidentifier:
+- content: 21/30447633 DC
+  type: BSI
+  primary: true
+docnumber: '21'
+date:
+- type: published
+  from: '2021-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - project_number:
+      content: 21/30447633 DC

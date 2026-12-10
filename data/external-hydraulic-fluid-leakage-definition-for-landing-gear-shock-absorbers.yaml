@@ -1,0 +1,58 @@
+---
+id: SAEARP64082023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: External Hydraulic Fluid Leakage Definition For Landing Gear Shock Absorbers
+  type: title-main
+- language: en
+  script: Latn
+  content: External Hydraulic Fluid Leakage Definition For Landing Gear Shock Absorbers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/external-hydraulic-fluid-leakage-definition-for-landing-gear-shock-absorbers
+docidentifier:
+- content: SAE ARP 6408:2023
+  type: BSI
+  primary: true
+docnumber: '6408'
+date:
+- type: published
+  from: '2023-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE ARP 6408

@@ -1,0 +1,63 @@
+---
+id: ISO193822017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Dimensional measuring equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference disk gauges
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Dimensional measuring equipment
+    - Reference disk gauges
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geometrical-product-specifications-gps-dimensional-measuring-equipment-reference-disk-gauges-1
+docidentifier:
+- content: ISO 1938-2:2017
+  type: BSI
+  primary: true
+docnumber: '1938'
+date:
+- type: published
+  from: '2017-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 1938-2

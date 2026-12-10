@@ -1,0 +1,62 @@
+---
+id: SAEAMS49482022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy, Hot Rolled Sheet And Strip 5Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1Fe Annealed
+  type: title-main
+- language: en
+  script: Latn
+  content: Titanium Alloy, Hot Rolled Sheet And Strip 5Al - 1Fe Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-hot-rolled-sheet-and-strip-5al-1fe-annealed
+docidentifier:
+- content: SAE AMS 4948:2022
+  type: BSI
+  primary: true
+docnumber: '4948'
+date:
+- type: published
+  from: '2022-06-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4948

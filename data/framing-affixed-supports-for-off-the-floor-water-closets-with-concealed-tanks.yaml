@@ -1,0 +1,60 @@
+---
+id: ASMEA112622000R10
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framing-Affixed Supports for Off-The-Floor Water Closets with Concealed
+    Tanks.
+  type: title-main
+- language: en
+  script: Latn
+  content: Framing-Affixed Supports for Off-The-Floor Water Closets with Concealed
+    Tanks.
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/framing-affixed-supports-for-off-the-floor-water-closets-with-concealed-tanks
+docidentifier:
+- content: ASME A112.6.2:2000 (R10)
+  type: BSI
+  primary: true
+docnumber: '112'
+date:
+- type: published
+  from: '2000-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 2000 (R10)
+      content: ASME A112.6.2

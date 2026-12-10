@@ -1,0 +1,64 @@
+---
+id: ISO882042002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8820-4 : 2002 Road vehicles- Fuses-'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4: Fuse-links with female contacts (type A) and bolt-in contacts
+    (type B)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8820-4 : 2002 Road vehicles- Fuses- - Part 4: Fuse-links with female
+    contacts (type A) and bolt-in contacts (type B)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8820-4-2002-road-vehicles-fuses-part-4-fuse-links-with-female-contacts-type-a-and-bolt-in-contacts-type-b
+docidentifier:
+- content: ISO 8820-4:2002
+  type: BSI
+  primary: true
+docnumber: '8820'
+date:
+- type: published
+  from: '2002-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 8820-4

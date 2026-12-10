@@ -1,0 +1,67 @@
+---
+id: ISO71131999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Portable hand-held forestry machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cutting attachments for brush cutters
+  type: title-main
+- language: en
+  script: Latn
+  content: Single-piece metal blades
+  type: title-part
+- language: en
+  script: Latn
+  content: Portable hand-held forestry machines - Cutting attachments for brush cutters
+    - Single-piece metal blades
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/portable-hand-held-forestry-machines-cutting-attachments-for-brush-cutters-single-piece-metal-blades-1
+docidentifier:
+- content: ISO 7113:1999
+  type: BSI
+  primary: true
+docnumber: '7113'
+date:
+- type: published
+  from: '1999-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.80
+    text: Forestry equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 7113

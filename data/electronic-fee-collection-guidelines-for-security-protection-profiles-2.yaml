@@ -1,0 +1,60 @@
+---
+id: ISOTS175742017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection. Guidelines for security protection profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection. Guidelines for security protection profiles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electronic-fee-collection-guidelines-for-security-protection-profiles-2
+docidentifier:
+- content: ISO/TS 17574:2017
+  type: BSI
+  primary: true
+docnumber: '17574'
+date:
+- type: published
+  from: '2017-03-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO/TS 17574

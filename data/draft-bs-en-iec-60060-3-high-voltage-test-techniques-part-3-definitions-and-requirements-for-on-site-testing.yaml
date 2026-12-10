@@ -1,0 +1,80 @@
+---
+id: 2530510855DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS EN IEC 60060-3 High-voltage test techniques
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Definitions and requirements for on-site testing'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Draft BS EN IEC 60060-3 High-voltage test techniques - Part 3: Definitions
+    and requirements for on-site testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-en-iec-60060-3-high-voltage-test-techniques-part-3-definitions-and-requirements-for-on-site-testing
+docidentifier:
+- content: 25/30510855 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - project_number:
+      content: 25/30510855 DC

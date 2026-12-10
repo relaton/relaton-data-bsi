@@ -1,0 +1,64 @@
+---
+id: ISO888712017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical product documentation. Design for manufacturing, assembling,
+    disassembling and end-of-life processing
+  type: title-intro
+- language: en
+  script: Latn
+  content: General concepts and requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical product documentation. Design for manufacturing, assembling,
+    disassembling and end-of-life processing - General concepts and requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/technical-product-documentation-design-for-manufacturing-assembling-disassembling-and-end-of-life-processing-general-concepts-and-requirements-1
+docidentifier:
+- content: ISO 8887-1:2017
+  type: BSI
+  primary: true
+docnumber: '8887'
+date:
+- type: published
+  from: '2017-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 8887-1

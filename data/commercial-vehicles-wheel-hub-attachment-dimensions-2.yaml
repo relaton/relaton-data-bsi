@@ -1,0 +1,58 @@
+---
+id: ISO41072023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Commercial vehicles. Wheel-hub attachment dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Commercial vehicles. Wheel-hub attachment dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/commercial-vehicles-wheel-hub-attachment-dimensions-2
+docidentifier:
+- content: ISO 4107:2023
+  type: BSI
+  primary: true
+docnumber: '4107'
+date:
+- type: published
+  from: '2023-12-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 4107

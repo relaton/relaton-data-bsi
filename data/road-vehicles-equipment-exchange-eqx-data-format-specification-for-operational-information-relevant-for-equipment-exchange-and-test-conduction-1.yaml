@@ -1,0 +1,60 @@
+---
+id: ISOTS235202025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. EQuipment eXchange (EQX). Data format specification for
+    operational information relevant for equipment exchange and test conduction
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. EQuipment eXchange (EQX). Data format specification for
+    operational information relevant for equipment exchange and test conduction
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-equipment-exchange-eqx-data-format-specification-for-operational-information-relevant-for-equipment-exchange-and-test-conduction-1
+docidentifier:
+- content: ISO/TS 23520:2025
+  type: BSI
+  primary: true
+docnumber: '23520'
+date:
+- type: published
+  from: '2025-04-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO/TS 23520

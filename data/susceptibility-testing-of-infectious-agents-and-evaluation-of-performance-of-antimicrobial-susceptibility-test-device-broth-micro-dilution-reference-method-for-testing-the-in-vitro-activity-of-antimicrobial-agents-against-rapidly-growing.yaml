@@ -1,0 +1,66 @@
+---
+id: ISO2077612019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Susceptibility testing of infectious agents and evaluation of performance
+    of antimicrobial susceptibility test device
+  type: title-intro
+- language: en
+  script: Latn
+  content: Broth micro-dilution reference method for testing the in vitro activity
+    of antimicrobial agents against rapidly growing…
+  type: title-main
+- language: en
+  script: Latn
+  content: Susceptibility testing of infectious agents and evaluation of performance
+    of antimicrobial susceptibility test device - Broth micro-dilution reference method
+    for testing the in vitro activity of antimicrobial agents against rapidly growing…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/susceptibility-testing-of-infectious-agents-and-evaluation-of-performance-of-antimicrobial-susceptibility-test-device-broth-micro-dilution-reference-method-for-testing-the-in-vitro-activity-of-antimicrobial-agents-against-rapidly-growing
+docidentifier:
+- content: ISO 20776-1:2019
+  type: BSI
+  primary: true
+docnumber: '20776'
+date:
+- type: published
+  from: '2019-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.100.20
+    text: Biological evaluation of medical devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 20776-1

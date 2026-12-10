@@ -1,0 +1,62 @@
+---
+id: ISO236672007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO23667 : 2007 Packaging. Transport packages for dangerous goods. Rigid
+    plastics and plastics composite IBCs. Compatibility Testing'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO23667 : 2007 Packaging. Transport packages for dangerous goods. Rigid
+    plastics and plastics composite IBCs. Compatibility Testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso23667-2007-packaging-transport-packages-for-dangerous-goods-rigid-plastics-and-plastics-composite-ibcs-compatibility-testing
+docidentifier:
+- content: ISO 23667:2007
+  type: BSI
+  primary: true
+docnumber: '23667'
+date:
+- type: published
+  from: '2007-07-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.300'
+    text: Protection against dangerous goods
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 23667

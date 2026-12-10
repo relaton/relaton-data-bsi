@@ -1,0 +1,57 @@
+---
+id: ASTMF367424
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Additive Manufacturing. Part Grades for Automotive
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Additive Manufacturing. Part Grades for Automotive
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-additive-manufacturing-part-grades-for-automotive
+docidentifier:
+- content: ASTM F3674 - 24
+  type: BSI
+  primary: true
+docnumber: '3674'
+date:
+- type: published
+  from: '2024-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3674 - 24

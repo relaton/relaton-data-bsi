@@ -1,0 +1,64 @@
+---
+id: IEC6157712000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radon and radon decay product measuring instruments
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Radon and radon decay product measuring instruments - General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radon-and-radon-decay-product-measuring-instruments-general-requirements
+docidentifier:
+- content: IEC 61577-1:2000
+  type: BSI
+  primary: true
+docnumber: '61577'
+date:
+- type: published
+  from: '2000-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: IEC 61577-1

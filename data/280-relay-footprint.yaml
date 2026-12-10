@@ -1,0 +1,58 @@
+---
+id: SAEJ1744_1994061994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 280 Relay Footprint
+  type: title-main
+- language: en
+  script: Latn
+  content: 280 Relay Footprint
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/280-relay-footprint
+docidentifier:
+- content: SAE J1744_199406:1994
+  type: BSI
+  primary: true
+docnumber: '1744'
+date:
+- type: published
+  from: '1994-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: SAE J1744_199406

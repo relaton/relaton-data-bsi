@@ -1,0 +1,67 @@
+---
+id: IEC6107681052023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment. Product requirements.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 8-105: Power connectors – Detail specification for 2-pole snap locking
+    rectangular power connectors with plastic housing for 63 A rated current and 400
+    V rated…'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connectors for electrical and electronic equipment. Product requirements.
+    - Part 8-105: Power connectors – Detail specification for 2-pole snap locking
+    rectangular power connectors with plastic housing for 63 A rated current and 400
+    V rated…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connectors-for-electrical-and-electronic-equipment-product-requirements-part-8-105-power-connectors-detail-specification-for-2-pole-snap-locking-rectangular-power-connectors-with-plastic-housing-for-63-a-rated-current-and-400-v-rated
+docidentifier:
+- content: IEC 61076-8-105:2023
+  type: BSI
+  primary: true
+docnumber: '61076'
+date:
+- type: published
+  from: '2023-08-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: IEC 61076-8-105

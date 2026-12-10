@@ -1,0 +1,83 @@
+---
+id: BSENISO1054571999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ceramic tiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of resistance to surface abrasion for glazed tiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Ceramic tiles - Determination of resistance to surface abrasion for glazed
+    tiles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ceramic-tiles-determination-of-resistance-to-surface-abrasion-for-glazed-tiles
+docidentifier:
+- content: BS EN ISO 10545-7:1999
+  type: BSI
+  primary: true
+docnumber: '10545'
+date:
+- type: published
+  from: '1999-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.79
+    text: Wood technology (Vocabularies)
+  - code: '79.100'
+    text: Cork and cork products
+  - code: 91.100.23
+    text: Ceramic tiles
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS EN ISO 10545-7

@@ -1,0 +1,63 @@
+---
+id: ISO13373102024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Condition monitoring and diagnostics of machines. Vibration condition monitoring
+  type: title-intro
+- language: en
+  script: Latn
+  content: Diagnostic techniques for electrical generators with fluid-film bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: Condition monitoring and diagnostics of machines. Vibration condition monitoring
+    - Diagnostic techniques for electrical generators with fluid-film bearings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/condition-monitoring-and-diagnostics-of-machines-vibration-condition-monitoring-diagnostic-techniques-for-electrical-generators-with-fluid-film-bearings-1
+docidentifier:
+- content: ISO 13373-10:2024
+  type: BSI
+  primary: true
+docnumber: '13373'
+date:
+- type: published
+  from: '2024-06-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 13373-10

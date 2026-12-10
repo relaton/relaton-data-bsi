@@ -1,0 +1,58 @@
+---
+id: SAEJ572_2011102011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements For Sealed Lighting Unit For Construction And Industrial Machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements For Sealed Lighting Unit For Construction And Industrial Machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/requirements-for-sealed-lighting-unit-for-construction-and-industrial-machines
+docidentifier:
+- content: SAE J572_201110:2011
+  type: BSI
+  primary: true
+docnumber: '572'
+date:
+- type: published
+  from: '2011-10-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.20
+    text: Lighting, signalling and warning devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J572_201110

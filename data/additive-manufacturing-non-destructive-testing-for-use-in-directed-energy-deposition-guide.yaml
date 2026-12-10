@@ -1,0 +1,76 @@
+---
+id: PAS60112020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing. Non-destructive testing for use in directed energy
+    deposition. Guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Additive manufacturing. Non-destructive testing for use in directed energy
+    deposition. Guide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/additive-manufacturing-non-destructive-testing-for-use-in-directed-energy-deposition-guide
+docidentifier:
+- content: PAS 6011:2020
+  type: BSI
+  primary: true
+docnumber: '6011'
+date:
+- type: published
+  from: '2020-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: PAS 6011

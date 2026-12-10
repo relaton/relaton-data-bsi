@@ -1,0 +1,63 @@
+---
+id: IEC610002102021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Environment. Description of HEMP environment. Conducted disturbance
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC) - Environment. Description of HEMP
+    environment. Conducted disturbance
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electromagnetic-compatibility-emc-environment-description-of-hemp-environment-conducted-disturbance-1
+docidentifier:
+- content: IEC 61000-2-10:2021
+  type: BSI
+  primary: true
+docnumber: '61000'
+date:
+- type: published
+  from: '2021-11-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: IEC 61000-2-10

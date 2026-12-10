@@ -1,0 +1,76 @@
+---
+id: BSIEC629452018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiation protection instrumentation. Measuring the imaging performance
+    of X-ray computed tomography (CT) security-screening systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiation protection instrumentation. Measuring the imaging performance
+    of X-ray computed tomography (CT) security-screening systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radiation-protection-instrumentation-measuring-the-imaging-performance-of-x-ray-computed-tomography-ct-security-screening-systems
+docidentifier:
+- content: BS IEC 62945:2018
+  type: BSI
+  primary: true
+docnumber: '62945'
+date:
+- type: published
+  from: '2018-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: BS IEC 62945

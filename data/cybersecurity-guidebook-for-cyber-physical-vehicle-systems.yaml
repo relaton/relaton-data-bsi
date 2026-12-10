@@ -1,0 +1,58 @@
+---
+id: SAEJ3061_2021122021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cybersecurity Guidebook For Cyber-Physical Vehicle Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Cybersecurity Guidebook For Cyber-Physical Vehicle Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cybersecurity-guidebook-for-cyber-physical-vehicle-systems
+docidentifier:
+- content: SAE J3061_202112:2021
+  type: BSI
+  primary: true
+docnumber: '3061'
+date:
+- type: published
+  from: '2016-01-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J3061_202112

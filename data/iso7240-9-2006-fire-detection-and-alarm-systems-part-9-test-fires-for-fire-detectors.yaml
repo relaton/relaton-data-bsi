@@ -1,0 +1,63 @@
+---
+id: ISOTS724092006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO7240-9 : 2006 Fire detection and alarm systems'
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 9: Test fires for fire detectors"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO7240-9 : 2006 Fire detection and alarm systems - - Part 9: Test fires
+    for fire detectors'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7240-9-2006-fire-detection-and-alarm-systems-part-9-test-fires-for-fire-detectors
+docidentifier:
+- content: ISO/TS 7240-9:2006
+  type: BSI
+  primary: true
+docnumber: '7240'
+date:
+- type: published
+  from: '2006-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/TS 7240-9

@@ -1,0 +1,58 @@
+---
+id: SAEJ107_2019082019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Operator Controls And Displays On Motorcycles
+  type: title-main
+- language: en
+  script: Latn
+  content: Operator Controls And Displays On Motorcycles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/operator-controls-and-displays-on-motorcycles
+docidentifier:
+- content: SAE J107_201908:2019
+  type: BSI
+  primary: true
+docnumber: '107'
+date:
+- type: published
+  from: '2019-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.140'
+    text: Motorcycles and mopeds
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE J107_201908

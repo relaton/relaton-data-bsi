@@ -1,0 +1,62 @@
+---
+id: ISO116612022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mobile cranes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Presentation of rated capacity charts
+  type: title-main
+- language: en
+  script: Latn
+  content: Mobile cranes - Presentation of rated capacity charts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mobile-cranes-presentation-of-rated-capacity-charts-1
+docidentifier:
+- content: ISO 11661:2022
+  type: BSI
+  primary: true
+docnumber: '11661'
+date:
+- type: published
+  from: '2022-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.020.20
+    text: Cranes
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 11661

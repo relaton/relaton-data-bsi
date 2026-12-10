@@ -1,0 +1,82 @@
+---
+id: BS841922005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interoperability between metadata systems used for learning, education
+    and training
+  type: title-intro
+- language: en
+  script: Latn
+  content: Code of practice for the development of interoperability between application
+    profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperability between metadata systems used for learning, education
+    and training - Code of practice for the development of interoperability between
+    application profiles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/interoperability-between-metadata-systems-used-for-learning-education-and-training-code-of-practice-for-the-development-of-interoperability-between-application-profiles
+docidentifier:
+- content: BS 8419-2:2005
+  type: BSI
+  primary: true
+docnumber: '8419'
+date:
+- type: published
+  from: '2005-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '03.180'
+    text: Education
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS 8419-2

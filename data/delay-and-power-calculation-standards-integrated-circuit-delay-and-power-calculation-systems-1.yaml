@@ -1,0 +1,65 @@
+---
+id: IEC6152312012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Delay and power calculation standards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Integrated circuit delay and power calculation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Delay and power calculation standards - Integrated circuit delay and power
+    calculation systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/delay-and-power-calculation-standards-integrated-circuit-delay-and-power-calculation-systems-1
+docidentifier:
+- content: IEC 61523-1:2012
+  type: BSI
+  primary: true
+docnumber: '61523'
+date:
+- type: published
+  from: '2012-06-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: IEC 61523-1

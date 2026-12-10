@@ -1,0 +1,62 @@
+---
+id: ISO865542002Cor12008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Piston-operated volumetric apparatus
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dilutors
+  type: title-main
+- language: en
+  script: Latn
+  content: Piston-operated volumetric apparatus - Dilutors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/piston-operated-volumetric-apparatus-dilutors-3
+docidentifier:
+- content: ISO 8655-4:2002/Cor 1:2008
+  type: BSI
+  primary: true
+docnumber: '8655'
+date:
+- type: published
+  from: '2008-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.060'
+    text: Measurement of volume, mass, density, viscosity
+  structuredidentifier:
+  - project_number:
+      origyr: 2002/Cor 1
+      content: ISO 8655-4

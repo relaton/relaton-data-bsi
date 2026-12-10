@@ -1,0 +1,66 @@
+---
+id: SAEJ175_2023122023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wheels
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lateral Impact Test Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Road Vehicles
+  type: title-part
+- language: en
+  script: Latn
+  content: Wheels - Lateral Impact Test Procedure - Road Vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wheels-lateral-impact-test-procedure-road-vehicles
+docidentifier:
+- content: SAE J175_202312:2023
+  type: BSI
+  primary: true
+docnumber: '175'
+date:
+- type: published
+  from: '1996-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J175_202312

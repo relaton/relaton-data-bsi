@@ -1,0 +1,66 @@
+---
+id: ISO1459212002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14592-1 : 2002 Water quality- Evaluation of the aerobic biodegradability
+    of organic compounds at low concentrations'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Shake flask batch test with surface water or surface water/sediment
+    suspensions'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO14592-1 : 2002 Water quality- Evaluation of the aerobic biodegradability
+    of organic compounds at low concentrations - Part 1: Shake flask batch test with
+    surface water or surface water/sediment suspensions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14592-1-2002-water-quality-evaluation-of-the-aerobic-biodegradability-of-organic-compounds-at-low-concentrations-part-1-shake-flask-batch-test-with-surface-water-or-surface-water-sediment-suspensions
+docidentifier:
+- content: ISO 14592-1:2002
+  type: BSI
+  primary: true
+docnumber: '14592'
+date:
+- type: published
+  from: '2002-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 14592-1

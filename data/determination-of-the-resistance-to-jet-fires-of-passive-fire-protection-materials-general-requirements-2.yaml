@@ -1,0 +1,64 @@
+---
+id: ISO2289912021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of the resistance to jet fires of passive fire protection
+    materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the resistance to jet fires of passive fire protection
+    materials - General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-the-resistance-to-jet-fires-of-passive-fire-protection-materials-general-requirements-2
+docidentifier:
+- content: ISO 22899-1:2021
+  type: BSI
+  primary: true
+docnumber: '22899'
+date:
+- type: published
+  from: '2021-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 22899-1

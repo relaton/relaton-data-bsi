@@ -1,0 +1,60 @@
+---
+id: AAMITIR692017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Risk Management of Radio-Frequency Wireless Coexistence for Medical Devices
+    and Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Risk Management of Radio-Frequency Wireless Coexistence for Medical Devices
+    and Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/risk-management-of-radio-frequency-wireless-coexistence-for-medical-devices-and-systems
+docidentifier:
+- content: AAMI TIR69:2017
+  type: BSI
+  primary: true
+docnumber: '69'
+date:
+- type: published
+  from: '2017-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: AAMI TIR69

@@ -1,0 +1,60 @@
+---
+id: ISO61952013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fluid power systems and components. Cylinder-rod wiper-ring housings in
+    reciprocating applications. Dimensions and tolerances
+  type: title-main
+- language: en
+  script: Latn
+  content: Fluid power systems and components. Cylinder-rod wiper-ring housings in
+    reciprocating applications. Dimensions and tolerances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fluid-power-systems-and-components-cylinder-rod-wiper-ring-housings-in-reciprocating-applications-dimensions-and-tolerances-4
+docidentifier:
+- content: ISO 6195:2013
+  type: BSI
+  primary: true
+docnumber: '6195'
+date:
+- type: published
+  from: '2013-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.20
+    text: Cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 6195

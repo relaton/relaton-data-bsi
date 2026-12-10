@@ -1,0 +1,80 @@
+---
+id: BS700811988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acquisition and presentation of comparable data for basic properties of
+    plastics.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for single-point data
+  type: title-main
+- language: en
+  script: Latn
+  content: Acquisition and presentation of comparable data for basic properties of
+    plastics. - Method for single-point data
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acquisition-and-presentation-of-comparable-data-for-basic-properties-of-plastics-method-for-single-point-data
+docidentifier:
+- content: BS 7008-1:1988
+  type: BSI
+  primary: true
+docnumber: '7008'
+date:
+- type: published
+  from: '1988-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: BS 7008-1

@@ -1,0 +1,58 @@
+---
+id: SAEAS8090A2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mobility, Towed Aerospace Ground Equipment, General Requirements For
+  type: title-main
+- language: en
+  script: Latn
+  content: Mobility, Towed Aerospace Ground Equipment, General Requirements For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mobility-towed-aerospace-ground-equipment-general-requirements-for
+docidentifier:
+- content: SAE AS 8090A:2016
+  type: BSI
+  primary: true
+docnumber: '8090'
+date:
+- type: published
+  from: '2016-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AS 8090A

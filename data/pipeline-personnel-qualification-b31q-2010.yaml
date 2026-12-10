@@ -1,0 +1,62 @@
+---
+id: ASMEB31Q2010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pipeline Personnel Qualification (B31Q
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2010)
+  type: title-main
+- language: en
+  script: Latn
+  content: Pipeline Personnel Qualification (B31Q - 2010)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pipeline-personnel-qualification-b31q-2010
+docidentifier:
+- content: ASME B31.Q:2010
+  type: BSI
+  primary: true
+docnumber: '31'
+date:
+- type: published
+  from: '2010-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ASME B31.Q

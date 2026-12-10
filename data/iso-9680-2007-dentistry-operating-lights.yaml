@@ -1,0 +1,64 @@
+---
+id: ISO96802007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 9680:2007 Dentistry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Operating lights
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 9680:2007 Dentistry - Operating lights
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-9680-2007-dentistry-operating-lights
+docidentifier:
+- content: ISO 9680:2007
+  type: BSI
+  primary: true
+docnumber: '9680'
+date:
+- type: published
+  from: '2007-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.20
+    text: Dental equipment
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 9680

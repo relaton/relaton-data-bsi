@@ -1,0 +1,63 @@
+---
+id: ISO1763622022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing of welds. Radiographic testing.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: X- and gamma-ray techniques with digital detectors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Non-destructive testing of welds. Radiographic testing. - Part 2: X- and
+    gamma-ray techniques with digital detectors'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/non-destructive-testing-of-welds-radiographic-testing-part-2-x-and-gamma-ray-techniques-with-digital-detectors
+docidentifier:
+- content: ISO 17636-2:2022
+  type: BSI
+  primary: true
+docnumber: '17636'
+date:
+- type: published
+  from: '2022-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 17636-2

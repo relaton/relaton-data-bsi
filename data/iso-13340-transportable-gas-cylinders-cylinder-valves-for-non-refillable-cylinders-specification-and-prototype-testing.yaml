@@ -1,0 +1,67 @@
+---
+id: ISO133402001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13340 Transportable gas cylinders
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cylinder valves for non-refillable cylinders
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification and prototype testing
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 13340 Transportable gas cylinders - Cylinder valves for non-refillable
+    cylinders - Specification and prototype testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13340-transportable-gas-cylinders-cylinder-valves-for-non-refillable-cylinders-specification-and-prototype-testing
+docidentifier:
+- content: ISO 13340:2001
+  type: BSI
+  primary: true
+docnumber: '13340'
+date:
+- type: published
+  from: '2001-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.35
+    text: Gas cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 13340

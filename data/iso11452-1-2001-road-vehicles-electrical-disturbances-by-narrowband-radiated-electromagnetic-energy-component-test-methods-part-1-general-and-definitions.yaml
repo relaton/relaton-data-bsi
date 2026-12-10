@@ -1,0 +1,70 @@
+---
+id: ISO1145212001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11452-1 : 2001 Road vehicles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical disturbances by narrowband radiated electromagnetic energy
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Component test methods -- Part 1: General and definitions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO11452-1 : 2001 Road vehicles - Electrical disturbances by narrowband
+    radiated electromagnetic energy - Component test methods - Part 1: General and
+    definitions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11452-1-2001-road-vehicles-electrical-disturbances-by-narrowband-radiated-electromagnetic-energy-component-test-methods-part-1-general-and-definitions
+docidentifier:
+- content: ISO 11452-1:2001
+  type: BSI
+  primary: true
+docnumber: '11452'
+date:
+- type: published
+  from: '2001-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 11452-1

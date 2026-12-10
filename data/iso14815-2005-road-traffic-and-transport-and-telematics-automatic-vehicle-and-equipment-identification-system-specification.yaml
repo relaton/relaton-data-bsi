@@ -1,0 +1,69 @@
+---
+id: ISO148152005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14815 : 2005 Road traffic and transport and telematics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-main
+- language: en
+  script: Latn
+  content: System specification
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO14815 : 2005 Road traffic and transport and telematics - Automatic
+    vehicle and equipment identification - System specification'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14815-2005-road-traffic-and-transport-and-telematics-automatic-vehicle-and-equipment-identification-system-specification
+docidentifier:
+- content: ISO 14815:2005
+  type: BSI
+  primary: true
+docnumber: '14815'
+date:
+- type: published
+  from: '2005-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 14815

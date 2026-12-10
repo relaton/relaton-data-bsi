@@ -1,0 +1,64 @@
+---
+id: ISO1920122015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Testing of concrete
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the carbonation resistance of concrete. Accelerated carbonation
+    method
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing of concrete - Determination of the carbonation resistance of concrete.
+    Accelerated carbonation method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/testing-of-concrete-determination-of-the-carbonation-resistance-of-concrete-accelerated-carbonation-method
+docidentifier:
+- content: ISO 1920-12:2015
+  type: BSI
+  primary: true
+docnumber: '1920'
+date:
+- type: published
+  from: '2015-05-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 1920-12

@@ -1,0 +1,65 @@
+---
+id: ASMEA1712016CSAB442016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Code for Elevators and Escalators
+  type: title-intro
+- language: en
+  script: Latn
+  content: Includes Requirements for Elevators, Escalators, Dumbwaiters, Moving Walks,
+    Material Lifts, and Dumbwaiters With Automatic Transfer Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Code for Elevators and Escalators - Includes Requirements for Elevators,
+    Escalators, Dumbwaiters, Moving Walks, Material Lifts, and Dumbwaiters With Automatic
+    Transfer Devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-code-for-elevators-and-escalators-includes-requirements-for-elevators-escalators-dumbwaiters-moving-walks-material-lifts-and-dumbwaiters-with-automatic-transfer-devices-1
+docidentifier:
+- content: 'ASME A17.1 : 2016/CSA B44 : 2016'
+  type: BSI
+  primary: true
+docnumber: '17'
+date:
+- type: published
+  from: '2016-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: " 2016/CSA B44 "
+      content: 'ASME A17.1 '

@@ -1,0 +1,68 @@
+---
+id: ISO2190432018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health and safety in welding and allied processes. Requirements, testing
+    and marking of equipment for air filtration
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the capture efficiency of on-torch welding fume extraction
+    devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Health and safety in welding and allied processes. Requirements, testing
+    and marking of equipment for air filtration - Determination of the capture efficiency
+    of on-torch welding fume extraction devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-and-safety-in-welding-and-allied-processes-requirements-testing-and-marking-of-equipment-for-air-filtration-determination-of-the-capture-efficiency-of-on-torch-welding-fume-extraction-devices-1
+docidentifier:
+- content: ISO 21904-3:2018
+  type: BSI
+  primary: true
+docnumber: '21904'
+date:
+- type: published
+  from: '2018-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 21904-3

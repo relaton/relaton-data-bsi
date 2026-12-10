@@ -1,0 +1,62 @@
+---
+id: SAEJ3164_2023012023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ontology And Lexicon For Automated Driving System (Ads)-Operated Vehicle
+    Behaviors And Maneuvers In Routine/Normal Operating Scenarios
+  type: title-main
+- language: en
+  script: Latn
+  content: Ontology And Lexicon For Automated Driving System (Ads)-Operated Vehicle
+    Behaviors And Maneuvers In Routine/Normal Operating Scenarios
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ontology-and-lexicon-for-automated-driving-system-ads-operated-vehicle-behaviors-and-maneuvers-in-routine-normal-operating-scenarios
+docidentifier:
+- content: SAE J3164_202301:2023
+  type: BSI
+  primary: true
+docnumber: '3164'
+date:
+- type: published
+  from: '2023-01-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J3164_202301

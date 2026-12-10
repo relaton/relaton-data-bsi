@@ -1,0 +1,78 @@
+---
+id: BS21242013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Design, Installation, Commissioning and Maintenance of Voice Alarm
+    Systems. A Guide to BS 5839-8:2013
+  type: title-main
+- language: en
+  script: Latn
+  content: The Design, Installation, Commissioning and Maintenance of Voice Alarm
+    Systems. A Guide to BS 5839-8:2013
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/the-design-installation-commissioning-and-maintenance-of-voice-alarm-systems-a-guide-to-bs-5839-8-2013
+docidentifier:
+- content: BS 2124:2013
+  type: BSI
+  primary: true
+docnumber: '2124'
+date:
+- type: published
+  from: '2013-07-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: BIP 2124

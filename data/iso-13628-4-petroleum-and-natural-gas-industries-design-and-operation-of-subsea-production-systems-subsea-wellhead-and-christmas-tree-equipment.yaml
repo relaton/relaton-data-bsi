@@ -1,0 +1,69 @@
+---
+id: ISO1362841999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 13628-4 Petroleum and natural gas industries
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design and operation of subsea production systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Subsea wellhead and christmas tree equipment
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 13628-4 Petroleum and natural gas industries - Design and operation
+    of subsea production systems - Subsea wellhead and christmas tree equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-13628-4-petroleum-and-natural-gas-industries-design-and-operation-of-subsea-production-systems-subsea-wellhead-and-christmas-tree-equipment
+docidentifier:
+- content: ISO 13628-4:1999
+  type: BSI
+  primary: true
+docnumber: '13628'
+date:
+- type: published
+  from: '1999-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.140'
+    text: Compressors and pneumatic machines
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 13628-4

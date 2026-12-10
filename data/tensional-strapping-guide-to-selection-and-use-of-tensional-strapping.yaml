@@ -1,0 +1,74 @@
+---
+id: BSEN138912003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tensional strapping. Guide to selection and use of tensional strapping
+  type: title-main
+- language: en
+  script: Latn
+  content: Tensional strapping. Guide to selection and use of tensional strapping
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tensional-strapping-guide-to-selection-and-use-of-tensional-strapping
+docidentifier:
+- content: BS EN 13891:2003
+  type: BSI
+  primary: true
+docnumber: '13891'
+date:
+- type: published
+  from: '2004-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.040'
+    text: Packaging materials and accessories
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN 13891

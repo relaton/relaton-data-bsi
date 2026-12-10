@@ -1,0 +1,65 @@
+---
+id: IECTS61857422025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulation systems. Procedures for thermal evaluation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specific requirements for evaluation of an electrical insulation system
+    (EIS) used for road transportation applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical insulation systems. Procedures for thermal evaluation - Specific
+    requirements for evaluation of an electrical insulation system (EIS) used for
+    road transportation applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-insulation-systems-procedures-for-thermal-evaluation-specific-requirements-for-evaluation-of-an-electrical-insulation-system-eis-used-for-road-transportation-applications
+docidentifier:
+- content: IEC TS 61857-42:2025
+  type: BSI
+  primary: true
+docnumber: '61857'
+date:
+- type: published
+  from: '2025-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: IEC TS 61857-42

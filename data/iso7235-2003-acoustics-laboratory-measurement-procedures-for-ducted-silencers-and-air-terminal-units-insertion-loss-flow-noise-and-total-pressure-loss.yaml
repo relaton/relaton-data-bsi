@@ -1,0 +1,62 @@
+---
+id: ISO72352003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO7235 : 2003 Acoustics- Laboratory measurement procedures for ducted
+    silencers and air-terminal units Insertion loss, flow noise and total pressure
+    loss'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO7235 : 2003 Acoustics- Laboratory measurement procedures for ducted
+    silencers and air-terminal units Insertion loss, flow noise and total pressure
+    loss'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7235-2003-acoustics-laboratory-measurement-procedures-for-ducted-silencers-and-air-terminal-units-insertion-loss-flow-noise-and-total-pressure-loss
+docidentifier:
+- content: ISO 7235:2003
+  type: BSI
+  primary: true
+docnumber: '7235'
+date:
+- type: published
+  from: '2003-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.120.20
+    text: Acoustics in building. Sound insulation
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 7235

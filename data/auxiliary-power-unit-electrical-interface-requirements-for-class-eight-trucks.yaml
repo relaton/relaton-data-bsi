@@ -1,0 +1,60 @@
+---
+id: SAEJ2891_2025022025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Auxiliary Power Unit Electrical Interface Requirements For Class Eight
+    Trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Auxiliary Power Unit Electrical Interface Requirements For Class Eight
+    Trucks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/auxiliary-power-unit-electrical-interface-requirements-for-class-eight-trucks
+docidentifier:
+- content: SAE J2891_202502:2025
+  type: BSI
+  primary: true
+docnumber: '2891'
+date:
+- type: published
+  from: '2015-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE J2891_202502

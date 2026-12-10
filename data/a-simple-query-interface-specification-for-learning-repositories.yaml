@@ -1,0 +1,60 @@
+---
+id: CWA154542005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A simple query interface specification for learning repositories
+  type: title-main
+- language: en
+  script: Latn
+  content: A simple query interface specification for learning repositories
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/a-simple-query-interface-specification-for-learning-repositories
+docidentifier:
+- content: CWA 15454:2005
+  type: BSI
+  primary: true
+docnumber: '15454'
+date:
+- type: published
+  from: '2005-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '03.180'
+    text: Education
+  - code: 35.240.90
+    text: IT applications in education
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: CWA 15454

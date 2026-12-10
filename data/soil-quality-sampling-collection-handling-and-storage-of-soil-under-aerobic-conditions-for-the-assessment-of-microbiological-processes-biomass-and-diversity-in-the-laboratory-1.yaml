@@ -1,0 +1,65 @@
+---
+id: ISO184002062018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Sampling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Collection, handling and storage of soil under aerobic conditions for the
+    assessment of microbiological processes, biomass and diversity in the laboratory
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Sampling - Collection, handling and storage of soil under
+    aerobic conditions for the assessment of microbiological processes, biomass and
+    diversity in the laboratory
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-sampling-collection-handling-and-storage-of-soil-under-aerobic-conditions-for-the-assessment-of-microbiological-processes-biomass-and-diversity-in-the-laboratory-1
+docidentifier:
+- content: ISO 18400-206:2018
+  type: BSI
+  primary: true
+docnumber: '18400'
+date:
+- type: published
+  from: '2018-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.05
+    text: Examination of soils in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 18400-206

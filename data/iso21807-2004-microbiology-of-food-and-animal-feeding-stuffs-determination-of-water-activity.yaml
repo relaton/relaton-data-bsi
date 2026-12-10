@@ -1,0 +1,63 @@
+---
+id: ISO218072004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO21807 : 2004 Microbiology of food and animal feeding stuffs'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of water activity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO21807 : 2004 Microbiology of food and animal feeding stuffs - Determination
+    of water activity'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso21807-2004-microbiology-of-food-and-animal-feeding-stuffs-determination-of-water-activity
+docidentifier:
+- content: ISO 21807:2004
+  type: BSI
+  primary: true
+docnumber: '21807'
+date:
+- type: published
+  from: '2004-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 21807

@@ -1,0 +1,60 @@
+---
+id: ISO103822002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Gas chromatographic determination of the contents of polychlorinated
+    biphenyls (PCB) and organochloro pesticides (OCP)
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Gas chromatographic determination of the contents of polychlorinated
+    biphenyls (PCB) and organochloro pesticides (OCP)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-gas-chromatographic-determination-of-the-contents-of-polychlorinated-biphenyls-pcb-and-organochloro-pesticides-ocp
+docidentifier:
+- content: ISO 10382:2002
+  type: BSI
+  primary: true
+docnumber: '10382'
+date:
+- type: published
+  from: '2002-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 10382

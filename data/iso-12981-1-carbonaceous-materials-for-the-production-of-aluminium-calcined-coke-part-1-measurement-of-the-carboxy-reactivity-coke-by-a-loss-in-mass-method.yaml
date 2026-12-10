@@ -1,0 +1,68 @@
+---
+id: ISO1298112000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 12981-1 Carbonaceous materials for the production of aluminium
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calcined coke
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 1: Measurement of the carboxy reactivity coke by a loss in mass method"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 12981-1 Carbonaceous materials for the production of aluminium - Calcined
+    coke - - Part 1: Measurement of the carboxy reactivity coke by a loss in mass
+    method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-12981-1-carbonaceous-materials-for-the-production-of-aluminium-calcined-coke-part-1-measurement-of-the-carboxy-reactivity-coke-by-a-loss-in-mass-method
+docidentifier:
+- content: ISO 12981-1:2000
+  type: BSI
+  primary: true
+docnumber: '12981'
+date:
+- type: published
+  from: '2000-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.10
+    text: Materials for aluminium production
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 12981-1

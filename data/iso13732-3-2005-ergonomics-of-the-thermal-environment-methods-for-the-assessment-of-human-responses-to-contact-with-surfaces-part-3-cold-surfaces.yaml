@@ -1,0 +1,67 @@
+---
+id: ISO1373232005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13732-3 : 2005 Ergonomics of the thermal environment'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods for the assessment of human responses to contact with surfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Cold surfaces'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO13732-3 : 2005 Ergonomics of the thermal environment - Methods for
+    the assessment of human responses to contact with surfaces - Part 3: Cold surfaces'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13732-3-2005-ergonomics-of-the-thermal-environment-methods-for-the-assessment-of-human-responses-to-contact-with-surfaces-part-3-cold-surfaces
+docidentifier:
+- content: ISO 13732-3:2005
+  type: BSI
+  primary: true
+docnumber: '13732'
+date:
+- type: published
+  from: '2005-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 13732-3

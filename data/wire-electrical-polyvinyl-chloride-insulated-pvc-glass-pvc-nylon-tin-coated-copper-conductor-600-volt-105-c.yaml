@@ -1,0 +1,60 @@
+---
+id: SAEAS508613A2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wire, Electrical, Polyvinyl Chloride Insulated, Pvc-Glass-Pvc-Nylon, Tin-Coated
+    Copper Conductor, 600-Volt, 105°C
+  type: title-main
+- language: en
+  script: Latn
+  content: Wire, Electrical, Polyvinyl Chloride Insulated, Pvc-Glass-Pvc-Nylon, Tin-Coated
+    Copper Conductor, 600-Volt, 105°C
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wire-electrical-polyvinyl-chloride-insulated-pvc-glass-pvc-nylon-tin-coated-copper-conductor-600-volt-105-c
+docidentifier:
+- content: SAE AS 50861/3A:2017
+  type: BSI
+  primary: true
+docnumber: '50861'
+date:
+- type: published
+  from: '2017-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS 50861/3A

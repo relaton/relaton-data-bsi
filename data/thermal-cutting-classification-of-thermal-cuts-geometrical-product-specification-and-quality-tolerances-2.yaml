@@ -1,0 +1,62 @@
+---
+id: ISO90132017Amd12024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal cutting. Classification of thermal cuts. Geometrical product specification
+    and quality tolerances
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal cutting. Classification of thermal cuts. Geometrical product specification
+    and quality tolerances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermal-cutting-classification-of-thermal-cuts-geometrical-product-specification-and-quality-tolerances-2
+docidentifier:
+- content: ISO 9013:2017/Amd 1:2024
+  type: BSI
+  primary: true
+docnumber: '9013'
+date:
+- type: published
+  from: '2024-09-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+  - project_number:
+      origyr: 2017/Amd 1
+      content: ISO 9013

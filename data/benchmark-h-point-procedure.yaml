@@ -1,0 +1,58 @@
+---
+id: SAEJ3103_2018072018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Benchmark H-Point Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Benchmark H-Point Procedure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/benchmark-h-point-procedure
+docidentifier:
+- content: SAE J3103_201807:2018
+  type: BSI
+  primary: true
+docnumber: '3103'
+date:
+- type: published
+  from: '2018-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE J3103_201807

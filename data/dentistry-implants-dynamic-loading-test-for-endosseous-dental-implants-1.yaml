@@ -1,0 +1,58 @@
+---
+id: ISO148012016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry. Implants. Dynamic loading test for endosseous dental implants
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry. Implants. Dynamic loading test for endosseous dental implants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dentistry-implants-dynamic-loading-test-for-endosseous-dental-implants-1
+docidentifier:
+- content: ISO 14801:2016
+  type: BSI
+  primary: true
+docnumber: '14801'
+date:
+- type: published
+  from: '2016-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.15
+    text: Dental implants
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 14801

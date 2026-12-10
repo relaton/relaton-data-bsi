@@ -1,0 +1,60 @@
+---
+id: ISO132842003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13284 : 2003 Fork-lift trucks- Fork arm extensions and telescopic fork
+    arms- Technical characteristics and strength requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO13284 : 2003 Fork-lift trucks- Fork arm extensions and telescopic fork
+    arms- Technical characteristics and strength requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13284-2003-fork-lift-trucks-fork-arm-extensions-and-telescopic-fork-arms-technical-characteristics-and-strength-requirements
+docidentifier:
+- content: ISO 13284:2003
+  type: BSI
+  primary: true
+docnumber: '13284'
+date:
+- type: published
+  from: '2003-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 13284

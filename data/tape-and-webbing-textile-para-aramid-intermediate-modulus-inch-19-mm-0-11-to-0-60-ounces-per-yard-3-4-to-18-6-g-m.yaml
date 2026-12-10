@@ -1,0 +1,62 @@
+---
+id: SAEAMS37933D2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tape And Webbing, Textile. Para-Aramid Intermediate Modulus ¾ Inch (19
+    Mm), 0.11 To 0.60 Ounces Per Yard (3.4 To 18.6 G/M)
+  type: title-main
+- language: en
+  script: Latn
+  content: Tape And Webbing, Textile. Para-Aramid Intermediate Modulus ¾ Inch (19
+    Mm), 0.11 To 0.60 Ounces Per Yard (3.4 To 18.6 G/M)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tape-and-webbing-textile-para-aramid-intermediate-modulus-inch-19-mm-0-11-to-0-60-ounces-per-yard-3-4-to-18-6-g-m
+docidentifier:
+- content: SAE AMS 3793/3D:2018
+  type: BSI
+  primary: true
+docnumber: '3793'
+date:
+- type: published
+  from: '2018-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  - code: '61.040'
+    text: Headgear. Clothing accessories. Fastening of clothing
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 3793/3D

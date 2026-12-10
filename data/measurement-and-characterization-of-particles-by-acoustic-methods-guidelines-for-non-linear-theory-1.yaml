@@ -1,0 +1,63 @@
+---
+id: ISO2099832017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement and characterization of particles by acoustic methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for non-linear theory
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement and characterization of particles by acoustic methods - Guidelines
+    for non-linear theory
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-and-characterization-of-particles-by-acoustic-methods-guidelines-for-non-linear-theory-1
+docidentifier:
+- content: ISO 20998-3:2017
+  type: BSI
+  primary: true
+docnumber: '20998'
+date:
+- type: published
+  from: '2017-04-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 20998-3

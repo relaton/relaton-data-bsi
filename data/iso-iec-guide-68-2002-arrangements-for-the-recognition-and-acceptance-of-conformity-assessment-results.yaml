@@ -1,0 +1,60 @@
+---
+id: ISOIECGuide682002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC GUIDE 68 : 2002 Arrangements for the recognition and acceptance
+    of conformity assessment results'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC GUIDE 68 : 2002 Arrangements for the recognition and acceptance
+    of conformity assessment results'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-guide-68-2002-arrangements-for-the-recognition-and-acceptance-of-conformity-assessment-results
+docidentifier:
+- content: ISO/IEC Guide 68:2002
+  type: BSI
+  primary: true
+docnumber: '68'
+date:
+- type: published
+  from: '2002-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO/IEC Guide 68

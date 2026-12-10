@@ -1,0 +1,76 @@
+---
+id: BS106212017A12024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lock assemblies in which the operating mode can be switched between the
+    normal BS 8621 operating mode and a secure mode in which no egress is possible
+  type: title-main
+- language: en
+  script: Latn
+  content: Lock assemblies in which the operating mode can be switched between the
+    normal BS 8621 operating mode and a secure mode in which no egress is possible
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lock-assemblies-in-which-the-operating-mode-can-be-switched-between-the-normal-bs-8621-operating-mode-and-a-secure-mode-in-which-no-egress-is-possible-1
+docidentifier:
+- content: BS 10621:2017+A1:2024
+  type: BSI
+  primary: true
+docnumber: '10621'
+date:
+- type: published
+  from: '2024-09-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '91.190'
+    text: Building accessories
+  structuredidentifier:
+  - project_number:
+      origyr: 2017+A1
+      content: BS 10621

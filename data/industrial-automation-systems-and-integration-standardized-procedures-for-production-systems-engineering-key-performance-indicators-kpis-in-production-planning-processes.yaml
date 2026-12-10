@@ -1,0 +1,65 @@
+---
+id: ISO1882842018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Standardized procedures
+    for production systems engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4: Key performance indicators (KPIs) in production planning processes'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial automation systems and integration. Standardized procedures
+    for production systems engineering - Part 4: Key performance indicators (KPIs)
+    in production planning processes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-standardized-procedures-for-production-systems-engineering-key-performance-indicators-kpis-in-production-planning-processes
+docidentifier:
+- content: ISO 18828-4:2018
+  type: BSI
+  primary: true
+docnumber: '18828'
+date:
+- type: published
+  from: '2018-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 18828-4

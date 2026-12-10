@@ -1,0 +1,60 @@
+---
+id: ISO292012012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. The variability of test results and the uncertainty of measurement
+    of microbiological enumeration methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. The variability of test results and the uncertainty of measurement
+    of microbiological enumeration methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-the-variability-of-test-results-and-the-uncertainty-of-measurement-of-microbiological-enumeration-methods
+docidentifier:
+- content: ISO 29201:2012
+  type: BSI
+  primary: true
+docnumber: '29201'
+date:
+- type: published
+  from: '2012-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 29201

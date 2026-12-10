@@ -1,0 +1,74 @@
+---
+id: PDCENISOTR292632021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cereals and cereal products. Sampling studies
+  type: title-main
+- language: en
+  script: Latn
+  content: Cereals and cereal products. Sampling studies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cereals-and-cereal-products-sampling-studies
+docidentifier:
+- content: PD CEN ISO/TR 29263:2021
+  type: BSI
+  primary: true
+docnumber: '29263'
+date:
+- type: published
+  from: '2021-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD CEN ISO/TR 29263

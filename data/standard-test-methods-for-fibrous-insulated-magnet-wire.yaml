@@ -1,0 +1,57 @@
+---
+id: ASTMD335318
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for Fibrous-Insulated Magnet Wire
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for Fibrous-Insulated Magnet Wire
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-methods-for-fibrous-insulated-magnet-wire
+docidentifier:
+- content: ASTM D3353 - 18
+  type: BSI
+  primary: true
+docnumber: '3353'
+date:
+- type: published
+  from: '2018-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+  - project_number:
+      content: ASTM D3353 - 18

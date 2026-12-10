@@ -1,0 +1,62 @@
+---
+id: ISO991722017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry. Water-based cements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Resin-modified cements
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry. Water-based cements - Resin-modified cements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dentistry-water-based-cements-resin-modified-cements-2
+docidentifier:
+- content: ISO 9917-2:2017
+  type: BSI
+  primary: true
+docnumber: '9917'
+date:
+- type: published
+  from: '2017-08-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.10
+    text: Dental materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 9917-2

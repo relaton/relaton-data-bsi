@@ -1,0 +1,60 @@
+---
+id: ISO209302018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space systems. Calibration requirements for satellite-based passive microwave
+    sensors
+  type: title-main
+- language: en
+  script: Latn
+  content: Space systems. Calibration requirements for satellite-based passive microwave
+    sensors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/space-systems-calibration-requirements-for-satellite-based-passive-microwave-sensors-1
+docidentifier:
+- content: ISO 20930:2018
+  type: BSI
+  primary: true
+docnumber: '20930'
+date:
+- type: published
+  from: '2018-07-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 20930

@@ -1,0 +1,67 @@
+---
+id: IEC6085512009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Live working. Insulating foam-filled tubes and solid rods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1. Tubes and rods of a circular cross-section
+  type: title-main
+- language: en
+  script: Latn
+  content: Live working. Insulating foam-filled tubes and solid rods - Part 1. Tubes
+    and rods of a circular cross-section
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/live-working-insulating-foam-filled-tubes-and-solid-rods-part-1-tubes-and-rods-of-a-circular-cross-section
+docidentifier:
+- content: IEC 60855-1:2009
+  type: BSI
+  primary: true
+docnumber: '60855'
+date:
+- type: published
+  from: '2009-10-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  - code: 29.260.01
+    text: Electrical equipment for working in special conditions in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: IEC 60855-1

@@ -1,0 +1,89 @@
+---
+id: BSENIEC6243932018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks. High availability automation networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Parallel Redundancy Protocol (PRP) and High-availability Seamless Redundancy
+    (HSR)
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial communication networks. High availability automation networks
+    - Parallel Redundancy Protocol (PRP) and High-availability Seamless Redundancy
+    (HSR)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-communication-networks-high-availability-automation-networks-parallel-redundancy-protocol-prp-and-high-availability-seamless-redundancy-hsr
+docidentifier:
+- content: BS EN IEC 62439-3:2018
+  type: BSI
+  primary: true
+docnumber: '62439'
+date:
+- type: published
+  from: '2018-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.040.01
+    text: Information coding in general
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: BS EN IEC 62439-3

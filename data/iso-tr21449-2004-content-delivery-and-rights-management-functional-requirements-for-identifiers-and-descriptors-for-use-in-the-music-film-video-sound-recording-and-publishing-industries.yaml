@@ -1,0 +1,65 @@
+---
+id: ISOTR214492004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TR21449 : 2004 Content Delivery and Rights Management'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Functional requirements for identifiers and descriptors for use in the
+    music, film, video sound recording and publishing industries
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TR21449 : 2004 Content Delivery and Rights Management - Functional
+    requirements for identifiers and descriptors for use in the music, film, video
+    sound recording and publishing industries'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr21449-2004-content-delivery-and-rights-management-functional-requirements-for-identifiers-and-descriptors-for-use-in-the-music-film-video-sound-recording-and-publishing-industries
+docidentifier:
+- content: ISO/TR 21449:2004
+  type: BSI
+  primary: true
+docnumber: '21449'
+date:
+- type: published
+  from: '2004-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/TR 21449

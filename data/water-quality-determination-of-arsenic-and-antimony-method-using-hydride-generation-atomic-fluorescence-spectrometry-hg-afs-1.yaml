@@ -1,0 +1,63 @@
+---
+id: ISO1737812014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Determination of arsenic and antimony
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method using hydride generation atomic fluorescence spectrometry (HG-AFS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Determination of arsenic and antimony - Method using hydride
+    generation atomic fluorescence spectrometry (HG-AFS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-arsenic-and-antimony-method-using-hydride-generation-atomic-fluorescence-spectrometry-hg-afs-1
+docidentifier:
+- content: ISO 17378-1:2014
+  type: BSI
+  primary: true
+docnumber: '17378'
+date:
+- type: published
+  from: '2014-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 17378-1

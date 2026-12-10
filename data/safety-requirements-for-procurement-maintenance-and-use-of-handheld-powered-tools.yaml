@@ -1,0 +1,62 @@
+---
+id: SAEAS6228A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Requirements For Procurement, Maintenance, And Use Of Handheld Powered
+    Tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Requirements For Procurement, Maintenance, And Use Of Handheld Powered
+    Tools
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-requirements-for-procurement-maintenance-and-use-of-handheld-powered-tools
+docidentifier:
+- content: SAE AS 6228A:2023
+  type: BSI
+  primary: true
+docnumber: '6228'
+date:
+- type: published
+  from: '2023-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.20
+    text: Electric tools
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 6228A

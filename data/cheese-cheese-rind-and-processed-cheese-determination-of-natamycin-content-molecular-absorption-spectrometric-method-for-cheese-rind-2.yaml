@@ -1,0 +1,63 @@
+---
+id: ISO923312018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cheese, cheese rind and processed cheese. Determination of natamycin content
+  type: title-intro
+- language: en
+  script: Latn
+  content: Molecular absorption spectrometric method for cheese rind
+  type: title-main
+- language: en
+  script: Latn
+  content: Cheese, cheese rind and processed cheese. Determination of natamycin content
+    - Molecular absorption spectrometric method for cheese rind
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cheese-cheese-rind-and-processed-cheese-determination-of-natamycin-content-molecular-absorption-spectrometric-method-for-cheese-rind-2
+docidentifier:
+- content: ISO 9233-1:2018
+  type: BSI
+  primary: true
+docnumber: '9233'
+date:
+- type: published
+  from: '2018-03-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.30
+    text: Cheese
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 9233-1

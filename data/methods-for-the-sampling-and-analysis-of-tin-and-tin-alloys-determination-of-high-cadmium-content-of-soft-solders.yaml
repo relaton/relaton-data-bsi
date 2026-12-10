@@ -1,0 +1,79 @@
+---
+id: BS3338211983
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for the sampling and analysis of tin and tin alloys
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of high cadmium content of soft solders
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for the sampling and analysis of tin and tin alloys - Determination
+    of high cadmium content of soft solders
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-the-sampling-and-analysis-of-tin-and-tin-alloys-determination-of-high-cadmium-content-of-soft-solders
+docidentifier:
+- content: BS 3338-21:1983
+  type: BSI
+  primary: true
+docnumber: '3338'
+date:
+- type: published
+  from: '1983-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '1983'
+      content: BS 3338-21

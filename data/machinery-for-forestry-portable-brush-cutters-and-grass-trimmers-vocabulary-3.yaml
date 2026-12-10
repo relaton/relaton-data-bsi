@@ -1,0 +1,60 @@
+---
+id: ISO71122018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Machinery for forestry. Portable brush-cutters and grass-trimmers. Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Machinery for forestry. Portable brush-cutters and grass-trimmers. Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/machinery-for-forestry-portable-brush-cutters-and-grass-trimmers-vocabulary-3
+docidentifier:
+- content: ISO 7112:2018
+  type: BSI
+  primary: true
+docnumber: '7112'
+date:
+- type: published
+  from: '2018-10-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.65
+    text: Agriculture (Vocabularies)
+  - code: 65.060.80
+    text: Forestry equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 7112

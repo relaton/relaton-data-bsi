@@ -1,0 +1,78 @@
+---
+id: 2230432865DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 415-7. Safety of packaging machines.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 7. Cartoning and case packing machines
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 415-7. Safety of packaging machines. - Part 7. Cartoning and case
+    packing machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-415-7-safety-of-packaging-machines-part-7-cartoning-and-case-packing-machines
+docidentifier:
+- content: 22/30432865 DC
+  type: BSI
+  primary: true
+docnumber: '22'
+date:
+- type: published
+  from: '2022-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.200'
+    text: Packaging machinery
+  structuredidentifier:
+  - project_number:
+      content: 22/30432865 DC

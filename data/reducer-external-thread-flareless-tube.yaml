@@ -1,0 +1,58 @@
+---
+id: SAEAS21916G2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reducer, External Thread, Flareless Tube
+  type: title-main
+- language: en
+  script: Latn
+  content: Reducer, External Thread, Flareless Tube
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reducer-external-thread-flareless-tube
+docidentifier:
+- content: SAE AS 21916G:2024
+  type: BSI
+  primary: true
+docnumber: '21916'
+date:
+- type: published
+  from: '2024-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 21916G

@@ -1,0 +1,58 @@
+---
+id: SAEAS7456C2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Studs, Steel, Low Alloy Heat Treated, Roll Threaded
+  type: title-main
+- language: en
+  script: Latn
+  content: Studs, Steel, Low Alloy Heat Treated, Roll Threaded
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/studs-steel-low-alloy-heat-treated-roll-threaded
+docidentifier:
+- content: SAE AS 7456C:2021
+  type: BSI
+  primary: true
+docnumber: '7456'
+date:
+- type: published
+  from: '2021-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 7456C

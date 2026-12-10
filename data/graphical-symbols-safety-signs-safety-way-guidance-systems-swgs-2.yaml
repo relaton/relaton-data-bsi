@@ -1,0 +1,60 @@
+---
+id: ISO160692017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphical symbols. Safety signs. Safety way guidance systems (SWGS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols. Safety signs. Safety way guidance systems (SWGS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphical-symbols-safety-signs-safety-way-guidance-systems-swgs-2
+docidentifier:
+- content: ISO 16069:2017
+  type: BSI
+  primary: true
+docnumber: '16069'
+date:
+- type: published
+  from: '2017-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.10
+    text: Public information symbols. Signs. Plates. Labels
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 16069

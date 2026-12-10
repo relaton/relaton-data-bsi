@@ -1,0 +1,58 @@
+---
+id: SAEJ2045_2024112024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Performance Requirements For Fuel System Tubing Assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance Requirements For Fuel System Tubing Assemblies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/performance-requirements-for-fuel-system-tubing-assemblies
+docidentifier:
+- content: SAE J2045_202411:2024
+  type: BSI
+  primary: true
+docnumber: '2045'
+date:
+- type: published
+  from: '1992-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J2045_202411

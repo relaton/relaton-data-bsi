@@ -1,0 +1,62 @@
+---
+id: ISO993412016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing. Magnetic particle testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-destructive testing. Magnetic particle testing - General principles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/non-destructive-testing-magnetic-particle-testing-general-principles-4
+docidentifier:
+- content: ISO 9934-1:2016
+  type: BSI
+  primary: true
+docnumber: '9934'
+date:
+- type: published
+  from: '2016-11-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 9934-1

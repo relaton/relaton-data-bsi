@@ -1,0 +1,82 @@
+---
+id: BSENISO28927102011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hand-held portable power tools. Test methods for evaluation of vibration
+    emission
+  type: title-intro
+- language: en
+  script: Latn
+  content: Percussive drills, hammers and breakers
+  type: title-main
+- language: en
+  script: Latn
+  content: Hand-held portable power tools. Test methods for evaluation of vibration
+    emission - Percussive drills, hammers and breakers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hand-held-portable-power-tools-test-methods-for-evaluation-of-vibration-emission-percussive-drills-hammers-and-breakers
+docidentifier:
+- content: BS EN ISO 28927-10:2011
+  type: BSI
+  primary: true
+docnumber: '28927'
+date:
+- type: published
+  from: '2011-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  - code: 25.140.01
+    text: Hand-held tools in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: BS EN ISO 28927-10

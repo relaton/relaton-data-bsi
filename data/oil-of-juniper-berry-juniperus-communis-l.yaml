@@ -1,0 +1,74 @@
+---
+id: BSISO88972010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Oil of juniper berry (Juniperus communis L.)
+  type: title-main
+- language: en
+  script: Latn
+  content: Oil of juniper berry (Juniperus communis L.)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/oil-of-juniper-berry-juniperus-communis-l
+docidentifier:
+- content: BS ISO 8897:2010
+  type: BSI
+  primary: true
+docnumber: '8897'
+date:
+- type: published
+  from: '2010-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS ISO 8897

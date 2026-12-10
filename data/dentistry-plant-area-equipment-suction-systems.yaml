@@ -1,0 +1,62 @@
+---
+id: ISOTS2259512006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry. Plant area equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Suction systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry. Plant area equipment - Suction systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dentistry-plant-area-equipment-suction-systems
+docidentifier:
+- content: ISO/TS 22595-1:2006
+  type: BSI
+  primary: true
+docnumber: '22595'
+date:
+- type: published
+  from: '2006-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.20
+    text: Dental equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/TS 22595-1

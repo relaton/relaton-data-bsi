@@ -1,0 +1,67 @@
+---
+id: SAEAMS5593H2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion And Heat Resistant, Sheet, Strip, And Plate 45.5Ni
+  type: title-intro
+- language: en
+  script: Latn
+  content: 25.5Cr
+  type: title-main
+- language: en
+  script: Latn
+  content: 3.2Co -- 3.2Mo -- 3.2W -- 18.5Fe Solution Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Nickel Alloy, Corrosion And Heat Resistant, Sheet, Strip, And Plate 45.5Ni
+    - 25.5Cr - 3.2Co - 3.2Mo - 3.2W - 18.5Fe Solution Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nickel-alloy-corrosion-and-heat-resistant-sheet-strip-and-plate-45-5ni-25-5cr-3-2co-3-2mo-3-2w-18-5fe-solution-heat-treated
+docidentifier:
+- content: SAE AMS 5593H:2021
+  type: BSI
+  primary: true
+docnumber: '5593'
+date:
+- type: published
+  from: '2021-09-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 5593H

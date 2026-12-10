@@ -1,0 +1,76 @@
+---
+id: BSISO51322024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Animal and vegetable fats and oils — High-performance liquid chromatography
+    (HPLC) analysis of phenolic antioxidants
+  type: title-main
+- language: en
+  script: Latn
+  content: Animal and vegetable fats and oils — High-performance liquid chromatography
+    (HPLC) analysis of phenolic antioxidants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/animal-and-vegetable-fats-and-oils-high-performance-liquid-chromatography-hplc-analysis-of-phenolic-antioxidants
+docidentifier:
+- content: BS ISO 5132:2024
+  type: BSI
+  primary: true
+docnumber: '5132'
+date:
+- type: published
+  from: '2024-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.200.10
+    text: Animal and vegetable fats and oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: BS ISO 5132

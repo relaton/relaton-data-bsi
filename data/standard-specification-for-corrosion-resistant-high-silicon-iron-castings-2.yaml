@@ -1,0 +1,57 @@
+---
+id: ASTMA518A518M992012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Corrosion-Resistant High-Silicon Iron Castings
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Corrosion-Resistant High-Silicon Iron Castings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-corrosion-resistant-high-silicon-iron-castings-2
+docidentifier:
+- content: ASTM A518/A518M - 99(2012)
+  type: BSI
+  primary: true
+docnumber: '518'
+date:
+- type: published
+  from: '2012-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.80
+    text: Iron and steel castings
+  structuredidentifier:
+  - project_number:
+      content: ASTM A518/A518M - 99(2012)

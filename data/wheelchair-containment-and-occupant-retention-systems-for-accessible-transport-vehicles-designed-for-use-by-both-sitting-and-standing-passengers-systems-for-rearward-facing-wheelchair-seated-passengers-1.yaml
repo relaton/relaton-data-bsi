@@ -1,0 +1,67 @@
+---
+id: ISO1086512012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wheelchair containment and occupant retention systems for accessible transport
+    vehicles designed for use by both sitting and standing passengers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Systems for rearward-facing wheelchair-seated passengers
+  type: title-main
+- language: en
+  script: Latn
+  content: Wheelchair containment and occupant retention systems for accessible transport
+    vehicles designed for use by both sitting and standing passengers - Systems for
+    rearward-facing wheelchair-seated passengers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wheelchair-containment-and-occupant-retention-systems-for-accessible-transport-vehicles-designed-for-use-by-both-sitting-and-standing-passengers-systems-for-rearward-facing-wheelchair-seated-passengers-1
+docidentifier:
+- content: ISO 10865-1:2012
+  type: BSI
+  primary: true
+docnumber: '10865'
+date:
+- type: published
+  from: '2012-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.180.10
+    text: Aids and adaptation for moving
+  - code: '43.100'
+    text: Passenger cars. Caravans and light trailers
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 10865-1

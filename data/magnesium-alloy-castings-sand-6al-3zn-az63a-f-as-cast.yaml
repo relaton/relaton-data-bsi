@@ -1,0 +1,62 @@
+---
+id: SAEAMS4420P2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnesium Alloy Castings, Sand 6Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 3Zn (Az63A-F) As Cast
+  type: title-main
+- language: en
+  script: Latn
+  content: Magnesium Alloy Castings, Sand 6Al - 3Zn (Az63A-F) As Cast
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/magnesium-alloy-castings-sand-6al-3zn-az63a-f-as-cast
+docidentifier:
+- content: SAE AMS 4420P:2017
+  type: BSI
+  primary: true
+docnumber: '4420'
+date:
+- type: published
+  from: '2017-05-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 4420P

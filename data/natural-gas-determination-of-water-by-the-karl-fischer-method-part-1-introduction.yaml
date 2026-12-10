@@ -1,0 +1,63 @@
+---
+id: ISO1010112022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Natural gas. Determination of water by the Karl Fischer method.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Introduction'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Natural gas. Determination of water by the Karl Fischer method. - Part
+    1: Introduction'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/natural-gas-determination-of-water-by-the-karl-fischer-method-part-1-introduction
+docidentifier:
+- content: ISO 10101-1:2022
+  type: BSI
+  primary: true
+docnumber: '10101'
+date:
+- type: published
+  from: '2022-08-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 10101-1

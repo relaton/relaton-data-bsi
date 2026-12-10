@@ -1,0 +1,80 @@
+---
+id: BS174761983
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for measurement of air pollution
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sampling equipment used for the determination of gaseous sulphur compounds
+    in ambient air
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for measurement of air pollution - Sampling equipment used for
+    the determination of gaseous sulphur compounds in ambient air
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-measurement-of-air-pollution-sampling-equipment-used-for-the-determination-of-gaseous-sulphur-compounds-in-ambient-air
+docidentifier:
+- content: BS 1747-6:1983
+  type: BSI
+  primary: true
+docnumber: '1747'
+date:
+- type: published
+  from: '1983-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '1983'
+      content: BS 1747-6

@@ -1,0 +1,63 @@
+---
+id: ISO2162232024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Irrigation techniques. Remote monitoring and control for irrigation.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Interoperability'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Irrigation techniques. Remote monitoring and control for irrigation. -
+    Part 3: Interoperability'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/irrigation-techniques-remote-monitoring-and-control-for-irrigation-part-3-interoperability
+docidentifier:
+- content: ISO 21622-3:2024
+  type: BSI
+  primary: true
+docnumber: '21622'
+date:
+- type: published
+  from: '2024-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.35
+    text: Irrigation and drainage equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 21622-3

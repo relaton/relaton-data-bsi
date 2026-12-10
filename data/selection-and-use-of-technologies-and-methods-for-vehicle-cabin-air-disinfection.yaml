@@ -1,0 +1,60 @@
+---
+id: SAEJ3290_2025052025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Selection And Use Of Technologies And Methods For Vehicle Cabin Air Disinfection
+  type: title-main
+- language: en
+  script: Latn
+  content: Selection And Use Of Technologies And Methods For Vehicle Cabin Air Disinfection
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/selection-and-use-of-technologies-and-methods-for-vehicle-cabin-air-disinfection
+docidentifier:
+- content: SAE J3290_202505:2025
+  type: BSI
+  primary: true
+docnumber: '3290'
+date:
+- type: published
+  from: '2025-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE J3290_202505

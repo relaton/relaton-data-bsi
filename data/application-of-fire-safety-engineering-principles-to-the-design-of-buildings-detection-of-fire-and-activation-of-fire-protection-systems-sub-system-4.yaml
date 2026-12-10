@@ -1,0 +1,82 @@
+---
+id: PD797442003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application of fire safety engineering principles to the design of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Detection of fire and activation of fire protection systems. (Sub-system
+    4)
+  type: title-main
+- language: en
+  script: Latn
+  content: Application of fire safety engineering principles to the design of buildings
+    - Detection of fire and activation of fire protection systems. (Sub-system 4)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/application-of-fire-safety-engineering-principles-to-the-design-of-buildings-detection-of-fire-and-activation-of-fire-protection-systems-sub-system-4
+docidentifier:
+- content: PD 7974-4:2003
+  type: BSI
+  primary: true
+docnumber: '7974'
+date:
+- type: published
+  from: '2003-03-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  - code: 91.120.99
+    text: Other standards related to protection of and in buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: PD 7974-4

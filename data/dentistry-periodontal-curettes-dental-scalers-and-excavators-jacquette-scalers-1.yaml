@@ -1,0 +1,63 @@
+---
+id: ISO1339752015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry. Periodontal curettes, dental scalers and excavators
+  type: title-intro
+- language: en
+  script: Latn
+  content: Jacquette scalers
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry. Periodontal curettes, dental scalers and excavators - Jacquette
+    scalers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dentistry-periodontal-curettes-dental-scalers-and-excavators-jacquette-scalers-1
+docidentifier:
+- content: ISO 13397-5:2015
+  type: BSI
+  primary: true
+docnumber: '13397'
+date:
+- type: published
+  from: '2015-08-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.20
+    text: Dental equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 13397-5

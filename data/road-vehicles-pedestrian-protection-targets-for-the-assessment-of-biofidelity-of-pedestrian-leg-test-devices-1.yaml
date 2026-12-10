@@ -1,0 +1,60 @@
+---
+id: ISOTR157662000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Pedestrian protection. Targets for the assessment of biofidelity
+    of pedestrian-leg test devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Pedestrian protection. Targets for the assessment of biofidelity
+    of pedestrian-leg test devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-pedestrian-protection-targets-for-the-assessment-of-biofidelity-of-pedestrian-leg-test-devices-1
+docidentifier:
+- content: ISO/TR 15766:2000
+  type: BSI
+  primary: true
+docnumber: '15766'
+date:
+- type: published
+  from: '2000-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO/TR 15766

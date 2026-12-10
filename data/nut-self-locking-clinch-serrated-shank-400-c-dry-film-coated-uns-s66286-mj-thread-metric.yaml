@@ -1,0 +1,60 @@
+---
+id: SAEMA3274A2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut ? Self-Locking, Clinch, Serrated Shank, 400 °C, Dry Film Coated, Uns
+    S66286, Mj Thread, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut ? Self-Locking, Clinch, Serrated Shank, 400 °C, Dry Film Coated, Uns
+    S66286, Mj Thread, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-self-locking-clinch-serrated-shank-400-c-dry-film-coated-uns-s66286-mj-thread-metric
+docidentifier:
+- content: SAE MA 3274A:2019
+  type: BSI
+  primary: true
+docnumber: '3274'
+date:
+- type: published
+  from: '1988-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.45
+    text: Refrigerants and antifreezes
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE MA 3274A

@@ -1,0 +1,79 @@
+---
+id: BSEN5063112017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household appliances network and grid connectivity
+  type: title-intro
+- language: en
+  script: Latn
+  content: General Requirements, Generic Data Modelling and Neutral Messages
+  type: title-main
+- language: en
+  script: Latn
+  content: Household appliances network and grid connectivity - General Requirements,
+    Generic Data Modelling and Neutral Messages
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/household-appliances-network-and-grid-connectivity-general-requirements-generic-data-modelling-and-neutral-messages
+docidentifier:
+- content: BS EN 50631-1:2017
+  type: BSI
+  primary: true
+docnumber: '50631'
+date:
+- type: published
+  from: '2017-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS EN 50631-1

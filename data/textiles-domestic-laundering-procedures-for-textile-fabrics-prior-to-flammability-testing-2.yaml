@@ -1,0 +1,62 @@
+---
+id: ISO121382017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles. Domestic laundering procedures for textile fabrics prior to flammability
+    testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles. Domestic laundering procedures for textile fabrics prior to flammability
+    testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-domestic-laundering-procedures-for-textile-fabrics-prior-to-flammability-testing-2
+docidentifier:
+- content: ISO 12138:2017
+  type: BSI
+  primary: true
+docnumber: '12138'
+date:
+- type: published
+  from: '2017-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 12138

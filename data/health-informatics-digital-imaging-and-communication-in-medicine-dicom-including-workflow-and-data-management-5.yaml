@@ -1,0 +1,60 @@
+---
+id: ISO120522017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. Digital imaging and communication in medicine (DICOM)
+    including workflow and data management
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. Digital imaging and communication in medicine (DICOM)
+    including workflow and data management
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-digital-imaging-and-communication-in-medicine-dicom-including-workflow-and-data-management-5
+docidentifier:
+- content: ISO 12052:2017
+  type: BSI
+  primary: true
+docnumber: '12052'
+date:
+- type: published
+  from: '2017-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 12052

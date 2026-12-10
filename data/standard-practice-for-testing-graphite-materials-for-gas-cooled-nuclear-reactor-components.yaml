@@ -1,0 +1,59 @@
+---
+id: ASTMC78120
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Testing Graphite Materials for Gas-Cooled Nuclear
+    Reactor Components
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Testing Graphite Materials for Gas-Cooled Nuclear
+    Reactor Components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-testing-graphite-materials-for-gas-cooled-nuclear-reactor-components
+docidentifier:
+- content: ASTM C781 - 20
+  type: BSI
+  primary: true
+docnumber: '781'
+date:
+- type: published
+  from: '2020-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.10
+    text: Reactor engineering
+  structuredidentifier:
+  - project_number:
+      content: ASTM C781 - 20

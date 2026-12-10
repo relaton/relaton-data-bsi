@@ -1,0 +1,60 @@
+---
+id: ISO65772002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nutmeg, whole or broken, and mace, whole or in pieces (Myristica fragrans
+    Houtt.)Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Nutmeg, whole or broken, and mace, whole or in pieces (Myristica fragrans
+    Houtt.)Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nutmeg-whole-or-broken-and-mace-whole-or-in-pieces-myristica-fragrans-houtt-specification
+docidentifier:
+- content: ISO 6577:2002
+  type: BSI
+  primary: true
+docnumber: '6577'
+date:
+- type: published
+  from: '2002-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.220.10
+    text: Spices and condiments
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 6577

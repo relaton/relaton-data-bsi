@@ -1,0 +1,78 @@
+---
+id: 2030424707DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 61400-15-1. Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 15-1. Site suitability input conditions for wind power plants
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 61400-15-1. Wind energy generation systems - Part 15-1. Site
+    suitability input conditions for wind power plants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-61400-15-1-wind-energy-generation-systems-part-15-1-site-suitability-input-conditions-for-wind-power-plants
+docidentifier:
+- content: 20/30424707 DC
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2020-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - project_number:
+      content: 20/30424707 DC

@@ -1,0 +1,62 @@
+---
+id: ISO169722010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Respiratory protective devices. Terms, definitions, graphical symbols and
+    units of measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Respiratory protective devices. Terms, definitions, graphical symbols and
+    units of measurement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/respiratory-protective-devices-terms-definitions-graphical-symbols-and-units-of-measurement-1
+docidentifier:
+- content: ISO 16972:2010
+  type: BSI
+  primary: true
+docnumber: '16972'
+date:
+- type: published
+  from: '2010-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.13
+    text: Environment. Health protection. Safety (Vocabularies)
+  - code: 13.340.30
+    text: Respiratory protective devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 16972

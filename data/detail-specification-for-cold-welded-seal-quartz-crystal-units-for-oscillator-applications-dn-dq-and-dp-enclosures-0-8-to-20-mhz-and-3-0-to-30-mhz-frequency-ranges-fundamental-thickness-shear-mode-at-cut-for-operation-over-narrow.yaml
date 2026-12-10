@@ -1,0 +1,78 @@
+---
+id: BS9612N0051977
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Detail specification for cold welded seal quartz crystal units for oscillator
+    applications. DN, DQ and DP enclosures, 0.8 to 20 MHz and 3.0 to 30 MHz frequency
+    ranges. Fundamental thickness-shear mode, AT-cut, for operation over narrow…
+  type: title-main
+- language: en
+  script: Latn
+  content: Detail specification for cold welded seal quartz crystal units for oscillator
+    applications. DN, DQ and DP enclosures, 0.8 to 20 MHz and 3.0 to 30 MHz frequency
+    ranges. Fundamental thickness-shear mode, AT-cut, for operation over narrow…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/detail-specification-for-cold-welded-seal-quartz-crystal-units-for-oscillator-applications-dn-dq-and-dp-enclosures-0-8-to-20-mhz-and-3-0-to-30-mhz-frequency-ranges-fundamental-thickness-shear-mode-at-cut-for-operation-over-narrow
+docidentifier:
+- content: BS 9612 N005:1977
+  type: BSI
+  primary: true
+docnumber: '9612'
+date:
+- type: published
+  from: '1977-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1977'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+  - project_number:
+      origyr: '1977'
+      content: BS 9612 N005

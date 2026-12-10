@@ -1,0 +1,66 @@
+---
+id: ISO206312019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal spraying. Zinc, aluminium and their alloys
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design considerations and quality requirements for corrosion protection
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal spraying. Zinc, aluminium and their alloys - Design considerations
+    and quality requirements for corrosion protection systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/thermal-spraying-zinc-aluminium-and-their-alloys-design-considerations-and-quality-requirements-for-corrosion-protection-systems-3
+docidentifier:
+- content: ISO 2063-1:2019
+  type: BSI
+  primary: true
+docnumber: '2063'
+date:
+- type: published
+  from: '2019-02-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.20
+    text: Surface treatment
+  - code: 25.220.40
+    text: Metallic coatings
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 2063-1

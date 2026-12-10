@@ -1,0 +1,60 @@
+---
+id: ISO93002005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9300 : 2005 Measurement of gas flow by means of critical flow Venturi
+    nozzles'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9300 : 2005 Measurement of gas flow by means of critical flow Venturi
+    nozzles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9300-2005-measurement-of-gas-flow-by-means-of-critical-flow-venturi-nozzles
+docidentifier:
+- content: ISO 9300:2005
+  type: BSI
+  primary: true
+docnumber: '9300'
+date:
+- type: published
+  from: '2005-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 9300

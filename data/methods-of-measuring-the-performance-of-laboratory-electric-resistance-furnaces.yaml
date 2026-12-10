@@ -1,0 +1,78 @@
+---
+id: BS43091968
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of measuring the performance of laboratory electric resistance
+    furnaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measuring the performance of laboratory electric resistance
+    furnaces
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-of-measuring-the-performance-of-laboratory-electric-resistance-furnaces
+docidentifier:
+- content: BS 4309:1968
+  type: BSI
+  primary: true
+docnumber: '4309'
+date:
+- type: published
+  from: '1968-10-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1968'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.180.10
+    text: Electric furnaces
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1968'
+      content: BS 4309

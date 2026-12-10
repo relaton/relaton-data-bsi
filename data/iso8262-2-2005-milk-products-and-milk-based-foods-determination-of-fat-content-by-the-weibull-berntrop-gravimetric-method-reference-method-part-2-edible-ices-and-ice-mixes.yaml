@@ -1,0 +1,65 @@
+---
+id: ISO826222005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8262-2 : 2005 Milk products and milk-based foods. Determination of
+    fat content by the Weibull-Berntrop gravimetric method (reference method)'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2 : Edible ices and ice-mixes'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8262-2 : 2005 Milk products and milk-based foods. Determination of
+    fat content by the Weibull-Berntrop gravimetric method (reference method) - Part
+    2 : Edible ices and ice-mixes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8262-2-2005-milk-products-and-milk-based-foods-determination-of-fat-content-by-the-weibull-berntrop-gravimetric-method-reference-method-part-2-edible-ices-and-ice-mixes
+docidentifier:
+- content: ISO 8262-2:2005
+  type: BSI
+  primary: true
+docnumber: '8262'
+date:
+- type: published
+  from: '2005-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.01
+    text: Milk and milk products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 8262-2

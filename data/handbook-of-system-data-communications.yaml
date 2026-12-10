@@ -1,0 +1,58 @@
+---
+id: SAEAIR4271A2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Handbook Of System Data Communications
+  type: title-main
+- language: en
+  script: Latn
+  content: Handbook Of System Data Communications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/handbook-of-system-data-communications
+docidentifier:
+- content: SAE AIR 4271A:2016
+  type: BSI
+  primary: true
+docnumber: '4271'
+date:
+- type: published
+  from: '2016-10-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AIR 4271A

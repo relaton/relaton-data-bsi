@@ -1,0 +1,60 @@
+---
+id: SAEJ1791_2022052022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Self-Propelled Sweepers And Scrubbers Dual Position Driving Controls And
+    Displays
+  type: title-main
+- language: en
+  script: Latn
+  content: Self-Propelled Sweepers And Scrubbers Dual Position Driving Controls And
+    Displays
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/self-propelled-sweepers-and-scrubbers-dual-position-driving-controls-and-displays
+docidentifier:
+- content: SAE J1791_202205:2022
+  type: BSI
+  primary: true
+docnumber: '1791'
+date:
+- type: published
+  from: '2002-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.30
+    text: Indicating and control devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J1791_202205

@@ -1,0 +1,79 @@
+---
+id: BS629021999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lead-acid stationary cells and batteries
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for the high-performance Plante positive type
+  type: title-main
+- language: en
+  script: Latn
+  content: Lead-acid stationary cells and batteries - Specification for the high-performance
+    Plante positive type
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lead-acid-stationary-cells-and-batteries-specification-for-the-high-performance-plante-positive-type
+docidentifier:
+- content: BS 6290-2:1999
+  type: BSI
+  primary: true
+docnumber: '6290'
+date:
+- type: published
+  from: '1999-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS 6290-2

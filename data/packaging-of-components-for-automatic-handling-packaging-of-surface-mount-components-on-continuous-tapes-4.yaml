@@ -1,0 +1,69 @@
+---
+id: IEC6028632022CMV
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging of components for automatic handling.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Packaging of surface mount components on continuous tapes
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging of components for automatic handling. - Packaging of surface
+    mount components on continuous tapes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-of-components-for-automatic-handling-packaging-of-surface-mount-components-on-continuous-tapes-4
+docidentifier:
+- content: IEC 60286-3:2022 CMV
+  type: BSI
+  primary: true
+docnumber: '60286'
+date:
+- type: published
+  from: '2024-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  - code: 29.220.99
+    text: Other cells and batteries
+  - code: 91.140.65
+    text: Water heating equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2022 CMV
+      content: IEC 60286-3

@@ -1,0 +1,67 @@
+---
+id: SAEJ1965_2022022022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road Vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wheels For Commercial Vehicles And Multipurpose Passenger Vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixing Nuts -- Test Methods
+  type: title-part
+- language: en
+  script: Latn
+  content: Road Vehicles - Wheels For Commercial Vehicles And Multipurpose Passenger
+    Vehicles - Fixing Nuts - Test Methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-wheels-for-commercial-vehicles-and-multipurpose-passenger-vehicles-fixing-nuts-test-methods
+docidentifier:
+- content: SAE J1965_202202:2022
+  type: BSI
+  primary: true
+docnumber: '1965'
+date:
+- type: published
+  from: '1993-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J1965_202202

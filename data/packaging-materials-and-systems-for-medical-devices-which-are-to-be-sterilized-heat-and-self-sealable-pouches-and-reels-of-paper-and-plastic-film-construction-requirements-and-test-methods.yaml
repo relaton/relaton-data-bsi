@@ -1,0 +1,85 @@
+---
+id: BSEN86851999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging materials and systems for medical devices which are to be sterilized
+  type: title-intro
+- language: en
+  script: Latn
+  content: Heat and self-sealable pouches and reels of paper and plastic film construction.
+    Requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging materials and systems for medical devices which are to be sterilized
+    - Heat and self-sealable pouches and reels of paper and plastic film construction.
+    Requirements and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-materials-and-systems-for-medical-devices-which-are-to-be-sterilized-heat-and-self-sealable-pouches-and-reels-of-paper-and-plastic-film-construction-requirements-and-test-methods
+docidentifier:
+- content: BS EN 868-5:1999
+  type: BSI
+  primary: true
+docnumber: '868'
+date:
+- type: published
+  from: '1999-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.080.30
+    text: Sterilized packaging
+  - code: '55.040'
+    text: Packaging materials and accessories
+  - code: '55.080'
+    text: Sacks. Bags
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS EN 868-5

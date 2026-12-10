@@ -1,0 +1,60 @@
+---
+id: ISO223792022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security and resilience. Guidelines for hosting and organizing citywide
+    or regional events
+  type: title-main
+- language: en
+  script: Latn
+  content: Security and resilience. Guidelines for hosting and organizing citywide
+    or regional events
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/security-and-resilience-guidelines-for-hosting-and-organizing-citywide-or-regional-events-1
+docidentifier:
+- content: ISO 22379:2022
+  type: BSI
+  primary: true
+docnumber: '22379'
+date:
+- type: published
+  from: '2022-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 22379

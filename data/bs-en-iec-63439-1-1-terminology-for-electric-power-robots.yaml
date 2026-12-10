@@ -1,0 +1,75 @@
+---
+id: 2330479192DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 63439-1-1. Terminology for Electric Power Robots
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN IEC 63439-1-1. Terminology for Electric Power Robots
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-63439-1-1-terminology-for-electric-power-robots
+docidentifier:
+- content: 23/30479192 DC
+  type: BSI
+  primary: true
+docnumber: '23'
+date:
+- type: published
+  from: '2023-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+  - project_number:
+      content: 23/30479192 DC

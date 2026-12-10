@@ -1,0 +1,82 @@
+---
+id: 2630555913DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 485-1 Aluminium and aluminium alloys
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sheet, strip and plate
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Technical conditions for inspection and delivery'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS EN 485-1 Aluminium and aluminium alloys - Sheet, strip and plate -
+    Part 1: Technical conditions for inspection and delivery'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-485-1-aluminium-and-aluminium-alloys-sheet-strip-and-plate-part-1-technical-conditions-for-inspection-and-delivery
+docidentifier:
+- content: 26/30555913 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.10
+    text: Aluminium products
+  structuredidentifier:
+  - project_number:
+      content: 26/30555913 DC

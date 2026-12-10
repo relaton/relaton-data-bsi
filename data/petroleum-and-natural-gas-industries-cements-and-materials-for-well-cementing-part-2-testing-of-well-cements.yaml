@@ -1,0 +1,65 @@
+---
+id: ISO1042622003Cor12006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industries. Cements and materials for well cementing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Testing of well cements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Petroleum and natural gas industries. Cements and materials for well cementing
+    - Part 2: Testing of well cements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-and-natural-gas-industries-cements-and-materials-for-well-cementing-part-2-testing-of-well-cements
+docidentifier:
+- content: ISO 10426-2:2003/Cor 1:2006
+  type: BSI
+  primary: true
+docnumber: '10426'
+date:
+- type: published
+  from: '2006-06-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.020'
+    text: Extraction and processing of petroleum and natural gas
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+  - project_number:
+      origyr: 2003/Cor 1
+      content: ISO 10426-2

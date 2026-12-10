@@ -1,0 +1,57 @@
+---
+id: ASMEB1071102019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Socket Wrenches, Handles, and Attachments
+  type: title-main
+- language: en
+  script: Latn
+  content: Socket Wrenches, Handles, and Attachments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/socket-wrenches-handles-and-attachments
+docidentifier:
+- content: ASME B107.110-2019
+  type: BSI
+  primary: true
+docnumber: '107'
+date:
+- type: published
+  from: '2020-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B107.110-2019

@@ -1,0 +1,82 @@
+---
+id: BSISO2193922023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method to calculate and express energy consumption of industrial wastewater
+    treatment for the purpose of water reuse
+  type: title-intro
+- language: en
+  script: Latn
+  content: Accounting for energy recovery
+  type: title-main
+- language: en
+  script: Latn
+  content: Method to calculate and express energy consumption of industrial wastewater
+    treatment for the purpose of water reuse - Accounting for energy recovery
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/method-to-calculate-and-express-energy-consumption-of-industrial-wastewater-treatment-for-the-purpose-of-water-reuse-accounting-for-energy-recovery
+docidentifier:
+- content: BS ISO 21939-2:2023
+  type: BSI
+  primary: true
+docnumber: '21939'
+date:
+- type: published
+  from: '2024-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.01
+    text: Water quality in general
+  - code: 13.060.30
+    text: Sewage water
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS ISO 21939-2

@@ -1,0 +1,64 @@
+---
+id: ISO1510522003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15105-2 : 2003 Plastics- Film and sheeting- Determination of gas transmission
+    rate- Instrument method'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Equal pressure method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15105-2 : 2003 Plastics- Film and sheeting- Determination of gas transmission
+    rate- Instrument method - Part 2: Equal pressure method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15105-2-2003-plastics-film-and-sheeting-determination-of-gas-transmission-rate-instrument-method-part-2-equal-pressure-method
+docidentifier:
+- content: ISO 15105-2:2003
+  type: BSI
+  primary: true
+docnumber: '15105'
+date:
+- type: published
+  from: '2003-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 15105-2

@@ -1,0 +1,81 @@
+---
+id: BS406631994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tests on electric cables under fire conditions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests on bunched wires or cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Tests on electric cables under fire conditions - Tests on bunched wires
+    or cables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tests-on-electric-cables-under-fire-conditions-tests-on-bunched-wires-or-cables
+docidentifier:
+- content: BS 4066-3:1994
+  type: BSI
+  primary: true
+docnumber: '4066'
+date:
+- type: published
+  from: '1994-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: BS 4066-3

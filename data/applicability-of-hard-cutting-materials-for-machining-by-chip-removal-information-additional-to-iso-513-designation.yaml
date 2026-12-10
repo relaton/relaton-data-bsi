@@ -1,0 +1,76 @@
+---
+id: BSISOTR112551994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Applicability of hard cutting materials for machining by chip removal.
+    Information additional to ISO 513 designation
+  type: title-main
+- language: en
+  script: Latn
+  content: Applicability of hard cutting materials for machining by chip removal.
+    Information additional to ISO 513 designation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/applicability-of-hard-cutting-materials-for-machining-by-chip-removal-information-additional-to-iso-513-designation
+docidentifier:
+- content: BS ISO/TR 11255:1994
+  type: BSI
+  primary: true
+docnumber: '11255'
+date:
+- type: published
+  from: '1996-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.100.01
+    text: Cutting tools in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: BS ISO TR 11255

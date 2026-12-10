@@ -1,0 +1,82 @@
+---
+id: 2630492694DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 25033-1 Basic muscular strength measurements for technological design
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Muscular strength measurements definitions, instrumentation, and
+    protocol'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS ISO 25033-1 Basic muscular strength measurements for technological
+    design - Part 1: Muscular strength measurements definitions, instrumentation,
+    and protocol'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-25033-1-basic-muscular-strength-measurements-for-technological-design-part-1-muscular-strength-measurements-definitions-instrumentation-and-protocol
+docidentifier:
+- content: 26/30492694 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-06-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      content: 26/30492694 DC

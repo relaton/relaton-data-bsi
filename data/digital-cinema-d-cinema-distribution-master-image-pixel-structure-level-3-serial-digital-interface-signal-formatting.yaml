@@ -1,0 +1,81 @@
+---
+id: BSISO2642892009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital cinema (D-cinema) distribution master
+  type: title-intro
+- language: en
+  script: Latn
+  content: Image pixel structure level 3. Serial digital interface signal formatting
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital cinema (D-cinema) distribution master - Image pixel structure level
+    3. Serial digital interface signal formatting
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/digital-cinema-d-cinema-distribution-master-image-pixel-structure-level-3-serial-digital-interface-signal-formatting
+docidentifier:
+- content: BS ISO 26428-9:2009
+  type: BSI
+  primary: true
+docnumber: '26428'
+date:
+- type: published
+  from: '2010-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  - code: 37.060.99
+    text: Other standards related to cinematography
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: BS ISO 26428-9

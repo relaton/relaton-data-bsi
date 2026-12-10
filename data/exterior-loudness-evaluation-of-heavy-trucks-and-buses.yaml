@@ -1,0 +1,55 @@
+---
+id: SAEJ672A_1970091970
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Exterior Loudness Evaluation Of Heavy Trucks And Buses
+  type: title-main
+- language: en
+  script: Latn
+  content: Exterior Loudness Evaluation Of Heavy Trucks And Buses
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/exterior-loudness-evaluation-of-heavy-trucks-and-buses
+docidentifier:
+- content: SAE J672A_197009:1970
+  type: BSI
+  primary: true
+docnumber: '672'
+date:
+- type: published
+  from: '1970-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1970'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1970'
+      content: SAE J672A_197009

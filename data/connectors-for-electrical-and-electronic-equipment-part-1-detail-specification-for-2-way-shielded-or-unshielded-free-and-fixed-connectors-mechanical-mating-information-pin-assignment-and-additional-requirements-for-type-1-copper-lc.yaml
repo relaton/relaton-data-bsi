@@ -1,0 +1,66 @@
+---
+id: IEC6317112024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Detail specification for 2-way, shielded or unshielded, free and
+    fixed connectors. Mechanical mating information, pin assignment and additional
+    requirements for Type 1 (copper LC…'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connectors for electrical and electronic equipment. - Part 1: Detail specification
+    for 2-way, shielded or unshielded, free and fixed connectors. Mechanical mating
+    information, pin assignment and additional requirements for Type 1 (copper LC…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connectors-for-electrical-and-electronic-equipment-part-1-detail-specification-for-2-way-shielded-or-unshielded-free-and-fixed-connectors-mechanical-mating-information-pin-assignment-and-additional-requirements-for-type-1-copper-lc
+docidentifier:
+- content: IEC 63171-1:2024
+  type: BSI
+  primary: true
+docnumber: '63171'
+date:
+- type: published
+  from: '2024-04-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: IEC 63171-1

@@ -1,0 +1,63 @@
+---
+id: ISO1997612019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper, lead and zinc sulfide concentrates. Determination of cadmium
+  type: title-intro
+- language: en
+  script: Latn
+  content: Flame atomic absorption spectrometric method
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper, lead and zinc sulfide concentrates. Determination of cadmium -
+    Flame atomic absorption spectrometric method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-lead-and-zinc-sulfide-concentrates-determination-of-cadmium-flame-atomic-absorption-spectrometric-method-1
+docidentifier:
+- content: ISO 19976-1:2019
+  type: BSI
+  primary: true
+docnumber: '19976'
+date:
+- type: published
+  from: '2019-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.060.99
+    text: Other metalliferous minerals
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 19976-1

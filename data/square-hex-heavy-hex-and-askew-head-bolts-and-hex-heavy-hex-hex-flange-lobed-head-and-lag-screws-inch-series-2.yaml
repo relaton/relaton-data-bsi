@@ -1,0 +1,60 @@
+---
+id: ASMEB18212010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Square, Hex, Heavy Hex, and Askew Head Bolts and Hex, Heavy Hex, Hex Flange,
+    Lobed Head, and Lag Screws (Inch Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Square, Hex, Heavy Hex, and Askew Head Bolts and Hex, Heavy Hex, Hex Flange,
+    Lobed Head, and Lag Screws (Inch Series)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/square-hex-heavy-hex-and-askew-head-bolts-and-hex-heavy-hex-hex-flange-lobed-head-and-lag-screws-inch-series-2
+docidentifier:
+- content: ASME B18.2.1:2010
+  type: BSI
+  primary: true
+docnumber: '18'
+date:
+- type: published
+  from: '2010-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ASME B18.2.1

@@ -1,0 +1,62 @@
+---
+id: SAEAS4882A2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clamp, Loop, Cushioned, Hinged, Quick Release
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cable Or Wire
+  type: title-main
+- language: en
+  script: Latn
+  content: Clamp, Loop, Cushioned, Hinged, Quick Release - Cable Or Wire
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/clamp-loop-cushioned-hinged-quick-release-cable-or-wire
+docidentifier:
+- content: SAE AS 4882A:2013
+  type: BSI
+  primary: true
+docnumber: '4882'
+date:
+- type: published
+  from: '2013-01-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AS 4882A

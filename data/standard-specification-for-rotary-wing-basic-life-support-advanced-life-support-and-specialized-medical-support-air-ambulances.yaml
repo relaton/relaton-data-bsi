@@ -1,0 +1,59 @@
+---
+id: ASTMF231815
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Rotary Wing Basic Life Support, Advanced Life
+    Support, and Specialized Medical Support Air Ambulances
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Rotary Wing Basic Life Support, Advanced Life
+    Support, and Specialized Medical Support Air Ambulances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-rotary-wing-basic-life-support-advanced-life-support-and-specialized-medical-support-air-ambulances
+docidentifier:
+- content: ASTM F2318 - 15
+  type: BSI
+  primary: true
+docnumber: '2318'
+date:
+- type: published
+  from: '2015-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '11.160'
+    text: First aid
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2318 - 15

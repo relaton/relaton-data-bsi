@@ -1,0 +1,62 @@
+---
+id: SAEARP2651996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Blade Or Vane
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dimensioning Of Turbine Engine Airfoil
+  type: title-main
+- language: en
+  script: Latn
+  content: Blade Or Vane - Dimensioning Of Turbine Engine Airfoil
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/blade-or-vane-dimensioning-of-turbine-engine-airfoil
+docidentifier:
+- content: SAE ARP 265:1996
+  type: BSI
+  primary: true
+docnumber: '265'
+date:
+- type: published
+  from: '1996-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: SAE ARP 265

@@ -1,0 +1,59 @@
+---
+id: ASMEB30322021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Unmanned Aircraft Systems (UAS) Used in. Inspection, Testing, Maintenance,
+    and Load-Handling Operations
+  type: title-main
+- language: en
+  script: Latn
+  content: Unmanned Aircraft Systems (UAS) Used in. Inspection, Testing, Maintenance,
+    and Load-Handling Operations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/unmanned-aircraft-systems-uas-used-in-inspection-testing-maintenance-and-load-handling-operations
+docidentifier:
+- content: ASME B30.32-2021
+  type: BSI
+  primary: true
+docnumber: '30'
+date:
+- type: published
+  from: '2022-05-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B30.32-2021

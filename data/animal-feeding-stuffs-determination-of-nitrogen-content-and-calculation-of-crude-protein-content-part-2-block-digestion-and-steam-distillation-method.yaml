@@ -1,0 +1,67 @@
+---
+id: ISO598322009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Animal feeding stuffs
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of nitrogen content and calculation of crude protein content
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 2:Block digestion and steam distillation method
+  type: title-part
+- language: en
+  script: Latn
+  content: Animal feeding stuffs - Determination of nitrogen content and calculation
+    of crude protein content - Part 2:Block digestion and steam distillation method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/animal-feeding-stuffs-determination-of-nitrogen-content-and-calculation-of-crude-protein-content-part-2-block-digestion-and-steam-distillation-method
+docidentifier:
+- content: ISO 5983-2:2009
+  type: BSI
+  primary: true
+docnumber: '5983'
+date:
+- type: published
+  from: '2009-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 5983-2

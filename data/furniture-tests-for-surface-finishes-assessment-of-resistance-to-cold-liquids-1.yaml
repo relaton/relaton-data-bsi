@@ -1,0 +1,63 @@
+---
+id: ISO421112025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Furniture. Tests for surface finishes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Assessment of resistance to cold liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Furniture. Tests for surface finishes - Assessment of resistance to cold
+    liquids
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/furniture-tests-for-surface-finishes-assessment-of-resistance-to-cold-liquids-1
+docidentifier:
+- content: ISO 4211-1:2025
+  type: BSI
+  primary: true
+docnumber: '4211'
+date:
+- type: published
+  from: '2025-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 4211-1

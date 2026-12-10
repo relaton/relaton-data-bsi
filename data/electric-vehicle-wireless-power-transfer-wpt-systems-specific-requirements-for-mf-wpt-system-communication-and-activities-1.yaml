@@ -1,0 +1,79 @@
+---
+id: BSENIEC6198022023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric vehicle wireless power transfer (WPT) systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specific requirements for MF-WPT system communication and activities
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric vehicle wireless power transfer (WPT) systems - Specific requirements
+    for MF-WPT system communication and activities
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electric-vehicle-wireless-power-transfer-wpt-systems-specific-requirements-for-mf-wpt-system-communication-and-activities-1
+docidentifier:
+- content: BS EN IEC 61980-2:2023
+  type: BSI
+  primary: true
+docnumber: '61980'
+date:
+- type: published
+  from: '2023-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS EN IEC 61980-2

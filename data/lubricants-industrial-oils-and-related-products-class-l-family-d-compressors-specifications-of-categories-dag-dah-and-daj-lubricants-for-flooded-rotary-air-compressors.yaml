@@ -1,0 +1,81 @@
+---
+id: PDISOTS652122021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (Class L). Family D (Compressors)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications of categories DAG, DAH and DAJ (Lubricants for flooded rotary
+    air compressors)
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (Class L). Family D (Compressors)
+    - Specifications of categories DAG, DAH and DAJ (Lubricants for flooded rotary
+    air compressors)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lubricants-industrial-oils-and-related-products-class-l-family-d-compressors-specifications-of-categories-dag-dah-and-daj-lubricants-for-flooded-rotary-air-compressors
+docidentifier:
+- content: PD ISO/TS 6521-2:2021
+  type: BSI
+  primary: true
+docnumber: '6521'
+date:
+- type: published
+  from: '2021-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD ISO/TS 6521-2

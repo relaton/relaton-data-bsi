@@ -1,0 +1,57 @@
+---
+id: SAEAMSS7720B2013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion-Resistant (18-8) Bars, Wire And Forging Stock (Aircraft
+    Quality)
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel, Corrosion-Resistant (18-8) Bars, Wire And Forging Stock (Aircraft
+    Quality)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-resistant-18-8-bars-wire-and-forging-stock-aircraft-quality
+docidentifier:
+- content: SAE AMS S7720B:2013
+  type: BSI
+  primary: true
+docnumber: '7720'
+date:
+- type: published
+  from: '2013-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AMS S7720B

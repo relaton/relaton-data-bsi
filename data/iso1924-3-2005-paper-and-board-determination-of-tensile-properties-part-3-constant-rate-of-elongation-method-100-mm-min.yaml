@@ -1,0 +1,67 @@
+---
+id: ISO192432005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO1924-3 : 2005 Paper and board'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of tensile properties
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Constant rate of elongation method (100 mm/min)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO1924-3 : 2005 Paper and board - Determination of tensile properties
+    - Part 3: Constant rate of elongation method (100 mm/min)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso1924-3-2005-paper-and-board-determination-of-tensile-properties-part-3-constant-rate-of-elongation-method-100-mm-min
+docidentifier:
+- content: ISO 1924-3:2005
+  type: BSI
+  primary: true
+docnumber: '1924'
+date:
+- type: published
+  from: '2005-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 1924-3

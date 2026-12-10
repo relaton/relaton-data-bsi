@@ -1,0 +1,60 @@
+---
+id: SAEAS63832017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting Assembly, Reducer With Solid Film Lubricant, Ring Locked Port Connection
+    To Beam Seal 4000 Psi And 5000 Psi /8/
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting Assembly, Reducer With Solid Film Lubricant, Ring Locked Port Connection
+    To Beam Seal 4000 Psi And 5000 Psi /8/
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-assembly-reducer-with-solid-film-lubricant-ring-locked-port-connection-to-beam-seal-4000-psi-and-5000-psi-8
+docidentifier:
+- content: SAE AS 6383:2017
+  type: BSI
+  primary: true
+docnumber: '6383'
+date:
+- type: published
+  from: '2017-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS 6383

@@ -1,0 +1,62 @@
+---
+id: SAEAS24651B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Elbow, Tube
+  type: title-intro
+- language: en
+  script: Latn
+  content: 90°, Bulkhead, Flareless Tube Universal To Flared Tube
+  type: title-main
+- language: en
+  script: Latn
+  content: Elbow, Tube - 90°, Bulkhead, Flareless Tube Universal To Flared Tube
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/elbow-tube-90-bulkhead-flareless-tube-universal-to-flared-tube
+docidentifier:
+- content: SAE AS 24651B:2023
+  type: BSI
+  primary: true
+docnumber: '24651'
+date:
+- type: published
+  from: '2023-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 24651B

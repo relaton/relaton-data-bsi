@@ -1,0 +1,60 @@
+---
+id: ISOTS138962012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Determination of linear alkylbenzene sulfonate (LAS). Method
+    by HPLC with fluorescence detection (LC-FLD) and mass selective detection (LC-MSD)
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Determination of linear alkylbenzene sulfonate (LAS). Method
+    by HPLC with fluorescence detection (LC-FLD) and mass selective detection (LC-MSD)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-determination-of-linear-alkylbenzene-sulfonate-las-method-by-hplc-with-fluorescence-detection-lc-fld-and-mass-selective-detection-lc-msd-1
+docidentifier:
+- content: ISO/TS 13896:2012
+  type: BSI
+  primary: true
+docnumber: '13896'
+date:
+- type: published
+  from: '2012-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO/TS 13896

@@ -1,0 +1,83 @@
+---
+id: 2630555908DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 15685:2024/A1 Building hardware
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Multipoint locks, latches and locking plates -- Characteristics and test
+    methods
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN 15685:2024/A1 Building hardware - Requirements and test methods -
+    Multipoint locks, latches and locking plates - Characteristics and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-15685-2024-a1-building-hardware-requirements-and-test-methods-multipoint-locks-latches-and-locking-plates-characteristics-and-test-methods
+docidentifier:
+- content: 26/30555908 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '91.190'
+    text: Building accessories
+  structuredidentifier:
+  - project_number:
+      content: 26/30555908 DC

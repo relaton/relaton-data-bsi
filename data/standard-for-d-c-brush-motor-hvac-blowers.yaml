@@ -1,0 +1,62 @@
+---
+id: SAEUSCAR612020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard For D.C. Brush Motor
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hvac Blowers
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard For D.C. Brush Motor - Hvac Blowers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-for-d-c-brush-motor-hvac-blowers
+docidentifier:
+- content: SAE USCAR 6-1:2020
+  type: BSI
+  primary: true
+docnumber: '6'
+date:
+- type: published
+  from: '2020-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE USCAR 6-1

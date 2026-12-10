@@ -1,0 +1,62 @@
+---
+id: SAEAIR5145A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Directory Of Databases Part I
+  type: title-intro
+- language: en
+  script: Latn
+  content: Whole Body Anthropometry Surveys
+  type: title-main
+- language: en
+  script: Latn
+  content: Directory Of Databases Part I - Whole Body Anthropometry Surveys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/directory-of-databases-part-i-whole-body-anthropometry-surveys
+docidentifier:
+- content: SAE AIR 5145A:2018
+  type: BSI
+  primary: true
+docnumber: '5145'
+date:
+- type: published
+  from: '2018-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.120'
+    text: Cargo equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AIR 5145A

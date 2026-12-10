@@ -1,0 +1,58 @@
+---
+id: SAEJ2115_2020082020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air Brake Performance And Wear Test Code Commercial Vehicle Inertia Dynamometer
+  type: title-main
+- language: en
+  script: Latn
+  content: Air Brake Performance And Wear Test Code Commercial Vehicle Inertia Dynamometer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/air-brake-performance-and-wear-test-code-commercial-vehicle-inertia-dynamometer
+docidentifier:
+- content: SAE J2115_202008:2020
+  type: BSI
+  primary: true
+docnumber: '2115'
+date:
+- type: published
+  from: '1993-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J2115_202008

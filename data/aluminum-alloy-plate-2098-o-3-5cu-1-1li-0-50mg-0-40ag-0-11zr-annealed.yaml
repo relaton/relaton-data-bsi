@@ -1,0 +1,67 @@
+---
+id: SAEAMS4327B2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Plate (2098-O) 3.5Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.1Li
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.50Mg -- 0.40Ag -- 0.11Zr Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Plate (2098-O) 3.5Cu - 1.1Li - 0.50Mg - 0.40Ag - 0.11Zr
+    Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-plate-2098-o-3-5cu-1-1li-0-50mg-0-40ag-0-11zr-annealed
+docidentifier:
+- content: SAE AMS 4327B:2022
+  type: BSI
+  primary: true
+docnumber: '4327'
+date:
+- type: published
+  from: '2022-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.10
+    text: Aluminium and aluminium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4327B

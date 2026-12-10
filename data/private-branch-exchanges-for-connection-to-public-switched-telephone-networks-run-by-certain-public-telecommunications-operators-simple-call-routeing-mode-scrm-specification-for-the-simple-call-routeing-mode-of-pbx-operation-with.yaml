@@ -1,0 +1,82 @@
+---
+id: BS6450611993
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Private branch exchanges for connection to public switched telephone networks
+    run by certain public telecommunications operators. Simple call-routeing mode
+    (SCRM)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for the simple call-routeing mode of PBX operation, with…
+  type: title-main
+- language: en
+  script: Latn
+  content: Private branch exchanges for connection to public switched telephone networks
+    run by certain public telecommunications operators. Simple call-routeing mode
+    (SCRM) - Specification for the simple call-routeing mode of PBX operation, with…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/private-branch-exchanges-for-connection-to-public-switched-telephone-networks-run-by-certain-public-telecommunications-operators-simple-call-routeing-mode-scrm-specification-for-the-simple-call-routeing-mode-of-pbx-operation-with
+docidentifier:
+- content: BS 6450-6.1:1993
+  type: BSI
+  primary: true
+docnumber: '6450'
+date:
+- type: published
+  from: '1993-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.040.30
+    text: Switching and signalling systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: BS 6450-6.1

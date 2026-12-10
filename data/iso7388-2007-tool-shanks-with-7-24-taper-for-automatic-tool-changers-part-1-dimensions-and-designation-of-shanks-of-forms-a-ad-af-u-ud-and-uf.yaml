@@ -1,0 +1,64 @@
+---
+id: ISO738812007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO7388 : 2007 Tool shanks with 7/24 taper for automatic tool changers'
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: Dimensions and designation of shanks of forms A, AD, AF, U, UD and UF"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO7388 : 2007 Tool shanks with 7/24 taper for automatic tool changers
+    - - Part 1: Dimensions and designation of shanks of forms A, AD, AF, U, UD and
+    UF'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7388-2007-tool-shanks-with-7-24-taper-for-automatic-tool-changers-part-1-dimensions-and-designation-of-shanks-of-forms-a-ad-af-u-ud-and-uf
+docidentifier:
+- content: ISO 7388-1:2007
+  type: BSI
+  primary: true
+docnumber: '7388'
+date:
+- type: published
+  from: '2007-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.060.20
+    text: Dividing and tool-workpiece holding devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 7388-1

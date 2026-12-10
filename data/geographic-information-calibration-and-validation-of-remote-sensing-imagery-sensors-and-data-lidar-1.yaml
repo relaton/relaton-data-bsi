@@ -1,0 +1,64 @@
+---
+id: ISOTS1915922016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information. Calibration and validation of remote sensing imagery
+    sensors and data
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lidar
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information. Calibration and validation of remote sensing imagery
+    sensors and data - Lidar
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geographic-information-calibration-and-validation-of-remote-sensing-imagery-sensors-and-data-lidar-1
+docidentifier:
+- content: ISO/TS 19159-2:2016
+  type: BSI
+  primary: true
+docnumber: '19159'
+date:
+- type: published
+  from: '2016-04-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO/TS 19159-2

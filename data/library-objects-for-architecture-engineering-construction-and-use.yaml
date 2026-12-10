@@ -1,0 +1,62 @@
+---
+id: ISO220142024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Library objects for architecture, engineering, construction and use
+  type: title-main
+- language: en
+  script: Latn
+  content: Library objects for architecture, engineering, construction and use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/library-objects-for-architecture-engineering-construction-and-use
+docidentifier:
+- content: ISO 22014:2024
+  type: BSI
+  primary: true
+docnumber: '22014'
+date:
+- type: published
+  from: '2024-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.30
+    text: Construction drawings
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 22014

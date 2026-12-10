@@ -1,0 +1,59 @@
+---
+id: ASTMB62517
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for UNS N08925, UNS N08031, UNS N08034, UNS N08932,
+    UNS N08926, UNS N08354, UNS N08830, and UNS R20033 Plate, Sheet, and Strip
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for UNS N08925, UNS N08031, UNS N08034, UNS N08932,
+    UNS N08926, UNS N08354, UNS N08830, and UNS R20033 Plate, Sheet, and Strip
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-uns-n08925-uns-n08031-uns-n08034-uns-n08932-uns-n08926-uns-n08354-uns-n08830-and-uns-r20033-plate-sheet-and-strip
+docidentifier:
+- content: ASTM B625 - 17
+  type: BSI
+  primary: true
+docnumber: '625'
+date:
+- type: published
+  from: '2017-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.40
+    text: Nickel and chromium products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B625 - 17

@@ -1,0 +1,82 @@
+---
+id: BS60721970
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for concrete poles for electrical transmission and traction
+    systems.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metric units
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for concrete poles for electrical transmission and traction
+    systems. - Metric units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-concrete-poles-for-electrical-transmission-and-traction-systems-metric-units
+docidentifier:
+- content: BS 607-2:1970
+  type: BSI
+  primary: true
+docnumber: '607'
+date:
+- type: published
+  from: '1970-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1970'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - project_number:
+      origyr: '1970'
+      content: BS 607-2

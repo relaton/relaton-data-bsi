@@ -1,0 +1,59 @@
+---
+id: ASTMD728224
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Setup, Calibration, and Quality Control of Instruments
+    Used for Radioactivity Measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Setup, Calibration, and Quality Control of Instruments
+    Used for Radioactivity Measurements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-setup-calibration-and-quality-control-of-instruments-used-for-radioactivity-measurements-2
+docidentifier:
+- content: ASTM D7282 - 24
+  type: BSI
+  primary: true
+docnumber: '7282'
+date:
+- type: published
+  from: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      content: ASTM D7282 - 24

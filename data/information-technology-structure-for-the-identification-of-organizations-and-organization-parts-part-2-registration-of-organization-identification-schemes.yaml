@@ -1,0 +1,65 @@
+---
+id: ISOIEC652322025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Structure for the identification of organizations
+    and organization parts
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 2: Registration of organization identification schemes"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology. Structure for the identification of organizations
+    and organization parts — - Part 2: Registration of organization identification
+    schemes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-structure-for-the-identification-of-organizations-and-organization-parts-part-2-registration-of-organization-identification-schemes
+docidentifier:
+- content: ISO/IEC 6523-2:2025
+  type: BSI
+  primary: true
+docnumber: '6523'
+date:
+- type: published
+  from: '2025-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO/IEC 6523-2

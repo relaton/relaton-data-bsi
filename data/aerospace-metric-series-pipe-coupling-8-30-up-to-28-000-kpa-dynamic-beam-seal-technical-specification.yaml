@@ -1,0 +1,60 @@
+---
+id: ISO245682021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Metric series pipe coupling 8°30' up to 28 000 kPa dynamic beam
+    seal. Technical specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Metric series pipe coupling 8°30' up to 28 000 kPa dynamic beam
+    seal. Technical specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-metric-series-pipe-coupling-8-30-up-to-28-000-kpa-dynamic-beam-seal-technical-specification
+docidentifier:
+- content: ISO 24568:2021
+  type: BSI
+  primary: true
+docnumber: '24568'
+date:
+- type: published
+  from: '2021-07-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 24568

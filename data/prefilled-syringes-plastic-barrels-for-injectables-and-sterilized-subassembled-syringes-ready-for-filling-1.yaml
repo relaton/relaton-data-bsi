@@ -1,0 +1,64 @@
+---
+id: ISO1104062019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Prefilled syringes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Plastic barrels for injectables and sterilized subassembled syringes ready
+    for filling
+  type: title-main
+- language: en
+  script: Latn
+  content: Prefilled syringes - Plastic barrels for injectables and sterilized subassembled
+    syringes ready for filling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/prefilled-syringes-plastic-barrels-for-injectables-and-sterilized-subassembled-syringes-ready-for-filling-1
+docidentifier:
+- content: ISO 11040-6:2019
+  type: BSI
+  primary: true
+docnumber: '11040'
+date:
+- type: published
+  from: '2019-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.25
+    text: Syringes, needles and catheters
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 11040-6

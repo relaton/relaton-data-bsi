@@ -1,0 +1,60 @@
+---
+id: ISO130792011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Laboratory glass and plastics ware. Tubes for the measurement of the erythrocyte
+    sedimentation rate by the Westergren method
+  type: title-main
+- language: en
+  script: Latn
+  content: Laboratory glass and plastics ware. Tubes for the measurement of the erythrocyte
+    sedimentation rate by the Westergren method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/laboratory-glass-and-plastics-ware-tubes-for-the-measurement-of-the-erythrocyte-sedimentation-rate-by-the-westergren-method-1
+docidentifier:
+- content: ISO 13079:2011
+  type: BSI
+  primary: true
+docnumber: '13079'
+date:
+- type: published
+  from: '2011-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.100.10
+    text: In vitro diagnostic test systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO 13079

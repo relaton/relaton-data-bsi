@@ -1,0 +1,63 @@
+---
+id: ISO137102004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO13710 : 2004 Petroleum, petrochemical and natural gas industries'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reciprocating positive displacement pumps
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO13710 : 2004 Petroleum, petrochemical and natural gas industries -
+    Reciprocating positive displacement pumps'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso13710-2004-petroleum-petrochemical-and-natural-gas-industries-reciprocating-positive-displacement-pumps
+docidentifier:
+- content: ISO 13710:2004
+  type: BSI
+  primary: true
+docnumber: '13710'
+date:
+- type: published
+  from: '2004-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.20
+    text: Processing equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 13710

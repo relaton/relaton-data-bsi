@@ -1,0 +1,62 @@
+---
+id: ISO119902018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lasers and laser-related equipment. Determination of laser resistance of
+    tracheal tube shaft and tracheal tube cuffs
+  type: title-main
+- language: en
+  script: Latn
+  content: Lasers and laser-related equipment. Determination of laser resistance of
+    tracheal tube shaft and tracheal tube cuffs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lasers-and-laser-related-equipment-determination-of-laser-resistance-of-tracheal-tube-shaft-and-tracheal-tube-cuffs
+docidentifier:
+- content: ISO 11990:2018
+  type: BSI
+  primary: true
+docnumber: '11990'
+date:
+- type: published
+  from: '2018-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 11990

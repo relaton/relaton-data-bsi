@@ -1,0 +1,67 @@
+---
+id: ISOTR140321999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO TR 14032 Environmental management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Environmental performance evaluation
+  type: title-main
+- language: en
+  script: Latn
+  content: Examples illustrating the use of ISO 14031 NEW-PAGE
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO TR 14032 Environmental management - Environmental performance evaluation
+    - Examples illustrating the use of ISO 14031 NEW-PAGE
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr-14032-environmental-management-environmental-performance-evaluation-examples-illustrating-the-use-of-iso-14031-new-page
+docidentifier:
+- content: ISO/TR 14032:1999
+  type: BSI
+  primary: true
+docnumber: '14032'
+date:
+- type: published
+  from: '1999-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.10
+    text: Environmental management
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/TR 14032

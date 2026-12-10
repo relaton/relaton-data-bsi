@@ -1,0 +1,64 @@
+---
+id: ISO8000052019Amd12025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quantities and units
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 5: Thermodynamics. AMENDMENT 1"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Quantities and units — - Part 5: Thermodynamics. AMENDMENT 1'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/quantities-and-units-part-5-thermodynamics-amendment-1
+docidentifier:
+- content: ISO 80000-5:2019/Amd 1:2025
+  type: BSI
+  primary: true
+docnumber: '80000'
+date:
+- type: published
+  from: '2025-07-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.060'
+    text: Quantities and units
+  - code: 17.200.01
+    text: Thermodynamics in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2019/Amd 1
+      content: ISO 80000-5

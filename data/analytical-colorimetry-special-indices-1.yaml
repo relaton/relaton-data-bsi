@@ -1,0 +1,78 @@
+---
+id: BSENISO1831432022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Analytical colorimetry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Special indices
+  type: title-main
+- language: en
+  script: Latn
+  content: Analytical colorimetry - Special indices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/analytical-colorimetry-special-indices-1
+docidentifier:
+- content: BS EN ISO 18314-3:2022
+  type: BSI
+  primary: true
+docnumber: '18314'
+date:
+- type: published
+  from: '2022-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 87.060.10
+    text: Pigments and extenders
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: BS EN ISO 18314-3

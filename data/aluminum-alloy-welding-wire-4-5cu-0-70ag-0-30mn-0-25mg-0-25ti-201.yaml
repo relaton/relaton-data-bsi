@@ -1,0 +1,69 @@
+---
+id: SAEAMS4233D2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Welding Wire 4.5Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.70Ag
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.30Mn -- 0.25Mg -- 0.25Ti (201)
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Welding Wire 4.5Cu - 0.70Ag - 0.30Mn - 0.25Mg - 0.25Ti
+    (201)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-welding-wire-4-5cu-0-70ag-0-30mn-0-25mg-0-25ti-201
+docidentifier:
+- content: SAE AMS 4233D:2022
+  type: BSI
+  primary: true
+docnumber: '4233'
+date:
+- type: published
+  from: '2022-05-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.20
+    text: Welding consumables
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4233D

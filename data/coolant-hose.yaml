@@ -1,0 +1,58 @@
+---
+id: SAEJ2012018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coolant Hose
+  type: title-main
+- language: en
+  script: Latn
+  content: Coolant Hose
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/coolant-hose
+docidentifier:
+- content: SAE J20-1:2018
+  type: BSI
+  primary: true
+docnumber: '20'
+date:
+- type: published
+  from: '2018-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.30
+    text: Cooling systems. Lubricating systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE J20-1

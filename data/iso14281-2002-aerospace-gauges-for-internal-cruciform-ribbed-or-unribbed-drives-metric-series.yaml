@@ -1,0 +1,60 @@
+---
+id: ISO142812002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14281 : 2002 Aerospace- Gauges, for internal cruciform ribbed or unribbed
+    drives- Metric series'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO14281 : 2002 Aerospace- Gauges, for internal cruciform ribbed or unribbed
+    drives- Metric series'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14281-2002-aerospace-gauges-for-internal-cruciform-ribbed-or-unribbed-drives-metric-series
+docidentifier:
+- content: ISO 14281:2002
+  type: BSI
+  primary: true
+docnumber: '14281'
+date:
+- type: published
+  from: '2002-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 14281

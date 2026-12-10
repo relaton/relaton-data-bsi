@@ -1,0 +1,64 @@
+---
+id: ISO920311989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shipbuilding. Topology of ship hull structure elements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Location of elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipbuilding. Topology of ship hull structure elements - Location of elements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/shipbuilding-topology-of-ship-hull-structure-elements-location-of-elements
+docidentifier:
+- content: ISO 9203-1:1989
+  type: BSI
+  primary: true
+docnumber: '9203'
+date:
+- type: published
+  from: '1989-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.10
+    text: Hulls and their structure elements
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 9203-1

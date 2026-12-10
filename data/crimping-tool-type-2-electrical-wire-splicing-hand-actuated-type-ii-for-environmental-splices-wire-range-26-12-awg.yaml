@@ -1,0 +1,62 @@
+---
+id: SAEAS2252037A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Crimping Tool, Type 2, Electrical, Wire Splicing, Hand Actuated, Type Ii,
+    For Environmental Splices, Wire Range 26-12 Awg
+  type: title-main
+- language: en
+  script: Latn
+  content: Crimping Tool, Type 2, Electrical, Wire Splicing, Hand Actuated, Type Ii,
+    For Environmental Splices, Wire Range 26-12 Awg
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/crimping-tool-type-2-electrical-wire-splicing-hand-actuated-type-ii-for-environmental-splices-wire-range-26-12-awg
+docidentifier:
+- content: SAE AS 22520/37A:2022
+  type: BSI
+  primary: true
+docnumber: '22520'
+date:
+- type: published
+  from: '2022-07-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 22520/37A

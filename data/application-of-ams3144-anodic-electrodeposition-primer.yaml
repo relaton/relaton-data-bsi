@@ -1,0 +1,58 @@
+---
+id: SAEAS84912025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Of Ams3144 Anodic Electrodeposition Primer
+  type: title-main
+- language: en
+  script: Latn
+  content: Application Of Ams3144 Anodic Electrodeposition Primer
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/application-of-ams3144-anodic-electrodeposition-primer
+docidentifier:
+- content: SAE AS 8491:2025
+  type: BSI
+  primary: true
+docnumber: '8491'
+date:
+- type: published
+  from: '2025-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AS 8491

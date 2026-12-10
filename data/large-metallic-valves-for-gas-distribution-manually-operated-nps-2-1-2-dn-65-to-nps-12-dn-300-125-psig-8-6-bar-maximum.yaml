@@ -1,0 +1,59 @@
+---
+id: ASMEB16382012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Large Metallic Valves for Gas Distribution: Manually Operated, NPS 2 1/2
+    (DN 65) to NPS 12 (DN 300), 125 psig (8.6 bar) Maximum'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Large Metallic Valves for Gas Distribution: Manually Operated, NPS 2 1/2
+    (DN 65) to NPS 12 (DN 300), 125 psig (8.6 bar) Maximum'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/large-metallic-valves-for-gas-distribution-manually-operated-nps-2-1-2-dn-65-to-nps-12-dn-300-125-psig-8-6-bar-maximum
+docidentifier:
+- content: ASME B16.38-2012
+  type: BSI
+  primary: true
+docnumber: '16'
+date:
+- type: published
+  from: '2012-09-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B16.38-2012

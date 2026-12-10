@@ -1,0 +1,58 @@
+---
+id: SAEARP86152011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Fuel System Components: General Specification For'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fuel System Components: General Specification For'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fuel-system-components-general-specification-for
+docidentifier:
+- content: SAE ARP 8615:2011
+  type: BSI
+  primary: true
+docnumber: '8615'
+date:
+- type: published
+  from: '2011-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE ARP 8615

@@ -1,0 +1,62 @@
+---
+id: ISO55961999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 5596 Hydraulic Fluid Power. Gas loaded accumulators with separators.
+    Ranges of pressures and volumes and characteristic quantities
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 5596 Hydraulic Fluid Power. Gas loaded accumulators with separators.
+    Ranges of pressures and volumes and characteristic quantities
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-5596-hydraulic-fluid-power-gas-loaded-accumulators-with-separators-ranges-of-pressures-and-volumes-and-characteristic-quantities
+docidentifier:
+- content: ISO 5596:1999
+  type: BSI
+  primary: true
+docnumber: '5596'
+date:
+- type: published
+  from: '1999-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.99
+    text: Other fluid power system components
+  - code: '75.120'
+    text: Hydraulic fluids
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 5596

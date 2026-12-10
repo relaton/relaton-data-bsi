@@ -1,0 +1,80 @@
+---
+id: BS63881984
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Arc welding power sources, equipment and accessories
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for electrode holders and hand held torches and guns for
+    MIG, MAG and TIG welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Arc welding power sources, equipment and accessories - Specification for
+    electrode holders and hand held torches and guns for MIG, MAG and TIG welding
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/arc-welding-power-sources-equipment-and-accessories-specification-for-electrode-holders-and-hand-held-torches-and-guns-for-mig-mag-and-tig-welding
+docidentifier:
+- content: BS 638-8:1984
+  type: BSI
+  primary: true
+docnumber: '638'
+date:
+- type: published
+  from: '1984-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1984'
+      content: BS 638-8

@@ -1,0 +1,65 @@
+---
+id: ISOTR1753442020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics. Software for the calculation of sound outdoors
+  type: title-intro
+- language: en
+  script: Latn
+  content: Recommendations for a quality assured implementation of the COMMISSION
+    DIRECTIVE (EU) 2015/996 in software according to ISO 17534-1
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics. Software for the calculation of sound outdoors - Recommendations
+    for a quality assured implementation of the COMMISSION DIRECTIVE (EU) 2015/996
+    in software according to ISO 17534-1
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acoustics-software-for-the-calculation-of-sound-outdoors-recommendations-for-a-quality-assured-implementation-of-the-commission-directive-eu-2015-996-in-software-according-to-iso-17534-2
+docidentifier:
+- content: ISO/TR 17534-4:2020
+  type: BSI
+  primary: true
+docnumber: '17534'
+date:
+- type: published
+  from: '2020-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO/TR 17534-4

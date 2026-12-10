@@ -1,0 +1,59 @@
+---
+id: ASTME1047852015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Blood Sedimentation Tube, Wintrobe, Glass, Disposable
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Blood Sedimentation Tube, Wintrobe, Glass, Disposable
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-blood-sedimentation-tube-wintrobe-glass-disposable-1
+docidentifier:
+- content: ASTM E1047 - 85(2015)
+  type: BSI
+  primary: true
+docnumber: '1047'
+date:
+- type: published
+  from: '2015-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.100.30
+    text: Analysis of blood and urine
+  - code: 71.040.20
+    text: Laboratory ware and related apparatus
+  structuredidentifier:
+  - project_number:
+      content: ASTM E1047 - 85(2015)

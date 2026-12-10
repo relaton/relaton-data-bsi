@@ -1,0 +1,60 @@
+---
+id: SAEAIR61082021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engine Electronic Unit Fire And Overheat Design Guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Engine Electronic Unit Fire And Overheat Design Guide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/engine-electronic-unit-fire-and-overheat-design-guide
+docidentifier:
+- content: SAE AIR 6108:2021
+  type: BSI
+  primary: true
+docnumber: '6108'
+date:
+- type: published
+  from: '2021-06-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.01
+    text: Materials for aerospace construction in general
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AIR 6108

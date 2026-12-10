@@ -1,0 +1,60 @@
+---
+id: SAEAMS379813C2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Webbing, Low Modulus Aramid 1-23/32 (44) Wide, 7300 (32,472) Breaking Strength
+    Twill, Resin Treated
+  type: title-main
+- language: en
+  script: Latn
+  content: Webbing, Low Modulus Aramid 1-23/32 (44) Wide, 7300 (32,472) Breaking Strength
+    Twill, Resin Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/webbing-low-modulus-aramid-1-23-32-44-wide-7300-32-472-breaking-strength-twill-resin-treated
+docidentifier:
+- content: SAE AMS 3798/13C:2015
+  type: BSI
+  primary: true
+docnumber: '3798'
+date:
+- type: published
+  from: '2015-04-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AMS 3798/13C

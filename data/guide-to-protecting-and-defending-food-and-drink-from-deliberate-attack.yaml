@@ -1,0 +1,74 @@
+---
+id: PAS962017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide to protecting and defending food and drink from deliberate attack
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide to protecting and defending food and drink from deliberate attack
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guide-to-protecting-and-defending-food-and-drink-from-deliberate-attack
+docidentifier:
+- content: PAS 96:2017
+  type: BSI
+  primary: true
+docnumber: '96'
+date:
+- type: published
+  from: '2017-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: '67.020'
+    text: Processes in the food industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: PAS 96

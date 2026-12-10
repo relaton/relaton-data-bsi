@@ -1,0 +1,62 @@
+---
+id: ISO106912004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas cylinders. Refillable welded steel cylinders for liquefied petroleum
+    gas (LPG). Procedures for checking before, during and after filling
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas cylinders. Refillable welded steel cylinders for liquefied petroleum
+    gas (LPG). Procedures for checking before, during and after filling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/gas-cylinders-refillable-welded-steel-cylinders-for-liquefied-petroleum-gas-lpg-procedures-for-checking-before-during-and-after-filling
+docidentifier:
+- content: ISO 10691:2004
+  type: BSI
+  primary: true
+docnumber: '10691'
+date:
+- type: published
+  from: '2004-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  - code: 23.020.35
+    text: Gas cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 10691

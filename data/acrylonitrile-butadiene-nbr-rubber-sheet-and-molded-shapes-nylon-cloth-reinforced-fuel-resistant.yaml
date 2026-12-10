@@ -1,0 +1,60 @@
+---
+id: SAEAMS3274H2011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acrylonitrile Butadiene (Nbr) Rubber Sheet And Molded Shapes Nylon Cloth
+    Reinforced Fuel Resistant
+  type: title-main
+- language: en
+  script: Latn
+  content: Acrylonitrile Butadiene (Nbr) Rubber Sheet And Molded Shapes Nylon Cloth
+    Reinforced Fuel Resistant
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acrylonitrile-butadiene-nbr-rubber-sheet-and-molded-shapes-nylon-cloth-reinforced-fuel-resistant
+docidentifier:
+- content: SAE AMS 3274H:2011
+  type: BSI
+  primary: true
+docnumber: '3274'
+date:
+- type: published
+  from: '2011-08-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE AMS 3274H

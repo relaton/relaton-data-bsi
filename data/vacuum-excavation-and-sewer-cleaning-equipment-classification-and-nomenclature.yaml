@@ -1,0 +1,60 @@
+---
+id: SAEJ3106_2019112019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vacuum Excavation And Sewer Cleaning Equipment Classification And Nomenclature
+  type: title-main
+- language: en
+  script: Latn
+  content: Vacuum Excavation And Sewer Cleaning Equipment Classification And Nomenclature
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vacuum-excavation-and-sewer-cleaning-equipment-classification-and-nomenclature
+docidentifier:
+- content: SAE J3106_201911:2019
+  type: BSI
+  primary: true
+docnumber: '3106'
+date:
+- type: published
+  from: '2019-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.05
+    text: Pipelines and its parts for external sewage systems
+  - code: '93.030'
+    text: External sewage systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE J3106_201911

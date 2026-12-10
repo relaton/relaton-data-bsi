@@ -1,0 +1,58 @@
+---
+id: SAEARP843B2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Chip Detector, Electrical Connection, Remote Indicating
+  type: title-main
+- language: en
+  script: Latn
+  content: Chip Detector, Electrical Connection, Remote Indicating
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/chip-detector-electrical-connection-remote-indicating
+docidentifier:
+- content: SAE ARP 843B:2021
+  type: BSI
+  primary: true
+docnumber: '843'
+date:
+- type: published
+  from: '2021-05-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE ARP 843B

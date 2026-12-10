@@ -1,0 +1,62 @@
+---
+id: SAEAMS33842013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber, Fluorocarbon Elastomer (Fkm) 70 To 80 Hardness, Low Temperature
+    Sealing Tg -22 °F (-30 °C) For Elastomeric Shapes Or Parts In Gas Turbine Engine
+    Oil, Fuel And Hydraulic Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber, Fluorocarbon Elastomer (Fkm) 70 To 80 Hardness, Low Temperature
+    Sealing Tg -22 °F (-30 °C) For Elastomeric Shapes Or Parts In Gas Turbine Engine
+    Oil, Fuel And Hydraulic Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-fluorocarbon-elastomer-fkm-70-to-80-hardness-low-temperature-sealing-tg-22-f-30-c-for-elastomeric-shapes-or-parts-in-gas-turbine-engine-oil-fuel-and-hydraulic-systems
+docidentifier:
+- content: SAE AMS 3384:2013
+  type: BSI
+  primary: true
+docnumber: '3384'
+date:
+- type: published
+  from: '2013-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: SAE AMS 3384

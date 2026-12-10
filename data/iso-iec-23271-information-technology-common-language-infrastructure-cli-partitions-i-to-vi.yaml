@@ -1,0 +1,63 @@
+---
+id: ISOIEC232712006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 23271 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Common Language Infrastructure (CLI) Partitions I to VI
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO/IEC 23271 Information technology - Common Language Infrastructure (CLI)
+    Partitions I to VI
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-23271-information-technology-common-language-infrastructure-cli-partitions-i-to-vi
+docidentifier:
+- content: ISO/IEC 23271:2006
+  type: BSI
+  primary: true
+docnumber: '23271'
+date:
+- type: published
+  from: '2006-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/IEC 23271

@@ -1,0 +1,60 @@
+---
+id: ISO117992003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation. Storage requirements for archive and library
+    materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation. Storage requirements for archive and library
+    materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-documentation-storage-requirements-for-archive-and-library-materials
+docidentifier:
+- content: ISO 11799:2003
+  type: BSI
+  primary: true
+docnumber: '11799'
+date:
+- type: published
+  from: '2003-09-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 11799

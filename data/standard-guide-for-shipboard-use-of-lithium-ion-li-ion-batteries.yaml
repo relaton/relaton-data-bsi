@@ -1,0 +1,59 @@
+---
+id: ASTMF335319
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Shipboard Use of Lithium-Ion (Li-ion) Batteries
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Shipboard Use of Lithium-Ion (Li-ion) Batteries
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-shipboard-use-of-lithium-ion-li-ion-batteries
+docidentifier:
+- content: ASTM F3353 - 19
+  type: BSI
+  primary: true
+docnumber: '3353'
+date:
+- type: published
+  from: '2019-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3353 - 19

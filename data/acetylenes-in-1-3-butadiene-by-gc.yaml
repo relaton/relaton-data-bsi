@@ -1,0 +1,59 @@
+---
+id: ASTMUOP98304
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acetylenes in 1,3-Butadiene by GC
+  type: title-main
+- language: en
+  script: Latn
+  content: Acetylenes in 1,3-Butadiene by GC
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/acetylenes-in-1-3-butadiene-by-gc
+docidentifier:
+- content: ASTM UOP983 - 04
+  type: BSI
+  primary: true
+docnumber: '983'
+date:
+- type: published
+  from: '2004-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  - code: '71.120'
+    text: Equipment for the chemical industry
+  structuredidentifier:
+  - project_number:
+      content: ASTM UOP983 - 04

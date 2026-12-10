@@ -1,0 +1,60 @@
+---
+id: SAEAS21004F2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terminal, Lug, Uninsulated, Rectangular Tongue, Crimp Style, Copper, Type
+    I, Class 1, For 150 °C Total Conductor Temperature
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminal, Lug, Uninsulated, Rectangular Tongue, Crimp Style, Copper, Type
+    I, Class 1, For 150 °C Total Conductor Temperature
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/terminal-lug-uninsulated-rectangular-tongue-crimp-style-copper-type-i-class-1-for-150-c-total-conductor-temperature
+docidentifier:
+- content: SAE AS 21004F:2023
+  type: BSI
+  primary: true
+docnumber: '21004'
+date:
+- type: published
+  from: '2023-12-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 21004F

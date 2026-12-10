@@ -1,0 +1,79 @@
+---
+id: BS516312004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Valves for waterworks purposes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Predominantly key-operated cast iron gate valves. Code of practice
+  type: title-main
+- language: en
+  script: Latn
+  content: Valves for waterworks purposes - Predominantly key-operated cast iron gate
+    valves. Code of practice
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/valves-for-waterworks-purposes-predominantly-key-operated-cast-iron-gate-valves-code-of-practice
+docidentifier:
+- content: BS 5163-1:2004
+  type: BSI
+  primary: true
+docnumber: '5163'
+date:
+- type: published
+  from: '2004-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.060.30
+    text: Gate valves
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS 5163-1

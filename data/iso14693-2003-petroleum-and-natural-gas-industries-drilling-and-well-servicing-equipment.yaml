@@ -1,0 +1,67 @@
+---
+id: ISO146932003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14693 : 2003 Petroleum and natural gas industries'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Drilling and well-servicing equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO14693 : 2003 Petroleum and natural gas industries - Drilling and well-servicing
+    equipment'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14693-2003-petroleum-and-natural-gas-industries-drilling-and-well-servicing-equipment
+docidentifier:
+- content: ISO 14693:2003
+  type: BSI
+  primary: true
+docnumber: '14693'
+date:
+- type: published
+  from: '2003-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  - code: 75.180.10
+    text: Exploratory, drilling and extraction equipment
+  - code: '93.040'
+    text: Bridge construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 14693

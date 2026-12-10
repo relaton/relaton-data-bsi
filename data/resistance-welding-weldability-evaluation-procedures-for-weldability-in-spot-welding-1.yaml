@@ -1,0 +1,63 @@
+---
+id: ISO1827822016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Resistance welding. Weldability
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation procedures for weldability in spot welding
+  type: title-main
+- language: en
+  script: Latn
+  content: Resistance welding. Weldability - Evaluation procedures for weldability
+    in spot welding
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/resistance-welding-weldability-evaluation-procedures-for-weldability-in-spot-welding-1
+docidentifier:
+- content: ISO 18278-2:2016
+  type: BSI
+  primary: true
+docnumber: '18278'
+date:
+- type: published
+  from: '2016-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 18278-2

@@ -1,0 +1,62 @@
+---
+id: CWA146612003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines to standardisers of ICT products and services in the CEN ICT
+    domain
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines to standardisers of ICT products and services in the CEN ICT
+    domain
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-to-standardisers-of-ict-products-and-services-in-the-cen-ict-domain
+docidentifier:
+- content: CWA 14661:2003
+  type: BSI
+  primary: true
+docnumber: '14661'
+date:
+- type: published
+  from: '2003-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 11.180.01
+    text: Aids for disabled and handicapped persons in general
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: CWA 14661

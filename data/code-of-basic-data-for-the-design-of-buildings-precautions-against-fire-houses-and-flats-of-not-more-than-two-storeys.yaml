@@ -1,0 +1,81 @@
+---
+id: CP3ChapterIV1948
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Code of basic data for the design of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Precautions against fire (houses and flats of not more than two storeys)
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of basic data for the design of buildings - Precautions against fire
+    (houses and flats of not more than two storeys)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/code-of-basic-data-for-the-design-of-buildings-precautions-against-fire-houses-and-flats-of-not-more-than-two-storeys
+docidentifier:
+- content: CP 3:Chapter IV:1948
+  type: BSI
+  primary: true
+docnumber: '3'
+date:
+- type: published
+  from: '1948-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1948'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  - code: 91.040.30
+    text: Residential buildings
+  structuredidentifier:
+  - project_number:
+      origyr: Chapter IV
+      content: CP 3

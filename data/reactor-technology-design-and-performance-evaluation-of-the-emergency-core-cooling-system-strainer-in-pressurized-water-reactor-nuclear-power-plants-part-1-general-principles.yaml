@@ -1,0 +1,65 @@
+---
+id: ISO1783812026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reactor technology. Design and performance evaluation of the emergency
+    core cooling system strainer in pressurized water reactor nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: General principles"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Reactor technology. Design and performance evaluation of the emergency
+    core cooling system strainer in pressurized water reactor nuclear power plants
+    — - Part 1: General principles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reactor-technology-design-and-performance-evaluation-of-the-emergency-core-cooling-system-strainer-in-pressurized-water-reactor-nuclear-power-plants-part-1-general-principles
+docidentifier:
+- content: ISO 17838-1:2026
+  type: BSI
+  primary: true
+docnumber: '17838'
+date:
+- type: published
+  from: '2026-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.10
+    text: Reactor engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 17838-1

@@ -1,0 +1,62 @@
+---
+id: ISO205952018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water qualit. Determination of selected highly volatile organic compounds
+    in water. Method using gas chromatography and mass spectrometry by static headspace
+    technique (HS-GC-MS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water qualit. Determination of selected highly volatile organic compounds
+    in water. Method using gas chromatography and mass spectrometry by static headspace
+    technique (HS-GC-MS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-qualit-determination-of-selected-highly-volatile-organic-compounds-in-water-method-using-gas-chromatography-and-mass-spectrometry-by-static-headspace-technique-hs-gc-ms
+docidentifier:
+- content: ISO 20595:2018
+  type: BSI
+  primary: true
+docnumber: '20595'
+date:
+- type: published
+  from: '2018-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 20595

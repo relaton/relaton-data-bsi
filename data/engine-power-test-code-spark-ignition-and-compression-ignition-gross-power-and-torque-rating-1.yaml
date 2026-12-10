@@ -1,0 +1,67 @@
+---
+id: SAEJ1995_2025092025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engine Power Test Code
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spark Ignition And Compression Ignition
+  type: title-main
+- language: en
+  script: Latn
+  content: Gross Power And Torque Rating
+  type: title-part
+- language: en
+  script: Latn
+  content: Engine Power Test Code - Spark Ignition And Compression Ignition - Gross
+    Power And Torque Rating
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/engine-power-test-code-spark-ignition-and-compression-ignition-gross-power-and-torque-rating-1
+docidentifier:
+- content: SAE J1995_202509:2025
+  type: BSI
+  primary: true
+docnumber: '1995'
+date:
+- type: published
+  from: '2025-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.040'
+    text: Gas and steam turbines. Steam engines
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE J1995_202509

@@ -1,0 +1,63 @@
+---
+id: CWA1417482004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Financial transactional IC card reader (FINREAD)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Client application programming interfaces (API's)
+  type: title-main
+- language: en
+  script: Latn
+  content: Financial transactional IC card reader (FINREAD) - Client application programming
+    interfaces (API's)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/financial-transactional-ic-card-reader-finread-client-application-programming-interfaces-apis-1
+docidentifier:
+- content: CWA 14174-8:2004
+  type: BSI
+  primary: true
+docnumber: '14174'
+date:
+- type: published
+  from: '2004-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: CWA 14174-8

@@ -1,0 +1,66 @@
+---
+id: ISO1908572019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Woodworking machines. Safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Surface planing, thickness planing, combined surface/thickness planing
+    machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Woodworking machines. Safety - Surface planing, thickness planing, combined
+    surface/thickness planing machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/woodworking-machines-safety-surface-planing-thickness-planing-combined-surface-thickness-planing-machines-1
+docidentifier:
+- content: ISO 19085-7:2019
+  type: BSI
+  primary: true
+docnumber: '19085'
+date:
+- type: published
+  from: '2019-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 79.120.10
+    text: Woodworking machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 19085-7

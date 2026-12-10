@@ -1,0 +1,81 @@
+---
+id: PAS205012012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assessment of life cycle greenhouse gas emissions from horticultural products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Supplementary requirements for the cradle to gate stages of GHG assessments
+    of horticultural products undertaken in accordance with PAS 2050
+  type: title-main
+- language: en
+  script: Latn
+  content: Assessment of life cycle greenhouse gas emissions from horticultural products
+    - Supplementary requirements for the cradle to gate stages of GHG assessments
+    of horticultural products undertaken in accordance with PAS 2050
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/assessment-of-life-cycle-greenhouse-gas-emissions-from-horticultural-products-supplementary-requirements-for-the-cradle-to-gate-stages-of-ghg-assessments-of-horticultural-products-undertaken-in-accordance-with-pas-2050
+docidentifier:
+- content: PAS 2050-1:2012
+  type: BSI
+  primary: true
+docnumber: '2050'
+date:
+- type: published
+  from: '2012-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 13.020.40
+    text: Pollution, pollution control and conservation
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: PAS 2050-1

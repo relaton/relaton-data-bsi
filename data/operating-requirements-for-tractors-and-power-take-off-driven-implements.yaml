@@ -1,0 +1,58 @@
+---
+id: SAEJ721_1993021993
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Operating Requirements For Tractors And Power Take-Off Driven Implements
+  type: title-main
+- language: en
+  script: Latn
+  content: Operating Requirements For Tractors And Power Take-Off Driven Implements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/operating-requirements-for-tractors-and-power-take-off-driven-implements
+docidentifier:
+- content: SAE J721_199302:1993
+  type: BSI
+  primary: true
+docnumber: '721'
+date:
+- type: published
+  from: '1993-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: SAE J721_199302

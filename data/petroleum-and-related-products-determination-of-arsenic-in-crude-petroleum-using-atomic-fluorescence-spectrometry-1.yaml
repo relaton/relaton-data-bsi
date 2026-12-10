@@ -1,0 +1,60 @@
+---
+id: ISO138252025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum and related products. Determination of arsenic in crude petroleum
+    using atomic fluorescence spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and related products. Determination of arsenic in crude petroleum
+    using atomic fluorescence spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-and-related-products-determination-of-arsenic-in-crude-petroleum-using-atomic-fluorescence-spectrometry-1
+docidentifier:
+- content: ISO 13825:2025
+  type: BSI
+  primary: true
+docnumber: '13825'
+date:
+- type: published
+  from: '2025-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.040'
+    text: Crude petroleum
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 13825

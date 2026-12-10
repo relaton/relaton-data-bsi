@@ -1,0 +1,63 @@
+---
+id: ISO1275962024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fans. Efficiency classification for fans
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation of the fan energy index
+  type: title-main
+- language: en
+  script: Latn
+  content: Fans. Efficiency classification for fans - Calculation of the fan energy
+    index
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fans-efficiency-classification-for-fans-calculation-of-the-fan-energy-index-1
+docidentifier:
+- content: ISO 12759-6:2024
+  type: BSI
+  primary: true
+docnumber: '12759'
+date:
+- type: published
+  from: '2024-05-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 12759-6

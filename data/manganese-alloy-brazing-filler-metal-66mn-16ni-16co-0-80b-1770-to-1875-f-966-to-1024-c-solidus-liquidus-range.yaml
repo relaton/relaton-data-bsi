@@ -1,0 +1,69 @@
+---
+id: SAEAMS4780H2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manganese Alloy, Brazing Filler Metal 66Mn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 16Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 16Co -- 0.80B 1770 To 1875 °F (966 To 1024 °C) Solidus-Liquidus Range
+  type: title-part
+- language: en
+  script: Latn
+  content: Manganese Alloy, Brazing Filler Metal 66Mn - 16Ni - 16Co - 0.80B 1770 To
+    1875 °F (966 To 1024 °C) Solidus-Liquidus Range
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/manganese-alloy-brazing-filler-metal-66mn-16ni-16co-0-80b-1770-to-1875-f-966-to-1024-c-solidus-liquidus-range
+docidentifier:
+- content: SAE AMS 4780H:2021
+  type: BSI
+  primary: true
+docnumber: '4780'
+date:
+- type: published
+  from: '2021-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 4780H

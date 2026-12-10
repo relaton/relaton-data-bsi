@@ -1,0 +1,82 @@
+---
+id: 2530499870DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft BS ISO/IEC 15693-3 Cards and security devices for personal identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Contactless vicinity objects
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Anticollision and transmission protocol'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Draft BS ISO/IEC 15693-3 Cards and security devices for personal identification
+    — Contactless vicinity objects - Part 3: Anticollision and transmission protocol'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-bs-iso-iec-15693-3-cards-and-security-devices-for-personal-identification-contactless-vicinity-objects-part-3-anticollision-and-transmission-protocol
+docidentifier:
+- content: 25/30499870 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      content: 25/30499870 DC

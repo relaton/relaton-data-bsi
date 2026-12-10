@@ -1,0 +1,64 @@
+---
+id: SAEMA1943C2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuts, Self-Locking, Uns N07001 730 °C, 1100 Mpa, And 1210 Mpa Procurement
+    Specification For, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuts, Self-Locking, Uns N07001 730 °C, 1100 Mpa, And 1210 Mpa Procurement
+    Specification For, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nuts-self-locking-uns-n07001-730-c-1100-mpa-and-1210-mpa-procurement-specification-for-metric
+docidentifier:
+- content: SAE MA 1943C:2024
+  type: BSI
+  primary: true
+docnumber: '1943'
+date:
+- type: published
+  from: '1976-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.080.99
+    text: Other commercial vehicles
+  - code: '53.100'
+    text: Earth-moving machinery
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE MA 1943C

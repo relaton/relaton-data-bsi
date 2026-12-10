@@ -1,0 +1,76 @@
+---
+id: BSENIEC629292014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cleaning robots for household use. Dry cleaning: Methods of measuring
+    performance'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cleaning robots for household use. Dry cleaning: Methods of measuring
+    performance'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cleaning-robots-for-household-use-dry-cleaning-methods-of-measuring-performance
+docidentifier:
+- content: BS EN IEC 62929:2014
+  type: BSI
+  primary: true
+docnumber: '62929'
+date:
+- type: published
+  from: '2014-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.080'
+    text: Cleaning appliances
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS EN 62929

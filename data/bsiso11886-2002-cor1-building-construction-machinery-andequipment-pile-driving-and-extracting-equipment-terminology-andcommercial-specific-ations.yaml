@@ -1,0 +1,62 @@
+---
+id: ISO118862002COR12006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'BSISO11886 : 2002 /COR1 Building construction machinery andequipment.
+    Pile driving and extracting equipment. Terminology andcommercial specific ations'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BSISO11886 : 2002 /COR1 Building construction machinery andequipment.
+    Pile driving and extracting equipment. Terminology andcommercial specific ations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bsiso11886-2002-cor1-building-construction-machinery-andequipment-pile-driving-and-extracting-equipment-terminology-andcommercial-specific-ations
+docidentifier:
+- content: ISO 11886:2002/COR 1:2006
+  type: BSI
+  primary: true
+docnumber: '11886'
+date:
+- type: published
+  from: '2006-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.91
+    text: Construction materials and building (Vocabularies)
+  - code: '91.220'
+    text: Construction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: 2002/COR 1
+      content: ISO 11886

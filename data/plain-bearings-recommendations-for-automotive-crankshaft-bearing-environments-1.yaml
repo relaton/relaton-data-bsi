@@ -1,0 +1,58 @@
+---
+id: ISOTR275072010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plain bearings. Recommendations for automotive crankshaft bearing environments
+  type: title-main
+- language: en
+  script: Latn
+  content: Plain bearings. Recommendations for automotive crankshaft bearing environments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plain-bearings-recommendations-for-automotive-crankshaft-bearing-environments-1
+docidentifier:
+- content: ISO/TR 27507:2010
+  type: BSI
+  primary: true
+docnumber: '27507'
+date:
+- type: published
+  from: '2010-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO/TR 27507

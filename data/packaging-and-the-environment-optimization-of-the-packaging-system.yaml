@@ -1,0 +1,60 @@
+---
+id: ISO186022013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging and the environment. Optimization of the packaging system
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging and the environment. Optimization of the packaging system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-and-the-environment-optimization-of-the-packaging-system
+docidentifier:
+- content: ISO 18602:2013
+  type: BSI
+  primary: true
+docnumber: '18602'
+date:
+- type: published
+  from: '2013-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.01
+    text: Environment and environmental protection in general
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 18602

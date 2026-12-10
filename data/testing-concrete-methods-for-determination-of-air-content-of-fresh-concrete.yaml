@@ -1,0 +1,78 @@
+---
+id: BS18811061983
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Testing concrete
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods for determination of air content of fresh concrete
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing concrete - Methods for determination of air content of fresh concrete
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/testing-concrete-methods-for-determination-of-air-content-of-fresh-concrete
+docidentifier:
+- content: BS 1881-106:1983
+  type: BSI
+  primary: true
+docnumber: '1881'
+date:
+- type: published
+  from: '1983-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      origyr: '1983'
+      content: BS 1881-106

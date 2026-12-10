@@ -1,0 +1,69 @@
+---
+id: ISO850222005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8502-2 : 2005 Preparation of steel substrates before application of
+    paints and related products'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests for the assessment of surface cleanliness
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Laboratory determination of chloride on cleaned surfaces'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO8502-2 : 2005 Preparation of steel substrates before application of
+    paints and related products - Tests for the assessment of surface cleanliness
+    - Part 2: Laboratory determination of chloride on cleaned surfaces'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8502-2-2005-preparation-of-steel-substrates-before-application-of-paints-and-related-products-tests-for-the-assessment-of-surface-cleanliness-part-2-laboratory-determination-of-chloride-on-cleaned-surfaces
+docidentifier:
+- content: ISO 8502-2:2005
+  type: BSI
+  primary: true
+docnumber: '8502'
+date:
+- type: published
+  from: '2005-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.10
+    text: Surface preparation
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 8502-2

@@ -1,0 +1,82 @@
+---
+id: 2530433568DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 60909-0 Short-circuit currents in three-phase a.c. systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 0: Calculation of currents'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS EN IEC 60909-0 Short-circuit currents in three-phase a.c. systems -
+    Part 0: Calculation of currents'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-60909-0-short-circuit-currents-in-three-phase-a-c-systems-part-0-calculation-of-currents
+docidentifier:
+- content: 25/30433568 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - project_number:
+      content: 25/30433568 DC

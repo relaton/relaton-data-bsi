@@ -1,0 +1,62 @@
+---
+id: SAEAS8504943B2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connector Accessories, Electrical, Strain Relief, Nonenvironmental, Self-Locking
+    And Non-Self-Locking, 45°, Category 4B (For Mil-Dtl-5015 Crimp, Mil-Dtl-26482
+    Series 2, As81703 Series 3, And Mil-Dtl-83723 Series Iii Connectors)
+  type: title-main
+- language: en
+  script: Latn
+  content: Connector Accessories, Electrical, Strain Relief, Nonenvironmental, Self-Locking
+    And Non-Self-Locking, 45°, Category 4B (For Mil-Dtl-5015 Crimp, Mil-Dtl-26482
+    Series 2, As81703 Series 3, And Mil-Dtl-83723 Series Iii Connectors)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connector-accessories-electrical-strain-relief-nonenvironmental-self-locking-and-non-self-locking-45-category-4b-for-mil-dtl-5015-crimp-mil-dtl-26482-series-2-as81703-series-3-and-mil-dtl-83723-series-iii-connectors
+docidentifier:
+- content: SAE AS 85049/43B:2019
+  type: BSI
+  primary: true
+docnumber: '85049'
+date:
+- type: published
+  from: '2009-07-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 85049/43B

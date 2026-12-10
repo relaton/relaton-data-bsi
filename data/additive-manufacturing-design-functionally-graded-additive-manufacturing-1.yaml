@@ -1,0 +1,58 @@
+---
+id: ISOASTMTR529122020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing. Design. Functionally graded additive manufacturing
+  type: title-main
+- language: en
+  script: Latn
+  content: Additive manufacturing. Design. Functionally graded additive manufacturing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/additive-manufacturing-design-functionally-graded-additive-manufacturing-1
+docidentifier:
+- content: ISO/ASTM TR 52912:2020
+  type: BSI
+  primary: true
+docnumber: '52912'
+date:
+- type: published
+  from: '2020-09-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO/ASTM TR 52912

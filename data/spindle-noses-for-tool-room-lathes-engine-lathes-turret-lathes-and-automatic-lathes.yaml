@@ -1,0 +1,59 @@
+---
+id: ASMEB591967
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Spindle Noses for Tool Room Lathes, Engine Lathes, Turret Lathes and Automatic
+    Lathes
+  type: title-main
+- language: en
+  script: Latn
+  content: Spindle Noses for Tool Room Lathes, Engine Lathes, Turret Lathes and Automatic
+    Lathes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/spindle-noses-for-tool-room-lathes-engine-lathes-turret-lathes-and-automatic-lathes
+docidentifier:
+- content: ASME B5.9-1967
+  type: BSI
+  primary: true
+docnumber: '5'
+date:
+- type: published
+  from: '1967-04-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1967'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B5.9-1967

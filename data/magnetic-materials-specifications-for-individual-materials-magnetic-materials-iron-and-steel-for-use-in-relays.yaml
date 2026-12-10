@@ -1,0 +1,64 @@
+---
+id: IEC604048102009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnetic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications for individual materials. Magnetic materials (iron and steel)
+    for use in relays
+  type: title-main
+- language: en
+  script: Latn
+  content: Magnetic materials - Specifications for individual materials. Magnetic
+    materials (iron and steel) for use in relays
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/magnetic-materials-specifications-for-individual-materials-magnetic-materials-iron-and-steel-for-use-in-relays
+docidentifier:
+- content: IEC 60404-8-10:2009
+  type: BSI
+  primary: true
+docnumber: '60404'
+date:
+- type: published
+  from: '2009-05-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.030'
+    text: Magnetic materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: IEC 60404-8-10

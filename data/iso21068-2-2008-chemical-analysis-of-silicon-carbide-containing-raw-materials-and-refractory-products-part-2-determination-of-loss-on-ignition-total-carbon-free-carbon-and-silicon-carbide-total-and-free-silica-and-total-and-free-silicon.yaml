@@ -1,0 +1,67 @@
+---
+id: ISO2106822008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO21068-2 : 2008 Chemical analysis of silicon-carbide containing raw
+    materials and refractory products'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 2. Determination of loss on ignition, total carbon, free carbon and
+    silicon carbide, total and free silica and total and free silicon
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO21068-2 : 2008 Chemical analysis of silicon-carbide containing raw
+    materials and refractory products - Part 2. Determination of loss on ignition,
+    total carbon, free carbon and silicon carbide, total and free silica and total
+    and free silicon'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso21068-2-2008-chemical-analysis-of-silicon-carbide-containing-raw-materials-and-refractory-products-part-2-determination-of-loss-on-ignition-total-carbon-free-carbon-and-silicon-carbide-total-and-free-silica-and-total-and-free-silicon
+docidentifier:
+- content: ISO 21068-2:2008
+  type: BSI
+  primary: true
+docnumber: '21068'
+date:
+- type: published
+  from: '2008-07-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '81.080'
+    text: Refractories
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 21068-2

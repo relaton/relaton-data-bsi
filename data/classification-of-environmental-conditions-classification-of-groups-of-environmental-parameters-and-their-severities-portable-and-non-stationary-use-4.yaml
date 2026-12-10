@@ -1,0 +1,80 @@
+---
+id: BSENIEC60721372026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Classification of environmental conditions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Classification of groups of environmental parameters and their severities.
+    Portable and non-stationary use
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification of environmental conditions - Classification of groups of
+    environmental parameters and their severities. Portable and non-stationary use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/classification-of-environmental-conditions-classification-of-groups-of-environmental-parameters-and-their-severities-portable-and-non-stationary-use-4
+docidentifier:
+- content: BS EN IEC 60721-3-7:2026
+  type: BSI
+  primary: true
+docnumber: '60721'
+date:
+- type: published
+  from: '2026-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: BS EN IEC 60721-3-7

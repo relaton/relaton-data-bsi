@@ -1,0 +1,74 @@
+---
+id: BSENISO88492021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Small craft. Electrically operated bilge pumps
+  type: title-main
+- language: en
+  script: Latn
+  content: Small craft. Electrically operated bilge pumps
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/small-craft-electrically-operated-bilge-pumps-1
+docidentifier:
+- content: BS EN ISO 8849:2021
+  type: BSI
+  primary: true
+docnumber: '8849'
+date:
+- type: published
+  from: '2021-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS EN ISO 8849

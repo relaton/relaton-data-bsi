@@ -1,0 +1,65 @@
+---
+id: ISO2226612022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical vibration. Torsional vibration of rotating machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation of steam and gas turbine generator sets due to electrical excitation
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration. Torsional vibration of rotating machinery - Evaluation
+    of steam and gas turbine generator sets due to electrical excitation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-vibration-torsional-vibration-of-rotating-machinery-evaluation-of-steam-and-gas-turbine-generator-sets-due-to-electrical-excitation-2
+docidentifier:
+- content: ISO 22266-1:2022
+  type: BSI
+  primary: true
+docnumber: '22266'
+date:
+- type: published
+  from: '2022-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  - code: 29.160.40
+    text: Generating sets
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 22266-1

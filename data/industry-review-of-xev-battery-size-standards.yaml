@@ -1,0 +1,60 @@
+---
+id: SAEJ3124_2018062018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industry Review Of Xev Battery Size Standards
+  type: title-main
+- language: en
+  script: Latn
+  content: Industry Review Of Xev Battery Size Standards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industry-review-of-xev-battery-size-standards
+docidentifier:
+- content: SAE J3124_201806:2018
+  type: BSI
+  primary: true
+docnumber: '3124'
+date:
+- type: published
+  from: '2018-06-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.10
+    text: Primary cells and batteries
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE J3124_201806

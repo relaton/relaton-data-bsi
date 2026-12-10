@@ -1,0 +1,59 @@
+---
+id: ASTMD733814
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Assessment Of Fungal Growth in Buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Assessment Of Fungal Growth in Buildings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-assessment-of-fungal-growth-in-buildings
+docidentifier:
+- content: ASTM D7338 - 14
+  type: BSI
+  primary: true
+docnumber: '7338'
+date:
+- type: published
+  from: '2014-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.99
+    text: Other standards related to microbiology
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM D7338 - 14

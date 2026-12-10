@@ -1,0 +1,63 @@
+---
+id: ISO566712020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Sampling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidance on the design of sampling programmes and sampling techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Sampling - Guidance on the design of sampling programmes
+    and sampling techniques
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-sampling-guidance-on-the-design-of-sampling-programmes-and-sampling-techniques-1
+docidentifier:
+- content: ISO 5667-1:2020
+  type: BSI
+  primary: true
+docnumber: '5667'
+date:
+- type: published
+  from: '2020-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.45
+    text: Examination of water in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 5667-1

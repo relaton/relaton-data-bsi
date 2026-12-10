@@ -1,0 +1,65 @@
+---
+id: ISOTR232471002025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automation systems and integration. Digital twin framework for manufacturing
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 100: Use case on management of semiconductor ingot growth process"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automation systems and integration. Digital twin framework for manufacturing
+    — - Part 100: Use case on management of semiconductor ingot growth process'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automation-systems-and-integration-digital-twin-framework-for-manufacturing-part-100-use-case-on-management-of-semiconductor-ingot-growth-process
+docidentifier:
+- content: ISO/TR 23247-100:2025
+  type: BSI
+  primary: true
+docnumber: '23247'
+date:
+- type: published
+  from: '2025-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO/TR 23247-100

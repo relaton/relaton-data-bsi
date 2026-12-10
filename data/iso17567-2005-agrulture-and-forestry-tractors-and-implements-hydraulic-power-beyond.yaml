@@ -1,0 +1,63 @@
+---
+id: ISO175672005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO17567 : 2005 Agrulture and forestry tractors and implements'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hydraulic power beyond
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO17567 : 2005 Agrulture and forestry tractors and implements - Hydraulic
+    power beyond'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso17567-2005-agrulture-and-forestry-tractors-and-implements-hydraulic-power-beyond
+docidentifier:
+- content: ISO 17567:2005
+  type: BSI
+  primary: true
+docnumber: '17567'
+date:
+- type: published
+  from: '2005-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 17567

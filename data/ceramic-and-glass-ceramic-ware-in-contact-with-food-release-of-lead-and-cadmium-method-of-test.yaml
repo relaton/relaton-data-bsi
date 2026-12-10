@@ -1,0 +1,70 @@
+---
+id: ISO648611999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ceramic and glass-ceramic ware in contact with food. Release of lead and
+    cadmium
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method of test
+  type: title-main
+- language: en
+  script: Latn
+  content: Ceramic and glass-ceramic ware in contact with food. Release of lead and
+    cadmium - Method of test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ceramic-and-glass-ceramic-ware-in-contact-with-food-release-of-lead-and-cadmium-method-of-test
+docidentifier:
+- content: ISO 6486-1:1999
+  type: BSI
+  primary: true
+docnumber: '6486'
+date:
+- type: published
+  from: '1999-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.250'
+    text: Materials and articles in contact with foodstuffs
+  - code: 81.040.30
+    text: Glass products
+  - code: 81.060.20
+    text: Ceramic products
+  - code: 97.040.60
+    text: Cookware, cutlery and flatware
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 6486-1

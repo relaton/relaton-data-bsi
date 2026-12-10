@@ -1,0 +1,67 @@
+---
+id: ISOIECTR1454322000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC TR 14543-2 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Home Electronic System (HES) architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: Device modularity
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/IEC TR 14543-2 Information technology - Home Electronic System (HES)
+    architecture - Device modularity
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-tr-14543-2-information-technology-home-electronic-system-hes-architecture-device-modularity
+docidentifier:
+- content: ISO/IEC TR 14543-2:2000
+  type: BSI
+  primary: true
+docnumber: '14543'
+date:
+- type: published
+  from: '2000-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO/IEC TR 14543-2

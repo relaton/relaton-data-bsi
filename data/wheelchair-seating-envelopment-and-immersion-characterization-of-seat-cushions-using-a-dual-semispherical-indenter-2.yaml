@@ -1,0 +1,64 @@
+---
+id: ISO16840122021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wheelchair seating
+  type: title-intro
+- language: en
+  script: Latn
+  content: Envelopment and immersion characterization of seat cushions using a dual
+    semispherical indenter
+  type: title-main
+- language: en
+  script: Latn
+  content: Wheelchair seating - Envelopment and immersion characterization of seat
+    cushions using a dual semispherical indenter
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wheelchair-seating-envelopment-and-immersion-characterization-of-seat-cushions-using-a-dual-semispherical-indenter-2
+docidentifier:
+- content: ISO 16840-12:2021
+  type: BSI
+  primary: true
+docnumber: '16840'
+date:
+- type: published
+  from: '2021-11-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.180.10
+    text: Aids and adaptation for moving
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 16840-12

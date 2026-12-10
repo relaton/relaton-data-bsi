@@ -1,0 +1,74 @@
+---
+id: BSISO36692017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vacuum technology. Bakeable flanges. Dimensions of knife-edge flanges
+  type: title-main
+- language: en
+  script: Latn
+  content: Vacuum technology. Bakeable flanges. Dimensions of knife-edge flanges
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/vacuum-technology-bakeable-flanges-dimensions-of-knife-edge-flanges
+docidentifier:
+- content: BS ISO 3669:2017
+  type: BSI
+  primary: true
+docnumber: '3669'
+date:
+- type: published
+  from: '2017-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.160'
+    text: Vacuum technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS ISO 3669

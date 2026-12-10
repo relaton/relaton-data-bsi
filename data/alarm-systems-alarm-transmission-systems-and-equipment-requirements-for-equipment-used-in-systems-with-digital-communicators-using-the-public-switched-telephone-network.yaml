@@ -1,0 +1,83 @@
+---
+id: BSEN50136231998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems. Alarm transmission systems and equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for equipment used in systems with digital communicators using
+    the public switched telephone network
+  type: title-main
+- language: en
+  script: Latn
+  content: Alarm systems. Alarm transmission systems and equipment - Requirements
+    for equipment used in systems with digital communicators using the public switched
+    telephone network
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alarm-systems-alarm-transmission-systems-and-equipment-requirements-for-equipment-used-in-systems-with-digital-communicators-using-the-public-switched-telephone-network
+docidentifier:
+- content: BS EN 50136-2-3:1998
+  type: BSI
+  primary: true
+docnumber: '50136'
+date:
+- type: published
+  from: '1998-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: 33.040.35
+    text: Telephone networks
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS EN 50136-2-3

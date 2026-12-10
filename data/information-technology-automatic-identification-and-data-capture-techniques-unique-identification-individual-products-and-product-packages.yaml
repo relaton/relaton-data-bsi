@@ -1,0 +1,80 @@
+---
+id: BSISOIEC1545942014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Automatic identification and data capture techniques.
+    Unique identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Individual products and product packages
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Automatic identification and data capture techniques.
+    Unique identification - Individual products and product packages
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-automatic-identification-and-data-capture-techniques-unique-identification-individual-products-and-product-packages
+docidentifier:
+- content: BS ISO/IEC 15459-4:2014
+  type: BSI
+  primary: true
+docnumber: '15459'
+date:
+- type: published
+  from: '2018-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS ISO/IEC 15459-4

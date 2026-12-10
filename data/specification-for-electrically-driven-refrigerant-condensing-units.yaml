@@ -1,0 +1,74 @@
+---
+id: BS16081990
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for electrically driven refrigerant condensing units
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for electrically driven refrigerant condensing units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-electrically-driven-refrigerant-condensing-units
+docidentifier:
+- content: BS 1608:1990
+  type: BSI
+  primary: true
+docnumber: '1608'
+date:
+- type: published
+  from: '1990-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.200'
+    text: Refrigerating technology
+  structuredidentifier:
+  - project_number:
+      origyr: '1990'
+      content: BS 1608

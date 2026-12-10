@@ -1,0 +1,76 @@
+---
+id: BSEN43242002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Aluminium alloy AL-W42201. Filler metal for welding.
+    Rod
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Aluminium alloy AL-W42201. Filler metal for welding.
+    Rod
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-aluminium-alloy-al-w42201-filler-metal-for-welding-rod
+docidentifier:
+- content: BS EN 4324:2002
+  type: BSI
+  primary: true
+docnumber: '4324'
+date:
+- type: published
+  from: '2002-01-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 4324

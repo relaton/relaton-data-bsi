@@ -1,0 +1,62 @@
+---
+id: ISO206432005AMD12012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical vibration. Hand-held and hand-guided machinery. Principles for
+    evaluation of vibration emission
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical vibration. Hand-held and hand-guided machinery. Principles for
+    evaluation of vibration emission
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-vibration-hand-held-and-hand-guided-machinery-principles-for-evaluation-of-vibration-emission-2
+docidentifier:
+- content: ISO 20643:2005/AMD 1:2012
+  type: BSI
+  primary: true
+docnumber: '20643'
+date:
+- type: published
+  from: '2012-07-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.160'
+    text: Vibration and shock with respect to human beings
+  - code: 25.140.01
+    text: Hand-held tools in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2005/AMD 1
+      content: ISO 20643

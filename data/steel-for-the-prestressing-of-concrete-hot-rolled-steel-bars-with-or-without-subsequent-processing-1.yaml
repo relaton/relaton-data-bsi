@@ -1,0 +1,65 @@
+---
+id: ISO693452024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel for the prestressing of concrete
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hot-rolled steel bars with or without subsequent processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel for the prestressing of concrete - Hot-rolled steel bars with or
+    without subsequent processing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-for-the-prestressing-of-concrete-hot-rolled-steel-bars-with-or-without-subsequent-processing-1
+docidentifier:
+- content: ISO 6934-5:2024
+  type: BSI
+  primary: true
+docnumber: '6934'
+date:
+- type: published
+  from: '2024-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.15
+    text: Steels for reinforcement of concrete
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 6934-5

@@ -1,0 +1,60 @@
+---
+id: SAEAS8165962B2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors, Electrical, Rectangular, Receptacle, Crimp Contacts, Dual Insert,
+    Type Iii, Class 1 (?65 °C To +125 °C), Series 2, Shell Designator A
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors, Electrical, Rectangular, Receptacle, Crimp Contacts, Dual Insert,
+    Type Iii, Class 1 (?65 °C To +125 °C), Series 2, Shell Designator A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connectors-electrical-rectangular-receptacle-crimp-contacts-dual-insert-type-iii-class-1-65-c-to-125-c-series-2-shell-designator-a
+docidentifier:
+- content: SAE AS 81659/62B:2022
+  type: BSI
+  primary: true
+docnumber: '81659'
+date:
+- type: published
+  from: '2017-06-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 81659/62B

@@ -1,0 +1,64 @@
+---
+id: CWA1665532012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: InLOC
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application Profile of Europass Curriculum Vitae and Language Passport
+    for Integrating Learning Outcomes and Competences
+  type: title-main
+- language: en
+  script: Latn
+  content: InLOC - Application Profile of Europass Curriculum Vitae and Language Passport
+    for Integrating Learning Outcomes and Competences
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/inloc-application-profile-of-europass-curriculum-vitae-and-language-passport-for-integrating-learning-outcomes-and-competences
+docidentifier:
+- content: CWA 16655-3:2012
+  type: BSI
+  primary: true
+docnumber: '16655'
+date:
+- type: published
+  from: '2013-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: CWA 16655-3

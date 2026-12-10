@@ -1,0 +1,58 @@
+---
+id: ASMEB3142006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Buttwelding Ends
+  type: title-main
+- language: en
+  script: Latn
+  content: Buttwelding Ends
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/buttwelding-ends-5
+docidentifier:
+- content: ASME B31.4:2006
+  type: BSI
+  primary: true
+docnumber: '31'
+date:
+- type: published
+  from: '2006-10-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ASME B31.4

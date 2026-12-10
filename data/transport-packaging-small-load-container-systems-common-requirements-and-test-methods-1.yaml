@@ -1,0 +1,63 @@
+---
+id: ISO1970912016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transport packaging. Small load container systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Common requirements and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Transport packaging. Small load container systems - Common requirements
+    and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/transport-packaging-small-load-container-systems-common-requirements-and-test-methods-1
+docidentifier:
+- content: ISO 19709-1:2016
+  type: BSI
+  primary: true
+docnumber: '19709'
+date:
+- type: published
+  from: '2016-11-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 19709-1

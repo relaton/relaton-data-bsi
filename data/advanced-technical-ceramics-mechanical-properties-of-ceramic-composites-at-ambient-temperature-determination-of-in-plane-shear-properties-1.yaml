@@ -1,0 +1,76 @@
+---
+id: DDENV122891996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Advanced technical ceramics. Mechanical properties of ceramic composites
+    at ambient temperature. Determination of in-plane shear properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Advanced technical ceramics. Mechanical properties of ceramic composites
+    at ambient temperature. Determination of in-plane shear properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/advanced-technical-ceramics-mechanical-properties-of-ceramic-composites-at-ambient-temperature-determination-of-in-plane-shear-properties-1
+docidentifier:
+- content: DD ENV 12289:1996
+  type: BSI
+  primary: true
+docnumber: '12289'
+date:
+- type: published
+  from: '1996-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: DD ENV 12289

@@ -1,0 +1,59 @@
+---
+id: ASTMC192021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Cleaning of Vitrified Clay Sanitary Sewer Pipelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Cleaning of Vitrified Clay Sanitary Sewer Pipelines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-cleaning-of-vitrified-clay-sanitary-sewer-pipelines
+docidentifier:
+- content: ASTM C1920 - 21
+  type: BSI
+  primary: true
+docnumber: '1920'
+date:
+- type: published
+  from: '2021-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.05
+    text: Pipelines and its parts for external sewage systems
+  - code: 91.140.80
+    text: Drainage systems
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1920 - 21

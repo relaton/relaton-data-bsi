@@ -1,0 +1,58 @@
+---
+id: SAEAS5160B2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting, Bolt, Flared
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting, Bolt, Flared
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-bolt-flared
+docidentifier:
+- content: SAE AS 5160B:2020
+  type: BSI
+  primary: true
+docnumber: '5160'
+date:
+- type: published
+  from: '2020-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 5160B

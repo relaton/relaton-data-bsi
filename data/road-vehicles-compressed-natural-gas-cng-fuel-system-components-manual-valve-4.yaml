@@ -1,0 +1,63 @@
+---
+id: ISO1550042012Amd12016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Compressed natural gas (CNG) fuel system components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Manual valve
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Compressed natural gas (CNG) fuel system components - Manual
+    valve
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-compressed-natural-gas-cng-fuel-system-components-manual-valve-4
+docidentifier:
+- content: ISO 15500-4:2012/Amd 1:2016
+  type: BSI
+  primary: true
+docnumber: '15500'
+date:
+- type: published
+  from: '2016-03-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: 2012/Amd 1
+      content: ISO 15500-4

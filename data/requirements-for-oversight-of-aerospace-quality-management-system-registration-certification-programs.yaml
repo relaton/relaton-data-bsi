@@ -1,0 +1,62 @@
+---
+id: SAEAS91042A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements For Oversight Of Aerospace Quality Management System Registration/Certification
+    Programs
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements For Oversight Of Aerospace Quality Management System Registration/Certification
+    Programs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/requirements-for-oversight-of-aerospace-quality-management-system-registration-certification-programs
+docidentifier:
+- content: SAE AS 9104/2A:2014
+  type: BSI
+  primary: true
+docnumber: '9104'
+date:
+- type: published
+  from: '2014-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 9104/2A

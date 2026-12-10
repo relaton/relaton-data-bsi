@@ -1,0 +1,63 @@
+---
+id: ISO1923242013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing. Image quality of radiographs
+  type: title-intro
+- language: en
+  script: Latn
+  content: Experimental evaluation of image quality values and image quality tables
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-destructive testing. Image quality of radiographs - Experimental evaluation
+    of image quality values and image quality tables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/non-destructive-testing-image-quality-of-radiographs-experimental-evaluation-of-image-quality-values-and-image-quality-tables-2
+docidentifier:
+- content: ISO 19232-4:2013
+  type: BSI
+  primary: true
+docnumber: '19232'
+date:
+- type: published
+  from: '2013-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 19232-4

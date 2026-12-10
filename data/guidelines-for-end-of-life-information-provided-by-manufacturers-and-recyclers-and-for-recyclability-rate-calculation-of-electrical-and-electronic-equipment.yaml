@@ -1,0 +1,62 @@
+---
+id: IECTR626352012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for end-of-life information provided by manufacturers and recyclers
+    and for recyclability rate calculation of electrical and electronic equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for end-of-life information provided by manufacturers and recyclers
+    and for recyclability rate calculation of electrical and electronic equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-for-end-of-life-information-provided-by-manufacturers-and-recyclers-and-for-recyclability-rate-calculation-of-electrical-and-electronic-equipment
+docidentifier:
+- content: IEC TR 62635:2012
+  type: BSI
+  primary: true
+docnumber: '62635'
+date:
+- type: published
+  from: '2012-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.30
+    text: Environmental impact assessment
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: IEC TR 62635

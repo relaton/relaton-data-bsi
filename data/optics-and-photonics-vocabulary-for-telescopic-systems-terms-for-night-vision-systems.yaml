@@ -1,0 +1,81 @@
+---
+id: BSISO1413252008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optics and photonics. Vocabulary for telescopic systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terms for night vision systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Optics and photonics. Vocabulary for telescopic systems - Terms for night
+    vision systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optics-and-photonics-vocabulary-for-telescopic-systems-terms-for-night-vision-systems
+docidentifier:
+- content: BS ISO 14132-5:2008
+  type: BSI
+  primary: true
+docnumber: '14132'
+date:
+- type: published
+  from: '2008-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.37
+    text: Image technology (Vocabularies)
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: BS ISO 14132-5

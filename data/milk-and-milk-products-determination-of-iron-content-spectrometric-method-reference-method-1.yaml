@@ -1,0 +1,60 @@
+---
+id: ISO67322010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Milk and milk products. Determination of iron content. Spectrometric method
+    (Reference method)
+  type: title-main
+- language: en
+  script: Latn
+  content: Milk and milk products. Determination of iron content. Spectrometric method
+    (Reference method)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/milk-and-milk-products-determination-of-iron-content-spectrometric-method-reference-method-1
+docidentifier:
+- content: ISO 6732:2010
+  type: BSI
+  primary: true
+docnumber: '6732'
+date:
+- type: published
+  from: '2010-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.01
+    text: Milk and milk products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 6732

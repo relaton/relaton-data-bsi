@@ -1,0 +1,58 @@
+---
+id: SAEARP56722023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft Precipitation Static Certification
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft Precipitation Static Certification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-precipitation-static-certification
+docidentifier:
+- content: SAE ARP 5672:2023
+  type: BSI
+  primary: true
+docnumber: '5672'
+date:
+- type: published
+  from: '2023-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE ARP 5672

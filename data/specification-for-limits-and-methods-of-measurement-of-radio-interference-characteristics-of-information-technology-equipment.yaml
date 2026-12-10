@@ -1,0 +1,78 @@
+---
+id: BS65271988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for limits and methods of measurement of radio interference
+    characteristics of information technology equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for limits and methods of measurement of radio interference
+    characteristics of information technology equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-limits-and-methods-of-measurement-of-radio-interference-characteristics-of-information-technology-equipment
+docidentifier:
+- content: BS 6527:1988
+  type: BSI
+  primary: true
+docnumber: '6527'
+date:
+- type: published
+  from: '1988-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: BS 6527

@@ -1,0 +1,55 @@
+---
+id: APIRP6522020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Linings of Aboveground Petroleum Storage Tank Bottoms
+  type: title-main
+- language: en
+  script: Latn
+  content: Linings of Aboveground Petroleum Storage Tank Bottoms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/linings-of-aboveground-petroleum-storage-tank-bottoms-1
+docidentifier:
+- content: API RP 652:2020
+  type: BSI
+  primary: true
+docnumber: '652'
+date:
+- type: published
+  from: '2020-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: API RP 652

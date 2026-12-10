@@ -1,0 +1,58 @@
+---
+id: CWA170562016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safepost. Postal supply chain security. Standardization needs
+  type: title-main
+- language: en
+  script: Latn
+  content: Safepost. Postal supply chain security. Standardization needs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safepost-postal-supply-chain-security-standardization-needs
+docidentifier:
+- content: CWA 17056:2016
+  type: BSI
+  primary: true
+docnumber: '17056'
+date:
+- type: published
+  from: '2016-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: CWA 17056

@@ -1,0 +1,62 @@
+---
+id: ISO242982025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Public transport. Light emitting diode (LED)
+    destination board system for public transport buses
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Public transport. Light emitting diode (LED)
+    destination board system for public transport buses
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-public-transport-light-emitting-diode-led-destination-board-system-for-public-transport-buses
+docidentifier:
+- content: ISO 24298:2025
+  type: BSI
+  primary: true
+docnumber: '24298'
+date:
+- type: published
+  from: '2025-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.120'
+    text: Electronic display devices
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 24298

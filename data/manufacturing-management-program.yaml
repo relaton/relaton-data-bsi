@@ -1,0 +1,62 @@
+---
+id: SAEAS6500A2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manufacturing Management Program
+  type: title-main
+- language: en
+  script: Latn
+  content: Manufacturing Management Program
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/manufacturing-management-program
+docidentifier:
+- content: SAE AS 6500A:2021
+  type: BSI
+  primary: true
+docnumber: '6500'
+date:
+- type: published
+  from: '2021-07-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.10
+    text: Purchasing. Procurement. Logistics
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  - code: 49.025.01
+    text: Materials for aerospace construction in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 6500A

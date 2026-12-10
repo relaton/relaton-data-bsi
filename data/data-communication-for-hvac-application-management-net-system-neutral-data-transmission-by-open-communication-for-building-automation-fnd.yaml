@@ -1,0 +1,82 @@
+---
+id: DDENV180521996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data communication for HVAC Application Management Net
+  type: title-intro
+- language: en
+  script: Latn
+  content: System neutral data transmission by open communication for building automation
+    (FND)
+  type: title-main
+- language: en
+  script: Latn
+  content: Data communication for HVAC Application Management Net - System neutral
+    data transmission by open communication for building automation (FND)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/data-communication-for-hvac-application-management-net-system-neutral-data-transmission-by-open-communication-for-building-automation-fnd
+docidentifier:
+- content: DD ENV 1805-2:1996
+  type: BSI
+  primary: true
+docnumber: '1805'
+date:
+- type: published
+  from: '1996-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: DD ENV 1805-2

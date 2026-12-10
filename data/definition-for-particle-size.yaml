@@ -1,0 +1,58 @@
+---
+id: SAEJ391_2011062011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Definition For Particle Size
+  type: title-main
+- language: en
+  script: Latn
+  content: Definition For Particle Size
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/definition-for-particle-size
+docidentifier:
+- content: SAE J391_201106:2011
+  type: BSI
+  primary: true
+docnumber: '391'
+date:
+- type: published
+  from: '2011-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J391_201106

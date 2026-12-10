@@ -1,0 +1,55 @@
+---
+id: SAEJ25342_2020122020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optional Pass-Thru Features
+  type: title-main
+- language: en
+  script: Latn
+  content: Optional Pass-Thru Features
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optional-pass-thru-features
+docidentifier:
+- content: SAE J2534-2_202012:2020
+  type: BSI
+  primary: true
+docnumber: '2534'
+date:
+- type: published
+  from: '2020-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J2534-2_202012

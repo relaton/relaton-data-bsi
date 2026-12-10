@@ -1,0 +1,64 @@
+---
+id: ISO842612025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic fluid power. Determination of derived displacement of positive
+    displacement pumps and motors
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: Two-step Toet method"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Hydraulic fluid power. Determination of derived displacement of positive
+    displacement pumps and motors — - Part 1: Two-step Toet method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-fluid-power-determination-of-derived-displacement-of-positive-displacement-pumps-and-motors-part-1-two-step-toet-method
+docidentifier:
+- content: ISO 8426-1:2025
+  type: BSI
+  primary: true
+docnumber: '8426'
+date:
+- type: published
+  from: '2025-08-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.10
+    text: Pumps and motors
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 8426-1

@@ -1,0 +1,57 @@
+---
+id: ASMEB562M2016R2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hollow Taper Tooling with Flange-Face Contact
+  type: title-main
+- language: en
+  script: Latn
+  content: Hollow Taper Tooling with Flange-Face Contact
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hollow-taper-tooling-with-flange-face-contact
+docidentifier:
+- content: ASME B5.62M-2016 (R2022)
+  type: BSI
+  primary: true
+docnumber: '5'
+date:
+- type: published
+  from: '2016-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B5.62M-2016 (R2022)

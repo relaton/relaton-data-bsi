@@ -1,0 +1,63 @@
+---
+id: ISOIEC7816122005Cor12014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification cards. Integrated circuit cards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cards with contacts. USB electrical interface and operating procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification cards. Integrated circuit cards - Cards with contacts. USB
+    electrical interface and operating procedures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/identification-cards-integrated-circuit-cards-cards-with-contacts-usb-electrical-interface-and-operating-procedures-1
+docidentifier:
+- content: ISO/IEC 7816-12:2005/Cor 1:2014
+  type: BSI
+  primary: true
+docnumber: '7816'
+date:
+- type: published
+  from: '2014-03-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: 2005/Cor 1
+      content: ISO/IEC 7816-12

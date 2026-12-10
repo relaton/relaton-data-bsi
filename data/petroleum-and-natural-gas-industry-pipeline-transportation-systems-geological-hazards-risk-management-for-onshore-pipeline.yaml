@@ -1,0 +1,76 @@
+---
+id: BSENISO200742019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industry. Pipeline transportation systems. Geological
+    hazards risk management for onshore pipeline
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and natural gas industry. Pipeline transportation systems. Geological
+    hazards risk management for onshore pipeline
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-and-natural-gas-industry-pipeline-transportation-systems-geological-hazards-risk-management-for-onshore-pipeline
+docidentifier:
+- content: BS EN ISO 20074:2019
+  type: BSI
+  primary: true
+docnumber: '20074'
+date:
+- type: published
+  from: '2019-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.020'
+    text: Extraction and processing of petroleum and natural gas
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: BS EN ISO 20074

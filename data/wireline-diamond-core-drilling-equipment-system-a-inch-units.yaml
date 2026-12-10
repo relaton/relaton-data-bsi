@@ -1,0 +1,62 @@
+---
+id: ISO1009721999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wireline diamond core drilling equipment. System A
+  type: title-intro
+- language: en
+  script: Latn
+  content: Inch units
+  type: title-main
+- language: en
+  script: Latn
+  content: Wireline diamond core drilling equipment. System A - Inch units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/wireline-diamond-core-drilling-equipment-system-a-inch-units
+docidentifier:
+- content: ISO 10097-2:1999
+  type: BSI
+  primary: true
+docnumber: '10097'
+date:
+- type: published
+  from: '1999-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 73.100.30
+    text: Equipment for drilling and mine excavation
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 10097-2

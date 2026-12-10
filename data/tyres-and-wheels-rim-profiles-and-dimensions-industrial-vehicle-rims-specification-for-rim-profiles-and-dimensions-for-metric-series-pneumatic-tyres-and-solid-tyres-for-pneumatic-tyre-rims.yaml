@@ -1,0 +1,81 @@
+---
+id: BSAU504521996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tyres and wheels. Rim profiles and dimensions. Industrial vehicle rims
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for rim profiles and dimensions for metric series pneumatic
+    tyres and solid tyres for pneumatic tyre rims
+  type: title-main
+- language: en
+  script: Latn
+  content: Tyres and wheels. Rim profiles and dimensions. Industrial vehicle rims
+    - Specification for rim profiles and dimensions for metric series pneumatic tyres
+    and solid tyres for pneumatic tyre rims
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tyres-and-wheels-rim-profiles-and-dimensions-industrial-vehicle-rims-specification-for-rim-profiles-and-dimensions-for-metric-series-pneumatic-tyres-and-solid-tyres-for-pneumatic-tyre-rims
+docidentifier:
+- content: BS AU 50-4.5.2:1996
+  type: BSI
+  primary: true
+docnumber: '50'
+date:
+- type: published
+  from: '1996-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: BS AU 50-4.5.2

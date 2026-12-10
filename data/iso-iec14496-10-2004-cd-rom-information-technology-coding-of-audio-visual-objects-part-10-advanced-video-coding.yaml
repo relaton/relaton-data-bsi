@@ -1,0 +1,69 @@
+---
+id: ISOIEC14496102004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC14496-10 : 2004 (CD-ROM) Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coding of audio-visual objects
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Advanced Video Coding'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC14496-10 : 2004 (CD-ROM) Information technology - Coding of audio-visual
+    objects - Part 10: Advanced Video Coding'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec14496-10-2004-cd-rom-information-technology-coding-of-audio-visual-objects-part-10-advanced-video-coding
+docidentifier:
+- content: ISO/IEC 14496-10:2004
+  type: BSI
+  primary: true
+docnumber: '14496'
+date:
+- type: published
+  from: '2004-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/IEC 14496-10

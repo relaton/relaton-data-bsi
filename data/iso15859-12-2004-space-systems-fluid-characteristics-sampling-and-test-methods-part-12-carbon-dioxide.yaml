@@ -1,0 +1,67 @@
+---
+id: ISO15859122004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15859-12 : 2004 Space systems'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fluid characteristics, sampling and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 12 : Carbon dioxide'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15859-12 : 2004 Space systems - Fluid characteristics, sampling and
+    test methods - Part 12 : Carbon dioxide'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15859-12-2004-space-systems-fluid-characteristics-sampling-and-test-methods-part-12-carbon-dioxide
+docidentifier:
+- content: ISO 15859-12:2004
+  type: BSI
+  primary: true
+docnumber: '15859'
+date:
+- type: published
+  from: '2004-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 15859-12

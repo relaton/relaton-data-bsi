@@ -1,0 +1,58 @@
+---
+id: SAEAS3535C2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nut, Self-Locking, Shank, Uns N07001 Silver Plate, Unj Thread
+  type: title-main
+- language: en
+  script: Latn
+  content: Nut, Self-Locking, Shank, Uns N07001 Silver Plate, Unj Thread
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/nut-self-locking-shank-uns-n07001-silver-plate-unj-thread
+docidentifier:
+- content: SAE AS 3535C:2020
+  type: BSI
+  primary: true
+docnumber: '3535'
+date:
+- type: published
+  from: '2020-10-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 3535C

@@ -1,0 +1,61 @@
+---
+id: ASMEB9455M1985
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tool Life Testing with Single
+  type: title-intro
+- language: en
+  script: Latn
+  content: Point Turning Tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Tool Life Testing with Single - Point Turning Tools
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tool-life-testing-with-single-point-turning-tools-1
+docidentifier:
+- content: ASME B94.55M-1985
+  type: BSI
+  primary: true
+docnumber: '94'
+date:
+- type: published
+  from: '1986-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B94.55M-1985

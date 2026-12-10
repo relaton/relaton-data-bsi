@@ -1,0 +1,68 @@
+---
+id: ISO1036062001Cor12007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 10360-6 Geometrical Product Specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Acceptance and reverification tests for coordinate measuring machines (CMM)
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 6: Estimation of errors in computing Gaussian associated features"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 10360-6 Geometrical Product Specifications (GPS) - Acceptance and
+    reverification tests for coordinate measuring machines (CMM) - - Part 6: Estimation
+    of errors in computing Gaussian associated features'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-10360-6-geometrical-product-specifications-gps-acceptance-and-reverification-tests-for-coordinate-measuring-machines-cmm-part-6-estimation-of-errors-in-computing-gaussian-associated-features
+docidentifier:
+- content: ISO 10360-6:2001/Cor 1:2007
+  type: BSI
+  primary: true
+docnumber: '10360'
+date:
+- type: published
+  from: '2007-04-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - project_number:
+      origyr: 2001/Cor 1
+      content: ISO 10360-6

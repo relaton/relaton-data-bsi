@@ -1,0 +1,62 @@
+---
+id: ISO1852622020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eye and face protection. Test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Physical optical properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Eye and face protection. Test methods - Physical optical properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/eye-and-face-protection-test-methods-physical-optical-properties-1
+docidentifier:
+- content: ISO 18526-2:2020
+  type: BSI
+  primary: true
+docnumber: '18526'
+date:
+- type: published
+  from: '2020-02-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.20
+    text: Head protective equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 18526-2

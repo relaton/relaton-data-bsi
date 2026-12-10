@@ -1,0 +1,84 @@
+---
+id: 2430465965DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 23317 Implants for surgery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Simulated body fluid (SBF) preparation procedure and test method to detect
+    apatite formation in SBF for initial screening of bone-contacting implant materials
+  type: title-part
+- language: en
+  script: Latn
+  content: BS ISO 23317 Implants for surgery - Materials - Simulated body fluid (SBF)
+    preparation procedure and test method to detect apatite formation in SBF for initial
+    screening of bone-contacting implant materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-23317-implants-for-surgery-materials-simulated-body-fluid-sbf-preparation-procedure-and-test-method-to-detect-apatite-formation-in-sbf-for-initial-screening-of-bone-contacting-implant-materials
+docidentifier:
+- content: 24/30465965 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      content: 24/30465965 DC

@@ -1,0 +1,58 @@
+---
+id: ISO8882012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fasteners. Bolts, screws and studs. Nominal lengths and thread lengths
+  type: title-main
+- language: en
+  script: Latn
+  content: Fasteners. Bolts, screws and studs. Nominal lengths and thread lengths
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fasteners-bolts-screws-and-studs-nominal-lengths-and-thread-lengths-1
+docidentifier:
+- content: ISO 888:2012
+  type: BSI
+  primary: true
+docnumber: '888'
+date:
+- type: published
+  from: '2012-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 888

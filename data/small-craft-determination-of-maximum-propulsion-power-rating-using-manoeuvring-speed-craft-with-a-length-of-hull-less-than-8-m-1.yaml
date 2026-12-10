@@ -1,0 +1,64 @@
+---
+id: ISO1159212016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Small craft. Determination of maximum propulsion power rating using manoeuvring
+    speed
+  type: title-intro
+- language: en
+  script: Latn
+  content: Craft with a length of hull less than 8 m
+  type: title-main
+- language: en
+  script: Latn
+  content: Small craft. Determination of maximum propulsion power rating using manoeuvring
+    speed - Craft with a length of hull less than 8 m
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/small-craft-determination-of-maximum-propulsion-power-rating-using-manoeuvring-speed-craft-with-a-length-of-hull-less-than-8-m-1
+docidentifier:
+- content: ISO 11592-1:2016
+  type: BSI
+  primary: true
+docnumber: '11592'
+date:
+- type: published
+  from: '2016-02-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 11592-1

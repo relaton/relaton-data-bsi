@@ -1,0 +1,84 @@
+---
+id: 2630555989DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO/IEC 23090-5:2026/Amd 1 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coded representation of immersive media
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Visual volumetric video-based coding (V3C) and video-based point
+    cloud compression (V-PCC). Amendment 1: V-PCC for gaussian splats'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO/IEC 23090-5:2026/Amd 1 Information technology — Coded representation
+    of immersive media - Part 5: Visual volumetric video-based coding (V3C) and video-based
+    point cloud compression (V-PCC). Amendment 1: V-PCC for gaussian splats'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-iec-23090-5-2026-amd-1-information-technology-coded-representation-of-immersive-media-part-5-visual-volumetric-video-based-coding-v3c-and-video-based-point-cloud-compression-v-pcc-amendment-1-v-pcc-for-gaussian-splats
+docidentifier:
+- content: 26/30555989 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-07-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  structuredidentifier:
+  - project_number:
+      content: 26/30555989 DC

@@ -1,0 +1,60 @@
+---
+id: ISO111422005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Micrographics. Colour microfilm. Application of the exposure technique
+    to prepare line originals and continuous-tone originals
+  type: title-main
+- language: en
+  script: Latn
+  content: Micrographics. Colour microfilm. Application of the exposure technique
+    to prepare line originals and continuous-tone originals
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/micrographics-colour-microfilm-application-of-the-exposure-technique-to-prepare-line-originals-and-continuous-tone-originals
+docidentifier:
+- content: ISO 11142:2005
+  type: BSI
+  primary: true
+docnumber: '11142'
+date:
+- type: published
+  from: '2005-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 11142

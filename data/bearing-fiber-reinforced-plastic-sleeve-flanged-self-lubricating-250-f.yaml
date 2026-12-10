@@ -1,0 +1,62 @@
+---
+id: SAEAS855602C2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bearing, Fiber Reinforced Plastic, Sleeve, Flanged, Self-Lubricating, +250
+    °F
+  type: title-main
+- language: en
+  script: Latn
+  content: Bearing, Fiber Reinforced Plastic, Sleeve, Flanged, Self-Lubricating, +250
+    °F
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bearing-fiber-reinforced-plastic-sleeve-flanged-self-lubricating-250-f
+docidentifier:
+- content: SAE AS 85560/2C:2019
+  type: BSI
+  primary: true
+docnumber: '85560'
+date:
+- type: published
+  from: '2019-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 85560/2C

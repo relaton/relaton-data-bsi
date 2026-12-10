@@ -1,0 +1,66 @@
+---
+id: ISO150341999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 15034 Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Prepregs
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of resin flow
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 15034 Plastics - Prepregs - Determination of resin flow
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-15034-plastics-prepregs-determination-of-resin-flow
+docidentifier:
+- content: ISO 15034:1999
+  type: BSI
+  primary: true
+docnumber: '15034'
+date:
+- type: published
+  from: '1999-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 15034

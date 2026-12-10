@@ -1,0 +1,62 @@
+---
+id: ISO193012020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphic technology. Guidelines for schema writers. Template for colour
+    quality management
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphic technology. Guidelines for schema writers. Template for colour
+    quality management
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphic-technology-guidelines-for-schema-writers-template-for-colour-quality-management-1
+docidentifier:
+- content: ISO 19301:2020
+  type: BSI
+  primary: true
+docnumber: '19301'
+date:
+- type: published
+  from: '2020-03-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  - code: 37.100.01
+    text: Graphic technology in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 19301

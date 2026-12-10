@@ -1,0 +1,60 @@
+---
+id: SAEAS8401994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manual For Thesae 17.6 Cubic Inchspark Plug Rating Engineincluding Maintenance
+    And Overhaul
+  type: title-main
+- language: en
+  script: Latn
+  content: Manual For Thesae 17.6 Cubic Inchspark Plug Rating Engineincluding Maintenance
+    And Overhaul
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/manual-for-thesae-17-6-cubic-inchspark-plug-rating-engineincluding-maintenance-and-overhaul
+docidentifier:
+- content: SAE AS 840:1994
+  type: BSI
+  primary: true
+docnumber: '840'
+date:
+- type: published
+  from: '1964-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1964'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: SAE AS 840

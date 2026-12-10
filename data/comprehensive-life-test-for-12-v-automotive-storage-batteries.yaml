@@ -1,0 +1,58 @@
+---
+id: SAEJ2801_2018052018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Comprehensive Life Test For 12 V Automotive Storage Batteries
+  type: title-main
+- language: en
+  script: Latn
+  content: Comprehensive Life Test For 12 V Automotive Storage Batteries
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/comprehensive-life-test-for-12-v-automotive-storage-batteries
+docidentifier:
+- content: SAE J2801_201805:2018
+  type: BSI
+  primary: true
+docnumber: '2801'
+date:
+- type: published
+  from: '2013-08-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE J2801_201805

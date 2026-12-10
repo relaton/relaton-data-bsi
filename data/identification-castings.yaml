@@ -1,0 +1,58 @@
+---
+id: SAEAMS2804D2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification Castings
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification Castings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/identification-castings
+docidentifier:
+- content: SAE AMS 2804D:2017
+  type: BSI
+  primary: true
+docnumber: '2804'
+date:
+- type: published
+  from: '2017-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 2804D

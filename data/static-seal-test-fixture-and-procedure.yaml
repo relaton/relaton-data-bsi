@@ -1,0 +1,58 @@
+---
+id: SAEAS79822019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Static Seal Test Fixture And Procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Static Seal Test Fixture And Procedure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/static-seal-test-fixture-and-procedure
+docidentifier:
+- content: SAE AS 7982:2019
+  type: BSI
+  primary: true
+docnumber: '7982'
+date:
+- type: published
+  from: '2019-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 7982

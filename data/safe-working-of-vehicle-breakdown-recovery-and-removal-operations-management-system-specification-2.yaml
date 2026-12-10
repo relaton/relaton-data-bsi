@@ -1,0 +1,78 @@
+---
+id: PAS432015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safe working of vehicle breakdown, recovery and removal operations. Management
+    system specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Safe working of vehicle breakdown, recovery and removal operations. Management
+    system specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safe-working-of-vehicle-breakdown-recovery-and-removal-operations-management-system-specification-2
+docidentifier:
+- content: PAS 43:2015
+  type: BSI
+  primary: true
+docnumber: '43'
+date:
+- type: published
+  from: '2015-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: PAS 43

@@ -1,0 +1,63 @@
+---
+id: ISO159002009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of particle size distribution
+  type: title-intro
+- language: en
+  script: Latn
+  content: Differential electrical mobility analysis for aerosol particles
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of particle size distribution - Differential electrical mobility
+    analysis for aerosol particles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-particle-size-distribution-differential-electrical-mobility-analysis-for-aerosol-particles-2
+docidentifier:
+- content: ISO 15900:2009
+  type: BSI
+  primary: true
+docnumber: '15900'
+date:
+- type: published
+  from: '2009-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO 15900

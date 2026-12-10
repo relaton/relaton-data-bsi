@@ -1,0 +1,74 @@
+---
+id: BS451909
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sparking plugs for internal combustion engine
+  type: title-main
+- language: en
+  script: Latn
+  content: Sparking plugs for internal combustion engine
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sparking-plugs-for-internal-combustion-engine-1
+docidentifier:
+- content: BS 45:1909
+  type: BSI
+  primary: true
+docnumber: '45'
+date:
+- type: published
+  from: '1909-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1909'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.50
+    text: Electrical and electronic equipment. Control systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1909'
+      content: BS 45

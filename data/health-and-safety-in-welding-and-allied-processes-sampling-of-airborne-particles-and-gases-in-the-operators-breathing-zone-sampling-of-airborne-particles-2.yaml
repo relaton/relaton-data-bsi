@@ -1,0 +1,66 @@
+---
+id: ISO1088212024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health and safety in welding and allied processes. Sampling of airborne
+    particles and gases in the operator's breathing zone
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sampling of airborne particles
+  type: title-main
+- language: en
+  script: Latn
+  content: Health and safety in welding and allied processes. Sampling of airborne
+    particles and gases in the operator's breathing zone - Sampling of airborne particles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-and-safety-in-welding-and-allied-processes-sampling-of-airborne-particles-and-gases-in-the-operators-breathing-zone-sampling-of-airborne-particles-2
+docidentifier:
+- content: ISO 10882-1:2024
+  type: BSI
+  primary: true
+docnumber: '10882'
+date:
+- type: published
+  from: '2024-04-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 10882-1

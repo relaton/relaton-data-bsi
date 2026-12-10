@@ -1,0 +1,69 @@
+---
+id: ISO1298922004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO12989-2 : 2004 Carbonaceous materials used in the production of aluminium'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Baked anodes and sidewall blocks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Determination of the reactivity to air -- - Part 2: Thermogravimetric
+    method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO12989-2 : 2004 Carbonaceous materials used in the production of aluminium
+    - Baked anodes and sidewall blocks - Determination of the reactivity to air -
+    - Part 2: Thermogravimetric method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso12989-2-2004-carbonaceous-materials-used-in-the-production-of-aluminium-baked-anodes-and-sidewall-blocks-determination-of-the-reactivity-to-air-part-2-thermogravimetric-method
+docidentifier:
+- content: ISO 12989-2:2004
+  type: BSI
+  primary: true
+docnumber: '12989'
+date:
+- type: published
+  from: '2004-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.10
+    text: Materials for aluminium production
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 12989-2

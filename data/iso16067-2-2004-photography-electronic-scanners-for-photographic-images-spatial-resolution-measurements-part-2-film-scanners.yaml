@@ -1,0 +1,67 @@
+---
+id: ISO1606722004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16067-2 : 2004 Photography'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic scanners for photographic images
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Spatial resolution measurements -- - Part 2: Film scanners'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO16067-2 : 2004 Photography - Electronic scanners for photographic images
+    - Spatial resolution measurements - - Part 2: Film scanners'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16067-2-2004-photography-electronic-scanners-for-photographic-images-spatial-resolution-measurements-part-2-film-scanners
+docidentifier:
+- content: ISO 16067-2:2004
+  type: BSI
+  primary: true
+docnumber: '16067'
+date:
+- type: published
+  from: '2004-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.99
+    text: Other standards related to photography
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 16067-2

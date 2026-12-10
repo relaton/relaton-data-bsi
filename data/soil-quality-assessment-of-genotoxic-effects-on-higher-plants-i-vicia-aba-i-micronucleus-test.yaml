@@ -1,0 +1,60 @@
+---
+id: ISO292002013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Assessment of genotoxic effects on higher plants. Vicia aba
+    micronucleus test
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Assessment of genotoxic effects on higher plants. Vicia aba
+    micronucleus test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-assessment-of-genotoxic-effects-on-higher-plants-i-vicia-aba-i-micronucleus-test
+docidentifier:
+- content: ISO 29200:2013
+  type: BSI
+  primary: true
+docnumber: '29200'
+date:
+- type: published
+  from: '2013-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.30
+    text: Biological properties of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 29200

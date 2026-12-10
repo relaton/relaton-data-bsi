@@ -1,0 +1,60 @@
+---
+id: ISO224232019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Foil bearings. Performance testing of foil thrust bearings. Testing of
+    static load capacity, bearing torque, friction coefficient and lifetime
+  type: title-main
+- language: en
+  script: Latn
+  content: Foil bearings. Performance testing of foil thrust bearings. Testing of
+    static load capacity, bearing torque, friction coefficient and lifetime
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/foil-bearings-performance-testing-of-foil-thrust-bearings-testing-of-static-load-capacity-bearing-torque-friction-coefficient-and-lifetime-1
+docidentifier:
+- content: ISO 22423:2019
+  type: BSI
+  primary: true
+docnumber: '22423'
+date:
+- type: published
+  from: '2019-01-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 22423

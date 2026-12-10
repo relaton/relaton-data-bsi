@@ -1,0 +1,60 @@
+---
+id: ISO450032021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Occupational health and safety management. Psychological health and safety
+    at work. Guidelines for managing psychosocial risks
+  type: title-main
+- language: en
+  script: Latn
+  content: Occupational health and safety management. Psychological health and safety
+    at work. Guidelines for managing psychosocial risks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/occupational-health-and-safety-management-psychological-health-and-safety-at-work-guidelines-for-managing-psychosocial-risks-1
+docidentifier:
+- content: ISO 45003:2021
+  type: BSI
+  primary: true
+docnumber: '45003'
+date:
+- type: published
+  from: '2021-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 45003

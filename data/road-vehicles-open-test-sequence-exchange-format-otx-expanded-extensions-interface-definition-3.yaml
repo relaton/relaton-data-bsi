@@ -1,0 +1,65 @@
+---
+id: ISO1320942024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Open Test sequence eXchange format (OTX)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Expanded extensions interface definition
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Open Test sequence eXchange format (OTX) - Expanded extensions
+    interface definition
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-open-test-sequence-exchange-format-otx-expanded-extensions-interface-definition-3
+docidentifier:
+- content: ISO 13209-4:2024
+  type: BSI
+  primary: true
+docnumber: '13209'
+date:
+- type: published
+  from: '2024-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 13209-4

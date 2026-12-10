@@ -1,0 +1,64 @@
+---
+id: ISOTS174772003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TS17477 : 2003 Acceptance tests for CO2-laser beam machines for welding
+    and cutting'
+  type: title-intro
+- language: en
+  script: Latn
+  content: using 2D moving optics type
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TS17477 : 2003 Acceptance tests for CO2-laser beam machines for welding
+    and cutting - using 2D moving optics type'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-ts17477-2003-acceptance-tests-for-co2-laser-beam-machines-for-welding-and-cutting-using-2d-moving-optics-type
+docidentifier:
+- content: ISO/TS 17477:2003
+  type: BSI
+  primary: true
+docnumber: '17477'
+date:
+- type: published
+  from: '2003-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO/TS 17477

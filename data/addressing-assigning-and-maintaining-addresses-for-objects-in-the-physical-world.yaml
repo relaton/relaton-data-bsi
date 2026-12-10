@@ -1,0 +1,65 @@
+---
+id: ISO1916022023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Addressing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Assigning and maintaining addresses for objects in the physical world
+  type: title-main
+- language: en
+  script: Latn
+  content: Addressing - Assigning and maintaining addresses for objects in the physical
+    world
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/addressing-assigning-and-maintaining-addresses-for-objects-in-the-physical-world
+docidentifier:
+- content: ISO 19160-2:2023
+  type: BSI
+  primary: true
+docnumber: '19160'
+date:
+- type: published
+  from: '2023-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '03.240'
+    text: Postal services
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 19160-2

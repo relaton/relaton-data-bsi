@@ -1,0 +1,63 @@
+---
+id: ISO918242013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tools for pressing. Guide pillars
+  type: title-intro
+- language: en
+  script: Latn
+  content: Type C, pillars with taper lead and bush
+  type: title-main
+- language: en
+  script: Latn
+  content: Tools for pressing. Guide pillars - Type C, pillars with taper lead and
+    bush
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tools-for-pressing-guide-pillars-type-c-pillars-with-taper-lead-and-bush-4
+docidentifier:
+- content: ISO 9182-4:2013
+  type: BSI
+  primary: true
+docnumber: '9182'
+date:
+- type: published
+  from: '2013-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.120.10
+    text: Forging equipment. Presses. Shears
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 9182-4

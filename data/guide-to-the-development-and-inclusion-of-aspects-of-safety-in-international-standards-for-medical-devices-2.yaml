@@ -1,0 +1,62 @@
+---
+id: ISOIECGuide632019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide to the development and inclusion of aspects of safety in International
+    Standards for medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide to the development and inclusion of aspects of safety in International
+    Standards for medical devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guide-to-the-development-and-inclusion-of-aspects-of-safety-in-international-standards-for-medical-devices-2
+docidentifier:
+- content: ISO/IEC Guide 63:2019
+  type: BSI
+  primary: true
+docnumber: '63'
+date:
+- type: published
+  from: '2019-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO/IEC GUIDE 63

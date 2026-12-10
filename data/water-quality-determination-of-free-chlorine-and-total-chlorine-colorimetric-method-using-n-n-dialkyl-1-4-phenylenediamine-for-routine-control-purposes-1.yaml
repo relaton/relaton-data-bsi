@@ -1,0 +1,64 @@
+---
+id: ISO739322017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Determination of free chlorine and total chlorine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Colorimetric method using N,N-dialkyl-1,4-phenylenediamine, for routine
+    control purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Determination of free chlorine and total chlorine - Colorimetric
+    method using N,N-dialkyl-1,4-phenylenediamine, for routine control purposes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-free-chlorine-and-total-chlorine-colorimetric-method-using-n-n-dialkyl-1-4-phenylenediamine-for-routine-control-purposes-1
+docidentifier:
+- content: ISO 7393-2:2017
+  type: BSI
+  primary: true
+docnumber: '7393'
+date:
+- type: published
+  from: '2017-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 7393-2

@@ -1,0 +1,64 @@
+---
+id: ISO126862002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO1268-6 : 2002 Fibre-reinforced plastics- Methods of producing test
+    plastics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6: Pultrision moulding'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO1268-6 : 2002 Fibre-reinforced plastics- Methods of producing test
+    plastics - Part 6: Pultrision moulding'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso1268-6-2002-fibre-reinforced-plastics-methods-of-producing-test-plastics-part-6-pultrision-moulding
+docidentifier:
+- content: ISO 1268-6:2002
+  type: BSI
+  primary: true
+docnumber: '1268'
+date:
+- type: published
+  from: '2002-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.120'
+    text: Reinforced plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 1268-6

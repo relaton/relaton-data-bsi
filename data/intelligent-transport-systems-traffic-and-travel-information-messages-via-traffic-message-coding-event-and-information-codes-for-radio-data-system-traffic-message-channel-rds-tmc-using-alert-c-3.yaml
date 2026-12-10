@@ -1,0 +1,68 @@
+---
+id: ISO1481922021Amd12026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Traffic and travel information messages
+    via traffic message coding
+  type: title-intro
+- language: en
+  script: Latn
+  content: Event and information codes for Radio Data System-Traffic Message Channel
+    (RDS-TMC) using ALERT-C
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Traffic and travel information messages
+    via traffic message coding - Event and information codes for Radio Data System-Traffic
+    Message Channel (RDS-TMC) using ALERT-C
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-traffic-and-travel-information-messages-via-traffic-message-coding-event-and-information-codes-for-radio-data-system-traffic-message-channel-rds-tmc-using-alert-c-3
+docidentifier:
+- content: ISO 14819-2:2021/Amd 1:2026
+  type: BSI
+  primary: true
+docnumber: '14819'
+date:
+- type: published
+  from: '2026-07-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: 2021/Amd 1
+      content: ISO 14819-2

@@ -1,0 +1,89 @@
+---
+id: PDIECTR6101030422002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conformity verification report for IEC 61010-2-042:1997, particular requirements
+    for autoclaves and sterilizers using toxic gas for the treatment of…
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use - Conformity verification report for IEC 61010-2-042:1997,
+    particular requirements for autoclaves and sterilizers using toxic gas for the
+    treatment of…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-requirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-conformity-verification-report-for-iec-61010-2-042-1997-particular-requirements-for-autoclaves-and-sterilizers-using-toxic-gas-for-the-treatment-of
+docidentifier:
+- content: PD IEC TR 61010-3-042:2002
+  type: BSI
+  primary: true
+docnumber: '61010'
+date:
+- type: published
+  from: '2002-03-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  - code: 11.080.10
+    text: Sterilizing equipment
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: PD IEC TR 61010-3-042

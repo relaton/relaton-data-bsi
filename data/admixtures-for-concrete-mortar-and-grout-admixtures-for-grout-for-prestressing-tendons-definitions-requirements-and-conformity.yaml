@@ -1,0 +1,80 @@
+---
+id: BSEN93442000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Admixtures for concrete, mortar and grout
+  type: title-intro
+- language: en
+  script: Latn
+  content: Admixtures for grout for prestressing tendons. Definitions, requirements
+    and conformity
+  type: title-main
+- language: en
+  script: Latn
+  content: Admixtures for concrete, mortar and grout - Admixtures for grout for prestressing
+    tendons. Definitions, requirements and conformity
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/admixtures-for-concrete-mortar-and-grout-admixtures-for-grout-for-prestressing-tendons-definitions-requirements-and-conformity
+docidentifier:
+- content: BS EN 934-4:2000
+  type: BSI
+  primary: true
+docnumber: '934'
+date:
+- type: published
+  from: '2000-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.10
+    text: Cement. Gypsum. Lime. Mortar
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS EN 934-4

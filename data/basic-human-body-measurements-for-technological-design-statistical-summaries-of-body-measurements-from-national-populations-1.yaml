@@ -1,0 +1,63 @@
+---
+id: ISOTR725022024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Basic human body measurements for technological design
+  type: title-intro
+- language: en
+  script: Latn
+  content: Statistical summaries of body measurements from national populations
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic human body measurements for technological design - Statistical summaries
+    of body measurements from national populations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/basic-human-body-measurements-for-technological-design-statistical-summaries-of-body-measurements-from-national-populations-1
+docidentifier:
+- content: ISO/TR 7250-2:2024
+  type: BSI
+  primary: true
+docnumber: '7250'
+date:
+- type: published
+  from: '2024-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/TR 7250-2

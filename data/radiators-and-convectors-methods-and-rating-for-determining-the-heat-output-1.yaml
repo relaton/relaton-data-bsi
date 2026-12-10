@@ -1,0 +1,60 @@
+---
+id: ISO243652022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiators and convectors. Methods and rating for determining the heat output
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiators and convectors. Methods and rating for determining the heat output
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/radiators-and-convectors-methods-and-rating-for-determining-the-heat-output-1
+docidentifier:
+- content: ISO 24365:2022
+  type: BSI
+  primary: true
+docnumber: '24365'
+date:
+- type: published
+  from: '2022-08-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.040.01
+    text: Buildings in general
+  - code: 97.100.01
+    text: Heating appliances in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 24365

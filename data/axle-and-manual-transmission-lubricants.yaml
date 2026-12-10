@@ -1,0 +1,60 @@
+---
+id: SAEJ308_2022052022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Axle And Manual Transmission Lubricants
+  type: title-main
+- language: en
+  script: Latn
+  content: Axle And Manual Transmission Lubricants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/axle-and-manual-transmission-lubricants
+docidentifier:
+- content: SAE J308_202205:2022
+  type: BSI
+  primary: true
+docnumber: '308'
+date:
+- type: published
+  from: '1989-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.50
+    text: Transmissions, suspensions
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J308_202205

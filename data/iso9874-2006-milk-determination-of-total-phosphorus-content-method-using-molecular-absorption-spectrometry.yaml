@@ -1,0 +1,67 @@
+---
+id: ISO98742006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9874 : 2006 Milk'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of total phosphorus content
+  type: title-main
+- language: en
+  script: Latn
+  content: Method using molecular absorption spectrometry
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO9874 : 2006 Milk - Determination of total phosphorus content - Method
+    using molecular absorption spectrometry'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9874-2006-milk-determination-of-total-phosphorus-content-method-using-molecular-absorption-spectrometry
+docidentifier:
+- content: ISO 9874:2006
+  type: BSI
+  primary: true
+docnumber: '9874'
+date:
+- type: published
+  from: '2006-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 9874

@@ -1,0 +1,64 @@
+---
+id: SAEGEIASTD0009A2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reliability Program Standard For Systems Design, Development, And Manufacturing
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability Program Standard For Systems Design, Development, And Manufacturing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reliability-program-standard-for-systems-design-development-and-manufacturing
+docidentifier:
+- content: SAE GEIAS TD0009A:2020
+  type: BSI
+  primary: true
+docnumber: '0009'
+date:
+- type: published
+  from: '2020-05-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '31.020'
+    text: Electronic components in general
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE GEIAS TD0009A

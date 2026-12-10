@@ -1,0 +1,82 @@
+---
+id: BS691171992
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Testing earth-moving machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing of earth-moving machinery. Specification for units of measurement
+    and tolerances
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing earth-moving machinery - Testing of earth-moving machinery. Specification
+    for units of measurement and tolerances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/testing-earth-moving-machinery-testing-of-earth-moving-machinery-specification-for-units-of-measurement-and-tolerances
+docidentifier:
+- content: BS 6911-7:1992
+  type: BSI
+  primary: true
+docnumber: '6911'
+date:
+- type: published
+  from: '1992-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.060'
+    text: Quantities and units
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: BS 6911-7

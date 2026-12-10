@@ -1,0 +1,60 @@
+---
+id: ASMEB31G1991R04
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: maunal for determining the remaining strength of corroded pipelines. A
+    supplement to B31, code for pressure piping
+  type: title-main
+- language: en
+  script: Latn
+  content: maunal for determining the remaining strength of corroded pipelines. A
+    supplement to B31, code for pressure piping
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/maunal-for-determining-the-remaining-strength-of-corroded-pipelines-a-supplement-to-b31-code-for-pressure-piping
+docidentifier:
+- content: ASME B31G:1991 (R04)
+  type: BSI
+  primary: true
+docnumber: '31'
+date:
+- type: published
+  from: '1991-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      origyr: 1991 (R04)
+      content: ASME B31G

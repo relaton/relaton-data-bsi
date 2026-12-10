@@ -1,0 +1,62 @@
+---
+id: ISOIECGuide9862021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Uncertainty of measurement
+  type: title-intro
+- language: en
+  script: Latn
+  content: Developing and using measurement models
+  type: title-main
+- language: en
+  script: Latn
+  content: Uncertainty of measurement - Developing and using measurement models
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/uncertainty-of-measurement-developing-and-using-measurement-models
+docidentifier:
+- content: ISO/IEC Guide 98-6:2021
+  type: BSI
+  primary: true
+docnumber: '98'
+date:
+- type: published
+  from: '2021-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/IEC Guide 98-6

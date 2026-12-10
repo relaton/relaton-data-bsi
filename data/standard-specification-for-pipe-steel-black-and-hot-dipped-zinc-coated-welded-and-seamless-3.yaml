@@ -1,0 +1,59 @@
+---
+id: ASTMA53A53M18
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Pipe, Steel, Black and Hot-Dipped, Zinc-Coated,
+    Welded and Seamless
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Pipe, Steel, Black and Hot-Dipped, Zinc-Coated,
+    Welded and Seamless
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-pipe-steel-black-and-hot-dipped-zinc-coated-welded-and-seamless-3
+docidentifier:
+- content: ASTM A53/A53M - 18
+  type: BSI
+  primary: true
+docnumber: '53'
+date:
+- type: published
+  from: '2018-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  structuredidentifier:
+  - project_number:
+      content: ASTM A53/A53M - 18

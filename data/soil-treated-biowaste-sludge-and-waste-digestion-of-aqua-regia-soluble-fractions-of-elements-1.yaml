@@ -1,0 +1,62 @@
+---
+id: ISO543212020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil, treated biowaste, sludge and waste. Digestion of aqua regia soluble
+    fractions of elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil, treated biowaste, sludge and waste. Digestion of aqua regia soluble
+    fractions of elements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-treated-biowaste-sludge-and-waste-digestion-of-aqua-regia-soluble-fractions-of-elements-1
+docidentifier:
+- content: ISO 54321:2020
+  type: BSI
+  primary: true
+docnumber: '54321'
+date:
+- type: published
+  from: '2020-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.20
+    text: Liquid wastes. Sludge
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 54321

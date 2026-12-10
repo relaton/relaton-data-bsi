@@ -1,0 +1,74 @@
+---
+id: BS341751969
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Agricultural power take-off shafts and guards. Testing of PTO shaft guards
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural power take-off shafts and guards. Testing of PTO shaft guards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/agricultural-power-take-off-shafts-and-guards-testing-of-pto-shaft-guards
+docidentifier:
+- content: BS 3417-5:1969
+  type: BSI
+  primary: true
+docnumber: '3417'
+date:
+- type: published
+  from: '1969-03-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1969'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1969'
+      content: BS 3417-5

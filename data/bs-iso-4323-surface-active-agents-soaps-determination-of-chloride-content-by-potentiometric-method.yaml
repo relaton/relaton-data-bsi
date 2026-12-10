@@ -1,0 +1,75 @@
+---
+id: 2530497658DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 4323 Surface active agents. Soaps. Determination of chloride content
+    by potentiometric method
+  type: title-main
+- language: en
+  script: Latn
+  content: BS ISO 4323 Surface active agents. Soaps. Determination of chloride content
+    by potentiometric method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-4323-surface-active-agents-soaps-determination-of-chloride-content-by-potentiometric-method
+docidentifier:
+- content: 25/30497658 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+  - project_number:
+      content: 25/30497658 DC

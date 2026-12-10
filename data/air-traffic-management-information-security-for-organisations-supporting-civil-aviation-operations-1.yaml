@@ -1,0 +1,82 @@
+---
+id: BSEN164952014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air Traffic Management. Information security for organisations supporting
+    civil aviation operations
+  type: title-main
+- language: en
+  script: Latn
+  content: Air Traffic Management. Information security for organisations supporting
+    civil aviation operations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/air-traffic-management-information-security-for-organisations-supporting-civil-aviation-operations-1
+docidentifier:
+- content: BS EN 16495:2014
+  type: BSI
+  primary: true
+docnumber: '16495'
+date:
+- type: published
+  from: '2014-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.50
+    text: Air transport
+  - code: '35.030'
+    text: IT Security
+  - code: '35.040'
+    text: Information coding
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS EN 16495

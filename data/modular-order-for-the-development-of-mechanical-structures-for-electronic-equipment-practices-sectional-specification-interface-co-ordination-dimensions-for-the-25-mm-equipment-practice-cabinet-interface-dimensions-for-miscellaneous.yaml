@@ -1,0 +1,82 @@
+---
+id: BSEN60917252012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Modular order for the development of mechanical structures for electronic
+    equipment practices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sectional specification. Interface co-ordination dimensions for the 25
+    mm equipment practice. Cabinet interface dimensions for miscellaneous…
+  type: title-main
+- language: en
+  script: Latn
+  content: Modular order for the development of mechanical structures for electronic
+    equipment practices - Sectional specification. Interface co-ordination dimensions
+    for the 25 mm equipment practice. Cabinet interface dimensions for miscellaneous…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/modular-order-for-the-development-of-mechanical-structures-for-electronic-equipment-practices-sectional-specification-interface-co-ordination-dimensions-for-the-25-mm-equipment-practice-cabinet-interface-dimensions-for-miscellaneous
+docidentifier:
+- content: BS EN 60917-2-5:2012
+  type: BSI
+  primary: true
+docnumber: '60917'
+date:
+- type: published
+  from: '2012-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS EN 60917-2-5

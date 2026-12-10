@@ -1,0 +1,57 @@
+---
+id: ISOIEC55001AdvancedAccess
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Asset management. Management systems. Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Asset management. Management systems. Requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/asset-management-management-systems-requirements-1
+docidentifier:
+- content: ISO/IEC 55001 Advanced Access
+  type: BSI
+  primary: true
+docnumber: '55001'
+date:
+- type: published
+  from: '2013-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  structuredidentifier:
+  - project_number:
+      content: ISO/IEC 55001 Advanced Access

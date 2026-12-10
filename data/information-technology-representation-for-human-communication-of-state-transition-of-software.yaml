@@ -1,0 +1,76 @@
+---
+id: BSISOIEC114111995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Representation for human communication of state
+    transition of software
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Representation for human communication of state
+    transition of software
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-representation-for-human-communication-of-state-transition-of-software
+docidentifier:
+- content: BS ISO/IEC 11411:1995
+  type: BSI
+  primary: true
+docnumber: '11411'
+date:
+- type: published
+  from: '1997-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS ISO/IEC 11411

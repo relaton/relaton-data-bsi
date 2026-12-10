@@ -1,0 +1,76 @@
+---
+id: BSEN134412002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Biotechnology. Laboratories for research, development and analysis. Guidance
+    on containment of genetically modified plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Biotechnology. Laboratories for research, development and analysis. Guidance
+    on containment of genetically modified plants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/biotechnology-laboratories-for-research-development-and-analysis-guidance-on-containment-of-genetically-modified-plants
+docidentifier:
+- content: BS EN 13441:2002
+  type: BSI
+  primary: true
+docnumber: '13441'
+date:
+- type: published
+  from: '2002-01-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.080'
+    text: Biology. Botany. Zoology
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 13441

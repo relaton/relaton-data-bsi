@@ -1,0 +1,63 @@
+---
+id: IECPAS61754202001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC/PAS61754-20 : 2001 Fibre optic connector interfaces nterfaces'
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 20: Type LC connector family backplane interface"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC/PAS61754-20 : 2001 Fibre optic connector interfaces nterfaces - -
+    Part 20: Type LC connector family backplane interface'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-pas61754-20-2001-fibre-optic-connector-interfaces-nterfaces-part-20-type-lc-connector-family-backplane-interface
+docidentifier:
+- content: IEC PAS 61754-20:2001
+  type: BSI
+  primary: true
+docnumber: '61754'
+date:
+- type: published
+  from: '2001-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC PAS 61754-20

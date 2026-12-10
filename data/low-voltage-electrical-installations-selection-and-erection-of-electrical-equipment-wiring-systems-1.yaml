@@ -1,0 +1,65 @@
+---
+id: IEC603645522009A12024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Selection and erection of electrical equipment. Wiring systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations - Selection and erection of electrical
+    equipment. Wiring systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/low-voltage-electrical-installations-selection-and-erection-of-electrical-equipment-wiring-systems-1
+docidentifier:
+- content: IEC 60364-5-52:2009+A1:2024
+  type: BSI
+  primary: true
+docnumber: '60364'
+date:
+- type: published
+  from: '2024-11-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock. Live working
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: 2009+A1
+      content: IEC 60364-5-52

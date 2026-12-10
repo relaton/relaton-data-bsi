@@ -1,0 +1,60 @@
+---
+id: ISO190492016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Timber structures. Test method. Static load tests for horizontal diaphragms
+    including floors and roofs
+  type: title-main
+- language: en
+  script: Latn
+  content: Timber structures. Test method. Static load tests for horizontal diaphragms
+    including floors and roofs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/timber-structures-test-method-static-load-tests-for-horizontal-diaphragms-including-floors-and-roofs
+docidentifier:
+- content: ISO 19049:2016
+  type: BSI
+  primary: true
+docnumber: '19049'
+date:
+- type: published
+  from: '2016-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.20
+    text: Timber structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 19049

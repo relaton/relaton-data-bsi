@@ -1,0 +1,58 @@
+---
+id: SAEAMS369542022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adhesive Film, Epoxy-Base, High Durability For 215 °C (420 °F) Service
+  type: title-main
+- language: en
+  script: Latn
+  content: Adhesive Film, Epoxy-Base, High Durability For 215 °C (420 °F) Service
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/adhesive-film-epoxy-base-high-durability-for-215-c-420-f-service
+docidentifier:
+- content: SAE AMS 3695/4:2022
+  type: BSI
+  primary: true
+docnumber: '3695'
+date:
+- type: published
+  from: '2022-01-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.50
+    text: Adhesives
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 3695/4

@@ -1,0 +1,79 @@
+---
+id: BSEN1029422012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hollow bars for machining. Technical delivery conditions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Stainless steels with specified machinability properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Hollow bars for machining. Technical delivery conditions - Stainless steels
+    with specified machinability properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hollow-bars-for-machining-technical-delivery-conditions-stainless-steels-with-specified-machinability-properties
+docidentifier:
+- content: BS EN 10294-2:2012
+  type: BSI
+  primary: true
+docnumber: '10294'
+date:
+- type: published
+  from: '2012-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.75
+    text: Steel pipes and tubes for specific use
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS EN 10294-2

@@ -1,0 +1,79 @@
+---
+id: DDCENTS1502242006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper and copper alloys. Determination of tin content
+  type: title-intro
+- language: en
+  script: Latn
+  content: Medium tin content. Flame atomic absorption spectrometry method (FAAS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper and copper alloys. Determination of tin content - Medium tin content.
+    Flame atomic absorption spectrometry method (FAAS)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-and-copper-alloys-determination-of-tin-content-medium-tin-content-flame-atomic-absorption-spectrometry-method-faas
+docidentifier:
+- content: DD CEN/TS 15022-4:2006
+  type: BSI
+  primary: true
+docnumber: '15022'
+date:
+- type: published
+  from: '2007-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.30
+    text: Copper and copper alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: DD CEN/TS 15022-4

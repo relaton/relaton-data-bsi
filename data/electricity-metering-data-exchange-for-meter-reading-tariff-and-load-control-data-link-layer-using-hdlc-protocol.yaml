@@ -1,0 +1,86 @@
+---
+id: BSEN62056462002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering. Data exchange for meter reading, tariff and load
+    control
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data link layer using HDLC protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Electricity metering. Data exchange for meter reading, tariff and load
+    control - Data link layer using HDLC protocol
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electricity-metering-data-exchange-for-meter-reading-tariff-and-load-control-data-link-layer-using-hdlc-protocol
+docidentifier:
+- content: BS EN 62056-46:2002
+  type: BSI
+  primary: true
+docnumber: '62056'
+date:
+- type: published
+  from: '2002-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: 35.100.20
+    text: Data link layer
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 62056-46

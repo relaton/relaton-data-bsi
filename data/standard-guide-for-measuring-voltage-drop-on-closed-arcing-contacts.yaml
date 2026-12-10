@@ -1,0 +1,59 @@
+---
+id: ASTMB497002012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Measuring Voltage Drop on Closed Arcing Contacts
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Measuring Voltage Drop on Closed Arcing Contacts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-measuring-voltage-drop-on-closed-arcing-contacts
+docidentifier:
+- content: ASTM B497 - 00(2012)
+  type: BSI
+  primary: true
+docnumber: '497'
+date:
+- type: published
+  from: '2012-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.120.20
+    text: Connecting devices
+  structuredidentifier:
+  - project_number:
+      content: ASTM B497 - 00(2012)

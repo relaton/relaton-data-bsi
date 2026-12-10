@@ -1,0 +1,64 @@
+---
+id: ISO2435912026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building commissioning process planning
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: New buildings"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Building commissioning process planning — - Part 1: New buildings'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-commissioning-process-planning-part-1-new-buildings
+docidentifier:
+- content: ISO 24359-1:2026
+  type: BSI
+  primary: true
+docnumber: '24359'
+date:
+- type: published
+  from: '2026-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.010.01
+    text: Construction industry in general
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 24359-1

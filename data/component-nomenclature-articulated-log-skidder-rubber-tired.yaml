@@ -1,0 +1,66 @@
+---
+id: SAEJ1109_2019122019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Component Nomenclature
+  type: title-intro
+- language: en
+  script: Latn
+  content: Articulated Log Skidder, Rubber-Tired
+  type: title-main
+- language: en
+  script: Latn
+  content: Component Nomenclature - Articulated Log Skidder, Rubber-Tired
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/component-nomenclature-articulated-log-skidder-rubber-tired
+docidentifier:
+- content: SAE J1109_201912:2019
+  type: BSI
+  primary: true
+docnumber: '1109'
+date:
+- type: published
+  from: '2019-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 65.060.80
+    text: Forestry equipment
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE J1109_201912

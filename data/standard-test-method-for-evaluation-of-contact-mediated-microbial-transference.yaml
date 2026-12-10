@@ -1,0 +1,59 @@
+---
+id: ASTME328522
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluation of Contact-Mediated Microbial Transference
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Evaluation of Contact-Mediated Microbial Transference
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-evaluation-of-contact-mediated-microbial-transference
+docidentifier:
+- content: ASTM E3285 - 22
+  type: BSI
+  primary: true
+docnumber: '3285'
+date:
+- type: published
+  from: '2022-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '11.080'
+    text: Sterilization and disinfection
+  - code: 11.080.20
+    text: Disinfectants and antiseptics
+  structuredidentifier:
+  - project_number:
+      content: ASTM E3285 - 22

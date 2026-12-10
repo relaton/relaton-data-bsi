@@ -1,0 +1,59 @@
+---
+id: ASTMF138320
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Permeation of Liquids and Gases Through Protective
+    Clothing Materials Under Conditions of Intermittent Contact
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Permeation of Liquids and Gases Through Protective
+    Clothing Materials Under Conditions of Intermittent Contact
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-permeation-of-liquids-and-gases-through-protective-clothing-materials-under-conditions-of-intermittent-contact
+docidentifier:
+- content: ASTM F1383 - 20
+  type: BSI
+  primary: true
+docnumber: '1383'
+date:
+- type: published
+  from: '2020-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      content: ASTM F1383 - 20

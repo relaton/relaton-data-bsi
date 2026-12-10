@@ -1,0 +1,59 @@
+---
+id: ASTMB59120a
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Copper-Zinc-Tin and Copper-Zinc-Tin-Iron-Nickel
+    Alloys Plate, Sheet, Strip, and Rolled Bar
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Copper-Zinc-Tin and Copper-Zinc-Tin-Iron-Nickel
+    Alloys Plate, Sheet, Strip, and Rolled Bar
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-copper-zinc-tin-and-copper-zinc-tin-iron-nickel-alloys-plate-sheet-strip-and-rolled-bar
+docidentifier:
+- content: ASTM B591 - 20a
+  type: BSI
+  primary: true
+docnumber: '591'
+date:
+- type: published
+  from: '2020-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B591 - 20a

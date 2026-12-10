@@ -1,0 +1,59 @@
+---
+id: ASTMD753620
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Chlorine in Aromatics by Monochromatic Wavelength
+    Dispersive X-ray Fluorescence Spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Chlorine in Aromatics by Monochromatic Wavelength
+    Dispersive X-ray Fluorescence Spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-chlorine-in-aromatics-by-monochromatic-wavelength-dispersive-x-ray-fluorescence-spectrometry
+docidentifier:
+- content: ASTM D7536 - 20
+  type: BSI
+  primary: true
+docnumber: '7536'
+date:
+- type: published
+  from: '2020-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.080.15
+    text: Aromatic hydrocarbons
+  structuredidentifier:
+  - project_number:
+      content: ASTM D7536 - 20

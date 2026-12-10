@@ -1,0 +1,59 @@
+---
+id: ASTMD24009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Heat of Combustion of Liquid Hydrocarbon Fuels
+    by Bomb Calorimeter
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Heat of Combustion of Liquid Hydrocarbon Fuels
+    by Bomb Calorimeter
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-heat-of-combustion-of-liquid-hydrocarbon-fuels-by-bomb-calorimeter-2
+docidentifier:
+- content: ASTM D240 - 09
+  type: BSI
+  primary: true
+docnumber: '240'
+date:
+- type: published
+  from: '2009-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      content: ASTM D240 - 09

@@ -1,0 +1,81 @@
+---
+id: BSENISO63411996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Biological methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Water quality. Determination of the inhibition of the mobility of Daphnia
+    magna Straus (Cladocera, Crustacea). Acute toxicity test
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Biological methods - Water quality. Determination of the
+    inhibition of the mobility of Daphnia magna Straus (Cladocera, Crustacea). Acute
+    toxicity test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-biological-methods-water-quality-determination-of-the-inhibition-of-the-mobility-of-daphnia-magna-straus-cladocera-crustacea-acute-toxicity-test
+docidentifier:
+- content: BS EN ISO 6341:1996
+  type: BSI
+  primary: true
+docnumber: '6341'
+date:
+- type: published
+  from: '1996-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: BS EN ISO 6341

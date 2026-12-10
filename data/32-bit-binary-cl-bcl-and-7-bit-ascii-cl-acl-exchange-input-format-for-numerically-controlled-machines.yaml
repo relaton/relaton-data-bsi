@@ -1,0 +1,62 @@
+---
+id: SAEEIA494B2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 32 Bit Binary Cl (Bcl) And 7 Bit Ascii Cl (Acl) Exchange Input Format For
+    Numerically Controlled Machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 32 Bit Binary Cl (Bcl) And 7 Bit Ascii Cl (Acl) Exchange Input Format For
+    Numerically Controlled Machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/32-bit-binary-cl-bcl-and-7-bit-ascii-cl-acl-exchange-input-format-for-numerically-controlled-machines
+docidentifier:
+- content: SAE EIA494B:2016
+  type: BSI
+  primary: true
+docnumber: '494'
+date:
+- type: published
+  from: '2015-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.20
+    text: Numerically controlled machines
+  - code: 35.040.10
+    text: Coding of character sets
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE EIA494B

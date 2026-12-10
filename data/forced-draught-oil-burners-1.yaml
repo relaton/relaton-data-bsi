@@ -1,0 +1,58 @@
+---
+id: ISO229682010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Forced draught oil burners
+  type: title-main
+- language: en
+  script: Latn
+  content: Forced draught oil burners
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/forced-draught-oil-burners-1
+docidentifier:
+- content: ISO 22968:2010
+  type: BSI
+  primary: true
+docnumber: '22968'
+date:
+- type: published
+  from: '2010-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.10
+    text: Liquid and solid fuel burners
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 22968

@@ -1,0 +1,64 @@
+---
+id: ISOTR229712005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TR22971 : 2005 Accuracy (trueness and precision) of measurement methods
+    and results -- Practical guidance for the use of ISO 5725-2:1994 in designing,
+    implementing and statistically analysing interlaboratory repeatability and…'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TR22971 : 2005 Accuracy (trueness and precision) of measurement methods
+    and results -- Practical guidance for the use of ISO 5725-2:1994 in designing,
+    implementing and statistically analysing interlaboratory repeatability and…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr22971-2005-accuracy-trueness-and-precision-of-measurement-methods-and-results-practical-guidance-for-the-use-of-iso-5725-2-1994-in-designing-implementing-and-statistically-analysing-interlaboratory-repeatability-and
+docidentifier:
+- content: ISO/TR 22971:2005
+  type: BSI
+  primary: true
+docnumber: '22971'
+date:
+- type: published
+  from: '2005-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/TR 22971

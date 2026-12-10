@@ -1,0 +1,61 @@
+---
+id: ASTMD380619a
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method of Small-Scale Evaluation of Fire-Retardant Paints
+    (2-Foot Tunnel Method)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method of Small-Scale Evaluation of Fire-Retardant Paints
+    (2-Foot Tunnel Method)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-of-small-scale-evaluation-of-fire-retardant-paints-2-foot-tunnel-method
+docidentifier:
+- content: ASTM D3806 - 19a
+  type: BSI
+  primary: true
+docnumber: '3806'
+date:
+- type: published
+  from: '2019-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      content: ASTM D3806 - 19a

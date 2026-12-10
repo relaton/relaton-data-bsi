@@ -1,0 +1,76 @@
+---
+id: BS78311995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test procedure for thermal endurance of insulating varnishes. Electric
+    strength method
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedure for thermal endurance of insulating varnishes. Electric
+    strength method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/test-procedure-for-thermal-endurance-of-insulating-varnishes-electric-strength-method
+docidentifier:
+- content: BS 7831:1995
+  type: BSI
+  primary: true
+docnumber: '7831'
+date:
+- type: published
+  from: '1995-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.035.99
+    text: Other insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS 7831

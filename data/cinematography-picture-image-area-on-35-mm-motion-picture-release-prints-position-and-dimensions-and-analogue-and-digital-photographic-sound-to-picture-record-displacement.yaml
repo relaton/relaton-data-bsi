@@ -1,0 +1,78 @@
+---
+id: BSISO29392015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cinematography. Picture image area on 35 mm motion-picture release prints.
+    Position and dimensions and analogue and digital photographic sound to picture
+    record displacement
+  type: title-main
+- language: en
+  script: Latn
+  content: Cinematography. Picture image area on 35 mm motion-picture release prints.
+    Position and dimensions and analogue and digital photographic sound to picture
+    record displacement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cinematography-picture-image-area-on-35-mm-motion-picture-release-prints-position-and-dimensions-and-analogue-and-digital-photographic-sound-to-picture-record-displacement
+docidentifier:
+- content: BS ISO 2939:2015
+  type: BSI
+  primary: true
+docnumber: '2939'
+date:
+- type: published
+  from: '2015-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: BS ISO 2939

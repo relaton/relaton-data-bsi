@@ -1,0 +1,62 @@
+---
+id: SAEAMS4505M2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper Alloy (Brass), Sheet, Strip, And Plate, 70Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 30Zn, Annealed (Os035)
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper Alloy (Brass), Sheet, Strip, And Plate, 70Cu - 30Zn, Annealed (Os035)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-alloy-brass-sheet-strip-and-plate-70cu-30zn-annealed-os035
+docidentifier:
+- content: SAE AMS 4505M:2024
+  type: BSI
+  primary: true
+docnumber: '4505'
+date:
+- type: published
+  from: '2024-09-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4505M

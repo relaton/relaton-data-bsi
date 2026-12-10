@@ -1,0 +1,79 @@
+---
+id: BSENISO25211999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textile conveyor belts. Adhesive strength between constitutive elements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods of test
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile conveyor belts. Adhesive strength between constitutive elements
+    - Methods of test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textile-conveyor-belts-adhesive-strength-between-constitutive-elements-methods-of-test
+docidentifier:
+- content: BS EN ISO 252-1:1999
+  type: BSI
+  primary: true
+docnumber: '252'
+date:
+- type: published
+  from: '1999-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 53.040.20
+    text: Components for conveyors
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS EN ISO 252-1

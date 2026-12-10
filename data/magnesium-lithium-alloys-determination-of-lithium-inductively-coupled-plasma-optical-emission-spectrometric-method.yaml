@@ -1,0 +1,76 @@
+---
+id: BSISO202582018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnesium lithium alloys. Determination of lithium. Inductively coupled
+    plasma optical emission spectrometric method
+  type: title-main
+- language: en
+  script: Latn
+  content: Magnesium lithium alloys. Determination of lithium. Inductively coupled
+    plasma optical emission spectrometric method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/magnesium-lithium-alloys-determination-of-lithium-inductively-coupled-plasma-optical-emission-spectrometric-method
+docidentifier:
+- content: BS ISO 20258:2018
+  type: BSI
+  primary: true
+docnumber: '20258'
+date:
+- type: published
+  from: '2018-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.20
+    text: Magnesium and magnesium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: BS ISO 20258

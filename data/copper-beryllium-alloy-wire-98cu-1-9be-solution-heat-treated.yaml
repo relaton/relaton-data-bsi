@@ -1,0 +1,62 @@
+---
+id: SAEAMS4725F2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper-Beryllium Alloy Wire 98Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.9Be Solution Heat Treated
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper-Beryllium Alloy Wire 98Cu - 1.9Be Solution Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-beryllium-alloy-wire-98cu-1-9be-solution-heat-treated
+docidentifier:
+- content: SAE AMS 4725F:2018
+  type: BSI
+  primary: true
+docnumber: '4725'
+date:
+- type: published
+  from: '2018-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AMS 4725F

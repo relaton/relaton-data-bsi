@@ -1,0 +1,62 @@
+---
+id: ISO1632142025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eye and face protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 4: Protection against biological hazards"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Eye and face protection — - Part 4: Protection against biological hazards'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/eye-and-face-protection-part-4-protection-against-biological-hazards
+docidentifier:
+- content: ISO 16321-4:2025
+  type: BSI
+  primary: true
+docnumber: '16321'
+date:
+- type: published
+  from: '2025-10-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.20
+    text: Head protective equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 16321-4

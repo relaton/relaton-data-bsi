@@ -1,0 +1,64 @@
+---
+id: ISO2018622019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Molecular in vitro diagnostic examinations. Specifications for pre-examination
+    processes for venous whole blood
+  type: title-intro
+- language: en
+  script: Latn
+  content: Isolated genomic DNA
+  type: title-main
+- language: en
+  script: Latn
+  content: Molecular in vitro diagnostic examinations. Specifications for pre-examination
+    processes for venous whole blood - Isolated genomic DNA
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/molecular-in-vitro-diagnostic-examinations-specifications-for-pre-examination-processes-for-venous-whole-blood-isolated-genomic-dna-2
+docidentifier:
+- content: ISO 20186-2:2019
+  type: BSI
+  primary: true
+docnumber: '20186'
+date:
+- type: published
+  from: '2019-02-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.100.10
+    text: In vitro diagnostic test systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO 20186-2

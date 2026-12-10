@@ -1,0 +1,60 @@
+---
+id: ISO121542014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of density by volumetric displacement. Skeleton density by
+    gas pycnometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of density by volumetric displacement. Skeleton density by
+    gas pycnometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-density-by-volumetric-displacement-skeleton-density-by-gas-pycnometry-1
+docidentifier:
+- content: ISO 12154:2014
+  type: BSI
+  primary: true
+docnumber: '12154'
+date:
+- type: published
+  from: '2014-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 12154

@@ -1,0 +1,79 @@
+---
+id: BSIEC6119611262022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coaxial communication cables
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical test methods. Corona extinction voltage
+  type: title-main
+- language: en
+  script: Latn
+  content: Coaxial communication cables - Electrical test methods. Corona extinction
+    voltage
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/coaxial-communication-cables-electrical-test-methods-corona-extinction-voltage
+docidentifier:
+- content: BS IEC 61196-1-126:2022
+  type: BSI
+  primary: true
+docnumber: '61196'
+date:
+- type: published
+  from: '2022-10-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: BS IEC 61196-1-126

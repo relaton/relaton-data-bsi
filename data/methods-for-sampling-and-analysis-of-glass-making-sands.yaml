@@ -1,0 +1,74 @@
+---
+id: BS29751988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for sampling and analysis of glass-making sands
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for sampling and analysis of glass-making sands
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-sampling-and-analysis-of-glass-making-sands
+docidentifier:
+- content: BS 2975:1988
+  type: BSI
+  primary: true
+docnumber: '2975'
+date:
+- type: published
+  from: '1988-02-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.040.10
+    text: Raw materials and raw glass
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: BS 2975

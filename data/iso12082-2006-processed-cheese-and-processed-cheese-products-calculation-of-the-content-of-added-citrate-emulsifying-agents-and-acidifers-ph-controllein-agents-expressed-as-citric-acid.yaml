@@ -1,0 +1,65 @@
+---
+id: ISO120822006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO12082 : 2006 Processed cheese and processed cheese products'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation of the content of added citrate emulsifying agents and acidifers/pH-controllein
+    agents, expressed as citric acid
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO12082 : 2006 Processed cheese and processed cheese products - Calculation
+    of the content of added citrate emulsifying agents and acidifers/pH-controllein
+    agents, expressed as citric acid'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso12082-2006-processed-cheese-and-processed-cheese-products-calculation-of-the-content-of-added-citrate-emulsifying-agents-and-acidifers-ph-controllein-agents-expressed-as-citric-acid
+docidentifier:
+- content: ISO 12082:2006
+  type: BSI
+  primary: true
+docnumber: '12082'
+date:
+- type: published
+  from: '2006-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.30
+    text: Cheese
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 12082

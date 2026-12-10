@@ -1,0 +1,68 @@
+---
+id: SAEMA3386A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stud, Stepped
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.5 Dia Engagement, A286, Mj Metric 10 X 1.25
+  type: title-main
+- language: en
+  script: Latn
+  content: 8 X 1
+  type: title-part
+- language: en
+  script: Latn
+  content: Stud, Stepped - 1.5 Dia Engagement, A286, Mj Metric 10 X 1.25 - 8 X 1
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stud-stepped-1-5-dia-engagement-a286-mj-metric-10-x-1-25-8-x-1
+docidentifier:
+- content: SAE MA 3386A:2014
+  type: BSI
+  primary: true
+docnumber: '3386'
+date:
+- type: published
+  from: '2014-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.20
+    text: Nuts
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE MA 3386A

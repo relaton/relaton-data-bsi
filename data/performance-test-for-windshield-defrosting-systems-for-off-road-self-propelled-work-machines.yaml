@@ -1,0 +1,62 @@
+---
+id: SAEJ30785_2021062021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Performance Test For Windshield Defrosting Systems For Off-Road, Self-Propelled
+    Work Machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance Test For Windshield Defrosting Systems For Off-Road, Self-Propelled
+    Work Machines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/performance-test-for-windshield-defrosting-systems-for-off-road-self-propelled-work-machines
+docidentifier:
+- content: SAE J3078/5_202106:2021
+  type: BSI
+  primary: true
+docnumber: '3078'
+date:
+- type: published
+  from: '2021-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  - code: 65.060.01
+    text: Agricultural machines and equipment in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J3078/5_202106

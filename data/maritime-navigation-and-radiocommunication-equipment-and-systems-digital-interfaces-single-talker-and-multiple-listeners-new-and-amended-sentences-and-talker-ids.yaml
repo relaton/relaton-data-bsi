@@ -1,0 +1,82 @@
+---
+id: PDIECPAS611621032021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems. Digital
+    interfaces
+  type: title-intro
+- language: en
+  script: Latn
+  content: Single talker and multiple listeners. New and amended sentences and Talker
+    IDs
+  type: title-main
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems. Digital
+    interfaces - Single talker and multiple listeners. New and amended sentences and
+    Talker IDs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/maritime-navigation-and-radiocommunication-equipment-and-systems-digital-interfaces-single-talker-and-multiple-listeners-new-and-amended-sentences-and-talker-ids
+docidentifier:
+- content: PD IEC PAS 61162-103:2021
+  type: BSI
+  primary: true
+docnumber: '61162'
+date:
+- type: published
+  from: '2021-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: '33.060'
+    text: Radiocommunications
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: PD IEC PAS 61162-103

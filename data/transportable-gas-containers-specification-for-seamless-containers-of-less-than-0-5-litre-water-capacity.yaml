@@ -1,0 +1,79 @@
+---
+id: BS504561987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transportable gas containers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for seamless containers of less than 0.5 litre water capacity
+  type: title-main
+- language: en
+  script: Latn
+  content: Transportable gas containers - Specification for seamless containers of
+    less than 0.5 litre water capacity
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/transportable-gas-containers-specification-for-seamless-containers-of-less-than-0-5-litre-water-capacity
+docidentifier:
+- content: BS 5045-6:1987
+  type: BSI
+  primary: true
+docnumber: '5045'
+date:
+- type: published
+  from: '1987-12-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.35
+    text: Gas cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: BS 5045-6

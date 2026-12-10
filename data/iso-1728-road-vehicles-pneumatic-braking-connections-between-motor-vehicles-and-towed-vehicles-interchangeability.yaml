@@ -1,0 +1,67 @@
+---
+id: ISO17282006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 1728 Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pneumatic braking connections between motor vehicles and towed vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Interchangeability
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 1728 Road vehicles - Pneumatic braking connections between motor vehicles
+    and towed vehicles - Interchangeability
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-1728-road-vehicles-pneumatic-braking-connections-between-motor-vehicles-and-towed-vehicles-interchangeability
+docidentifier:
+- content: ISO 1728:2006
+  type: BSI
+  primary: true
+docnumber: '1728'
+date:
+- type: published
+  from: '2006-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 1728

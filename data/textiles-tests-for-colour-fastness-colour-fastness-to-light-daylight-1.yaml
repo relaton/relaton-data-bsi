@@ -1,0 +1,78 @@
+---
+id: BSENISO105B011999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles. Tests for colour fastness
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Colour fastness to light: Daylight'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Textiles. Tests for colour fastness - Colour fastness to light: Daylight'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-tests-for-colour-fastness-colour-fastness-to-light-daylight-1
+docidentifier:
+- content: BS EN ISO 105-B01:1999
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '1999-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: BS EN ISO 105-B01

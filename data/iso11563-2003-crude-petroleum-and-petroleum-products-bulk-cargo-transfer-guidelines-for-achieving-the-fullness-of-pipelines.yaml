@@ -1,0 +1,62 @@
+---
+id: ISO115632003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11563 : 2003 Crude petroleum and petroleum products- Bulk cargo transfer-
+    Guidelines for achieving the fullness of pipelines'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO11563 : 2003 Crude petroleum and petroleum products- Bulk cargo transfer-
+    Guidelines for achieving the fullness of pipelines'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11563-2003-crude-petroleum-and-petroleum-products-bulk-cargo-transfer-guidelines-for-achieving-the-fullness-of-pipelines
+docidentifier:
+- content: ISO 11563:2003
+  type: BSI
+  primary: true
+docnumber: '11563'
+date:
+- type: published
+  from: '2003-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.30
+    text: Volumetric equipment and measurements
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 11563

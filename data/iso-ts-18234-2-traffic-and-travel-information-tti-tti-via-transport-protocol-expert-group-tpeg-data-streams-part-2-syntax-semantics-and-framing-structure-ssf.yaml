@@ -1,0 +1,70 @@
+---
+id: ISOTS1823422006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/TS 18234-2 Traffic and Travel Information (TTI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: TTI via Transport Protocol Expert Group (TPEG) data-streams
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 2: Syntax, Semantics and Framing Structure (SSF)"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/TS 18234-2 Traffic and Travel Information (TTI) - TTI via Transport
+    Protocol Expert Group (TPEG) data-streams - - Part 2: Syntax, Semantics and Framing
+    Structure (SSF)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-ts-18234-2-traffic-and-travel-information-tti-tti-via-transport-protocol-expert-group-tpeg-data-streams-part-2-syntax-semantics-and-framing-structure-ssf
+docidentifier:
+- content: ISO/TS 18234-2:2006
+  type: BSI
+  primary: true
+docnumber: '18234'
+date:
+- type: published
+  from: '2006-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/TS 18234-2

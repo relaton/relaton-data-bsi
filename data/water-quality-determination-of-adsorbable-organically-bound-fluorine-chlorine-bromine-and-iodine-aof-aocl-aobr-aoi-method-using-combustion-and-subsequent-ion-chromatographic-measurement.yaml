@@ -1,0 +1,62 @@
+---
+id: ISO181272026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Determination of adsorbable organically bound fluorine,
+    chlorine, bromine and iodine (AOF, AOCl, AOBr, AOI). Method using combustion and
+    subsequent ion chromatographic measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Determination of adsorbable organically bound fluorine,
+    chlorine, bromine and iodine (AOF, AOCl, AOBr, AOI). Method using combustion and
+    subsequent ion chromatographic measurement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-adsorbable-organically-bound-fluorine-chlorine-bromine-and-iodine-aof-aocl-aobr-aoi-method-using-combustion-and-subsequent-ion-chromatographic-measurement
+docidentifier:
+- content: ISO 18127:2026
+  type: BSI
+  primary: true
+docnumber: '18127'
+date:
+- type: published
+  from: '2026-02-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: ISO 18127

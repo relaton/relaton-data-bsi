@@ -1,0 +1,83 @@
+---
+id: PDIECTS6273512015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Direct current (DC) plugs and socket-outlets for information and communication
+    technology (ICT) equipment installed in data centres and telecom central offices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Plug and socket-outlet system for 2,6 kW
+  type: title-main
+- language: en
+  script: Latn
+  content: Direct current (DC) plugs and socket-outlets for information and communication
+    technology (ICT) equipment installed in data centres and telecom central offices
+    - Plug and socket-outlet system for 2,6 kW
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/direct-current-dc-plugs-and-socket-outlets-for-information-and-communication-technology-ict-equipment-installed-in-data-centres-and-telecom-central-offices-plug-and-socket-outlet-system-for-2-6-kw
+docidentifier:
+- content: PD IEC TS 62735-1:2015
+  type: BSI
+  primary: true
+docnumber: '62735'
+date:
+- type: published
+  from: '2015-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 29.120.01
+    text: Electrical accessories in general
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: PD IEC/TS 62735-1

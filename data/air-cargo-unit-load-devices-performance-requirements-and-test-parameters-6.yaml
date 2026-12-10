@@ -1,0 +1,60 @@
+---
+id: ISO211002014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air cargo unit load devices. Performance requirements and test parameters
+  type: title-main
+- language: en
+  script: Latn
+  content: Air cargo unit load devices. Performance requirements and test parameters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/air-cargo-unit-load-devices-performance-requirements-and-test-parameters-6
+docidentifier:
+- content: ISO 21100:2014
+  type: BSI
+  primary: true
+docnumber: '21100'
+date:
+- type: published
+  from: '2014-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  - code: '49.120'
+    text: Cargo equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 21100

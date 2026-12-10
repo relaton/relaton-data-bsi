@@ -1,0 +1,78 @@
+---
+id: PAS60102020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive Manufacturing. Wire for directed energy deposition (DED) processes
+    in additive manufacturing. Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Additive Manufacturing. Wire for directed energy deposition (DED) processes
+    in additive manufacturing. Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/additive-manufacturing-wire-for-directed-energy-deposition-ded-processes-in-additive-manufacturing-specification
+docidentifier:
+- content: PAS 6010:2020
+  type: BSI
+  primary: true
+docnumber: '6010'
+date:
+- type: published
+  from: '2020-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: PAS 6010

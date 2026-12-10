@@ -1,0 +1,63 @@
+---
+id: ISO3422022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber, vulcanized or thermoplastic. Determination of tear strength
+  type: title-intro
+- language: en
+  script: Latn
+  content: Small (Delft) test pieces
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber, vulcanized or thermoplastic. Determination of tear strength - Small
+    (Delft) test pieces
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-vulcanized-or-thermoplastic-determination-of-tear-strength-small-delft-test-pieces-4
+docidentifier:
+- content: ISO 34-2:2022
+  type: BSI
+  primary: true
+docnumber: '34'
+date:
+- type: published
+  from: '2022-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 34-2

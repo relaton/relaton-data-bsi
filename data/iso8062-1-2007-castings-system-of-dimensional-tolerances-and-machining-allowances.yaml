@@ -1,0 +1,65 @@
+---
+id: ISO806212007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8062-1 : 2007 Castings'
+  type: title-intro
+- language: en
+  script: Latn
+  content: System of dimensional tolerances and machining allowances
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8062-1 : 2007 Castings - System of dimensional tolerances and machining
+    allowances'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8062-1-2007-castings-system-of-dimensional-tolerances-and-machining-allowances
+docidentifier:
+- content: ISO 8062-1:2007
+  type: BSI
+  primary: true
+docnumber: '8062'
+date:
+- type: published
+  from: '2007-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.17
+    text: Metrology and measurement. Physical phenomena (Vocabularies)
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 8062-1

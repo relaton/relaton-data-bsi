@@ -1,0 +1,60 @@
+---
+id: SAEJ1717_2017072017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interior Automotive Plastic Part Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Interior Automotive Plastic Part Testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/interior-automotive-plastic-part-testing
+docidentifier:
+- content: SAE J1717_201707:2017
+  type: BSI
+  primary: true
+docnumber: '1717'
+date:
+- type: published
+  from: '1994-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE J1717_201707

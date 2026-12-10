@@ -1,0 +1,68 @@
+---
+id: ISO1749132008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 17491-3 Protective clothing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for clothing providing protection against chemicals
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 3: Determination of resistance to penetration by a jet of liquid (jet test)"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 17491-3 Protective clothing - Test methods for clothing providing
+    protection against chemicals - - Part 3: Determination of resistance to penetration
+    by a jet of liquid (jet test)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-17491-3-protective-clothing-test-methods-for-clothing-providing-protection-against-chemicals-part-3-determination-of-resistance-to-penetration-by-a-jet-of-liquid-jet-test
+docidentifier:
+- content: ISO 17491-3:2008
+  type: BSI
+  primary: true
+docnumber: '17491'
+date:
+- type: published
+  from: '2008-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 17491-3

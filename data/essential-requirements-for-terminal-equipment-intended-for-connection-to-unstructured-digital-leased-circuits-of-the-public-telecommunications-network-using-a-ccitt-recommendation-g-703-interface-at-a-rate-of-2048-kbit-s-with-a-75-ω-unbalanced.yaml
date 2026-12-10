@@ -1,0 +1,82 @@
+---
+id: PD70241994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Essential requirements for terminal equipment intended for connection to
+    unstructured digital leased circuits of the public telecommunications network
+    using a CCITT Recommendation G.703 interface at a rate of 2048 kbit/s with a 75
+    ω unbalanced…
+  type: title-main
+- language: en
+  script: Latn
+  content: Essential requirements for terminal equipment intended for connection to
+    unstructured digital leased circuits of the public telecommunications network
+    using a CCITT Recommendation G.703 interface at a rate of 2048 kbit/s with a 75
+    ω unbalanced…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/essential-requirements-for-terminal-equipment-intended-for-connection-to-unstructured-digital-leased-circuits-of-the-public-telecommunications-network-using-a-ccitt-recommendation-g-703-interface-at-a-rate-of-2048-kbit-s-with-a-75-ω-unbalanced
+docidentifier:
+- content: PD 7024:1994
+  type: BSI
+  primary: true
+docnumber: '7024'
+date:
+- type: published
+  from: '1994-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 33.040.50
+    text: Lines, connections and circuits
+  - code: 33.050.10
+    text: Telephone equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: PD 7024

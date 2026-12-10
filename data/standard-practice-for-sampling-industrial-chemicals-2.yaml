@@ -1,0 +1,59 @@
+---
+id: ASTME300032009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Sampling Industrial Chemicals
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Sampling Industrial Chemicals
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-sampling-industrial-chemicals-2
+docidentifier:
+- content: ASTM E300 - 03(2009)
+  type: BSI
+  primary: true
+docnumber: '300'
+date:
+- type: published
+  from: '2009-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.060.01
+    text: Inorganic chemicals in general
+  - code: 71.080.01
+    text: Organic chemicals in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM E300 - 03(2009)

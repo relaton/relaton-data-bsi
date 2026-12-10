@@ -1,0 +1,61 @@
+---
+id: ASTMA488A488M18e1
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Steel Castings, Welding, Qualifications of Procedures
+    and Personnel
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Steel Castings, Welding, Qualifications of Procedures
+    and Personnel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-steel-castings-welding-qualifications-of-procedures-and-personnel-4
+docidentifier:
+- content: ASTM A488/A488M - 18e1
+  type: BSI
+  primary: true
+docnumber: '488'
+date:
+- type: published
+  from: '2018-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  - code: 25.160.10
+    text: Welding processes
+  structuredidentifier:
+  - project_number:
+      content: ASTM A488/A488M - 18e1

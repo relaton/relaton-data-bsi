@@ -1,0 +1,67 @@
+---
+id: ISO150142007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15014 : 2007 Plastics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Extruded sheets of poly(vinylidene fluoride) (PVDF)
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements and test methods
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15014 : 2007 Plastics - Extruded sheets of poly(vinylidene fluoride)
+    (PVDF) - Requirements and test methods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15014-2007-plastics-extruded-sheets-of-polyvinylidene-fluoride-pvdf-requirements-and-test-methods
+docidentifier:
+- content: ISO 15014:2007
+  type: BSI
+  primary: true
+docnumber: '15014'
+date:
+- type: published
+  from: '2007-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 15014

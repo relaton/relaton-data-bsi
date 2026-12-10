@@ -1,0 +1,60 @@
+---
+id: CWA163732011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Best practice approach for electromagnetic induction (EMI) measurements
+    of the near surface
+  type: title-main
+- language: en
+  script: Latn
+  content: Best practice approach for electromagnetic induction (EMI) measurements
+    of the near surface
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/best-practice-approach-for-electromagnetic-induction-emi-measurements-of-the-near-surface
+docidentifier:
+- content: CWA 16373:2011
+  type: BSI
+  primary: true
+docnumber: '16373'
+date:
+- type: published
+  from: '2011-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: CWA 16373

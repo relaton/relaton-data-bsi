@@ -1,0 +1,63 @@
+---
+id: ASTMC121012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Establishing a Measurement System Quality Control Program
+    for Analytical Chemistry Laboratories Within the Nuclear Industry
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Establishing a Measurement System Quality Control Program
+    for Analytical Chemistry Laboratories Within the Nuclear Industry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-establishing-a-measurement-system-quality-control-program-for-analytical-chemistry-laboratories-within-the-nuclear-industry
+docidentifier:
+- content: ASTM C1210 - 12
+  type: BSI
+  primary: true
+docnumber: '1210'
+date:
+- type: published
+  from: '2012-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: 27.120.01
+    text: Nuclear energy in general
+  - code: 27.120.30
+    text: Fissile materials and nuclear fuel technology
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1210 - 12

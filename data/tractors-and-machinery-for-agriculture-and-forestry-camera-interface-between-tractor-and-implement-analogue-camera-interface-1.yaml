@@ -1,0 +1,66 @@
+---
+id: ISO2011212018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry. Camera interface between
+    tractor and implement
+  type: title-intro
+- language: en
+  script: Latn
+  content: Analogue camera interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Tractors and machinery for agriculture and forestry. Camera interface between
+    tractor and implement - Analogue camera interface
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tractors-and-machinery-for-agriculture-and-forestry-camera-interface-between-tractor-and-implement-analogue-camera-interface-1
+docidentifier:
+- content: ISO 20112-1:2018
+  type: BSI
+  primary: true
+docnumber: '20112'
+date:
+- type: published
+  from: '2018-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 20112-1

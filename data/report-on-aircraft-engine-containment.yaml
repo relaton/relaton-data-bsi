@@ -1,0 +1,58 @@
+---
+id: SAEAIR1537A1996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report On Aircraft Engine Containment
+  type: title-main
+- language: en
+  script: Latn
+  content: Report On Aircraft Engine Containment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/report-on-aircraft-engine-containment
+docidentifier:
+- content: SAE AIR 1537A:1996
+  type: BSI
+  primary: true
+docnumber: '1537'
+date:
+- type: published
+  from: '1996-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: SAE AIR 1537A

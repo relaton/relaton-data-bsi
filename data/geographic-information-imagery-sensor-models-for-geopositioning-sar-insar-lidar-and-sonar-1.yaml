@@ -1,0 +1,63 @@
+---
+id: ISOTS1913022014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information. Imagery sensor models for geopositioning
+  type: title-intro
+- language: en
+  script: Latn
+  content: SAR, InSAR, lidar and sonar
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information. Imagery sensor models for geopositioning - SAR,
+    InSAR, lidar and sonar
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geographic-information-imagery-sensor-models-for-geopositioning-sar-insar-lidar-and-sonar-1
+docidentifier:
+- content: ISO/TS 19130-2:2014
+  type: BSI
+  primary: true
+docnumber: '19130'
+date:
+- type: published
+  from: '2014-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/TS 19130-2

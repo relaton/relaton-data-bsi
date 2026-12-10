@@ -1,0 +1,61 @@
+---
+id: ASTMF1591952012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Visual Signals Between Persons on the Ground and
+    in Aircraft During Ground Emergencies
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Visual Signals Between Persons on the Ground and
+    in Aircraft During Ground Emergencies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-visual-signals-between-persons-on-the-ground-and-in-aircraft-during-ground-emergencies
+docidentifier:
+- content: ASTM F1591 - 95(2012)
+  type: BSI
+  primary: true
+docnumber: '1591'
+date:
+- type: published
+  from: '2012-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.50
+    text: Air transport
+  - code: '13.200'
+    text: Accident and disaster control
+  structuredidentifier:
+  - project_number:
+      content: ASTM F1591 - 95(2012)

@@ -1,0 +1,67 @@
+---
+id: IEC620882001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC62088 : 2001 Nuclear instrumentation'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Photodiodes for scintillation detectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedures
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC62088 : 2001 Nuclear instrumentation - Photodiodes for scintillation
+    detectors - Test procedures'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec62088-2001-nuclear-instrumentation-photodiodes-for-scintillation-detectors-test-procedures
+docidentifier:
+- content: IEC 62088:2001
+  type: BSI
+  primary: true
+docnumber: '62088'
+date:
+- type: published
+  from: '2001-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.01
+    text: Nuclear energy in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC 62088

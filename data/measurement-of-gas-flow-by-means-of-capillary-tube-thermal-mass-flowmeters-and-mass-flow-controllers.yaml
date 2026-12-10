@@ -1,0 +1,59 @@
+---
+id: ASMEMFC2112015R2026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Gas Flow by Means of Capillary Tube Thermal Mass Flowmeters
+    and Mass Flow Controllers
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Gas Flow by Means of Capillary Tube Thermal Mass Flowmeters
+    and Mass Flow Controllers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-gas-flow-by-means-of-capillary-tube-thermal-mass-flowmeters-and-mass-flow-controllers
+docidentifier:
+- content: ASME MFC-21.1-2015 (R2026)
+  type: BSI
+  primary: true
+docnumber: '21'
+date:
+- type: published
+  from: '2015-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME MFC-21.1-2015 (R2026)

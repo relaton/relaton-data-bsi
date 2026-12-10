@@ -1,0 +1,62 @@
+---
+id: ISO9321999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textile machinery and accessories. Cylindrical sliver cans
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spring bottoms
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories. Cylindrical sliver cans - Spring bottoms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textile-machinery-and-accessories-cylindrical-sliver-cans-spring-bottoms-1
+docidentifier:
+- content: ISO 93-2:1999
+  type: BSI
+  primary: true
+docnumber: '93'
+date:
+- type: published
+  from: '1999-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.10
+    text: Spinning, twisting and texturing machines
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 93-2

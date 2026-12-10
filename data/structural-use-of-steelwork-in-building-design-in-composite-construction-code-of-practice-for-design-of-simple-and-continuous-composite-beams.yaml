@@ -1,0 +1,83 @@
+---
+id: BS5950311990A12010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Structural use of steelwork in building
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design in composite construction
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for design of simple and continuous composite beams
+  type: title-part
+- language: en
+  script: Latn
+  content: Structural use of steelwork in building - Design in composite construction
+    - Code of practice for design of simple and continuous composite beams
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/structural-use-of-steelwork-in-building-design-in-composite-construction-code-of-practice-for-design-of-simple-and-continuous-composite-beams
+docidentifier:
+- content: BS 5950-3.1:1990+A1:2010
+  type: BSI
+  primary: true
+docnumber: '5950'
+date:
+- type: published
+  from: '1990-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.10
+    text: Metal structures
+  structuredidentifier:
+  - project_number:
+      origyr: 1990+A1
+      content: BS 5950-3.1

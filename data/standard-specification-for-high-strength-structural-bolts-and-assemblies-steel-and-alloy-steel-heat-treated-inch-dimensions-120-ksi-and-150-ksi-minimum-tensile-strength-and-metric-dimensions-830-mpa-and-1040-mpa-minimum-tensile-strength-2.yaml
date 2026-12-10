@@ -1,0 +1,61 @@
+---
+id: ASTMF3125F3125M22
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for High Strength Structural Bolts and Assemblies,
+    Steel and Alloy Steel, Heat Treated, Inch Dimensions 120 ksi and 150 ksi Minimum
+    Tensile Strength, and Metric Dimensions 830 MPa and 1040 MPa Minimum Tensile Strength
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for High Strength Structural Bolts and Assemblies,
+    Steel and Alloy Steel, Heat Treated, Inch Dimensions 120 ksi and 150 ksi Minimum
+    Tensile Strength, and Metric Dimensions 830 MPa and 1040 MPa Minimum Tensile Strength
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-high-strength-structural-bolts-and-assemblies-steel-and-alloy-steel-heat-treated-inch-dimensions-120-ksi-and-150-ksi-minimum-tensile-strength-and-metric-dimensions-830-mpa-and-1040-mpa-minimum-tensile-strength-2
+docidentifier:
+- content: ASTM F3125/F3125M - 22
+  type: BSI
+  primary: true
+docnumber: '3125'
+date:
+- type: published
+  from: '2022-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3125/F3125M - 22

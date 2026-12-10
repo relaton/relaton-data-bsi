@@ -1,0 +1,80 @@
+---
+id: BSEN1328632003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Unbound and hydraulically bound mixtures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for laboratory reference density and water content. Vibrocompression
+    with controlled parameters
+  type: title-main
+- language: en
+  script: Latn
+  content: Unbound and hydraulically bound mixtures - Test methods for laboratory
+    reference density and water content. Vibrocompression with controlled parameters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/unbound-and-hydraulically-bound-mixtures-test-methods-for-laboratory-reference-density-and-water-content-vibrocompression-with-controlled-parameters
+docidentifier:
+- content: BS EN 13286-3:2003
+  type: BSI
+  primary: true
+docnumber: '13286'
+date:
+- type: published
+  from: '2003-03-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 93.080.20
+    text: Road construction materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN 13286-3

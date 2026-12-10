@@ -1,0 +1,64 @@
+---
+id: SAEAMS7260E2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rings, Butadiene-Acrylonitrile (Nbr) Rubber, Molded Fuel And Low Temperature
+    Resistant 70
+  type: title-intro
+- language: en
+  script: Latn
+  content: '80'
+  type: title-main
+- language: en
+  script: Latn
+  content: Rings, Butadiene-Acrylonitrile (Nbr) Rubber, Molded Fuel And Low Temperature
+    Resistant 70 - 80
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rings-butadiene-acrylonitrile-nbr-rubber-molded-fuel-and-low-temperature-resistant-70-80
+docidentifier:
+- content: SAE AMS 7260E:2017
+  type: BSI
+  primary: true
+docnumber: '7260'
+date:
+- type: published
+  from: '2017-11-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AMS 7260E

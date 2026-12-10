@@ -1,0 +1,59 @@
+---
+id: ASTMF13813a
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Wrought 18 Chromium-14 Nickel-2.5 Molybdenum
+    Stainless Steel Bar and Wire for Surgical Implants (UNS S31673)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Wrought 18 Chromium-14 Nickel-2.5 Molybdenum
+    Stainless Steel Bar and Wire for Surgical Implants (UNS S31673)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-wrought-18-chromium-14-nickel-2-5-molybdenum-stainless-steel-bar-and-wire-for-surgical-implants-uns-s31673
+docidentifier:
+- content: ASTM F138 - 13a
+  type: BSI
+  primary: true
+docnumber: '138'
+date:
+- type: published
+  from: '2013-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      content: ASTM F138 - 13a

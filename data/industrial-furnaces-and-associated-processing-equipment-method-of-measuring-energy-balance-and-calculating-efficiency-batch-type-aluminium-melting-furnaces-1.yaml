@@ -1,0 +1,64 @@
+---
+id: ISO1357932013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial furnaces and associated processing equipment. Method of measuring
+    energy balance and calculating efficiency
+  type: title-intro
+- language: en
+  script: Latn
+  content: Batch-type aluminium melting furnaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial furnaces and associated processing equipment. Method of measuring
+    energy balance and calculating efficiency - Batch-type aluminium melting furnaces
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-furnaces-and-associated-processing-equipment-method-of-measuring-energy-balance-and-calculating-efficiency-batch-type-aluminium-melting-furnaces-1
+docidentifier:
+- content: ISO 13579-3:2013
+  type: BSI
+  primary: true
+docnumber: '13579'
+date:
+- type: published
+  from: '2013-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.180.01
+    text: Industrial furnaces in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 13579-3

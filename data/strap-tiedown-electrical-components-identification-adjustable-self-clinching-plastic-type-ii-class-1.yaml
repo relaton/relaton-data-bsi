@@ -1,0 +1,60 @@
+---
+id: SAEAS33681E2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Strap, Tiedown, Electrical Components, Identification, Adjustable, Self-Clinching,
+    Plastic, Type Ii, Class 1
+  type: title-main
+- language: en
+  script: Latn
+  content: Strap, Tiedown, Electrical Components, Identification, Adjustable, Self-Clinching,
+    Plastic, Type Ii, Class 1
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/strap-tiedown-electrical-components-identification-adjustable-self-clinching-plastic-type-ii-class-1
+docidentifier:
+- content: SAE AS 33681E:2022
+  type: BSI
+  primary: true
+docnumber: '33681'
+date:
+- type: published
+  from: '2022-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 33681E

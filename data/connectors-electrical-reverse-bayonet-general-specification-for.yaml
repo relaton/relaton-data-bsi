@@ -1,0 +1,58 @@
+---
+id: SAEAS95234D2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors, Electrical, Reverse Bayonet, General Specification For
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors, Electrical, Reverse Bayonet, General Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/connectors-electrical-reverse-bayonet-general-specification-for
+docidentifier:
+- content: SAE AS 95234D:2024
+  type: BSI
+  primary: true
+docnumber: '95234'
+date:
+- type: published
+  from: '2024-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AS 95234D

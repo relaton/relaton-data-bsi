@@ -1,0 +1,60 @@
+---
+id: SAEEIA554A2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method Selection For Assessment Of Nonconforming Levels In Parts Per Million
+    (Ppm)
+  type: title-main
+- language: en
+  script: Latn
+  content: Method Selection For Assessment Of Nonconforming Levels In Parts Per Million
+    (Ppm)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/method-selection-for-assessment-of-nonconforming-levels-in-parts-per-million-ppm
+docidentifier:
+- content: SAE EIA554A:2015
+  type: BSI
+  primary: true
+docnumber: '554'
+date:
+- type: published
+  from: '2002-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE EIA554A

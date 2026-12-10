@@ -1,0 +1,62 @@
+---
+id: ISO145012021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Milk and milk powder. Determination of aflatoxin M<sub>1</sub> content.
+    Clean-up by immunoaffinity chromatography and determination by high-performance
+    liquid chromatography
+  type: title-main
+- language: en
+  script: Latn
+  content: Milk and milk powder. Determination of aflatoxin M<sub>1</sub> content.
+    Clean-up by immunoaffinity chromatography and determination by high-performance
+    liquid chromatography
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/milk-and-milk-powder-determination-of-aflatoxin-m-sub-1-sub-content-clean-up-by-immunoaffinity-chromatography-and-determination-by-high-performance-liquid-chromatography-1
+docidentifier:
+- content: ISO 14501:2021
+  type: BSI
+  primary: true
+docnumber: '14501'
+date:
+- type: published
+  from: '2021-05-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 14501

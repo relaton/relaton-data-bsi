@@ -1,0 +1,60 @@
+---
+id: SAEMA20812015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose Assembly, Polytetrafluoroethylene, Cres Reinforced, 204 °C, 21,000
+    Kpa, 60-Deg Cone, Straight To 45-Deg, Lightweight, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose Assembly, Polytetrafluoroethylene, Cres Reinforced, 204 °C, 21,000
+    Kpa, 60-Deg Cone, Straight To 45-Deg, Lightweight, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-assembly-polytetrafluoroethylene-cres-reinforced-204-c-21-000-kpa-60-deg-cone-straight-to-45-deg-lightweight-metric
+docidentifier:
+- content: SAE MA 2081:2015
+  type: BSI
+  primary: true
+docnumber: '2081'
+date:
+- type: published
+  from: '1993-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.10
+    text: Heat-treatable steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 2081

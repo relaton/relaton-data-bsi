@@ -1,0 +1,60 @@
+---
+id: SAEAMS39093A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cloth, Aramid 2.0 Oz Per Sq Yd (68 G/M2), 230 Pounds Force Per Inch (40279
+    N/M) (Warp) And 220 Pounds Force Per Inch (38528 N/M) (Filling)
+  type: title-main
+- language: en
+  script: Latn
+  content: Cloth, Aramid 2.0 Oz Per Sq Yd (68 G/M2), 230 Pounds Force Per Inch (40279
+    N/M) (Warp) And 220 Pounds Force Per Inch (38528 N/M) (Filling)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cloth-aramid-2-0-oz-per-sq-yd-68-g-m2-230-pounds-force-per-inch-40279-n-m-warp-and-220-pounds-force-per-inch-38528-n-m-filling
+docidentifier:
+- content: SAE AMS 3909/3A:2022
+  type: BSI
+  primary: true
+docnumber: '3909'
+date:
+- type: published
+  from: '2022-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 3909/3A

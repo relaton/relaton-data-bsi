@@ -1,0 +1,67 @@
+---
+id: ISO662442003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO6624-4 : 2003 Internal combustion engines'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Piston rings
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4 : Half keystone rings made of steel'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO6624-4 : 2003 Internal combustion engines - Piston rings - Part 4 :
+    Half keystone rings made of steel'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso6624-4-2003-internal-combustion-engines-piston-rings-part-4-half-keystone-rings-made-of-steel
+docidentifier:
+- content: ISO 6624-4:2003
+  type: BSI
+  primary: true
+docnumber: '6624'
+date:
+- type: published
+  from: '2003-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.10
+    text: Engine block and internal components
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 6624-4

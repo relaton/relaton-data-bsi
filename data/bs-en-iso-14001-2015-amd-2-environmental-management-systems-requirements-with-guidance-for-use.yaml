@@ -1,0 +1,77 @@
+---
+id: 2530509816DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 14001:2015/Amd 2 Environmental management systems. Requirements
+    with guidance for use
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN ISO 14001:2015/Amd 2 Environmental management systems. Requirements
+    with guidance for use
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-14001-2015-amd-2-environmental-management-systems-requirements-with-guidance-for-use
+docidentifier:
+- content: 25/30509816 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 13.020.10
+    text: Environmental management
+  structuredidentifier:
+  - project_number:
+      content: 25/30509816 DC

@@ -1,0 +1,58 @@
+---
+id: ISO140312013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental management. Environmental performance evaluation. Guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental management. Environmental performance evaluation. Guidelines
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/environmental-management-environmental-performance-evaluation-guidelines-4
+docidentifier:
+- content: ISO 14031:2013
+  type: BSI
+  primary: true
+docnumber: '14031'
+date:
+- type: published
+  from: '2013-07-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.10
+    text: Environmental management
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 14031

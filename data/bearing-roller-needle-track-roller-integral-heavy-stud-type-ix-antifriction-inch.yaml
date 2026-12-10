@@ -1,0 +1,60 @@
+---
+id: SAEAS21441C2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bearing, Roller, Needle, Track Roller, Integral Heavy Stud, Type Ix, Antifriction,
+    Inch
+  type: title-main
+- language: en
+  script: Latn
+  content: Bearing, Roller, Needle, Track Roller, Integral Heavy Stud, Type Ix, Antifriction,
+    Inch
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bearing-roller-needle-track-roller-integral-heavy-stud-type-ix-antifriction-inch
+docidentifier:
+- content: SAE AS 21441C:2018
+  type: BSI
+  primary: true
+docnumber: '21441'
+date:
+- type: published
+  from: '2018-10-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 21441C

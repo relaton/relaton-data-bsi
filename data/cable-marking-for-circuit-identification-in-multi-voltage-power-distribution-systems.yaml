@@ -1,0 +1,62 @@
+---
+id: SAEJ3176_2021012021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable Marking For Circuit Identification In Multi-Voltage Power Distribution
+    Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Cable Marking For Circuit Identification In Multi-Voltage Power Distribution
+    Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cable-marking-for-circuit-identification-in-multi-voltage-power-distribution-systems
+docidentifier:
+- content: SAE J3176_202101:2021
+  type: BSI
+  primary: true
+docnumber: '3176'
+date:
+- type: published
+  from: '2021-01-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  - code: 43.060.50
+    text: Electrical and electronic equipment. Control systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE J3176_202101

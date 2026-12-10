@@ -1,0 +1,62 @@
+---
+id: ISO186262021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interlibrary loan transactions
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation - Interlibrary loan transactions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-documentation-interlibrary-loan-transactions-3
+docidentifier:
+- content: ISO 18626:2021
+  type: BSI
+  primary: true
+docnumber: '18626'
+date:
+- type: published
+  from: '2021-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 18626

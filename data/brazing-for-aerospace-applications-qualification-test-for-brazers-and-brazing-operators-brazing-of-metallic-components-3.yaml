@@ -1,0 +1,60 @@
+---
+id: ISO117452010AMD12015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Brazing for aerospace applications. Qualification test for brazers and
+    brazing operators. Brazing of metallic components
+  type: title-main
+- language: en
+  script: Latn
+  content: Brazing for aerospace applications. Qualification test for brazers and
+    brazing operators. Brazing of metallic components
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/brazing-for-aerospace-applications-qualification-test-for-brazers-and-brazing-operators-brazing-of-metallic-components-3
+docidentifier:
+- content: ISO 11745:2010/AMD 1:2015
+  type: BSI
+  primary: true
+docnumber: '11745'
+date:
+- type: published
+  from: '2015-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2010/AMD 1
+      content: ISO 11745

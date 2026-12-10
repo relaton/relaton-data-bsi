@@ -1,0 +1,63 @@
+---
+id: ASTMB99915
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Titanium and Titanium Alloys Plating, Electro
+    deposited Coatings of Titanium and Titanium Alloys on Conductive and Non-Conductive
+    Substrate
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Titanium and Titanium Alloys Plating, Electro
+    deposited Coatings of Titanium and Titanium Alloys on Conductive and Non-Conductive
+    Substrate
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-titanium-and-titanium-alloys-plating-electro-deposited-coatings-of-titanium-and-titanium-alloys-on-conductive-and-non-conductive-substrate
+docidentifier:
+- content: ASTM B999 - 15
+  type: BSI
+  primary: true
+docnumber: '999'
+date:
+- type: published
+  from: '2015-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.40
+    text: Metallic coatings
+  - code: 77.120.50
+    text: Titanium and titanium alloys
+  structuredidentifier:
+  - project_number:
+      content: ASTM B999 - 15

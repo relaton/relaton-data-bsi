@@ -1,0 +1,76 @@
+---
+id: BSEN123972004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for Cableway installations designed to carry persons.
+    Operation
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for Cableway installations designed to carry persons.
+    Operation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-requirements-for-cableway-installations-designed-to-carry-persons-operation-1
+docidentifier:
+- content: BS EN 12397:2004
+  type: BSI
+  primary: true
+docnumber: '12397'
+date:
+- type: published
+  from: '2004-10-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '45.100'
+    text: Cableway equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS EN 12397

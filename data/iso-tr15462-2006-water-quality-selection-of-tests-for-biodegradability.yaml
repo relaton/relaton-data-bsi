@@ -1,0 +1,58 @@
+---
+id: ISOTR154622006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TR15462 : 2006 Water quality. Selection of tests for biodegradability'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TR15462 : 2006 Water quality. Selection of tests for biodegradability'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr15462-2006-water-quality-selection-of-tests-for-biodegradability
+docidentifier:
+- content: ISO/TR 15462:2006
+  type: BSI
+  primary: true
+docnumber: '15462'
+date:
+- type: published
+  from: '2006-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/TR 15462

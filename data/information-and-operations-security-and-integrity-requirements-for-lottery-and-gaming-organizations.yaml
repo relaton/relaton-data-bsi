@@ -1,0 +1,62 @@
+---
+id: IWA172014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and operations security and integrity requirements for lottery
+    and gaming organizations
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and operations security and integrity requirements for lottery
+    and gaming organizations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-operations-security-and-integrity-requirements-for-lottery-and-gaming-organizations
+docidentifier:
+- content: IWA 17:2014
+  type: BSI
+  primary: true
+docnumber: '17'
+date:
+- type: published
+  from: '2014-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: IWA 17

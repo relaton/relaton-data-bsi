@@ -1,0 +1,67 @@
+---
+id: ISO157432008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15743 : 2008 Ergonomics of the thermal environment'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cold workplaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Risk assessment and management
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15743 : 2008 Ergonomics of the thermal environment - Cold workplaces
+    - Risk assessment and management'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15743-2008-ergonomics-of-the-thermal-environment-cold-workplaces-risk-assessment-and-management
+docidentifier:
+- content: ISO 15743:2008
+  type: BSI
+  primary: true
+docnumber: '15743'
+date:
+- type: published
+  from: '2008-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 15743

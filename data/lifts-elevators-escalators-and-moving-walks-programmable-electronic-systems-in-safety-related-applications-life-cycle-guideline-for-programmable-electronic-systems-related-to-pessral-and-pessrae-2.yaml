@@ -1,0 +1,66 @@
+---
+id: ISOTR2220132013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lifts (elevators), escalators and moving walks. Programmable electronic
+    systems in safety related applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Life cycle guideline for programmable electronic systems related to PESSRAL
+    and PESSRAE
+  type: title-main
+- language: en
+  script: Latn
+  content: Lifts (elevators), escalators and moving walks. Programmable electronic
+    systems in safety related applications - Life cycle guideline for programmable
+    electronic systems related to PESSRAL and PESSRAE
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lifts-elevators-escalators-and-moving-walks-programmable-electronic-systems-in-safety-related-applications-life-cycle-guideline-for-programmable-electronic-systems-related-to-pessral-and-pessrae-2
+docidentifier:
+- content: ISO/TR 22201-3:2013
+  type: BSI
+  primary: true
+docnumber: '22201'
+date:
+- type: published
+  from: '2013-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO/TR 22201-3

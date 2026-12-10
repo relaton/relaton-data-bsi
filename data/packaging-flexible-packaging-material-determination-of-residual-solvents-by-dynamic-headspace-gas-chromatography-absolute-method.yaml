@@ -1,0 +1,76 @@
+---
+id: BSEN144792004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packaging. Flexible packaging material. Determination of residual solvents
+    by dynamic headspace gas chromatography. Absolute method
+  type: title-main
+- language: en
+  script: Latn
+  content: Packaging. Flexible packaging material. Determination of residual solvents
+    by dynamic headspace gas chromatography. Absolute method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packaging-flexible-packaging-material-determination-of-residual-solvents-by-dynamic-headspace-gas-chromatography-absolute-method
+docidentifier:
+- content: BS EN 14479:2004
+  type: BSI
+  primary: true
+docnumber: '14479'
+date:
+- type: published
+  from: '2006-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.040'
+    text: Packaging materials and accessories
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: BS EN 14479

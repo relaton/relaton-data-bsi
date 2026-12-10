@@ -1,0 +1,60 @@
+---
+id: ISO213182007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO21318 : 2007 Plastics. Epoxy resins. Determination of electrical conductivity
+    of aqueous resin extracts'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO21318 : 2007 Plastics. Epoxy resins. Determination of electrical conductivity
+    of aqueous resin extracts'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso21318-2007-plastics-epoxy-resins-determination-of-electrical-conductivity-of-aqueous-resin-extracts
+docidentifier:
+- content: ISO 21318:2007
+  type: BSI
+  primary: true
+docnumber: '21318'
+date:
+- type: published
+  from: '2007-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 21318

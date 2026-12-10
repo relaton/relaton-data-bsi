@@ -1,0 +1,60 @@
+---
+id: ISOTR116362009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health Informatics. Dynamic on-demand virtual private network for health
+    information infrastructure
+  type: title-main
+- language: en
+  script: Latn
+  content: Health Informatics. Dynamic on-demand virtual private network for health
+    information infrastructure
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-dynamic-on-demand-virtual-private-network-for-health-information-infrastructure-1
+docidentifier:
+- content: ISO/TR 11636:2009
+  type: BSI
+  primary: true
+docnumber: '11636'
+date:
+- type: published
+  from: '2009-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO/TR 11636

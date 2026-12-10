@@ -1,0 +1,55 @@
+---
+id: APIRP5772013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welding Processes, Inspection, and Metallurgy
+  type: title-main
+- language: en
+  script: Latn
+  content: Welding Processes, Inspection, and Metallurgy
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/welding-processes-inspection-and-metallurgy-1
+docidentifier:
+- content: API RP 577:2013
+  type: BSI
+  primary: true
+docnumber: '577'
+date:
+- type: published
+  from: '2026-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: API
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: API
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: API RP 577

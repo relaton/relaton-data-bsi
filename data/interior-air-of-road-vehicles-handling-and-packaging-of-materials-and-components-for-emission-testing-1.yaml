@@ -1,0 +1,65 @@
+---
+id: ISO1221982018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interior air of road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Handling and packaging of materials and components for emission testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Interior air of road vehicles - Handling and packaging of materials and
+    components for emission testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/interior-air-of-road-vehicles-handling-and-packaging-of-materials-and-components-for-emission-testing-1
+docidentifier:
+- content: ISO 12219-8:2018
+  type: BSI
+  primary: true
+docnumber: '12219'
+date:
+- type: published
+  from: '2018-09-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 12219-8

@@ -1,0 +1,79 @@
+---
+id: BS591131982
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Precast concrete pipes, fittings and ancillary products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for pipes and fitting with ogee joints
+  type: title-main
+- language: en
+  script: Latn
+  content: Precast concrete pipes, fittings and ancillary products - Specification
+    for pipes and fitting with ogee joints
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/precast-concrete-pipes-fittings-and-ancillary-products-specification-for-pipes-and-fitting-with-ogee-joints
+docidentifier:
+- content: BS 5911-3:1982
+  type: BSI
+  primary: true
+docnumber: '5911'
+date:
+- type: published
+  from: '1982-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1982'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.50
+    text: Pipes and fittings of other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1982'
+      content: BS 5911-3

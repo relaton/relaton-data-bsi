@@ -1,0 +1,60 @@
+---
+id: ISO90341987
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hot-rolled structural steel wide flats. Tolerances on dimensions and shape
+  type: title-main
+- language: en
+  script: Latn
+  content: Hot-rolled structural steel wide flats. Tolerances on dimensions and shape
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hot-rolled-structural-steel-wide-flats-tolerances-on-dimensions-and-shape
+docidentifier:
+- content: ISO 9034:1987
+  type: BSI
+  primary: true
+docnumber: '9034'
+date:
+- type: published
+  from: '1987-06-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 9034

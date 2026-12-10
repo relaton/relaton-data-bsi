@@ -1,0 +1,79 @@
+---
+id: BSENISO832122000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optics and optical instruments. Contact lenses
+  type: title-intro
+- language: en
+  script: Latn
+  content: Single-vision hydrogel contact lenses
+  type: title-main
+- language: en
+  script: Latn
+  content: Optics and optical instruments. Contact lenses - Single-vision hydrogel
+    contact lenses
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optics-and-optical-instruments-contact-lenses-single-vision-hydrogel-contact-lenses
+docidentifier:
+- content: BS EN ISO 8321-2:2000
+  type: BSI
+  primary: true
+docnumber: '8321'
+date:
+- type: published
+  from: '2000-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS EN ISO 8321-2

@@ -1,0 +1,60 @@
+---
+id: SAEARP5889A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alternative (Ecological) Method For Measuring Electronic Product Immunity
+    To External Electromagnetic Fields
+  type: title-main
+- language: en
+  script: Latn
+  content: Alternative (Ecological) Method For Measuring Electronic Product Immunity
+    To External Electromagnetic Fields
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/alternative-ecological-method-for-measuring-electronic-product-immunity-to-external-electromagnetic-fields
+docidentifier:
+- content: SAE ARP 5889A:2023
+  type: BSI
+  primary: true
+docnumber: '5889'
+date:
+- type: published
+  from: '2023-03-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE ARP 5889A

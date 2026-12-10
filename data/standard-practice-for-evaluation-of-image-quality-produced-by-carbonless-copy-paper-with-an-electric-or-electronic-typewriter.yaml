@@ -1,0 +1,63 @@
+---
+id: ASTMF686942006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Evaluation of Image Quality Produced by Carbonless
+    Copy Paper with an Electric or Electronic Typewriter
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Evaluation of Image Quality Produced by Carbonless
+    Copy Paper with an Electric or Electronic Typewriter
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-evaluation-of-image-quality-produced-by-carbonless-copy-paper-with-an-electric-or-electronic-typewriter
+docidentifier:
+- content: ASTM F686 - 94(2006)
+  type: BSI
+  primary: true
+docnumber: '686'
+date:
+- type: published
+  from: '2006-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.080'
+    text: Paper products
+  - code: 85.080.01
+    text: Paper products in general
+  - code: 85.080.10
+    text: Office paper
+  structuredidentifier:
+  - project_number:
+      content: ASTM F686 - 94(2006)

@@ -1,0 +1,60 @@
+---
+id: SAEAS33931C2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Packing, Preformed, Straight Thread Tube Fitting Boss, Hydraulic, ?65 °F
+    To +275 °F
+  type: title-main
+- language: en
+  script: Latn
+  content: Packing, Preformed, Straight Thread Tube Fitting Boss, Hydraulic, ?65 °F
+    To +275 °F
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/packing-preformed-straight-thread-tube-fitting-boss-hydraulic-65-f-to-275-f
+docidentifier:
+- content: SAE AS 33931C:2017
+  type: BSI
+  primary: true
+docnumber: '33931'
+date:
+- type: published
+  from: '2017-06-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE AS 33931C

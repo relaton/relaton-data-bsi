@@ -1,0 +1,82 @@
+---
+id: BSEN5231997
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel strip sheaths for prestressing tendons. Terminology, requirements,
+    quality control
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel strip sheaths for prestressing tendons. Terminology, requirements,
+    quality control
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-strip-sheaths-for-prestressing-tendons-terminology-requirements-quality-control-1
+docidentifier:
+- content: BS EN 523:1997
+  type: BSI
+  primary: true
+docnumber: '523'
+date:
+- type: published
+  from: '1997-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.77
+    text: Metallurgy (Vocabularies)
+  - code: 01.040.91
+    text: Construction materials and building (Vocabularies)
+  - code: 77.140.15
+    text: Steels for reinforcement of concrete
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: BS EN 523

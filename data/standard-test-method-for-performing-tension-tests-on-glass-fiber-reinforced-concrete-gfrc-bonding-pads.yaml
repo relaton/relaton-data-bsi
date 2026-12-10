@@ -1,0 +1,59 @@
+---
+id: ASTMC1230962015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Performing Tension Tests on Glass-Fiber Reinforced
+    Concrete (GFRC) Bonding Pads
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Performing Tension Tests on Glass-Fiber Reinforced
+    Concrete (GFRC) Bonding Pads
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-performing-tension-tests-on-glass-fiber-reinforced-concrete-gfrc-bonding-pads
+docidentifier:
+- content: ASTM C1230 - 96(2015)
+  type: BSI
+  primary: true
+docnumber: '1230'
+date:
+- type: published
+  from: '2015-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      content: ASTM C1230 - 96(2015)

@@ -1,0 +1,67 @@
+---
+id: SAEAMS4772L2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Silver Alloy, Brazing Filler Metal 54Ag
+  type: title-intro
+- language: en
+  script: Latn
+  content: 40Cu
+  type: title-main
+- language: en
+  script: Latn
+  content: 5.0Zn -- 1.0Ni 1325 To 1575 °F (718 To 857 °C) Solidus-Liquidus Range
+  type: title-part
+- language: en
+  script: Latn
+  content: Silver Alloy, Brazing Filler Metal 54Ag - 40Cu - 5.0Zn - 1.0Ni 1325 To
+    1575 °F (718 To 857 °C) Solidus-Liquidus Range
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/silver-alloy-brazing-filler-metal-54ag-40cu-5-0zn-1-0ni-1325-to-1575-f-718-to-857-c-solidus-liquidus-range
+docidentifier:
+- content: SAE AMS 4772L:2023
+  type: BSI
+  primary: true
+docnumber: '4772'
+date:
+- type: published
+  from: '2023-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AMS 4772L

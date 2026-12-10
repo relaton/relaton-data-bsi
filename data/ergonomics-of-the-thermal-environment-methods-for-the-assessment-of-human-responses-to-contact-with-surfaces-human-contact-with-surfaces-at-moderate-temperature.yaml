@@ -1,0 +1,80 @@
+---
+id: PDISOTS1373222001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics of the thermal environment. Methods for the assessment of human
+    responses to contact with surfaces
+  type: title-intro
+- language: en
+  script: Latn
+  content: Human contact with surfaces at moderate temperature
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomics of the thermal environment. Methods for the assessment of human
+    responses to contact with surfaces - Human contact with surfaces at moderate temperature
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ergonomics-of-the-thermal-environment-methods-for-the-assessment-of-human-responses-to-contact-with-surfaces-human-contact-with-surfaces-at-moderate-temperature
+docidentifier:
+- content: PD ISO/TS 13732-2:2001
+  type: BSI
+  primary: true
+docnumber: '13732'
+date:
+- type: published
+  from: '2013-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: PD ISO/TS 13732-2

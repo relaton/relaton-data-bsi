@@ -1,0 +1,67 @@
+---
+id: ISO819121988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Furniture. Assessment of ignitability of upholstered furniture
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Ignition source: match-flame equivalent'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Furniture. Assessment of ignitability of upholstered furniture - Ignition
+    source: match-flame equivalent'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/furniture-assessment-of-ignitability-of-upholstered-furniture-ignition-source-match-flame-equivalent
+docidentifier:
+- content: ISO 8191-2:1988
+  type: BSI
+  primary: true
+docnumber: '8191'
+date:
+- type: published
+  from: '1988-10-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 91.010.30
+    text: Technical aspects
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: ISO 8191-2

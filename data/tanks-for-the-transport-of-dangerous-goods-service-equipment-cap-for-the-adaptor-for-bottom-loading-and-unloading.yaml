@@ -1,0 +1,76 @@
+---
+id: BSEN162492013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tanks for the transport of dangerous goods. Service equipment. Cap for
+    the adaptor for bottom loading and unloading
+  type: title-main
+- language: en
+  script: Latn
+  content: Tanks for the transport of dangerous goods. Service equipment. Cap for
+    the adaptor for bottom loading and unloading
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tanks-for-the-transport-of-dangerous-goods-service-equipment-cap-for-the-adaptor-for-bottom-loading-and-unloading
+docidentifier:
+- content: BS EN 16249:2013
+  type: BSI
+  primary: true
+docnumber: '16249'
+date:
+- type: published
+  from: '2013-08-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.20
+    text: Vessels and containers mounted on vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: BS EN 16249

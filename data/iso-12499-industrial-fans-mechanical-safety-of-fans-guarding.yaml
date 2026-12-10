@@ -1,0 +1,66 @@
+---
+id: ISO124991999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 12499 Industrial fans
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical safety of fans
+  type: title-main
+- language: en
+  script: Latn
+  content: Guarding
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 12499 Industrial fans - Mechanical safety of fans - Guarding
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-12499-industrial-fans-mechanical-safety-of-fans-guarding
+docidentifier:
+- content: ISO 12499:1999
+  type: BSI
+  primary: true
+docnumber: '12499'
+date:
+- type: published
+  from: '1999-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 12499

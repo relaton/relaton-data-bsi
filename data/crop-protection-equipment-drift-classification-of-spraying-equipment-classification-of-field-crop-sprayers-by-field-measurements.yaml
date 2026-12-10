@@ -1,0 +1,79 @@
+---
+id: BSISO2236922010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Crop protection equipment. Drift classification of spraying equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Classification of field crop sprayers by field measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: Crop protection equipment. Drift classification of spraying equipment -
+    Classification of field crop sprayers by field measurements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/crop-protection-equipment-drift-classification-of-spraying-equipment-classification-of-field-crop-sprayers-by-field-measurements
+docidentifier:
+- content: BS ISO 22369-2:2010
+  type: BSI
+  primary: true
+docnumber: '22369'
+date:
+- type: published
+  from: '2010-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.40
+    text: Plant care equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS ISO 22369-2

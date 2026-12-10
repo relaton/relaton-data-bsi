@@ -1,0 +1,58 @@
+---
+id: SAEAS3232C2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Tee Head ? Chamfered, Ams5708 (Uns N07001), 165 Ksi Min Uts, .1900-32Unjf-3A
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Tee Head ? Chamfered, Ams5708 (Uns N07001), 165 Ksi Min Uts, .1900-32Unjf-3A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-tee-head-chamfered-ams5708-uns-n07001-165-ksi-min-uts-1900-32unjf-3a
+docidentifier:
+- content: SAE AS 3232C:2019
+  type: BSI
+  primary: true
+docnumber: '3232'
+date:
+- type: published
+  from: '2019-04-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 3232C

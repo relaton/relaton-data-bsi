@@ -1,0 +1,60 @@
+---
+id: ISO80702007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8070 : 2007 Milk and milk products. Determination of calcium, sodium,
+    potassium and magnesium contents. Atomic absorption spectrometric method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8070 : 2007 Milk and milk products. Determination of calcium, sodium,
+    potassium and magnesium contents. Atomic absorption spectrometric method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8070-2007-milk-and-milk-products-determination-of-calcium-sodium-potassium-and-magnesium-contents-atomic-absorption-spectrometric-method
+docidentifier:
+- content: ISO 8070:2007
+  type: BSI
+  primary: true
+docnumber: '8070'
+date:
+- type: published
+  from: '2007-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 67.100.10
+    text: Milk and processed milk products
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 8070

@@ -1,0 +1,61 @@
+---
+id: ASTMF321418
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Characterization of Fire Properties of Materials
+    Specified for Vehicles Associated with Amusement Rides and Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Characterization of Fire Properties of Materials
+    Specified for Vehicles Associated with Amusement Rides and Devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-characterization-of-fire-properties-of-materials-specified-for-vehicles-associated-with-amusement-rides-and-devices
+docidentifier:
+- content: ASTM F3214 - 18
+  type: BSI
+  primary: true
+docnumber: '3214'
+date:
+- type: published
+  from: '2018-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  - code: 97.200.99
+    text: Other equipment for entertainment
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3214 - 18

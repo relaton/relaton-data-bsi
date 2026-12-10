@@ -1,0 +1,58 @@
+---
+id: ISO46601999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 4660 Rubber, raw natural- Colour index test
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 4660 Rubber, raw natural- Colour index test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-4660-rubber-raw-natural-colour-index-test
+docidentifier:
+- content: ISO 4660:1999
+  type: BSI
+  primary: true
+docnumber: '4660'
+date:
+- type: published
+  from: '1999-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.10
+    text: Latex and raw rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 4660

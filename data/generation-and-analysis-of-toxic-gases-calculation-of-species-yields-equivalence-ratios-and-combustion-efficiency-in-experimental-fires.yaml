@@ -1,0 +1,76 @@
+---
+id: BSISO197032005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Generation and analysis of toxic gases. Calculation of species yields,
+    equivalence ratios and combustion efficiency in experimental fires
+  type: title-main
+- language: en
+  script: Latn
+  content: Generation and analysis of toxic gases. Calculation of species yields,
+    equivalence ratios and combustion efficiency in experimental fires
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/generation-and-analysis-of-toxic-gases-calculation-of-species-yields-equivalence-ratios-and-combustion-efficiency-in-experimental-fires
+docidentifier:
+- content: BS ISO 19703:2005
+  type: BSI
+  primary: true
+docnumber: '19703'
+date:
+- type: published
+  from: '2006-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: BS ISO 19703

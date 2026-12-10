@@ -1,0 +1,60 @@
+---
+id: SAEAS7471J2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolts And Screws, Nickel Alloy, Uns N07001 Tensile Strength 165 Ksi, Corrosion
+    And Heat Resistant Procurement Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolts And Screws, Nickel Alloy, Uns N07001 Tensile Strength 165 Ksi, Corrosion
+    And Heat Resistant Procurement Specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolts-and-screws-nickel-alloy-uns-n07001-tensile-strength-165-ksi-corrosion-and-heat-resistant-procurement-specification
+docidentifier:
+- content: SAE AS 7471J:2021
+  type: BSI
+  primary: true
+docnumber: '7471'
+date:
+- type: published
+  from: '2021-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 7471J

@@ -1,0 +1,58 @@
+---
+id: ISO228802016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Castors and wheels. Requirements for castors for swivel chairs
+  type: title-main
+- language: en
+  script: Latn
+  content: Castors and wheels. Requirements for castors for swivel chairs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/castors-and-wheels-requirements-for-castors-for-swivel-chairs-1
+docidentifier:
+- content: ISO 22880:2016
+  type: BSI
+  primary: true
+docnumber: '22880'
+date:
+- type: published
+  from: '2016-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.140'
+    text: Furniture
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 22880

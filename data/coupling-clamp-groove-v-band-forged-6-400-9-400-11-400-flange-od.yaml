@@ -1,0 +1,62 @@
+---
+id: SAEAS977A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coupling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Clamp, Groove V-Band, Forged, 6.400, 9.400, 11.400 Flange Od
+  type: title-main
+- language: en
+  script: Latn
+  content: Coupling - Clamp, Groove V-Band, Forged, 6.400, 9.400, 11.400 Flange Od
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/coupling-clamp-groove-v-band-forged-6-400-9-400-11-400-flange-od
+docidentifier:
+- content: SAE AS 977A:2022
+  type: BSI
+  primary: true
+docnumber: '977'
+date:
+- type: published
+  from: '2022-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 977A

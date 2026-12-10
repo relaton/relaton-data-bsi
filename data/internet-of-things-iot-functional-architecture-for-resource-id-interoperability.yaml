@@ -1,0 +1,60 @@
+---
+id: ISOIEC301812024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Internet of Things (IoT). Functional architecture for resource ID interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: Internet of Things (IoT). Functional architecture for resource ID interoperability
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/internet-of-things-iot-functional-architecture-for-resource-id-interoperability
+docidentifier:
+- content: ISO/IEC 30181:2024
+  type: BSI
+  primary: true
+docnumber: '30181'
+date:
+- type: published
+  from: '2024-11-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  - code: 35.240.95
+    text: Internet applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/IEC 30181

@@ -1,0 +1,64 @@
+---
+id: ISO241962022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lignins
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of lignin content in kraft lignin, soda lignin, and hydrolysis
+    lignin
+  type: title-main
+- language: en
+  script: Latn
+  content: Lignins - Determination of lignin content in kraft lignin, soda lignin,
+    and hydrolysis lignin
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lignins-determination-of-lignin-content-in-kraft-lignin-soda-lignin-and-hydrolysis-lignin-1
+docidentifier:
+- content: ISO 24196:2022
+  type: BSI
+  primary: true
+docnumber: '24196'
+date:
+- type: published
+  from: '2022-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.040'
+    text: Pulps
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 24196

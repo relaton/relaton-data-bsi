@@ -1,0 +1,80 @@
+---
+id: BSENISO1901422026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Earth-moving machinery. Functional safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design and evaluation of hardware and architecture requirements for safety-related
+    parts of the control system
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth-moving machinery. Functional safety - Design and evaluation of hardware
+    and architecture requirements for safety-related parts of the control system
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/earth-moving-machinery-functional-safety-design-and-evaluation-of-hardware-and-architecture-requirements-for-safety-related-parts-of-the-control-system-1
+docidentifier:
+- content: BS EN ISO 19014-2:2026
+  type: BSI
+  primary: true
+docnumber: '19014'
+date:
+- type: published
+  from: '2026-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: BS EN ISO 19014-2

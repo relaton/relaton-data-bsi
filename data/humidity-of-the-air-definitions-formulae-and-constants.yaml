@@ -1,0 +1,74 @@
+---
+id: BS13391946
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Humidity of the air definitions, formulae and constants
+  type: title-main
+- language: en
+  script: Latn
+  content: Humidity of the air definitions, formulae and constants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/humidity-of-the-air-definitions-formulae-and-constants
+docidentifier:
+- content: BS 1339:1946
+  type: BSI
+  primary: true
+docnumber: '1339'
+date:
+- type: published
+  from: '1946-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1946'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.01
+    text: Air quality in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1946'
+      content: BS 1339

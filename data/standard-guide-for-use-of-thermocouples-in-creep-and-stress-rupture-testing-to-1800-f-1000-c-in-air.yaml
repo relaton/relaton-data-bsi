@@ -1,0 +1,59 @@
+---
+id: ASTME63313
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Use of Thermocouples in Creep and Stress-Rupture Testing
+    to 1800°F (1000°C) in Air
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Use of Thermocouples in Creep and Stress-Rupture Testing
+    to 1800°F (1000°C) in Air
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-use-of-thermocouples-in-creep-and-stress-rupture-testing-to-1800-f-1000-c-in-air
+docidentifier:
+- content: ASTM E633 - 13
+  type: BSI
+  primary: true
+docnumber: '633'
+date:
+- type: published
+  from: '2013-01-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  structuredidentifier:
+  - project_number:
+      content: ASTM E633 - 13

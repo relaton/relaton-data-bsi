@@ -1,0 +1,74 @@
+---
+id: BSEN62820112016ExCommFire
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Expert Commentary on BS EN 62820‑1‑1:2016, Building intercom systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Expert Commentary on BS EN 62820‑1‑1:2016, Building intercom systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/expert-commentary-on-bs-en-62820-1-1-2016-building-intercom-systems
+docidentifier:
+- content: BS EN 62820-1-1:2016 ExComm (Fire)
+  type: BSI
+  primary: true
+docnumber: '62820'
+date:
+- type: published
+  from: '2017-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - project_number:
+      origyr: 2016 ExComm (Fire)
+      content: BS EN 62820-1-1

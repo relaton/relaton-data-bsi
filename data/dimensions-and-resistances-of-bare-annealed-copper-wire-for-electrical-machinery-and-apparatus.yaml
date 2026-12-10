@@ -1,0 +1,78 @@
+---
+id: BS1281922
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dimensions and resistances of bare annealed copper wire for electrical
+    machinery and apparatus
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensions and resistances of bare annealed copper wire for electrical
+    machinery and apparatus
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dimensions-and-resistances-of-bare-annealed-copper-wire-for-electrical-machinery-and-apparatus
+docidentifier:
+- content: BS 128:1922
+  type: BSI
+  primary: true
+docnumber: '128'
+date:
+- type: published
+  from: '1950-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1950'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.10
+    text: Wires
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+  - project_number:
+      origyr: '1922'
+      content: BS 128

@@ -1,0 +1,55 @@
+---
+id: ANSIAAMIIEC8000112010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application of risk management for IT Networks incorporating medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Application of risk management for IT Networks incorporating medical devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/application-of-risk-management-for-it-networks-incorporating-medical-devices
+docidentifier:
+- content: ANSI/AAMI/IEC 80001-1:2010
+  type: BSI
+  primary: true
+docnumber: '80001'
+date:
+- type: published
+  from: '2010-10-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ANSI/AAMI/IEC 80001-1

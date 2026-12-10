@@ -1,0 +1,79 @@
+---
+id: BSEN136722009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tests for thermal and weathering properties of aggregates
+  type: title-intro
+- language: en
+  script: Latn
+  content: Magnesium sulfate test
+  type: title-main
+- language: en
+  script: Latn
+  content: Tests for thermal and weathering properties of aggregates - Magnesium sulfate
+    test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/tests-for-thermal-and-weathering-properties-of-aggregates-magnesium-sulfate-test
+docidentifier:
+- content: BS EN 1367-2:2009
+  type: BSI
+  primary: true
+docnumber: '1367'
+date:
+- type: published
+  from: '2010-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.15
+    text: Mineral materials and products
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: BS EN 1367-2

@@ -1,0 +1,65 @@
+---
+id: ISO1493432006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14934-3 : 2006 Calibration and use of heat flux meters'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4 : Secondary calibration method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO14934-3 : 2006 Calibration and use of heat flux meters - Part 4 : Secondary
+    calibration method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14934-3-2006-calibration-and-use-of-heat-flux-meters-part-4-secondary-calibration-method
+docidentifier:
+- content: ISO 14934-3:2006
+  type: BSI
+  primary: true
+docnumber: '14934'
+date:
+- type: published
+  from: '2006-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 14934-3

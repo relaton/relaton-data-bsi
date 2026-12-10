@@ -1,0 +1,64 @@
+---
+id: ISO770012008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO7700-1 : 2008 Food products. Checking the performance of moisture meters
+    in use'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Moisture meters for cereals'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO7700-1 : 2008 Food products. Checking the performance of moisture meters
+    in use - Part 1: Moisture meters for cereals'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso7700-1-2008-food-products-checking-the-performance-of-moisture-meters-in-use-part-1-moisture-meters-for-cereals
+docidentifier:
+- content: ISO 7700-1:2008
+  type: BSI
+  primary: true
+docnumber: '7700'
+date:
+- type: published
+  from: '2008-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.260'
+    text: Plants and equipment for the food industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 7700-1

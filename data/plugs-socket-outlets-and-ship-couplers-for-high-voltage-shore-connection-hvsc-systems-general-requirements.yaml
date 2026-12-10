@@ -1,0 +1,64 @@
+---
+id: IEC6261312019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plugs, socket-outlets and ship couplers for high-voltage shore connection
+    (HVSC) systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Plugs, socket-outlets and ship couplers for high-voltage shore connection
+    (HVSC) systems - General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plugs-socket-outlets-and-ship-couplers-for-high-voltage-shore-connection-hvsc-systems-general-requirements
+docidentifier:
+- content: IEC 62613-1:2019
+  type: BSI
+  primary: true
+docnumber: '62613'
+date:
+- type: published
+  from: '2019-05-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: IEC 62613-1

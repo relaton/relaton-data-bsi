@@ -1,0 +1,67 @@
+---
+id: ISO172692000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 17269 Passenger car tyres
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method of measuring rolling circumference
+  type: title-main
+- language: en
+  script: Latn
+  content: Loaded new tyres
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 17269 Passenger car tyres - Method of measuring rolling circumference
+    - Loaded new tyres
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-17269-passenger-car-tyres-method-of-measuring-rolling-circumference-loaded-new-tyres
+docidentifier:
+- content: ISO 17269:2000
+  type: BSI
+  primary: true
+docnumber: '17269'
+date:
+- type: published
+  from: '2000-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 17269

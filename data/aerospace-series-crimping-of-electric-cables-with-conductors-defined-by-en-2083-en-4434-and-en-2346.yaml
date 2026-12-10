@@ -1,0 +1,76 @@
+---
+id: BSEN22422012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Crimping of electric cables with conductors defined by
+    EN 2083, EN 4434 and EN 2346
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Crimping of electric cables with conductors defined by
+    EN 2083, EN 4434 and EN 2346
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-crimping-of-electric-cables-with-conductors-defined-by-en-2083-en-4434-and-en-2346
+docidentifier:
+- content: BS EN 2242:2012
+  type: BSI
+  primary: true
+docnumber: '2242'
+date:
+- type: published
+  from: '2013-07-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS EN 2242

@@ -1,0 +1,80 @@
+---
+id: PDIECTS627582012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Calibration of space charge measuring equipment based on the pulsed electroacoustic
+    (PEA) measurement principle
+  type: title-main
+- language: en
+  script: Latn
+  content: Calibration of space charge measuring equipment based on the pulsed electroacoustic
+    (PEA) measurement principle
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/calibration-of-space-charge-measuring-equipment-based-on-the-pulsed-electroacoustic-pea-measurement-principle
+docidentifier:
+- content: PD IEC TS 62758:2012
+  type: BSI
+  primary: true
+docnumber: '62758'
+date:
+- type: published
+  from: '2012-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: 29.035.01
+    text: Insulating materials in general
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: PD IEC/TS 62758

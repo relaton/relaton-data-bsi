@@ -1,0 +1,64 @@
+---
+id: ISO178642005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO17864 : 2005 Corrosion of metals and alloys'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the critical pitting temperature under potentiostatic
+    control
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO17864 : 2005 Corrosion of metals and alloys - Determination of the
+    critical pitting temperature under potentiostatic control'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso17864-2005-corrosion-of-metals-and-alloys-determination-of-the-critical-pitting-temperature-under-potentiostatic-control
+docidentifier:
+- content: ISO 17864:2005
+  type: BSI
+  primary: true
+docnumber: '17864'
+date:
+- type: published
+  from: '2005-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 17864

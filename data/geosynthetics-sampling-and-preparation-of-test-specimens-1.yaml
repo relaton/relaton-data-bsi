@@ -1,0 +1,58 @@
+---
+id: ISO98622023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geosynthetics. Sampling and preparation of test specimens
+  type: title-main
+- language: en
+  script: Latn
+  content: Geosynthetics. Sampling and preparation of test specimens
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geosynthetics-sampling-and-preparation-of-test-specimens-1
+docidentifier:
+- content: ISO 9862:2023
+  type: BSI
+  primary: true
+docnumber: '9862'
+date:
+- type: published
+  from: '2023-11-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.70
+    text: Geotextiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 9862

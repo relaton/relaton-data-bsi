@@ -1,0 +1,69 @@
+---
+id: ISOIEC1459811999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 14598-1 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Software product evaluation
+  type: title-main
+- language: en
+  script: Latn
+  content: "- General overview"
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/IEC 14598-1 Information technology - Software product evaluation -
+    - General overview
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-14598-1-information-technology-software-product-evaluation-general-overview
+docidentifier:
+- content: ISO/IEC 14598-1:1999
+  type: BSI
+  primary: true
+docnumber: '14598'
+date:
+- type: published
+  from: '1999-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/IEC 14598-1

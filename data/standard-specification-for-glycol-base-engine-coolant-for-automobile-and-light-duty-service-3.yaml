@@ -1,0 +1,59 @@
+---
+id: ASTMD330614
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Glycol Base Engine Coolant for Automobile and
+    Light-Duty Service
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Glycol Base Engine Coolant for Automobile and
+    Light-Duty Service
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-glycol-base-engine-coolant-for-automobile-and-light-duty-service-3
+docidentifier:
+- content: ASTM D3306 - 14
+  type: BSI
+  primary: true
+docnumber: '3306'
+date:
+- type: published
+  from: '2014-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.45
+    text: Refrigerants and antifreezes
+  structuredidentifier:
+  - project_number:
+      content: ASTM D3306 - 14

@@ -1,0 +1,67 @@
+---
+id: ISO636042004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO6360-4 : 2004 Dentistry'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Number coding system for rotary instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 4: Specific characteristics of diamond instruments"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO6360-4 : 2004 Dentistry - Number coding system for rotary instruments
+    - - Part 4: Specific characteristics of diamond instruments'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso6360-4-2004-dentistry-number-coding-system-for-rotary-instruments-part-4-specific-characteristics-of-diamond-instruments
+docidentifier:
+- content: ISO 6360-4:2004
+  type: BSI
+  primary: true
+docnumber: '6360'
+date:
+- type: published
+  from: '2004-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.25
+    text: Dental instruments
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 6360-4

@@ -1,0 +1,63 @@
+---
+id: ISO674342015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (class L). Classification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Family H (Hydraulic systems)
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (class L). Classification
+    - Family H (Hydraulic systems)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lubricants-industrial-oils-and-related-products-class-l-classification-family-h-hydraulic-systems-2
+docidentifier:
+- content: ISO 6743-4:2015
+  type: BSI
+  primary: true
+docnumber: '6743'
+date:
+- type: published
+  from: '2015-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.120'
+    text: Hydraulic fluids
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 6743-4

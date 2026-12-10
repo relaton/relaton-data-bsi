@@ -1,0 +1,59 @@
+---
+id: ASTME839112016E1
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Methods for Sheathed Thermocouples and Sheathed Thermocouple
+    Cable
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Methods for Sheathed Thermocouples and Sheathed Thermocouple
+    Cable
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-methods-for-sheathed-thermocouples-and-sheathed-thermocouple-cable
+docidentifier:
+- content: ASTM E839 - 11(2016)E1
+  type: BSI
+  primary: true
+docnumber: '839'
+date:
+- type: published
+  from: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  structuredidentifier:
+  - project_number:
+      content: ASTM E839 - 11(2016)E1

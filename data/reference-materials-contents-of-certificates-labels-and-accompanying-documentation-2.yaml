@@ -1,0 +1,60 @@
+---
+id: ISO334012024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reference materials. Contents of certificates, labels and accompanying
+    documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Reference materials. Contents of certificates, labels and accompanying
+    documentation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reference-materials-contents-of-certificates-labels-and-accompanying-documentation-2
+docidentifier:
+- content: ISO 33401:2024
+  type: BSI
+  primary: true
+docnumber: '33401'
+date:
+- type: published
+  from: '2024-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 33401

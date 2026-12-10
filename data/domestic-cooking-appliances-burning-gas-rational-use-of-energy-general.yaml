@@ -1,0 +1,78 @@
+---
+id: BSEN30212015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Domestic cooking appliances burning gas
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rational use of energy. General
+  type: title-main
+- language: en
+  script: Latn
+  content: Domestic cooking appliances burning gas - Rational use of energy. General
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/domestic-cooking-appliances-burning-gas-rational-use-of-energy-general
+docidentifier:
+- content: BS EN 30-2-1:2015
+  type: BSI
+  primary: true
+docnumber: '30'
+date:
+- type: published
+  from: '2015-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 97.040.20
+    text: Cooking ranges, working tables, ovens and similar appliances
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: BS EN 30-2-1

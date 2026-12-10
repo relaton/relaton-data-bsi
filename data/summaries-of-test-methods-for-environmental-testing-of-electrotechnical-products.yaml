@@ -1,0 +1,76 @@
+---
+id: PD65211988
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Summaries of test methods for environmental testing of electrotechnical
+    products
+  type: title-main
+- language: en
+  script: Latn
+  content: Summaries of test methods for environmental testing of electrotechnical
+    products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/summaries-of-test-methods-for-environmental-testing-of-electrotechnical-products
+docidentifier:
+- content: PD 6521:1988
+  type: BSI
+  primary: true
+docnumber: '6521'
+date:
+- type: published
+  from: '1989-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: PD 6521

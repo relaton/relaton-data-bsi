@@ -1,0 +1,60 @@
+---
+id: ISO189442014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Imaging materials. Reflection colour photographic prints. Test print construction
+    and measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Imaging materials. Reflection colour photographic prints. Test print construction
+    and measurement
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/imaging-materials-reflection-colour-photographic-prints-test-print-construction-and-measurement-3
+docidentifier:
+- content: ISO 18944:2014
+  type: BSI
+  primary: true
+docnumber: '18944'
+date:
+- type: published
+  from: '2014-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.20
+    text: Photographic paper, films and plates. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 18944

@@ -1,0 +1,60 @@
+---
+id: ISO8132010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber, vulcanized or thermoplastic. Determination of adhesion to a rigid
+    substrate. 90° peel method
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber, vulcanized or thermoplastic. Determination of adhesion to a rigid
+    substrate. 90° peel method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-vulcanized-or-thermoplastic-determination-of-adhesion-to-a-rigid-substrate-90-peel-method-2
+docidentifier:
+- content: ISO 813:2010
+  type: BSI
+  primary: true
+docnumber: '813'
+date:
+- type: published
+  from: '2010-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 813

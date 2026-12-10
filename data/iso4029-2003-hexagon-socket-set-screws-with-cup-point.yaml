@@ -1,0 +1,58 @@
+---
+id: ISO40292003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO4029 : 2003 Hexagon socket set screws with cup point'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO4029 : 2003 Hexagon socket set screws with cup point'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso4029-2003-hexagon-socket-set-screws-with-cup-point
+docidentifier:
+- content: ISO 4029:2003
+  type: BSI
+  primary: true
+docnumber: '4029'
+date:
+- type: published
+  from: '2003-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO 4029

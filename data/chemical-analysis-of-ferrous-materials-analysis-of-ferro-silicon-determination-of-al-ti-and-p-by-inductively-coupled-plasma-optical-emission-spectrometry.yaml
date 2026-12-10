@@ -1,0 +1,76 @@
+---
+id: PDCENTR103532011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Chemical analysis of ferrous materials. Analysis of ferro-silicon. Determination
+    of Al, Ti and P by inductively coupled plasma optical emission spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Chemical analysis of ferrous materials. Analysis of ferro-silicon. Determination
+    of Al, Ti and P by inductively coupled plasma optical emission spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/chemical-analysis-of-ferrous-materials-analysis-of-ferro-silicon-determination-of-al-ti-and-p-by-inductively-coupled-plasma-optical-emission-spectrometry
+docidentifier:
+- content: PD CEN/TR 10353:2011
+  type: BSI
+  primary: true
+docnumber: '10353'
+date:
+- type: published
+  from: '2011-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 77.080.10
+    text: Irons
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: PD CEN/TR 10353

@@ -1,0 +1,59 @@
+---
+id: ASTMD380223
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Ball-Pan Hardness of Activated Carbon
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Ball-Pan Hardness of Activated Carbon
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-ball-pan-hardness-of-activated-carbon-2
+docidentifier:
+- content: ASTM D3802 - 23
+  type: BSI
+  primary: true
+docnumber: '3802'
+date:
+- type: published
+  from: '2023-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.040.30
+    text: Chemical reagents
+  - code: 75.160.10
+    text: Solid fuels
+  structuredidentifier:
+  - project_number:
+      content: ASTM D3802 - 23

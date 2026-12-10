@@ -1,0 +1,63 @@
+---
+id: ISO74912000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 7491 Dental materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of colour stability of dental materials
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 7491 Dental materials - Determination of colour stability of dental
+    materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-7491-dental-materials-determination-of-colour-stability-of-dental-materials
+docidentifier:
+- content: ISO 7491:2000
+  type: BSI
+  primary: true
+docnumber: '7491'
+date:
+- type: published
+  from: '2000-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.060.10
+    text: Dental materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 7491

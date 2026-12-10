@@ -1,0 +1,68 @@
+---
+id: ISO60311999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 603-14 Bonded abrasive products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 14 : Grinding wheels for deburring and fettling/snagging on an angle
+    grinder'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 603-14 Bonded abrasive products - Dimensions - Part 14 : Grinding
+    wheels for deburring and fettling/snagging on an angle grinder'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-603-14-bonded-abrasive-products-dimensions-part-14-grinding-wheels-for-deburring-and-fettling-snagging-on-an-angle-grinder
+docidentifier:
+- content: ISO 603-1:1999
+  type: BSI
+  primary: true
+docnumber: '603'
+date:
+- type: published
+  from: '1999-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.100.70
+    text: Abrasives
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 603-1

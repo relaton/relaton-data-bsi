@@ -1,0 +1,60 @@
+---
+id: SAEMA3341A2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bolt, Machine-Spline Extended Washer, Full Shank, Long Thread, Ams5731,
+    Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Bolt, Machine-Spline Extended Washer, Full Shank, Long Thread, Ams5731,
+    Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bolt-machine-spline-extended-washer-full-shank-long-thread-ams5731-metric
+docidentifier:
+- content: SAE MA 3341A:2021
+  type: BSI
+  primary: true
+docnumber: '3341'
+date:
+- type: published
+  from: '1991-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE MA 3341A

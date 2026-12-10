@@ -1,0 +1,60 @@
+---
+id: IEC623722006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC62372 : 2006 Nuclear Instrumentation. Spectrometric quality housed
+    scintillators. Measurement methods of light output and intrinsic resolution'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC62372 : 2006 Nuclear Instrumentation. Spectrometric quality housed
+    scintillators. Measurement methods of light output and intrinsic resolution'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec62372-2006-nuclear-instrumentation-spectrometric-quality-housed-scintillators-measurement-methods-of-light-output-and-intrinsic-resolution
+docidentifier:
+- content: IEC 62372:2006
+  type: BSI
+  primary: true
+docnumber: '62372'
+date:
+- type: published
+  from: '2006-02-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.01
+    text: Nuclear energy in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: IEC 62372

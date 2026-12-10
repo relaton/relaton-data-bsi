@@ -1,0 +1,60 @@
+---
+id: SAEARP6973A2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft Noise Level Reduction Measurement Of Building Façades
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft Noise Level Reduction Measurement Of Building Façades
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-noise-level-reduction-measurement-of-building-facades
+docidentifier:
+- content: SAE ARP 6973A:2025
+  type: BSI
+  primary: true
+docnumber: '6973'
+date:
+- type: published
+  from: '2025-05-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.30
+    text: Noise emitted by means of transport
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE ARP 6973A

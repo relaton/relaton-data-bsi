@@ -1,0 +1,69 @@
+---
+id: ISOIEC211172005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC21117 : 2005 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Office equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Copying machines and multi-function devices -- Information to be includedin
+    specification sheets and related test methods
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC21117 : 2005 Information technology - Office equipment - Copying
+    machines and multi-function devices - Information to be includedin specification
+    sheets and related test methods'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec21117-2005-information-technology-office-equipment-copying-machines-and-multi-function-devices-information-to-be-includedin-specification-sheets-and-related-test-methods
+docidentifier:
+- content: ISO/IEC 21117:2005
+  type: BSI
+  primary: true
+docnumber: '21117'
+date:
+- type: published
+  from: '2005-12-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/IEC 21117

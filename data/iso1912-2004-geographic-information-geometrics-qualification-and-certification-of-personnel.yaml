@@ -1,0 +1,63 @@
+---
+id: ISOTR191222004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO1912 : 2004 Geographic Information/Geometrics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Qualification and certification of personnel
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO1912 : 2004 Geographic Information/Geometrics - Qualification and certification
+    of personnel'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso1912-2004-geographic-information-geometrics-qualification-and-certification-of-personnel
+docidentifier:
+- content: ISO/TR 19122:2004
+  type: BSI
+  primary: true
+docnumber: '19122'
+date:
+- type: published
+  from: '2004-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/TR 19122

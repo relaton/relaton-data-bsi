@@ -1,0 +1,63 @@
+---
+id: ISO2039712022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Biotechnology. Massively parallel sequencing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Nucleic acid and library preparation
+  type: title-main
+- language: en
+  script: Latn
+  content: Biotechnology. Massively parallel sequencing - Nucleic acid and library
+    preparation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/biotechnology-massively-parallel-sequencing-nucleic-acid-and-library-preparation-1
+docidentifier:
+- content: ISO 20397-1:2022
+  type: BSI
+  primary: true
+docnumber: '20397'
+date:
+- type: published
+  from: '2022-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.080'
+    text: Biology. Botany. Zoology
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 20397-1

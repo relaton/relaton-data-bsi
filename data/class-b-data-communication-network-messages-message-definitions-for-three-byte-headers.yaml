@@ -1,0 +1,63 @@
+---
+id: SAEJ21784_2011042011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Class B Data Communication Network Messages
+  type: title-intro
+- language: en
+  script: Latn
+  content: Message Definitions For Three Byte Headers
+  type: title-main
+- language: en
+  script: Latn
+  content: Class B Data Communication Network Messages - Message Definitions For Three
+    Byte Headers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/class-b-data-communication-network-messages-message-definitions-for-three-byte-headers
+docidentifier:
+- content: SAE J2178/4_201104:2011
+  type: BSI
+  primary: true
+docnumber: '2178'
+date:
+- type: published
+  from: '2011-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: SAE J2178/4_201104

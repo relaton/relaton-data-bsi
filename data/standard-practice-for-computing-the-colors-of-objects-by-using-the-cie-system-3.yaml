@@ -1,0 +1,59 @@
+---
+id: ASTME30815
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Computing the Colors of Objects by Using the CIE
+    System
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Computing the Colors of Objects by Using the CIE
+    System
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-computing-the-colors-of-objects-by-using-the-cie-system-3
+docidentifier:
+- content: ASTM E308 - 15
+  type: BSI
+  primary: true
+docnumber: '308'
+date:
+- type: published
+  from: '2015-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+  - project_number:
+      content: ASTM E308 - 15

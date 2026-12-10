@@ -1,0 +1,80 @@
+---
+id: BSEN26650012013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Circuit breakers, three-pole, temperature compensated,
+    rated current 20 A to 50 A
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Circuit breakers, three-pole, temperature compensated,
+    rated current 20 A to 50 A - Technical specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-circuit-breakers-three-pole-temperature-compensated-rated-current-20-a-to-50-a-technical-specification
+docidentifier:
+- content: BS EN 2665-001:2013
+  type: BSI
+  primary: true
+docnumber: '2665'
+date:
+- type: published
+  from: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: BS EN 2665-001

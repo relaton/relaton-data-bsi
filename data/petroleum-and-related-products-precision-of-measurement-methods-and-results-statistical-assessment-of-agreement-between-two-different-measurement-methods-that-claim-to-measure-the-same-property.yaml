@@ -1,0 +1,65 @@
+---
+id: ISO425952023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum and related products. Precision of measurement methods and results
+  type: title-intro
+- language: en
+  script: Latn
+  content: Statistical assessment of agreement between two different measurement methods
+    that claim to measure the same property
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum and related products. Precision of measurement methods and results
+    - Statistical assessment of agreement between two different measurement methods
+    that claim to measure the same property
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-and-related-products-precision-of-measurement-methods-and-results-statistical-assessment-of-agreement-between-two-different-measurement-methods-that-claim-to-measure-the-same-property
+docidentifier:
+- content: ISO 4259-5:2023
+  type: BSI
+  primary: true
+docnumber: '4259'
+date:
+- type: published
+  from: '2023-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 4259-5

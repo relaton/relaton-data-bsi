@@ -1,0 +1,76 @@
+---
+id: BSENIEC620922002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ultrasonics. Hydrophones. Characteristics and calibration in the frequency
+    range from 15 MHz to 40 MHz
+  type: title-main
+- language: en
+  script: Latn
+  content: Ultrasonics. Hydrophones. Characteristics and calibration in the frequency
+    range from 15 MHz to 40 MHz
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ultrasonics-hydrophones-characteristics-and-calibration-in-the-frequency-range-from-15-mhz-to-40-mhz
+docidentifier:
+- content: BS EN IEC 62092:2002
+  type: BSI
+  primary: true
+docnumber: '62092'
+date:
+- type: published
+  from: '2002-01-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: BS EN 62092

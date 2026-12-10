@@ -1,0 +1,63 @@
+---
+id: ISO164722006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16472 : 2006 Animal feeding stuffs'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of amylase-treated neutral detergent fibre content (aNDF)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO16472 : 2006 Animal feeding stuffs - Determination of amylase-treated
+    neutral detergent fibre content (aNDF)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16472-2006-animal-feeding-stuffs-determination-of-amylase-treated-neutral-detergent-fibre-content-andf
+docidentifier:
+- content: ISO 16472:2006
+  type: BSI
+  primary: true
+docnumber: '16472'
+date:
+- type: published
+  from: '2006-04-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 16472

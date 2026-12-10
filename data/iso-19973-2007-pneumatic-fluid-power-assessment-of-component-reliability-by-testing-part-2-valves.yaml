@@ -1,0 +1,67 @@
+---
+id: ISO1997322007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO 19973 : 2007 Pneumatic fluid power'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Assessment of component reliability by testing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Valves'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 19973 : 2007 Pneumatic fluid power - Assessment of component reliability
+    by testing - Part 2: Valves'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-19973-2007-pneumatic-fluid-power-assessment-of-component-reliability-by-testing-part-2-valves
+docidentifier:
+- content: ISO 19973-2:2007
+  type: BSI
+  primary: true
+docnumber: '19973'
+date:
+- type: published
+  from: '2007-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.01
+    text: Fluid power systems in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: ISO 19973-2

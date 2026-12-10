@@ -1,0 +1,65 @@
+---
+id: ISO931112005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9311-1 : 2005 Adhesives for thermoplastic piping systems'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'part 1: Determination of film properties'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9311-1 : 2005 Adhesives for thermoplastic piping systems - part 1:
+    Determination of film properties'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9311-1-2005-adhesives-for-thermoplastic-piping-systems-part-1-determination-of-film-properties
+docidentifier:
+- content: ISO 9311-1:2005
+  type: BSI
+  primary: true
+docnumber: '9311'
+date:
+- type: published
+  from: '2005-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.01
+    text: Pipeline components and pipelines in general
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 9311-1

@@ -1,0 +1,58 @@
+---
+id: ISO223162017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security and resilience. Organizational resilience. Principles and attributes
+  type: title-main
+- language: en
+  script: Latn
+  content: Security and resilience. Organizational resilience. Principles and attributes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/security-and-resilience-organizational-resilience-principles-and-attributes
+docidentifier:
+- content: ISO 22316:2017
+  type: BSI
+  primary: true
+docnumber: '22316'
+date:
+- type: published
+  from: '2017-03-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 22316

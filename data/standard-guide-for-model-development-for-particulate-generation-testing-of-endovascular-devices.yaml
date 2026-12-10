@@ -1,0 +1,61 @@
+---
+id: ASTMF357524
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Guide for Model Development for Particulate Generation Testing
+    of Endovascular Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Guide for Model Development for Particulate Generation Testing
+    of Endovascular Devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-guide-for-model-development-for-particulate-generation-testing-of-endovascular-devices
+docidentifier:
+- content: ASTM F3575 - 24
+  type: BSI
+  primary: true
+docnumber: '3575'
+date:
+- type: published
+  from: '2024-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: 11.100.20
+    text: Biological evaluation of medical devices
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3575 - 24

@@ -1,0 +1,65 @@
+---
+id: ISO96542021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO general purpose metric screw threads. Tolerances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Limits of sizes for hot-dip galvanized external screw threads to mate with
+    internal screw threads tapped with tolerance position H or G after galvanizing
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO general purpose metric screw threads. Tolerances - Limits of sizes
+    for hot-dip galvanized external screw threads to mate with internal screw threads
+    tapped with tolerance position H or G after galvanizing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-general-purpose-metric-screw-threads-tolerances-limits-of-sizes-for-hot-dip-galvanized-external-screw-threads-to-mate-with-internal-screw-threads-tapped-with-tolerance-position-h-or-g-after-galvanizing-2
+docidentifier:
+- content: ISO 965-4:2021
+  type: BSI
+  primary: true
+docnumber: '965'
+date:
+- type: published
+  from: '2021-07-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.040.10
+    text: Metric screw threads
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 965-4

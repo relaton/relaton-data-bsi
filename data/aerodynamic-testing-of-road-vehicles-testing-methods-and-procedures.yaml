@@ -1,0 +1,62 @@
+---
+id: SAEJ2084_2016042016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerodynamic Testing Of Road Vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing Methods And Procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerodynamic Testing Of Road Vehicles - Testing Methods And Procedures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerodynamic-testing-of-road-vehicles-testing-methods-and-procedures
+docidentifier:
+- content: SAE J2084_201604:2016
+  type: BSI
+  primary: true
+docnumber: '2084'
+date:
+- type: published
+  from: '1993-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE J2084_201604

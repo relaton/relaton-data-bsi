@@ -1,0 +1,60 @@
+---
+id: AAMIIECTIR8000232016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical Device Software
+  type: title-intro
+- language: en
+  script: Latn
+  content: Process reference model of medical device software life cycle processes
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical Device Software - Process reference model of medical device software
+    life cycle processes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/medical-device-software-process-reference-model-of-medical-device-software-life-cycle-processes
+docidentifier:
+- content: AAMI/IEC TIR80002-3:2016
+  type: BSI
+  primary: true
+docnumber: '80002'
+date:
+- type: published
+  from: '2017-10-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: AAMI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: AAMI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: AAMI/IEC TIR80002-3

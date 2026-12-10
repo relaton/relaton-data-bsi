@@ -1,0 +1,58 @@
+---
+id: SAEAMS24317C2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Peening Media Ceramic Shot
+  type: title-main
+- language: en
+  script: Latn
+  content: Peening Media Ceramic Shot
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/peening-media-ceramic-shot
+docidentifier:
+- content: SAE AMS 2431/7C:2021
+  type: BSI
+  primary: true
+docnumber: '2431'
+date:
+- type: published
+  from: '2021-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AMS 2431/7C

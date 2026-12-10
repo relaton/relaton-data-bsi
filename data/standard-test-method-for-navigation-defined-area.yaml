@@ -1,0 +1,59 @@
+---
+id: ASTMF324417
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Standard Test Method for Navigation: Defined Area'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Standard Test Method for Navigation: Defined Area'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-navigation-defined-area
+docidentifier:
+- content: ASTM F3244 - 17
+  type: BSI
+  primary: true
+docnumber: '3244'
+date:
+- type: published
+  from: '2017-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      content: ASTM F3244 - 17

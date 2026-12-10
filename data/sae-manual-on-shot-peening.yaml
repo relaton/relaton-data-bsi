@@ -1,0 +1,58 @@
+---
+id: SAEJ808A_1967111967
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sae Manual On Shot Peening
+  type: title-main
+- language: en
+  script: Latn
+  content: Sae Manual On Shot Peening
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sae-manual-on-shot-peening
+docidentifier:
+- content: SAE J808A_196711:1967
+  type: BSI
+  primary: true
+docnumber: '808'
+date:
+- type: published
+  from: '1988-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1988'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.60
+    text: Bodies and body components
+  structuredidentifier:
+  - project_number:
+      origyr: '1967'
+      content: SAE J808A_196711

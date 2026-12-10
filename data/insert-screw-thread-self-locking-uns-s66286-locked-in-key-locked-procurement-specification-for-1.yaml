@@ -1,0 +1,60 @@
+---
+id: SAEAS58872019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insert, Screw Thread, Self-Locking, Uns S66286, Locked In, Key Locked Procurement
+    Specification For
+  type: title-main
+- language: en
+  script: Latn
+  content: Insert, Screw Thread, Self-Locking, Uns S66286, Locked In, Key Locked Procurement
+    Specification For
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/insert-screw-thread-self-locking-uns-s66286-locked-in-key-locked-procurement-specification-for-1
+docidentifier:
+- content: SAE AS 5887:2019
+  type: BSI
+  primary: true
+docnumber: '5887'
+date:
+- type: published
+  from: '2019-04-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.10
+    text: Screw threads
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 5887

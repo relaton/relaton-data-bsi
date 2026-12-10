@@ -1,0 +1,60 @@
+---
+id: ISO35172012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Essential oil of neroli (Citrus aurantium L., syn. Citrus amara Link, syn.
+    Citrus bigaradia Loisel, syn. Citrus vulgaris Risso)
+  type: title-main
+- language: en
+  script: Latn
+  content: Essential oil of neroli (Citrus aurantium L., syn. Citrus amara Link, syn.
+    Citrus bigaradia Loisel, syn. Citrus vulgaris Risso)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/essential-oil-of-neroli-citrus-aurantium-l-syn-citrus-amara-link-syn-citrus-bigaradia-loisel-syn-citrus-vulgaris-risso-1
+docidentifier:
+- content: ISO 3517:2012
+  type: BSI
+  primary: true
+docnumber: '3517'
+date:
+- type: published
+  from: '2012-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 3517

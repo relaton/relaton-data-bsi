@@ -1,0 +1,62 @@
+---
+id: ISO30312000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 3031 Rolling bearings-Thrust needle roller and cage assemblies, thrust
+    washers-Boundary dimensions and tolerances
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 3031 Rolling bearings-Thrust needle roller and cage assemblies, thrust
+    washers-Boundary dimensions and tolerances
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-3031-rolling-bearings-thrust-needle-roller-and-cage-assemblies-thrust-washers-boundary-dimensions-and-tolerances
+docidentifier:
+- content: ISO 3031:2000
+  type: BSI
+  primary: true
+docnumber: '3031'
+date:
+- type: published
+  from: '2000-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.20
+    text: Rolling bearings
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 3031

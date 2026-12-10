@@ -1,0 +1,78 @@
+---
+id: PDCENTS164592013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: External fire exposure of roofs and roof coverings. Extended application
+    of test results from CEN/TS 1187
+  type: title-main
+- language: en
+  script: Latn
+  content: External fire exposure of roofs and roof coverings. Extended application
+    of test results from CEN/TS 1187
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/external-fire-exposure-of-roofs-and-roof-coverings-extended-application-of-test-results-from-cen-ts-1188
+docidentifier:
+- content: PD CEN/TS 16459:2013
+  type: BSI
+  primary: true
+docnumber: '16459'
+date:
+- type: published
+  from: '2013-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  - code: 91.060.20
+    text: Roofs
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: PD CEN/TS 16459

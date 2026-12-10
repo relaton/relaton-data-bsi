@@ -1,0 +1,64 @@
+---
+id: ISO188542015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Small craft. Reciprocating internal combustion engines exhaust emission
+    measurement. Test-bed measurement of gaseous and particulate exhaust emissions
+  type: title-main
+- language: en
+  script: Latn
+  content: Small craft. Reciprocating internal combustion engines exhaust emission
+    measurement. Test-bed measurement of gaseous and particulate exhaust emissions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/small-craft-reciprocating-internal-combustion-engines-exhaust-emission-measurement-test-bed-measurement-of-gaseous-and-particulate-exhaust-emissions-1
+docidentifier:
+- content: ISO 18854:2015
+  type: BSI
+  primary: true
+docnumber: '18854'
+date:
+- type: published
+  from: '2015-04-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  - code: 47.020.20
+    text: Marine engines and propulsion systems
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 18854

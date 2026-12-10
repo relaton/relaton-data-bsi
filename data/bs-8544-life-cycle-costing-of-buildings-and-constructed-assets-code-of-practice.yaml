@@ -1,0 +1,75 @@
+---
+id: 2630488436DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS 8544. Life-cycle costing of buildings and constructed assets. Code of
+    practice
+  type: title-main
+- language: en
+  script: Latn
+  content: BS 8544. Life-cycle costing of buildings and constructed assets. Code of
+    practice
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-8544-life-cycle-costing-of-buildings-and-constructed-assets-code-of-practice
+docidentifier:
+- content: 26/30488436 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-06-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      content: 26/30488436 DC

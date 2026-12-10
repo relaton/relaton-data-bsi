@@ -1,0 +1,58 @@
+---
+id: SAEARP2654A2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ultrasonic Thickness Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Ultrasonic Thickness Testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ultrasonic-thickness-testing
+docidentifier:
+- content: SAE ARP 2654A:2023
+  type: BSI
+  primary: true
+docnumber: '2654'
+date:
+- type: published
+  from: '2023-07-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.01
+    text: Materials for aerospace construction in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE ARP 2654A

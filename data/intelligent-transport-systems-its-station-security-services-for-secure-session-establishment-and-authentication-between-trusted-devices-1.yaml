@@ -1,0 +1,64 @@
+---
+id: ISO211772023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. ITS station security services for secure
+    session establishment and authentication between trusted devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. ITS station security services for secure
+    session establishment and authentication between trusted devices
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-its-station-security-services-for-secure-session-establishment-and-authentication-between-trusted-devices-1
+docidentifier:
+- content: ISO 21177:2023
+  type: BSI
+  primary: true
+docnumber: '21177'
+date:
+- type: published
+  from: '2023-04-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: '35.030'
+    text: IT Security
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 21177

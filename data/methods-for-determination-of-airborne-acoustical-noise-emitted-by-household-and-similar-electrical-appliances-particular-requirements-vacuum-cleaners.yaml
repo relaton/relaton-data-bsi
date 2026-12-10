@@ -1,0 +1,82 @@
+---
+id: BS66862211990
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for determination of airborne acoustical noise emitted by household
+    and similar electrical appliances. Particular requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vacuum cleaners
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for determination of airborne acoustical noise emitted by household
+    and similar electrical appliances. Particular requirements - Vacuum cleaners
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-determination-of-airborne-acoustical-noise-emitted-by-household-and-similar-electrical-appliances-particular-requirements-vacuum-cleaners
+docidentifier:
+- content: BS 6686-2-2.1:1990
+  type: BSI
+  primary: true
+docnumber: '6686'
+date:
+- type: published
+  from: '1990-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: '97.080'
+    text: Cleaning appliances
+  structuredidentifier:
+  - project_number:
+      origyr: '1990'
+      content: BS 6686-2-2.1

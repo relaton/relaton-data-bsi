@@ -1,0 +1,67 @@
+---
+id: ISOIEC994512003Cor12004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC9945-1 CORR (09/04) Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Portable Operating System Interface (POSIX)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Base Definitions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC9945-1 CORR (09/04) Information technology - Portable Operating
+    System Interface (POSIX) - Part 1: Base Definitions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec9945-1-corr-09-04-information-technology-portable-operating-system-interface-posix-part-1-base-definitions
+docidentifier:
+- content: ISO/IEC 9945-1:2003/Cor 1:2004
+  type: BSI
+  primary: true
+docnumber: '9945'
+date:
+- type: published
+  from: '2004-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+  - project_number:
+      origyr: 2003/Cor 1
+      content: ISO/IEC 9945-1

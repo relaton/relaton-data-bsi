@@ -1,0 +1,60 @@
+---
+id: ISO205392023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Translation, interpreting and related technology. Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Translation, interpreting and related technology. Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/translation-interpreting-and-related-technology-vocabulary-3
+docidentifier:
+- content: ISO 20539:2023
+  type: BSI
+  primary: true
+docnumber: '20539'
+date:
+- type: published
+  from: '2023-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.020'
+    text: Terminology (principles and coordination)
+  - code: 01.040.01
+    text: Generalities. Terminology. Standardization. Documentation (Vocabularies)
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 20539

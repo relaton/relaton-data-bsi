@@ -1,0 +1,58 @@
+---
+id: ISO93192024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traditional Chinese medicine. Poria cocos sclerotium
+  type: title-main
+- language: en
+  script: Latn
+  content: Traditional Chinese medicine. Poria cocos sclerotium
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/traditional-chinese-medicine-poria-cocos-sclerotium
+docidentifier:
+- content: ISO 9319:2024
+  type: BSI
+  primary: true
+docnumber: '9319'
+date:
+- type: published
+  from: '2024-02-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.120.10
+    text: Medicaments
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 9319

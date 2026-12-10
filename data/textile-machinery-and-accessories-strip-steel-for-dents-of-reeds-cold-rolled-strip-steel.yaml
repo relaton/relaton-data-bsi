@@ -1,0 +1,65 @@
+---
+id: ISO947312006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textile machinery and accessories. Strip steel for dents of reeds
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cold rolled strip steel
+  type: title-main
+- language: en
+  script: Latn
+  content: Textile machinery and accessories. Strip steel for dents of reeds - Cold
+    rolled strip steel
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textile-machinery-and-accessories-strip-steel-for-dents-of-reeds-cold-rolled-strip-steel
+docidentifier:
+- content: ISO 9473-1:2006
+  type: BSI
+  primary: true
+docnumber: '9473'
+date:
+- type: published
+  from: '2006-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.30
+    text: Looms. Weaving machines
+  - code: 77.140.50
+    text: Flat steel products and semi-products
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 9473-1

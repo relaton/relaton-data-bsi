@@ -1,0 +1,58 @@
+---
+id: ISO286412010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber compounding ingredients. Organic chemicals. General test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber compounding ingredients. Organic chemicals. General test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-compounding-ingredients-organic-chemicals-general-test-methods-4
+docidentifier:
+- content: ISO 28641:2010
+  type: BSI
+  primary: true
+docnumber: '28641'
+date:
+- type: published
+  from: '2010-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.20
+    text: Rubber compounding ingredients
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 28641

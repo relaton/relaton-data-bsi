@@ -1,0 +1,60 @@
+---
+id: SAEAMS68912020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Carbon Fiber And Fiberglass Epoxy Prepreg Products With 350 °F (177 °C)
+    Cure For Aerospace Applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbon Fiber And Fiberglass Epoxy Prepreg Products With 350 °F (177 °C)
+    Cure For Aerospace Applications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/carbon-fiber-and-fiberglass-epoxy-prepreg-products-with-350-f-177-c-cure-for-aerospace-applications
+docidentifier:
+- content: SAE AMS 6891:2020
+  type: BSI
+  primary: true
+docnumber: '6891'
+date:
+- type: published
+  from: '2020-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.40
+    text: Rubber and plastics
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AMS 6891

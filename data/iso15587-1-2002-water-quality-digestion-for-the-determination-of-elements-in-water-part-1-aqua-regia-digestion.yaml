@@ -1,0 +1,64 @@
+---
+id: ISO1558712002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15587-1 : 2002 Water quality- Digestion for the determination of elements
+    in water'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Aqua regia digestion'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15587-1 : 2002 Water quality- Digestion for the determination of elements
+    in water - Part 1: Aqua regia digestion'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15587-1-2002-water-quality-digestion-for-the-determination-of-elements-in-water-part-1-aqua-regia-digestion
+docidentifier:
+- content: ISO 15587-1:2002
+  type: BSI
+  primary: true
+docnumber: '15587'
+date:
+- type: published
+  from: '2002-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 15587-1

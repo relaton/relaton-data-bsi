@@ -1,0 +1,74 @@
+---
+id: IEC62153492008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC62153 : 2008 Metallic communication cable test methods'
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 4-9:Electromagnetic compatibility (EMC)"
+  type: title-main
+- language: en
+  script: Latn
+  content: Coupling attenuation of screened balanced cables, triaxial method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC62153 : 2008 Metallic communication cable test methods - - Part 4-9:Electromagnetic
+    compatibility (EMC) - Coupling attenuation of screened balanced cables, triaxial
+    method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec62153-2008-metallic-communication-cable-test-methods-part-4-9-electromagnetic-compatibility-emc-coupling-attenuation-of-screened-balanced-cables-triaxial-method
+docidentifier:
+- content: IEC 62153-4-9:2008
+  type: BSI
+  primary: true
+docnumber: '62153'
+date:
+- type: published
+  from: '2008-03-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  - code: 33.100.10
+    text: Emission
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  - code: 33.120.20
+    text: Wires and symmetrical cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: IEC 62153-4-9

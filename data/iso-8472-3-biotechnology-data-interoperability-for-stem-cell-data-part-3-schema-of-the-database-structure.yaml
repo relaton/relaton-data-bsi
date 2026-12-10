@@ -1,0 +1,78 @@
+---
+id: 2630502067DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 8472-3 Biotechnology. Data interoperability for stem cell data.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Schema of the database structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO 8472-3 Biotechnology. Data interoperability for stem cell data. -
+    Part 3: Schema of the database structure'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-8472-3-biotechnology-data-interoperability-for-stem-cell-data-part-3-schema-of-the-database-structure
+docidentifier:
+- content: 26/30502067 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.080'
+    text: Biology. Botany. Zoology
+  structuredidentifier:
+  - project_number:
+      content: 26/30502067 DC

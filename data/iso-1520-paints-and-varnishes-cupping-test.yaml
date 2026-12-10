@@ -1,0 +1,62 @@
+---
+id: ISO15202006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 1520 Paints and varnishes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cupping test
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 1520 Paints and varnishes - Cupping test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-1520-paints-and-varnishes-cupping-test
+docidentifier:
+- content: ISO 1520:2006
+  type: BSI
+  primary: true
+docnumber: '1520'
+date:
+- type: published
+  from: '2006-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 1520

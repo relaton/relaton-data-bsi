@@ -1,0 +1,60 @@
+---
+id: SAEAS3902973C2021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Contacts, Electrical Connectors, Socket, Solder, Removable, Shielded, Size
+    12 (For Mil-Dtl-83723 Series Iii Connectors)
+  type: title-main
+- language: en
+  script: Latn
+  content: Contacts, Electrical Connectors, Socket, Solder, Removable, Shielded, Size
+    12 (For Mil-Dtl-83723 Series Iii Connectors)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/contacts-electrical-connectors-socket-solder-removable-shielded-size-12-for-mil-dtl-83723-series-iii-connectors
+docidentifier:
+- content: SAE AS 39029/73C:2021
+  type: BSI
+  primary: true
+docnumber: '39029'
+date:
+- type: published
+  from: '2021-06-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: SAE AS 39029/73C

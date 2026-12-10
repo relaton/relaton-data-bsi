@@ -1,0 +1,81 @@
+---
+id: DDENV4100711992
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Definition of terms in private telecommunication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Definition of general terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Definition of terms in private telecommunication networks - Definition
+    of general terms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/definition-of-terms-in-private-telecommunication-networks-definition-of-general-terms
+docidentifier:
+- content: DD ENV 41007-1:1992
+  type: BSI
+  primary: true
+docnumber: '41007'
+date:
+- type: published
+  from: '1992-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 01.040.33
+    text: Telecommunications. Audio and video engineering (Vocabularies)
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: DD ENV 41007-1

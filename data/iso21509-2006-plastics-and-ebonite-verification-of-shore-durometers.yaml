@@ -1,0 +1,62 @@
+---
+id: ISO215092006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO21509 : 2006 Plastics and ebonite'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Verification of Shore durometers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO21509 : 2006 Plastics and ebonite - Verification of Shore durometers'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso21509-2006-plastics-and-ebonite-verification-of-shore-durometers
+docidentifier:
+- content: ISO 21509:2006
+  type: BSI
+  primary: true
+docnumber: '21509'
+date:
+- type: published
+  from: '2006-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 21509

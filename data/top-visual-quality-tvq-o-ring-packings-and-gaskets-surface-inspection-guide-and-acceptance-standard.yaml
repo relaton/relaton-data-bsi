@@ -1,0 +1,63 @@
+---
+id: SAEAS708B2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Top Visual Quality (Tvq) O-Ring Packings And Gaskets
+  type: title-intro
+- language: en
+  script: Latn
+  content: Surface Inspection Guide And Acceptance Standard
+  type: title-main
+- language: en
+  script: Latn
+  content: Top Visual Quality (Tvq) O-Ring Packings And Gaskets - Surface Inspection
+    Guide And Acceptance Standard
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/top-visual-quality-tvq-o-ring-packings-and-gaskets-surface-inspection-guide-and-acceptance-standard
+docidentifier:
+- content: SAE AS 708B:2014
+  type: BSI
+  primary: true
+docnumber: '708'
+date:
+- type: published
+  from: '2014-03-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 708B

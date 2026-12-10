@@ -1,0 +1,62 @@
+---
+id: ISOIEC247712009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchange between
+    systems. MAC/PHY standard for ad hoc wireless network to support QoS in an industrial
+    work environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchange between
+    systems. MAC/PHY standard for ad hoc wireless network to support QoS in an industrial
+    work environment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-telecommunications-and-information-exchange-between-systems-mac-phy-standard-for-ad-hoc-wireless-network-to-support-qos-in-an-industrial-work-environment-1
+docidentifier:
+- content: ISO/IEC 24771:2009
+  type: BSI
+  primary: true
+docnumber: '24771'
+date:
+- type: published
+  from: '2009-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '2009'
+      content: ISO/IEC 24771

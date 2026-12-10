@@ -1,0 +1,65 @@
+---
+id: IEC6031732004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC60317-3 : 2004 Specifications for particular types of winding wires'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Polyester enamelled round copper wire, class 155'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'IEC60317-3 : 2004 Specifications for particular types of winding wires
+    - Part 3: Polyester enamelled round copper wire, class 155'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec60317-3-2004-specifications-for-particular-types-of-winding-wires-part-3-polyester-enamelled-round-copper-wire-class-155
+docidentifier:
+- content: IEC 60317-3:2004
+  type: BSI
+  primary: true
+docnumber: '60317'
+date:
+- type: published
+  from: '2004-08-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.10
+    text: Wires
+  - code: 29.160.10
+    text: Components for rotating machines
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: IEC 60317-3

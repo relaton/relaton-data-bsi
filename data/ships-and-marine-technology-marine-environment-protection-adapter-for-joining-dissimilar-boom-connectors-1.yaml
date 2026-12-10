@@ -1,0 +1,60 @@
+---
+id: ISO164462013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ships and marine technology. Marine environment protection. Adapter for
+    joining dissimilar boom connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Ships and marine technology. Marine environment protection. Adapter for
+    joining dissimilar boom connectors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ships-and-marine-technology-marine-environment-protection-adapter-for-joining-dissimilar-boom-connectors-1
+docidentifier:
+- content: ISO 16446:2013
+  type: BSI
+  primary: true
+docnumber: '16446'
+date:
+- type: published
+  from: '2013-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.40
+    text: Pollution, pollution control and conservation
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 16446

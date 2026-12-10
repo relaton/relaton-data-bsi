@@ -1,0 +1,60 @@
+---
+id: SAEAS25435B2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terminal-Lug, Crimp Style, Straight Type, For Aluminum Aircraft Wire, Class
+    1
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminal-Lug, Crimp Style, Straight Type, For Aluminum Aircraft Wire, Class
+    1
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/terminal-lug-crimp-style-straight-type-for-aluminum-aircraft-wire-class-1
+docidentifier:
+- content: SAE AS 25435B:2019
+  type: BSI
+  primary: true
+docnumber: '25435'
+date:
+- type: published
+  from: '2019-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AS 25435B

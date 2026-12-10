@@ -1,0 +1,60 @@
+---
+id: ISOIEC291402021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology for learning, education and training. Nomadicity
+    and mobile technologies
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology for learning, education and training. Nomadicity
+    and mobile technologies
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-for-learning-education-and-training-nomadicity-and-mobile-technologies-2
+docidentifier:
+- content: ISO/IEC 29140:2021
+  type: BSI
+  primary: true
+docnumber: '29140'
+date:
+- type: published
+  from: '2021-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.90
+    text: IT applications in education
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/IEC 29140

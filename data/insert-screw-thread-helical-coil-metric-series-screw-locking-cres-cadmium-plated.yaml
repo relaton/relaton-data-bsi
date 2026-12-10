@@ -1,0 +1,60 @@
+---
+id: SAEMA3331E2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insert, Screw Thread, Helical Coil, Metric Series, Screw Locking, Cres,
+    Cadmium Plated
+  type: title-main
+- language: en
+  script: Latn
+  content: Insert, Screw Thread, Helical Coil, Metric Series, Screw Locking, Cres,
+    Cadmium Plated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/insert-screw-thread-helical-coil-metric-series-screw-locking-cres-cadmium-plated
+docidentifier:
+- content: SAE MA 3331E:2025
+  type: BSI
+  primary: true
+docnumber: '3331'
+date:
+- type: published
+  from: '1998-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE MA 3331E

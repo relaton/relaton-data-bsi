@@ -1,0 +1,68 @@
+---
+id: SAEAMS4472B2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Plate 4.0Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.0Li
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.40Mg -- 0.35Ag -- 0.13Zr (2195-T34) Solution Heat Treated And Stress
+    Relieved
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Plate 4.0Cu - 1.0Li - 0.40Mg - 0.35Ag - 0.13Zr (2195-T34)
+    Solution Heat Treated And Stress Relieved
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-plate-4-0cu-1-0li-0-40mg-0-35ag-0-13zr-2195-t34-solution-heat-treated-and-stress-relieved-1
+docidentifier:
+- content: SAE AMS 4472B:2022
+  type: BSI
+  primary: true
+docnumber: '4472'
+date:
+- type: published
+  from: '2022-10-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4472B

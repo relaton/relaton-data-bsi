@@ -1,0 +1,77 @@
+---
+id: PD623052Flashdensitymap2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flash density map 2014. Supplement to BS EN 62305-2:2012. Protection against
+    lightning. Risk management
+  type: title-main
+- language: en
+  script: Latn
+  content: Flash density map 2014. Supplement to BS EN 62305-2:2012. Protection against
+    lightning. Risk management
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/flash-density-map-2014-supplement-to-bs-en-62305-2-2012-protection-against-lightning-risk-management
+docidentifier:
+- content: PD 62305-2 Flash density map 2014
+  type: BSI
+  primary: true
+docnumber: '62305'
+date:
+- type: published
+  from: '2014-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+  - project_number:
+      content: PD 62305-2 Flash density map 2014

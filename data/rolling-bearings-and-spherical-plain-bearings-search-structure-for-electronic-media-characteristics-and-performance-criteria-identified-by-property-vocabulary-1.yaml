@@ -1,0 +1,60 @@
+---
+id: ISO211072015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rolling bearings and spherical plain bearings. Search structure for electronic
+    media. Characteristics and performance criteria identified by property vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Rolling bearings and spherical plain bearings. Search structure for electronic
+    media. Characteristics and performance criteria identified by property vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rolling-bearings-and-spherical-plain-bearings-search-structure-for-electronic-media-characteristics-and-performance-criteria-identified-by-property-vocabulary-1
+docidentifier:
+- content: ISO 21107:2015
+  type: BSI
+  primary: true
+docnumber: '21107'
+date:
+- type: published
+  from: '2015-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.01
+    text: Bearings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 21107

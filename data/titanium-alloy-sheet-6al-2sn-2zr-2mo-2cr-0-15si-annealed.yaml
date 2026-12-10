@@ -1,0 +1,66 @@
+---
+id: SAEAMS4898F2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy, Sheet, 6Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2Sn
+  type: title-main
+- language: en
+  script: Latn
+  content: 2Zr -- 2Mo -- 2Cr -- 0.15Si, Annealed
+  type: title-part
+- language: en
+  script: Latn
+  content: Titanium Alloy, Sheet, 6Al - 2Sn - 2Zr - 2Mo - 2Cr - 0.15Si, Annealed
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-sheet-6al-2sn-2zr-2mo-2cr-0-15si-annealed
+docidentifier:
+- content: SAE AMS 4898F:2022
+  type: BSI
+  primary: true
+docnumber: '4898'
+date:
+- type: published
+  from: '2022-11-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.30
+    text: Titanium
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 4898F

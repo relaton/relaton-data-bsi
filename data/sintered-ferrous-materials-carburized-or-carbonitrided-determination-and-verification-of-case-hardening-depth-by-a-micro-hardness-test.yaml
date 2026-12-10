@@ -1,0 +1,78 @@
+---
+id: BSENISO45072007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sintered ferrous materials, carburized or carbonitrided. Determination
+    and verification of case-hardening depth by a micro-hardness test
+  type: title-main
+- language: en
+  script: Latn
+  content: Sintered ferrous materials, carburized or carbonitrided. Determination
+    and verification of case-hardening depth by a micro-hardness test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sintered-ferrous-materials-carburized-or-carbonitrided-determination-and-verification-of-case-hardening-depth-by-a-micro-hardness-test
+docidentifier:
+- content: BS EN ISO 4507:2007
+  type: BSI
+  primary: true
+docnumber: '4507'
+date:
+- type: published
+  from: '2000-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: BS EN ISO 4507

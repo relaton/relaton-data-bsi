@@ -1,0 +1,82 @@
+---
+id: BS8821975
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for cartridge fuses for voltages up to and including 1000
+    V a.c. and 1500 V d.c.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Supplementary requirements for fuses of standardized dimensions and performance
+    for industrial purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for cartridge fuses for voltages up to and including 1000
+    V a.c. and 1500 V d.c. - Supplementary requirements for fuses of standardized
+    dimensions and performance for industrial purposes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-cartridge-fuses-for-voltages-up-to-and-including-1000-v-a-c-and-1500-v-d-c-supplementary-requirements-for-fuses-of-standardized-dimensions-and-performance-for-industrial-purposes-1
+docidentifier:
+- content: BS 88-2:1975
+  type: BSI
+  primary: true
+docnumber: '88'
+date:
+- type: published
+  from: '1975-11-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1975'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - project_number:
+      origyr: '1975'
+      content: BS 88-2

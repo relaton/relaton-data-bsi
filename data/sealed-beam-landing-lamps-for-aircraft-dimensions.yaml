@@ -1,0 +1,58 @@
+---
+id: ISO11981972
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sealed-beam landing lamps for aircraft. Dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Sealed-beam landing lamps for aircraft. Dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sealed-beam-landing-lamps-for-aircraft-dimensions
+docidentifier:
+- content: ISO 1198:1972
+  type: BSI
+  primary: true
+docnumber: '1198'
+date:
+- type: published
+  from: '1972-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1972'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1972'
+      content: ISO 1198

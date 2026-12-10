@@ -1,0 +1,58 @@
+---
+id: ISO37642016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Timekeeping instruments. Movements. Types, dimensions and nomenclature
+  type: title-main
+- language: en
+  script: Latn
+  content: Timekeeping instruments. Movements. Types, dimensions and nomenclature
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/timekeeping-instruments-movements-types-dimensions-and-nomenclature-1
+docidentifier:
+- content: ISO 3764:2016
+  type: BSI
+  primary: true
+docnumber: '3764'
+date:
+- type: published
+  from: '2016-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 39.040.10
+    text: Watches
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 3764

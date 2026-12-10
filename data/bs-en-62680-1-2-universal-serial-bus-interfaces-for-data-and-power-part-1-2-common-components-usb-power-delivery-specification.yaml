@@ -1,0 +1,86 @@
+---
+id: 2230448202DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 62680-1-2. Universal serial bus interfaces for data and power
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1-2. Common components. USB Power Delivery specification
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 62680-1-2. Universal serial bus interfaces for data and power - Part
+    1-2. Common components. USB Power Delivery specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-62680-1-2-universal-serial-bus-interfaces-for-data-and-power-part-1-2-common-components-usb-power-delivery-specification
+docidentifier:
+- content: 22/30448202 DC
+  type: BSI
+  primary: true
+docnumber: '22'
+date:
+- type: published
+  from: '2022-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.220'
+    text: Galvanic cells and batteries
+  - code: '33.120'
+    text: Components and accessories for telecommunications equipment
+  - code: 33.120.20
+    text: Wires and symmetrical cables
+  - code: 33.120.30
+    text: RF connectors
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      content: 22/30448202 DC

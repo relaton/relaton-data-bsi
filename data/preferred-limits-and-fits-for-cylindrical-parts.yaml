@@ -1,0 +1,57 @@
+---
+id: ASMEB411967
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Preferred Limits and Fits for Cylindrical Parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Preferred Limits and Fits for Cylindrical Parts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/preferred-limits-and-fits-for-cylindrical-parts
+docidentifier:
+- content: ASME B4.1-1967
+  type: BSI
+  primary: true
+docnumber: '4'
+date:
+- type: published
+  from: '1967-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1967'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME B4.1-1967

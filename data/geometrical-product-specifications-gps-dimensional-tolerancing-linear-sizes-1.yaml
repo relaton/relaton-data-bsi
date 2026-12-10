@@ -1,0 +1,81 @@
+---
+id: BSENISO1440512010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Dimensional tolerancing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Linear sizes
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Dimensional tolerancing - Linear
+    sizes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geometrical-product-specifications-gps-dimensional-tolerancing-linear-sizes-1
+docidentifier:
+- content: BS EN ISO 14405-1:2010
+  type: BSI
+  primary: true
+docnumber: '14405'
+date:
+- type: published
+  from: '2011-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN ISO 14405-1

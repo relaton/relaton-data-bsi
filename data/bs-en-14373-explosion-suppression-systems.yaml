@@ -1,0 +1,73 @@
+---
+id: 1930387005DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 14373. Explosion suppression systems
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 14373. Explosion suppression systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-14373-explosion-suppression-systems
+docidentifier:
+- content: 19/30387005 DC
+  type: BSI
+  primary: true
+docnumber: '19'
+date:
+- type: published
+  from: '2019-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.230'
+    text: Explosion protection
+  structuredidentifier:
+  - project_number:
+      content: 19/30387005 DC

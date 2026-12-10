@@ -1,0 +1,66 @@
+---
+id: ISOIECTS2700622021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements for bodies providing audit and certification of information
+    security management systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Privacy information management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for bodies providing audit and certification of information
+    security management systems - Privacy information management systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/requirements-for-bodies-providing-audit-and-certification-of-information-security-management-systems-privacy-information-management-systems-1
+docidentifier:
+- content: ISO/IEC TS 27006-2:2021
+  type: BSI
+  primary: true
+docnumber: '27006'
+date:
+- type: published
+  from: '2021-02-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/IEC TS 27006-2

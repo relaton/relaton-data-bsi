@@ -1,0 +1,79 @@
+---
+id: PDCLCTR5011782013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coaxial cables used in cabled distribution networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Repair and substitute of damaged buried cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Coaxial cables used in cabled distribution networks - Repair and substitute
+    of damaged buried cables
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/coaxial-cables-used-in-cabled-distribution-networks-repair-and-substitute-of-damaged-buried-cables
+docidentifier:
+- content: PD CLC/TR 50117-8:2013
+  type: BSI
+  primary: true
+docnumber: '50117'
+date:
+- type: published
+  from: '2013-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: PD CLC/TR 50117-8

@@ -1,0 +1,63 @@
+---
+id: ISO160302001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO16030 : 2001 Connections for pneumatic fluid power applications'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ports and stud ends
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO16030 : 2001 Connections for pneumatic fluid power applications - Ports
+    and stud ends'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso16030-2001-connections-for-pneumatic-fluid-power-applications-ports-and-stud-ends
+docidentifier:
+- content: ISO 16030:2001
+  type: BSI
+  primary: true
+docnumber: '16030'
+date:
+- type: published
+  from: '2001-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 16030

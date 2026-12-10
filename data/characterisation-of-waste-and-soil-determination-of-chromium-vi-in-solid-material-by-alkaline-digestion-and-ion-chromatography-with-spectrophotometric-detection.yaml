@@ -1,0 +1,80 @@
+---
+id: BSEN151922006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Characterisation of waste and soil. Determination of chromium (VI) in solid
+    material by alkaline digestion and ion chromatography with spectrophotometric
+    detection
+  type: title-main
+- language: en
+  script: Latn
+  content: Characterisation of waste and soil. Determination of chromium (VI) in solid
+    material by alkaline digestion and ion chromatography with spectrophotometric
+    detection
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/characterisation-of-waste-and-soil-determination-of-chromium-vi-in-solid-material-by-alkaline-digestion-and-ion-chromatography-with-spectrophotometric-detection
+docidentifier:
+- content: BS EN 15192:2006
+  type: BSI
+  primary: true
+docnumber: '15192'
+date:
+- type: published
+  from: '2007-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.10
+    text: Solid wastes
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: BS EN 15192

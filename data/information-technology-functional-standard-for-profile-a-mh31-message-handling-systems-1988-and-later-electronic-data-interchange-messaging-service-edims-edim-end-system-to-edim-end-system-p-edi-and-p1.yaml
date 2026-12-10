@@ -1,0 +1,78 @@
+---
+id: DDENV412201994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Functional standard for profile A/MH31. Message
+    handling systems (1988 and later). Electronic data interchange messaging service
+    (EDIMS). EDIM end system to EDIM end system (P EDI and P1)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Functional standard for profile A/MH31. Message
+    handling systems (1988 and later). Electronic data interchange messaging service
+    (EDIMS). EDIM end system to EDIM end system (P EDI and P1)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-functional-standard-for-profile-a-mh31-message-handling-systems-1988-and-later-electronic-data-interchange-messaging-service-edims-edim-end-system-to-edim-end-system-p-edi-and-p1
+docidentifier:
+- content: DD ENV 41220:1994
+  type: BSI
+  primary: true
+docnumber: '41220'
+date:
+- type: published
+  from: '1994-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: DD ENV 41220

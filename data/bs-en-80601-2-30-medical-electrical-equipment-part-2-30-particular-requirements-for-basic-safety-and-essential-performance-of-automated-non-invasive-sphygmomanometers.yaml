@@ -1,0 +1,79 @@
+---
+id: 1630340380DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN 80601-2-30. Medical electrical equipment. Part 2-30. Particular requirements
+    for basic safety and essential performance of automated non-invasive sphygmomanometers
+  type: title-main
+- language: en
+  script: Latn
+  content: BS EN 80601-2-30. Medical electrical equipment. Part 2-30. Particular requirements
+    for basic safety and essential performance of automated non-invasive sphygmomanometers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-80601-2-30-medical-electrical-equipment-part-2-30-particular-requirements-for-basic-safety-and-essential-performance-of-automated-non-invasive-sphygmomanometers
+docidentifier:
+- content: 16/30340380 DC
+  type: BSI
+  primary: true
+docnumber: '16'
+date:
+- type: published
+  from: '2016-03-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '11.040'
+    text: Medical equipment
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  structuredidentifier:
+  - project_number:
+      content: 16/30340380 DC

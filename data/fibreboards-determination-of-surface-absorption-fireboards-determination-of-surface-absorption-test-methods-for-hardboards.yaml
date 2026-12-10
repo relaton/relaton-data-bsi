@@ -1,0 +1,79 @@
+---
+id: BSEN38221994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibreboards. Determination of surface absorption
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fireboards. Determination of surface absorption. Test methods for hardboards
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibreboards. Determination of surface absorption - Fireboards. Determination
+    of surface absorption. Test methods for hardboards
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fibreboards-determination-of-surface-absorption-fireboards-determination-of-surface-absorption-test-methods-for-hardboards
+docidentifier:
+- content: BS EN 382-2:1994
+  type: BSI
+  primary: true
+docnumber: '382'
+date:
+- type: published
+  from: '1994-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 79.060.20
+    text: Fibre and particle boards
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: BS EN 382-2

@@ -1,0 +1,58 @@
+---
+id: SAEAS8942A2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bearings, Plain And Ptfe Lined, Self-Aligning
+  type: title-main
+- language: en
+  script: Latn
+  content: Bearings, Plain And Ptfe Lined, Self-Aligning
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bearings-plain-and-ptfe-lined-self-aligning
+docidentifier:
+- content: SAE AS 8942A:2022
+  type: BSI
+  primary: true
+docnumber: '8942'
+date:
+- type: published
+  from: '2022-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AS 8942A

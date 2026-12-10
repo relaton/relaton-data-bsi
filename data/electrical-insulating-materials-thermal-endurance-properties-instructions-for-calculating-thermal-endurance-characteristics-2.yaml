@@ -1,0 +1,83 @@
+---
+id: BSENIEC6021632021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulating materials. Thermal endurance properties
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instructions for calculating thermal endurance characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical insulating materials. Thermal endurance properties - Instructions
+    for calculating thermal endurance characteristics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/electrical-insulating-materials-thermal-endurance-properties-instructions-for-calculating-thermal-endurance-characteristics-2
+docidentifier:
+- content: BS EN IEC 60216-3:2021
+  type: BSI
+  primary: true
+docnumber: '60216'
+date:
+- type: published
+  from: '2021-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS EN IEC 60216-3

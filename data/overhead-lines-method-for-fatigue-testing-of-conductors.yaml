@@ -1,0 +1,60 @@
+---
+id: IEC625682015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Overhead lines. Method for fatigue testing of conductors
+  type: title-main
+- language: en
+  script: Latn
+  content: Overhead lines. Method for fatigue testing of conductors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/overhead-lines-method-for-fatigue-testing-of-conductors
+docidentifier:
+- content: IEC 62568:2015
+  type: BSI
+  primary: true
+docnumber: '62568'
+date:
+- type: published
+  from: '2015-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: IEC 62568

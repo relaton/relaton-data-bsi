@@ -1,0 +1,60 @@
+---
+id: ISO237252024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Autonomous system and fleet management system interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: Autonomous system and fleet management system interoperability
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/autonomous-system-and-fleet-management-system-interoperability
+docidentifier:
+- content: ISO 23725:2024
+  type: BSI
+  primary: true
+docnumber: '23725'
+date:
+- type: published
+  from: '2024-08-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '73.020'
+    text: Mining and quarrying
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 23725

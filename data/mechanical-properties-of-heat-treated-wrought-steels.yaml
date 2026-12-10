@@ -1,0 +1,58 @@
+---
+id: SAEJ413_2024122024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical Properties Of Heat Treated Wrought Steels
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical Properties Of Heat Treated Wrought Steels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-properties-of-heat-treated-wrought-steels
+docidentifier:
+- content: SAE J413_202412:2024
+  type: BSI
+  primary: true
+docnumber: '413'
+date:
+- type: published
+  from: '2011-10-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.10
+    text: Heat-treatable steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J413_202412

@@ -1,0 +1,58 @@
+---
+id: SAEAS5586A2018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General Requirements For Hydraulic System Reservoirs
+  type: title-main
+- language: en
+  script: Latn
+  content: General Requirements For Hydraulic System Reservoirs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/general-requirements-for-hydraulic-system-reservoirs
+docidentifier:
+- content: SAE AS 5586A:2018
+  type: BSI
+  primary: true
+docnumber: '5586'
+date:
+- type: published
+  from: '2018-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE AS 5586A

@@ -1,0 +1,80 @@
+---
+id: BS435941995
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of the specific surface area of powders
+  type: title-intro
+- language: en
+  script: Latn
+  content: Recommendations for methods of determination of metal surface area using
+    gas adsorption techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of the specific surface area of powders - Recommendations
+    for methods of determination of metal surface area using gas adsorption techniques
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-the-specific-surface-area-of-powders-recommendations-for-methods-of-determination-of-metal-surface-area-using-gas-adsorption-techniques
+docidentifier:
+- content: BS 4359-4:1995
+  type: BSI
+  primary: true
+docnumber: '4359'
+date:
+- type: published
+  from: '1995-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS 4359-4

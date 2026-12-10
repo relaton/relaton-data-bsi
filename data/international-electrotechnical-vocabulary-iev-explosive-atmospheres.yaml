@@ -1,0 +1,66 @@
+---
+id: IEC600504262020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary (IEV)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: title-main
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary (IEV) - Explosive atmospheres
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-electrotechnical-vocabulary-iev-explosive-atmospheres
+docidentifier:
+- content: IEC 60050-426:2020
+  type: BSI
+  primary: true
+docnumber: '60050'
+date:
+- type: published
+  from: '2020-03-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: IEC 60050-426

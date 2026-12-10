@@ -1,0 +1,62 @@
+---
+id: SAEJ2989_2024092024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Handling, Packaging, And Conditioning Of Materials And Components Used
+    In Automotive Interiors For Emissions Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Handling, Packaging, And Conditioning Of Materials And Components Used
+    In Automotive Interiors For Emissions Testing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/handling-packaging-and-conditioning-of-materials-and-components-used-in-automotive-interiors-for-emissions-testing
+docidentifier:
+- content: SAE J2989_202409:2024
+  type: BSI
+  primary: true
+docnumber: '2989'
+date:
+- type: published
+  from: '2018-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE J2989_202409

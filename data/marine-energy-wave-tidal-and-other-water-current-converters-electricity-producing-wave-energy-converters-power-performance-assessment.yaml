@@ -1,0 +1,79 @@
+---
+id: PDIECTS626001002012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Marine energy. Wave, tidal and other water current converters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electricity producing wave energy converters. Power performance assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: Marine energy. Wave, tidal and other water current converters - Electricity
+    producing wave energy converters. Power performance assessment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/marine-energy-wave-tidal-and-other-water-current-converters-electricity-producing-wave-energy-converters-power-performance-assessment
+docidentifier:
+- content: PD IEC TS 62600-100:2012
+  type: BSI
+  primary: true
+docnumber: '62600'
+date:
+- type: published
+  from: '2012-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: PD IEC/TS 62600-100

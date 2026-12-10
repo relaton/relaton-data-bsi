@@ -1,0 +1,67 @@
+---
+id: SAEAMS5336J2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Investment Castings 0.95Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 0.20Mo (0.25
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.35C) (4130 Mod) Normalized Or Normalized And Tempered
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Investment Castings 0.95Cr - 0.20Mo (0.25 - 0.35C) (4130 Mod) Normalized
+    Or Normalized And Tempered
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-investment-castings-0-95cr-0-20mo-0-25-0-35c-4130-mod-normalized-or-normalized-and-tempered
+docidentifier:
+- content: SAE AMS 5336J:2022
+  type: BSI
+  primary: true
+docnumber: '5336'
+date:
+- type: published
+  from: '2022-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 5336J

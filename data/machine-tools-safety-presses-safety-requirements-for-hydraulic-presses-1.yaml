@@ -1,0 +1,64 @@
+---
+id: ISO1609232017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Machine tools safety. Presses
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements for hydraulic presses
+  type: title-main
+- language: en
+  script: Latn
+  content: Machine tools safety. Presses - Safety requirements for hydraulic presses
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/machine-tools-safety-presses-safety-requirements-for-hydraulic-presses-1
+docidentifier:
+- content: ISO 16092-3:2017
+  type: BSI
+  primary: true
+docnumber: '16092'
+date:
+- type: published
+  from: '2017-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.080.01
+    text: Machine tools in general
+  - code: 25.120.10
+    text: Forging equipment. Presses. Shears
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 16092-3

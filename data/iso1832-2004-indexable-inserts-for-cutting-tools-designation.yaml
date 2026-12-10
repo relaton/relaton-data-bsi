@@ -1,0 +1,62 @@
+---
+id: ISO18322004COR12005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO1832 : 2004 Indexable inserts for cutting tools'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Designation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO1832 : 2004 Indexable inserts for cutting tools - Designation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso1832-2004-indexable-inserts-for-cutting-tools-designation
+docidentifier:
+- content: ISO 1832:2004/COR 1:2005
+  type: BSI
+  primary: true
+docnumber: '1832'
+date:
+- type: published
+  from: '2005-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.100.01
+    text: Cutting tools in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2004/COR 1
+      content: ISO 1832

@@ -1,0 +1,64 @@
+---
+id: ISO9455172024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soft soldering fluxes. Test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Surface insulation resistance comb test and electrochemical migration test
+    of flux residues
+  type: title-main
+- language: en
+  script: Latn
+  content: Soft soldering fluxes. Test methods - Surface insulation resistance comb
+    test and electrochemical migration test of flux residues
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soft-soldering-fluxes-test-methods-surface-insulation-resistance-comb-test-and-electrochemical-migration-test-of-flux-residues-2
+docidentifier:
+- content: ISO 9455-17:2024
+  type: BSI
+  primary: true
+docnumber: '9455'
+date:
+- type: published
+  from: '2024-01-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 9455-17

@@ -1,0 +1,60 @@
+---
+id: SAEJ29317_2018022018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security For Plug-In Electric Vehicle Communications
+  type: title-main
+- language: en
+  script: Latn
+  content: Security For Plug-In Electric Vehicle Communications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/security-for-plug-in-electric-vehicle-communications
+docidentifier:
+- content: SAE J2931/7_201802:2018
+  type: BSI
+  primary: true
+docnumber: '2931'
+date:
+- type: published
+  from: '2017-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE J2931/7_201802

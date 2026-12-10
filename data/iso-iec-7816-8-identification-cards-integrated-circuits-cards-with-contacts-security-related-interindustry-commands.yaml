@@ -1,0 +1,67 @@
+---
+id: ISOIEC781681999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 7816-8 Identification cards
+  type: title-intro
+- language: en
+  script: Latn
+  content: Integrated circuit(s) cards with contacts
+  type: title-main
+- language: en
+  script: Latn
+  content: Security related interindustry commands
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/IEC 7816-8 Identification cards - Integrated circuit(s) cards with
+    contacts - Security related interindustry commands
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-7816-8-identification-cards-integrated-circuits-cards-with-contacts-security-related-interindustry-commands
+docidentifier:
+- content: ISO/IEC 7816-8:1999
+  type: BSI
+  primary: true
+docnumber: '7816'
+date:
+- type: published
+  from: '1999-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/IEC 7816-8

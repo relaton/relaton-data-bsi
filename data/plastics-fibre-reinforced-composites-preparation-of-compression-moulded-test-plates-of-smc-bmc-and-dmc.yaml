@@ -1,0 +1,78 @@
+---
+id: BSEN125761998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Fibre reinforced composites. Preparation of compression moulded
+    test plates of SMC, BMC and DMC
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics. Fibre reinforced composites. Preparation of compression moulded
+    test plates of SMC, BMC and DMC
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-fibre-reinforced-composites-preparation-of-compression-moulded-test-plates-of-smc-bmc-and-dmc
+docidentifier:
+- content: BS EN 12576:1998
+  type: BSI
+  primary: true
+docnumber: '12576'
+date:
+- type: published
+  from: '1998-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.120'
+    text: Reinforced plastics
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS EN 12576

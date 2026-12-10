@@ -1,0 +1,73 @@
+---
+id: ISOTR1503122004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TR15031-2 : 2004 Road vehicles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication between vehicle and external equipment for emission related
+    diagnostics
+  type: title-main
+- language: en
+  script: Latn
+  content: Terms, Definitions, Abbreviations, and Acronyms
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/TR15031-2 : 2004 Road vehicles - Communication between vehicle and
+    external equipment for emission related diagnostics - Terms, Definitions, Abbreviations,
+    and Acronyms'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr15031-2-2004-road-vehicles-communication-between-vehicle-and-external-equipment-for-emission-related-diagnostics-terms-definitions-abbreviations-and-acronyms
+docidentifier:
+- content: ISO/TR 15031-2:2004
+  type: BSI
+  primary: true
+docnumber: '15031'
+date:
+- type: published
+  from: '2004-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 13.040.50
+    text: Transport exhaust emissions
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/TR 15031-2

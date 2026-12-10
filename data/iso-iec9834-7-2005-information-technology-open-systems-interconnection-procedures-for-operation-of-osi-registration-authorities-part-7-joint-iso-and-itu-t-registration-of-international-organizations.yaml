@@ -1,0 +1,69 @@
+---
+id: ISOIEC983472005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC9834-7 : 2005 Information technology'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Open Systems Interconnection
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Procedures for operation of OSI Registration Authorities -- Part 7: Joint
+    ISO and ITU-T Registration of International Organizations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO/IEC9834-7 : 2005 Information technology - Open Systems Interconnection
+    - Procedures for operation of OSI Registration Authorities - Part 7: Joint ISO
+    and ITU-T Registration of International Organizations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec9834-7-2005-information-technology-open-systems-interconnection-procedures-for-operation-of-osi-registration-authorities-part-7-joint-iso-and-itu-t-registration-of-international-organizations
+docidentifier:
+- content: ISO/IEC 9834-7:2005
+  type: BSI
+  primary: true
+docnumber: '9834'
+date:
+- type: published
+  from: '2005-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO/IEC 9834-7

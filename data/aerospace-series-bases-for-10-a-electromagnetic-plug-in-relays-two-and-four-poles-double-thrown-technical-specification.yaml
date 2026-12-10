@@ -1,0 +1,80 @@
+---
+id: BSEN25930012014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series. Bases for 10 A electromagnetic plug-in relays, two and
+    four poles double thrown
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series. Bases for 10 A electromagnetic plug-in relays, two and
+    four poles double thrown - Technical specification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-series-bases-for-10-a-electromagnetic-plug-in-relays-two-and-four-poles-double-thrown-technical-specification
+docidentifier:
+- content: BS EN 2593-001:2014
+  type: BSI
+  primary: true
+docnumber: '2593'
+date:
+- type: published
+  from: '2014-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS EN 2593-001

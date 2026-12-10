@@ -1,0 +1,81 @@
+---
+id: BS474721980
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for determination of saleable mass, in lots, of pulp
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pulps (such as flash-dried) baled in slabs
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for determination of saleable mass, in lots, of pulp - Pulps (such
+    as flash-dried) baled in slabs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-determination-of-saleable-mass-in-lots-of-pulp-pulps-such-as-flash-dried-baled-in-slabs
+docidentifier:
+- content: BS 4747-2:1980
+  type: BSI
+  primary: true
+docnumber: '4747'
+date:
+- type: published
+  from: '1980-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1980'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '85.040'
+    text: Pulps
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - project_number:
+      origyr: '1980'
+      content: BS 4747-2

@@ -1,0 +1,58 @@
+---
+id: SAEMA2066A2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting, Reducer, Integral Weld Ring, 21,000 Kpa, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting, Reducer, Integral Weld Ring, 21,000 Kpa, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-reducer-integral-weld-ring-21-000-kpa-metric
+docidentifier:
+- content: SAE MA 2066A:2015
+  type: BSI
+  primary: true
+docnumber: '2066'
+date:
+- type: published
+  from: '1995-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 2066A

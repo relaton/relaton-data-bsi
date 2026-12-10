@@ -1,0 +1,79 @@
+---
+id: BSEN41925112013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security requirements for device for authentication
+  type: title-intro
+- language: en
+  script: Latn
+  content: Protection profile for core functionality
+  type: title-main
+- language: en
+  script: Latn
+  content: Security requirements for device for authentication - Protection profile
+    for core functionality
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/security-requirements-for-device-for-authentication-protection-profile-for-core-functionality
+docidentifier:
+- content: BS EN 419251-1:2013
+  type: BSI
+  primary: true
+docnumber: '419251'
+date:
+- type: published
+  from: '2013-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: BS EN 419251-1

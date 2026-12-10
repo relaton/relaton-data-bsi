@@ -1,0 +1,67 @@
+---
+id: IEC619762000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Standard IEC 61976 Nuclear instrumentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Characterization of the spectrum background in HPGe gamma-ray spectrometry
+  type: title-part
+- language: en
+  script: Latn
+  content: International Standard IEC 61976 Nuclear instrumentation - Spectrometry
+    - Characterization of the spectrum background in HPGe gamma-ray spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-standard-iec-61976-nuclear-instrumentation-spectrometry-characterization-of-the-spectrum-background-in-hpge-gamma-ray-spectrometry
+docidentifier:
+- content: IEC 61976:2000
+  type: BSI
+  primary: true
+docnumber: '61976'
+date:
+- type: published
+  from: '2000-12-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.120.01
+    text: Nuclear energy in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: IEC 61976

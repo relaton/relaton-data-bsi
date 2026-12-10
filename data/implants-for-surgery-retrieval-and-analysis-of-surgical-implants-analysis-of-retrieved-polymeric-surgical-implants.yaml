@@ -1,0 +1,63 @@
+---
+id: ISO1289132000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Implants for surgery. Retrieval and analysis of surgical implants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Analysis of retrieved polymeric surgical implants
+  type: title-main
+- language: en
+  script: Latn
+  content: Implants for surgery. Retrieval and analysis of surgical implants - Analysis
+    of retrieved polymeric surgical implants
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/implants-for-surgery-retrieval-and-analysis-of-surgical-implants-analysis-of-retrieved-polymeric-surgical-implants
+docidentifier:
+- content: ISO 12891-3:2000
+  type: BSI
+  primary: true
+docnumber: '12891'
+date:
+- type: published
+  from: '2000-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 12891-3

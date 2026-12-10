@@ -1,0 +1,67 @@
+---
+id: ISO466422006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 4664-2 Rubber, vulcanized or thermoplastic
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of dynamic properties
+  type: title-main
+- language: en
+  script: Latn
+  content: "- Part 2: Torsion pendulum methods at low frequencies"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 4664-2 Rubber, vulcanized or thermoplastic - Determination of dynamic
+    properties - - Part 2: Torsion pendulum methods at low frequencies'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-4664-2-rubber-vulcanized-or-thermoplastic-determination-of-dynamic-properties-part-2-torsion-pendulum-methods-at-low-frequencies
+docidentifier:
+- content: ISO 4664-2:2006
+  type: BSI
+  primary: true
+docnumber: '4664'
+date:
+- type: published
+  from: '2006-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 4664-2

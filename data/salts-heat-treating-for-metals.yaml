@@ -1,0 +1,55 @@
+---
+id: SAEAMS2821A2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Salts, Heat-Treating (For Metals)
+  type: title-main
+- language: en
+  script: Latn
+  content: Salts, Heat-Treating (For Metals)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/salts-heat-treating-for-metals
+docidentifier:
+- content: SAE AMS 2821A:2025
+  type: BSI
+  primary: true
+docnumber: '2821'
+date:
+- type: published
+  from: '2025-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 2821A

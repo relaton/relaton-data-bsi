@@ -1,0 +1,76 @@
+---
+id: BSENISO117712010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air quality. Determination of time-averaged mass emissions and emission
+    factors. General approach
+  type: title-main
+- language: en
+  script: Latn
+  content: Air quality. Determination of time-averaged mass emissions and emission
+    factors. General approach
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/air-quality-determination-of-time-averaged-mass-emissions-and-emission-factors-general-approach
+docidentifier:
+- content: BS EN ISO 11771:2010
+  type: BSI
+  primary: true
+docnumber: '11771'
+date:
+- type: published
+  from: '2011-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.01
+    text: Air quality in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: BS EN ISO 11771

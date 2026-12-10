@@ -1,0 +1,67 @@
+---
+id: ISO683182014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heat-treatable steels, alloy steels and free-cutting steels
+  type: title-intro
+- language: en
+  script: Latn
+  content: Bright steel products
+  type: title-main
+- language: en
+  script: Latn
+  content: Heat-treatable steels, alloy steels and free-cutting steels - Bright steel
+    products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/heat-treatable-steels-alloy-steels-and-free-cutting-steels-bright-steel-products
+docidentifier:
+- content: ISO 683-18:2014
+  type: BSI
+  primary: true
+docnumber: '683'
+date:
+- type: published
+  from: '2014-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.140.10
+    text: Heat-treatable steels
+  - code: 77.140.20
+    text: Stainless steels
+  - code: 77.140.45
+    text: Non-alloyed steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 683-18

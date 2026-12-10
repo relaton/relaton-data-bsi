@@ -1,0 +1,60 @@
+---
+id: SAEAS8860B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Landing Gear Structural Requirements As Listed In The Mil-886X Series Of
+    Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Landing Gear Structural Requirements As Listed In The Mil-886X Series Of
+    Specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/landing-gear-structural-requirements-as-listed-in-the-mil-886x-series-of-specifications
+docidentifier:
+- content: SAE AS 8860B:2023
+  type: BSI
+  primary: true
+docnumber: '8860'
+date:
+- type: published
+  from: '2023-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.045'
+    text: Structure and structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 8860B

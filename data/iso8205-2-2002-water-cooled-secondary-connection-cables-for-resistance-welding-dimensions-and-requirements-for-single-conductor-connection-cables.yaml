@@ -1,0 +1,64 @@
+---
+id: ISO820522002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8205-2 : 2002 Water-cooled secondary connection cables for resistance
+    welding'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dimensions and requirements for single-conductor connection cables
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8205-2 : 2002 Water-cooled secondary connection cables for resistance
+    welding - Dimensions and requirements for single-conductor connection cables'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8205-2-2002-water-cooled-secondary-connection-cables-for-resistance-welding-dimensions-and-requirements-for-single-conductor-connection-cables
+docidentifier:
+- content: ISO 8205-2:2002
+  type: BSI
+  primary: true
+docnumber: '8205'
+date:
+- type: published
+  from: '2002-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 8205-2

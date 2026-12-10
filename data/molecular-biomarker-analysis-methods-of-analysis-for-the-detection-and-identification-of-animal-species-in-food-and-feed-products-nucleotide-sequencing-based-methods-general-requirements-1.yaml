@@ -1,0 +1,66 @@
+---
+id: ISO2294912021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Molecular biomarker analysis. Methods of analysis for the detection and
+    identification of animal species in food and feed products (nucleotide sequencing-based
+    methods)
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Molecular biomarker analysis. Methods of analysis for the detection and
+    identification of animal species in food and feed products (nucleotide sequencing-based
+    methods) - General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/molecular-biomarker-analysis-methods-of-analysis-for-the-detection-and-identification-of-animal-species-in-food-and-feed-products-nucleotide-sequencing-based-methods-general-requirements-1
+docidentifier:
+- content: ISO 22949-1:2021
+  type: BSI
+  primary: true
+docnumber: '22949'
+date:
+- type: published
+  from: '2021-10-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 22949-1

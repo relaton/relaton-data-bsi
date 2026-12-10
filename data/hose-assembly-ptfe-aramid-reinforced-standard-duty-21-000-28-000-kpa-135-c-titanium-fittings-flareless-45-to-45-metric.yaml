@@ -1,0 +1,60 @@
+---
+id: SAEMA45722015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose Assembly, Ptfe, Aramid Reinforced, Standard Duty, 21 000/28 000 Kpa,
+    135 ?C, Titanium Fittings, Flareless, 45? To 45?, Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose Assembly, Ptfe, Aramid Reinforced, Standard Duty, 21 000/28 000 Kpa,
+    135 ?C, Titanium Fittings, Flareless, 45? To 45?, Metric
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-assembly-ptfe-aramid-reinforced-standard-duty-21-000-28-000-kpa-135-c-titanium-fittings-flareless-45-to-45-metric
+docidentifier:
+- content: SAE MA 4572:2015
+  type: BSI
+  primary: true
+docnumber: '4572'
+date:
+- type: published
+  from: '2015-04-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE MA 4572

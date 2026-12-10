@@ -1,0 +1,64 @@
+---
+id: ISO2156112015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Styrene-butadiene rubber (SBR). Determination of the microstructure of
+    solution-polymerized SBR
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1H-NMR and IR with cast-film method
+  type: title-main
+- language: en
+  script: Latn
+  content: Styrene-butadiene rubber (SBR). Determination of the microstructure of
+    solution-polymerized SBR - 1H-NMR and IR with cast-film method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/styrene-butadiene-rubber-sbr-determination-of-the-microstructure-of-solution-polymerized-sbr-1h-nmr-and-ir-with-cast-film-method
+docidentifier:
+- content: ISO 21561-1:2015
+  type: BSI
+  primary: true
+docnumber: '21561'
+date:
+- type: published
+  from: '2015-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.060'
+    text: Rubber
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: ISO 21561-1

@@ -1,0 +1,60 @@
+---
+id: ISO127102002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing. Ultrasonic inspection. Evaluating electronic characteristics
+    of ultrasonic test instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-destructive testing. Ultrasonic inspection. Evaluating electronic characteristics
+    of ultrasonic test instruments
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/non-destructive-testing-ultrasonic-inspection-evaluating-electronic-characteristics-of-ultrasonic-test-instruments
+docidentifier:
+- content: ISO 12710:2002
+  type: BSI
+  primary: true
+docnumber: '12710'
+date:
+- type: published
+  from: '2002-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 12710

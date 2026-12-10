@@ -1,0 +1,58 @@
+---
+id: SAEAMS38011C2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cloth, Parachute, Meta-Aramid, Low Modulus 4.7 (159) Weight, Twill
+  type: title-main
+- language: en
+  script: Latn
+  content: Cloth, Parachute, Meta-Aramid, Low Modulus 4.7 (159) Weight, Twill
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cloth-parachute-meta-aramid-low-modulus-4-7-159-weight-twill
+docidentifier:
+- content: SAE AMS 3801/1C:2016
+  type: BSI
+  primary: true
+docnumber: '3801'
+date:
+- type: published
+  from: '2016-10-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.60
+    text: Textiles
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE AMS 3801/1C

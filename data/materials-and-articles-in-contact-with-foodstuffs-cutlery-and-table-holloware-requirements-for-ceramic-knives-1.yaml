@@ -1,0 +1,65 @@
+---
+id: ISO844292018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Materials and articles in contact with foodstuffs. Cutlery and table holloware
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for ceramic knives
+  type: title-main
+- language: en
+  script: Latn
+  content: Materials and articles in contact with foodstuffs. Cutlery and table holloware
+    - Requirements for ceramic knives
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/materials-and-articles-in-contact-with-foodstuffs-cutlery-and-table-holloware-requirements-for-ceramic-knives-1
+docidentifier:
+- content: ISO 8442-9:2018
+  type: BSI
+  primary: true
+docnumber: '8442'
+date:
+- type: published
+  from: '2018-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.250'
+    text: Materials and articles in contact with foodstuffs
+  - code: 97.040.60
+    text: Cookware, cutlery and flatware
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 8442-9

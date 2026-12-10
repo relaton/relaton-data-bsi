@@ -1,0 +1,65 @@
+---
+id: ISO2590222010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium pipes and tubes. Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ultrasonic testing for the detection of longitudinal imperfections
+  type: title-main
+- language: en
+  script: Latn
+  content: Titanium pipes and tubes. Non-destructive testing - Ultrasonic testing
+    for the detection of longitudinal imperfections
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-pipes-and-tubes-non-destructive-testing-ultrasonic-testing-for-the-detection-of-longitudinal-imperfections
+docidentifier:
+- content: ISO 25902-2:2010
+  type: BSI
+  primary: true
+docnumber: '25902'
+date:
+- type: published
+  from: '2010-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.040.20
+    text: Non-destructive testing of metals
+  - code: 77.150.50
+    text: Titanium products
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 25902-2

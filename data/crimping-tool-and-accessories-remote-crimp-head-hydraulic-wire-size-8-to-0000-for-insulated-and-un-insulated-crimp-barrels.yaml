@@ -1,0 +1,60 @@
+---
+id: SAEAS52591B2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Crimping Tool And Accessories, Remote Crimp Head, Hydraulic, Wire Size
+    8 To 0000 For Insulated And Un-Insulated Crimp Barrels
+  type: title-main
+- language: en
+  script: Latn
+  content: Crimping Tool And Accessories, Remote Crimp Head, Hydraulic, Wire Size
+    8 To 0000 For Insulated And Un-Insulated Crimp Barrels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/crimping-tool-and-accessories-remote-crimp-head-hydraulic-wire-size-8-to-0000-for-insulated-and-un-insulated-crimp-barrels
+docidentifier:
+- content: SAE AS 5259/1B:2025
+  type: BSI
+  primary: true
+docnumber: '5259'
+date:
+- type: published
+  from: '2025-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AS 5259/1B

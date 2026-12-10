@@ -1,0 +1,64 @@
+---
+id: ISOTR2195922020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Human performance and state in the context of automated
+    driving
+  type: title-intro
+- language: en
+  script: Latn
+  content: Considerations in designing experiments to investigate transition processes
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Human performance and state in the context of automated
+    driving - Considerations in designing experiments to investigate transition processes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-human-performance-and-state-in-the-context-of-automated-driving-considerations-in-designing-experiments-to-investigate-transition-processes-1
+docidentifier:
+- content: ISO/TR 21959-2:2020
+  type: BSI
+  primary: true
+docnumber: '21959'
+date:
+- type: published
+  from: '2020-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO/TR 21959-2

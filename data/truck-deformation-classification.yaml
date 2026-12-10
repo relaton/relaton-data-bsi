@@ -1,0 +1,60 @@
+---
+id: SAEJ1301_2022062022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Truck Deformation Classification
+  type: title-main
+- language: en
+  script: Latn
+  content: Truck Deformation Classification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/truck-deformation-classification
+docidentifier:
+- content: SAE J1301_202206:2022
+  type: BSI
+  primary: true
+docnumber: '1301'
+date:
+- type: published
+  from: '2022-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: 43.080.10
+    text: Trucks and trailers
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE J1301_202206

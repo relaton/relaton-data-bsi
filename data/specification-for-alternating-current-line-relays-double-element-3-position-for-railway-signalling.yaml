@@ -1,0 +1,78 @@
+---
+id: BS5611951
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for alternating-current line relays double-element 3-position
+    (for railway signalling)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for alternating-current line relays double-element 3-position
+    (for railway signalling)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-alternating-current-line-relays-double-element-3-position-for-railway-signalling
+docidentifier:
+- content: BS 561:1951
+  type: BSI
+  primary: true
+docnumber: '561'
+date:
+- type: published
+  from: '1951-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1951'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.70
+    text: Relays
+  - code: '45.040'
+    text: Materials and components for railway engineering
+  structuredidentifier:
+  - project_number:
+      origyr: '1951'
+      content: BS 561

@@ -1,0 +1,64 @@
+---
+id: ISO1129012017Amd12026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbiology of the food chain. Horizontal method for the detection and
+    enumeration of Listeria monocytogenes and of Listeria spp.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Detection method
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbiology of the food chain. Horizontal method for the detection and
+    enumeration of Listeria monocytogenes and of Listeria spp. - Detection method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microbiology-of-the-food-chain-horizontal-method-for-the-detection-and-enumeration-of-listeria-monocytogenes-and-of-listeria-spp-detection-method
+docidentifier:
+- content: ISO 11290-1:2017/Amd 1:2026
+  type: BSI
+  primary: true
+docnumber: '11290'
+date:
+- type: published
+  from: '2026-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - project_number:
+      origyr: 2017/Amd 1
+      content: ISO 11290-1

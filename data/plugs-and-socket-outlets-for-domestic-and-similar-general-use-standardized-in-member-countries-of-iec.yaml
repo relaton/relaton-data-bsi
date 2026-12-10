@@ -1,0 +1,60 @@
+---
+id: IECTR600832015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plugs and socket-outlets for domestic and similar general use standardized
+    in member countries of IEC
+  type: title-main
+- language: en
+  script: Latn
+  content: Plugs and socket-outlets for domestic and similar general use standardized
+    in member countries of IEC
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plugs-and-socket-outlets-for-domestic-and-similar-general-use-standardized-in-member-countries-of-iec
+docidentifier:
+- content: IEC TR 60083:2015
+  type: BSI
+  primary: true
+docnumber: '60083'
+date:
+- type: published
+  from: '2015-10-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: IEC TR 60083

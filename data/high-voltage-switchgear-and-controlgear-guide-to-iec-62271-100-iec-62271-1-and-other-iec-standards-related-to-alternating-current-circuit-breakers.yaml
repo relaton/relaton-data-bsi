@@ -1,0 +1,64 @@
+---
+id: IECTR622713062012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide to IEC 62271-100, IEC 62271-1 and other IEC standards related to
+    alternating current circuit-breakers
+  type: title-main
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear - Guide to IEC 62271-100, IEC 62271-1
+    and other IEC standards related to alternating current circuit-breakers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/high-voltage-switchgear-and-controlgear-guide-to-iec-62271-100-iec-62271-1-and-other-iec-standards-related-to-alternating-current-circuit-breakers
+docidentifier:
+- content: IEC TR 62271-306:2012
+  type: BSI
+  primary: true
+docnumber: '62271'
+date:
+- type: published
+  from: '2012-12-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: IEC TR 62271-306

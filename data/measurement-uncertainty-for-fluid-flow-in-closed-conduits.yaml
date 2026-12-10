@@ -1,0 +1,57 @@
+---
+id: ASMEMFC2M1983
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement Uncertainty for Fluid Flow in Closed Conduits
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement Uncertainty for Fluid Flow in Closed Conduits
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-uncertainty-for-fluid-flow-in-closed-conduits
+docidentifier:
+- content: ASME MFC-2M-1983
+  type: BSI
+  primary: true
+docnumber: '2'
+date:
+- type: published
+  from: '1983-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASME
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      name:
+      - content: ASME
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - project_number:
+      content: ASME MFC-2M-1983

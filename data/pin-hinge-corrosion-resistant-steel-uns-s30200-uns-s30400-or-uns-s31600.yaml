@@ -1,0 +1,60 @@
+---
+id: SAEAS20253B2020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pin, Hinge Corrosion Resistant Steel Uns S30200, Uns S30400, Or Uns S31600
+  type: title-main
+- language: en
+  script: Latn
+  content: Pin, Hinge Corrosion Resistant Steel Uns S30200, Uns S30400, Or Uns S31600
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pin-hinge-corrosion-resistant-steel-uns-s30200-uns-s30400-or-uns-s31600
+docidentifier:
+- content: SAE AS 20253B:2020
+  type: BSI
+  primary: true
+docnumber: '20253'
+date:
+- type: published
+  from: '2020-11-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.080'
+    text: Hinges, eyelets and other articulated joints
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE AS 20253B

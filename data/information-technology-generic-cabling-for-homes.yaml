@@ -1,0 +1,60 @@
+---
+id: ISOIEC150182004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Generic cabling for homes
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Generic cabling for homes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-generic-cabling-for-homes
+docidentifier:
+- content: ISO/IEC 15018:2004
+  type: BSI
+  primary: true
+docnumber: '15018'
+date:
+- type: published
+  from: '2004-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/IEC 15018

@@ -1,0 +1,60 @@
+---
+id: ISO101032001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 10103 Assembly tools for screws and nuts; Double-headed, flat and offset,
+    box wrenches; length of wrenches and thickness of the heads
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 10103 Assembly tools for screws and nuts; Double-headed, flat and offset,
+    box wrenches; length of wrenches and thickness of the heads
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-10103-assembly-tools-for-screws-and-nuts-double-headed-flat-and-offset-box-wrenches-length-of-wrenches-and-thickness-of-the-heads
+docidentifier:
+- content: ISO 10103:2001
+  type: BSI
+  primary: true
+docnumber: '10103'
+date:
+- type: published
+  from: '2001-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.140.30
+    text: Hand-operated tools
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 10103

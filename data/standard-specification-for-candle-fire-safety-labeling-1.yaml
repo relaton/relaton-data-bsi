@@ -1,0 +1,59 @@
+---
+id: ASTMF205807
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Candle Fire Safety Labeling
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Candle Fire Safety Labeling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-candle-fire-safety-labeling-1
+docidentifier:
+- content: ASTM F2058 - 07
+  type: BSI
+  primary: true
+docnumber: '2058'
+date:
+- type: published
+  from: '2007-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: 71.100.99
+    text: Other products of the chemical industry
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2058 - 07

@@ -1,0 +1,80 @@
+---
+id: PD65721992
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS 6833-6:1992. Apparatus using cordless attachments (excluding cellular
+    radio apparatus) for connection to analogueinterfaces of public switched telephone
+    networks. Specification for cordless portable parts and cordless fixed parts asseparate…
+  type: title-main
+- language: en
+  script: Latn
+  content: BS 6833-6:1992. Apparatus using cordless attachments (excluding cellular
+    radio apparatus) for connection to analogueinterfaces of public switched telephone
+    networks. Specification for cordless portable parts and cordless fixed parts asseparate…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-6833-6-1992-apparatus-using-cordless-attachments-excluding-cellular-radio-apparatus-for-connection-to-analogueinterfaces-of-public-switched-telephone-networks-specification-for-cordless-portable-parts-and-cordless-fixed-parts-asseparate
+docidentifier:
+- content: PD 6572:1992
+  type: BSI
+  primary: true
+docnumber: '6572'
+date:
+- type: published
+  from: '1992-10-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 33.040.35
+    text: Telephone networks
+  - code: 33.050.10
+    text: Telephone equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: PD 6572

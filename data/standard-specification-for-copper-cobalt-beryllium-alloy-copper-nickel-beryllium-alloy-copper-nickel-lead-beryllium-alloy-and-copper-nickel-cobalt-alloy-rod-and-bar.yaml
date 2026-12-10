@@ -1,0 +1,61 @@
+---
+id: ASTMB44122
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Copper-Cobalt-Beryllium Alloy, Copper-Nickel-Beryllium
+    Alloy, Copper-Nickel-Lead-Beryllium Alloy, and Copper-Nickel-Cobalt Alloy Rod
+    and Bar
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Copper-Cobalt-Beryllium Alloy, Copper-Nickel-Beryllium
+    Alloy, Copper-Nickel-Lead-Beryllium Alloy, and Copper-Nickel-Cobalt Alloy Rod
+    and Bar
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-copper-cobalt-beryllium-alloy-copper-nickel-beryllium-alloy-copper-nickel-lead-beryllium-alloy-and-copper-nickel-cobalt-alloy-rod-and-bar
+docidentifier:
+- content: ASTM B441 - 22
+  type: BSI
+  primary: true
+docnumber: '441'
+date:
+- type: published
+  from: '2022-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.30
+    text: Copper products
+  structuredidentifier:
+  - project_number:
+      content: ASTM B441 - 22

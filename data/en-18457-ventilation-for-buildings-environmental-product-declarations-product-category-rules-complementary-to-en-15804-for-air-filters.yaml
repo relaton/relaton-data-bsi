@@ -1,0 +1,77 @@
+---
+id: 2630570698DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EN 18457 Ventilation for buildings. Environmental product declarations.
+    Product category rules complementary to EN 15804 for air filters
+  type: title-main
+- language: en
+  script: Latn
+  content: EN 18457 Ventilation for buildings. Environmental product declarations.
+    Product category rules complementary to EN 15804 for air filters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/en-18457-ventilation-for-buildings-environmental-product-declarations-product-category-rules-complementary-to-en-15804-for-air-filters
+docidentifier:
+- content: 26/30570698 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-11-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.60
+    text: Product life-cycles
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+  - project_number:
+      content: 26/30570698 DC

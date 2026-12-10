@@ -1,0 +1,61 @@
+---
+id: ASTMD508620
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Determination of Calcium, Magnesium, Potassium,
+    and Sodium in Atmospheric Wet Deposition by Flame Atomic Absorption Spectrophotometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Determination of Calcium, Magnesium, Potassium,
+    and Sodium in Atmospheric Wet Deposition by Flame Atomic Absorption Spectrophotometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-determination-of-calcium-magnesium-potassium-and-sodium-in-atmospheric-wet-deposition-by-flame-atomic-absorption-spectrophotometry
+docidentifier:
+- content: ASTM D5086 - 20
+  type: BSI
+  primary: true
+docnumber: '5086'
+date:
+- type: published
+  from: '2020-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - project_number:
+      content: ASTM D5086 - 20

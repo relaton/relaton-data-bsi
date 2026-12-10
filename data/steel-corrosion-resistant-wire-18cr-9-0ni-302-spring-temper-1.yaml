@@ -1,0 +1,62 @@
+---
+id: SAEAMS5688N2026
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion Resistant, Wire, 18Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 9.0Ni (302), Spring Temper
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel, Corrosion Resistant, Wire, 18Cr - 9.0Ni (302), Spring Temper
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-resistant-wire-18cr-9-0ni-302-spring-temper-1
+docidentifier:
+- content: SAE AMS5688N:2026
+  type: BSI
+  primary: true
+docnumber: '5688'
+date:
+- type: published
+  from: '2026-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2026'
+      content: SAE AMS5688N

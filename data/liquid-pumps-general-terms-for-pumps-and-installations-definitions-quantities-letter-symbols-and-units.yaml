@@ -1,0 +1,82 @@
+---
+id: BSEN127232000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Liquid pumps. General terms for pumps and installations. Definitions, quantities,
+    letter symbols and units
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquid pumps. General terms for pumps and installations. Definitions, quantities,
+    letter symbols and units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/liquid-pumps-general-terms-for-pumps-and-installations-definitions-quantities-letter-symbols-and-units
+docidentifier:
+- content: BS EN 12723:2000
+  type: BSI
+  primary: true
+docnumber: '12723'
+date:
+- type: published
+  from: '2000-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.23
+    text: Fluid systems and components for general use (Vocabularies)
+  - code: '01.060'
+    text: Quantities and units
+  - code: '01.075'
+    text: Character symbols
+  - code: '23.080'
+    text: Pumps
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: BS EN 12723

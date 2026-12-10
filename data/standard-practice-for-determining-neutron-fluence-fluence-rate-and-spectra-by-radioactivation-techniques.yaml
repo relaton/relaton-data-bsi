@@ -1,0 +1,59 @@
+---
+id: ASTME26116
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Determining Neutron Fluence, Fluence Rate, and Spectra
+    by Radioactivation Techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Determining Neutron Fluence, Fluence Rate, and Spectra
+    by Radioactivation Techniques
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-determining-neutron-fluence-fluence-rate-and-spectra-by-radioactivation-techniques
+docidentifier:
+- content: ASTM E261 - 16
+  type: BSI
+  primary: true
+docnumber: '261'
+date:
+- type: published
+  from: '2016-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      content: ASTM E261 - 16

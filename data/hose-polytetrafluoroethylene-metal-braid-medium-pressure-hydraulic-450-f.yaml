@@ -1,0 +1,60 @@
+---
+id: SAEAS6392015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hose, Polytetrafluoroethylene, Metal Braid, Medium Pressure, Hydraulic,
+    450 °F
+  type: title-main
+- language: en
+  script: Latn
+  content: Hose, Polytetrafluoroethylene, Metal Braid, Medium Pressure, Hydraulic,
+    450 °F
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hose-polytetrafluoroethylene-metal-braid-medium-pressure-hydraulic-450-f
+docidentifier:
+- content: SAE AS 639:2015
+  type: BSI
+  primary: true
+docnumber: '639'
+date:
+- type: published
+  from: '2015-04-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AS 639

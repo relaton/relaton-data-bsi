@@ -1,0 +1,60 @@
+---
+id: SAEJ2684_2018122018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fmvss 105 Inertia Brake Dynamometer Test Procedure For Vehicles Above 4540
+    Kg Gvwr
+  type: title-main
+- language: en
+  script: Latn
+  content: Fmvss 105 Inertia Brake Dynamometer Test Procedure For Vehicles Above 4540
+    Kg Gvwr
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fmvss-105-inertia-brake-dynamometer-test-procedure-for-vehicles-above-4540-kg-gvwr
+docidentifier:
+- content: SAE J2684_201812:2018
+  type: BSI
+  primary: true
+docnumber: '2684'
+date:
+- type: published
+  from: '2011-11-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE J2684_201812

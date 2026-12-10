@@ -1,0 +1,62 @@
+---
+id: ISO101472004AMD12008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10147: 2004 Pipes and fittings made of crosslinked polyethylene (PE-X)-
+    Estimation of the degree of crosslinking by determination of the gel content'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO10147: 2004 Pipes and fittings made of crosslinked polyethylene (PE-X)-
+    Estimation of the degree of crosslinking by determination of the gel content'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10147-2004-pipes-and-fittings-made-of-crosslinked-polyethylene-pe-x-estimation-of-the-degree-of-crosslinking-by-determination-of-the-gel-content
+docidentifier:
+- content: ISO 10147:2004/AMD 1:2008
+  type: BSI
+  primary: true
+docnumber: '10147'
+date:
+- type: published
+  from: '2008-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  structuredidentifier:
+  - project_number:
+      origyr: 2004/AMD 1
+      content: ISO 10147

@@ -1,0 +1,67 @@
+---
+id: ISO62491999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 6249 Petroleum products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of thermal oxidation stability of gas turbine fuels
+  type: title-main
+- language: en
+  script: Latn
+  content: JFTOT method
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 6249 Petroleum products - Determination of thermal oxidation stability
+    of gas turbine fuels - JFTOT method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-6249-petroleum-products-determination-of-thermal-oxidation-stability-of-gas-turbine-fuels-jftot-method
+docidentifier:
+- content: ISO 6249:1999
+  type: BSI
+  primary: true
+docnumber: '6249'
+date:
+- type: published
+  from: '1999-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 6249

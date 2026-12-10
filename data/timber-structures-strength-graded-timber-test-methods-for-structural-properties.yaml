@@ -1,0 +1,60 @@
+---
+id: ISO139102014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Timber structures. Strength graded timber. Test methods for structural
+    properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Timber structures. Strength graded timber. Test methods for structural
+    properties
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/timber-structures-strength-graded-timber-test-methods-for-structural-properties
+docidentifier:
+- content: ISO 13910:2014
+  type: BSI
+  primary: true
+docnumber: '13910'
+date:
+- type: published
+  from: '2014-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.080.20
+    text: Timber structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 13910

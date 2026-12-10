@@ -1,0 +1,80 @@
+---
+id: BSEN6198242016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Secondary batteries (except lithium) for the propulsion of electric road
+    vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements of nickel-metal hydride cells and modules
+  type: title-main
+- language: en
+  script: Latn
+  content: Secondary batteries (except lithium) for the propulsion of electric road
+    vehicles - Safety requirements of nickel-metal hydride cells and modules
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/secondary-batteries-except-lithium-for-the-propulsion-of-electric-road-vehicles-safety-requirements-of-nickel-metal-hydride-cells-and-modules
+docidentifier:
+- content: BS EN 61982-4:2016
+  type: BSI
+  primary: true
+docnumber: '61982'
+date:
+- type: published
+  from: '2016-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: BS EN 61982-4

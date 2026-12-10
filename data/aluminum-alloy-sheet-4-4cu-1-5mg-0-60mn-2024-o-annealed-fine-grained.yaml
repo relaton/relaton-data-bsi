@@ -1,0 +1,66 @@
+---
+id: SAEAMS4276C2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Sheet 4.4Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 1.5Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.60Mn (2024-O) Annealed, Fine Grained
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Sheet 4.4Cu - 1.5Mg - 0.60Mn (2024-O) Annealed, Fine Grained
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-sheet-4-4cu-1-5mg-0-60mn-2024-o-annealed-fine-grained
+docidentifier:
+- content: SAE AMS 4276C:2024
+  type: BSI
+  primary: true
+docnumber: '4276'
+date:
+- type: published
+  from: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 4276C

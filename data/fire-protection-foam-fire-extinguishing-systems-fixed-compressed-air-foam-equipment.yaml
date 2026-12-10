@@ -1,0 +1,63 @@
+---
+id: ISO707652014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire protection. Foam fire extinguishing systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed compressed air foam equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire protection. Foam fire extinguishing systems - Fixed compressed air
+    foam equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-protection-foam-fire-extinguishing-systems-fixed-compressed-air-foam-equipment
+docidentifier:
+- content: ISO 7076-5:2014
+  type: BSI
+  primary: true
+docnumber: '7076'
+date:
+- type: published
+  from: '2014-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.10
+    text: Fire-fighting
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 7076-5

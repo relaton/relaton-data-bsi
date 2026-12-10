@@ -1,0 +1,60 @@
+---
+id: ISO47232023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Actinium-227. Test method using alpha-spectrometry
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Actinium-227. Test method using alpha-spectrometry
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-actinium-227-test-method-using-alpha-spectrometry-1
+docidentifier:
+- content: ISO 4723:2023
+  type: BSI
+  primary: true
+docnumber: '4723'
+date:
+- type: published
+  from: '2023-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 4723

@@ -1,0 +1,66 @@
+---
+id: ISO28622010Cor12013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). ISO code system for tolerances
+    on linear sizes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tables of standard tolerance classes and limit deviations for holes and
+    shafts
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). ISO code system for tolerances
+    on linear sizes - Tables of standard tolerance classes and limit deviations for
+    holes and shafts
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geometrical-product-specifications-gps-iso-code-system-for-tolerances-on-linear-sizes-tables-of-standard-tolerance-classes-and-limit-deviations-for-holes-and-shafts-1
+docidentifier:
+- content: ISO 286-2:2010/Cor 1:2013
+  type: BSI
+  primary: true
+docnumber: '286'
+date:
+- type: published
+  from: '2013-07-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+  - project_number:
+      origyr: 2010/Cor 1
+      content: ISO 286-2

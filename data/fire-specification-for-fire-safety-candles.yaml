@@ -1,0 +1,59 @@
+---
+id: ASTMF241704
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire Specification for Fire Safety Candles
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire Specification for Fire Safety Candles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-specification-for-fire-safety-candles
+docidentifier:
+- content: ASTM F2417 - 04
+  type: BSI
+  primary: true
+docnumber: '2417'
+date:
+- type: published
+  from: '2004-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  structuredidentifier:
+  - project_number:
+      content: ASTM F2417 - 04

@@ -1,0 +1,81 @@
+---
+id: 2430484416DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN IEC 62541-7 OPC Unified Architecture
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7: Profiles'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'BS EN IEC 62541-7 OPC Unified Architecture - Part 7: Profiles'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iec-62541-7-opc-unified-architecture-part-7-profiles
+docidentifier:
+- content: 24/30484416 DC
+  type: BSI
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  from: '2024-01-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 25.100.01
+    text: Cutting tools in general
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - project_number:
+      content: 24/30484416 DC

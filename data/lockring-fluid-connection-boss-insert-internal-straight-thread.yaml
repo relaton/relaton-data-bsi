@@ -1,0 +1,62 @@
+---
+id: SAEAS3077A2014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lockring
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fluid Connection Boss Insert, Internal Straight Thread
+  type: title-main
+- language: en
+  script: Latn
+  content: Lockring - Fluid Connection Boss Insert, Internal Straight Thread
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lockring-fluid-connection-boss-insert-internal-straight-thread
+docidentifier:
+- content: SAE AS 3077A:2014
+  type: BSI
+  primary: true
+docnumber: '3077'
+date:
+- type: published
+  from: '2014-04-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: SAE AS 3077A

@@ -1,0 +1,80 @@
+---
+id: BS448071984
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Plain bearings: metric series'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for dimensions and tolerances of pressed bimetallic half
+    thrust washers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plain bearings: metric series - Specification for dimensions and tolerances
+    of pressed bimetallic half thrust washers'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plain-bearings-metric-series-specification-for-dimensions-and-tolerances-of-pressed-bimetallic-half-thrust-washers
+docidentifier:
+- content: BS 4480-7:1984
+  type: BSI
+  primary: true
+docnumber: '4480'
+date:
+- type: published
+  from: '1984-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.10
+    text: Plain bearings
+  structuredidentifier:
+  - project_number:
+      origyr: '1984'
+      content: BS 4480-7

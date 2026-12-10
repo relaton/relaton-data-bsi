@@ -1,0 +1,61 @@
+---
+id: ASTMD44612
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specifications and Operating Instructions for Glass Capillary
+    Kinematic Viscometers
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specifications and Operating Instructions for Glass Capillary
+    Kinematic Viscometers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specifications-and-operating-instructions-for-glass-capillary-kinematic-viscometers-202
+docidentifier:
+- content: ASTM D446 - 12
+  type: BSI
+  primary: true
+docnumber: '446'
+date:
+- type: published
+  from: '2012-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.060'
+    text: Measurement of volume, mass, density, viscosity
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM D446 - 12

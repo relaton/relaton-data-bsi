@@ -1,0 +1,60 @@
+---
+id: ISOIEC959442001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC9594-4 : 2001 Information technology- Open Systems Interconnection-
+    The Directory: Procedures for distributed operation'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC9594-4 : 2001 Information technology- Open Systems Interconnection-
+    The Directory: Procedures for distributed operation'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec9594-4-2001-information-technology-open-systems-interconnection-the-directory-procedures-for-distributed-operation
+docidentifier:
+- content: ISO/IEC 9594-4:2001
+  type: BSI
+  primary: true
+docnumber: '9594'
+date:
+- type: published
+  from: '2001-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO/IEC 9594-4

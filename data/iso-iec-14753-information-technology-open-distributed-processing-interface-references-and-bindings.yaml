@@ -1,0 +1,69 @@
+---
+id: ISOIEC147531999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO/IEC 14753 Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Open Distributed Processing
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface references and bindings
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO/IEC 14753 Information technology - Open Distributed Processing - Interface
+    references and bindings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec-14753-information-technology-open-distributed-processing-interface-references-and-bindings
+docidentifier:
+- content: ISO/IEC 14753:1999
+  type: BSI
+  primary: true
+docnumber: '14753'
+date:
+- type: published
+  from: '1999-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO/IEC 14753

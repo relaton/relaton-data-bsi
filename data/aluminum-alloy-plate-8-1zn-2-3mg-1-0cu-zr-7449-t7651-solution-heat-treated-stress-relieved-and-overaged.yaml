@@ -1,0 +1,67 @@
+---
+id: SAEAMS4250C2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Plate 8.1Zn
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2.3Mg
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.0Cu -- Zr (7449-T7651) Solution Heat Treated, Stress Relieved, And Overaged
+  type: title-part
+- language: en
+  script: Latn
+  content: Aluminum Alloy, Plate 8.1Zn - 2.3Mg - 1.0Cu - Zr (7449-T7651) Solution
+    Heat Treated, Stress Relieved, And Overaged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminum-alloy-plate-8-1zn-2-3mg-1-0cu-zr-7449-t7651-solution-heat-treated-stress-relieved-and-overaged
+docidentifier:
+- content: SAE AMS 4250C:2019
+  type: BSI
+  primary: true
+docnumber: '4250'
+date:
+- type: published
+  from: '2019-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.20
+    text: Aluminium
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS 4250C

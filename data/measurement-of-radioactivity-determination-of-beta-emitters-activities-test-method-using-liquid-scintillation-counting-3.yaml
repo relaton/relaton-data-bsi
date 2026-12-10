@@ -1,0 +1,67 @@
+---
+id: ISO193612017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of radioactivity
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of beta emitters activities
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using liquid scintillation counting
+  type: title-part
+- language: en
+  script: Latn
+  content: Measurement of radioactivity — Determination of beta emitters activities
+    — Test method using liquid scintillation counting
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-radioactivity-determination-of-beta-emitters-activities-test-method-using-liquid-scintillation-counting-3
+docidentifier:
+- content: ISO 19361:2017
+  type: BSI
+  primary: true
+docnumber: '19361'
+date:
+- type: published
+  from: '2017-08-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 19361

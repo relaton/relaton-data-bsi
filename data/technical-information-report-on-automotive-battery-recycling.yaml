@@ -1,0 +1,60 @@
+---
+id: SAEJ2974_2019022019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical Information Report On Automotive Battery Recycling
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical Information Report On Automotive Battery Recycling
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/technical-information-report-on-automotive-battery-recycling
+docidentifier:
+- content: SAE J2974_201902:2019
+  type: BSI
+  primary: true
+docnumber: '2974'
+date:
+- type: published
+  from: '2015-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.30
+    text: Special wastes
+  - code: 13.030.50
+    text: Recycling
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE J2974_201902

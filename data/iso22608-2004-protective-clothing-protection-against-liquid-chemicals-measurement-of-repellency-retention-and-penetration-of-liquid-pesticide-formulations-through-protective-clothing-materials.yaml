@@ -1,0 +1,62 @@
+---
+id: ISO226082004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO22608 : 2004 Protective clothing -- Protection against liquid chemicals
+    -- Measurement of repellency, retention, and penetration of liquid pesticide formulations
+    through protective clothing materials'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO22608 : 2004 Protective clothing -- Protection against liquid chemicals
+    -- Measurement of repellency, retention, and penetration of liquid pesticide formulations
+    through protective clothing materials'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso22608-2004-protective-clothing-protection-against-liquid-chemicals-measurement-of-repellency-retention-and-penetration-of-liquid-pesticide-formulations-through-protective-clothing-materials
+docidentifier:
+- content: ISO 22608:2004
+  type: BSI
+  primary: true
+docnumber: '22608'
+date:
+- type: published
+  from: '2004-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 22608

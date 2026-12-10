@@ -1,0 +1,62 @@
+---
+id: ISOTR109922011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Use of nomadic and portable devices to support
+    ITS service and multimedia provision in vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems. Use of nomadic and portable devices to support
+    ITS service and multimedia provision in vehicles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/intelligent-transport-systems-use-of-nomadic-and-portable-devices-to-support-its-service-and-multimedia-provision-in-vehicles-1
+docidentifier:
+- content: ISO/TR 10992:2011
+  type: BSI
+  primary: true
+docnumber: '10992'
+date:
+- type: published
+  from: '2011-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO/TR 10992

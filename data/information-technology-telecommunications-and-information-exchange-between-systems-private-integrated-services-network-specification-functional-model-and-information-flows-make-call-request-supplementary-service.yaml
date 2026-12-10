@@ -1,0 +1,62 @@
+---
+id: ISOIEC201132004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchange between
+    systems. Private Integrated Services Network. Specification, functional model
+    and information flows. Make call request supplementary service
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Telecommunications and information exchange between
+    systems. Private Integrated Services Network. Specification, functional model
+    and information flows. Make call request supplementary service
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-telecommunications-and-information-exchange-between-systems-private-integrated-services-network-specification-functional-model-and-information-flows-make-call-request-supplementary-service
+docidentifier:
+- content: ISO/IEC 20113:2004
+  type: BSI
+  primary: true
+docnumber: '20113'
+date:
+- type: published
+  from: '2004-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.040.35
+    text: Telephone networks
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO/IEC 20113

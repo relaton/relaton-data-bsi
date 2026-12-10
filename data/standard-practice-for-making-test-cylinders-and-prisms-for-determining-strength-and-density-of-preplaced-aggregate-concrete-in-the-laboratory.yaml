@@ -1,0 +1,59 @@
+---
+id: ASTMC94317
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Practice for Making Test Cylinders and Prisms for Determining
+    Strength and Density of Preplaced-Aggregate Concrete in the Laboratory
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Practice for Making Test Cylinders and Prisms for Determining
+    Strength and Density of Preplaced-Aggregate Concrete in the Laboratory
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-practice-for-making-test-cylinders-and-prisms-for-determining-strength-and-density-of-preplaced-aggregate-concrete-in-the-laboratory
+docidentifier:
+- content: ASTM C943 - 17
+  type: BSI
+  primary: true
+docnumber: '943'
+date:
+- type: published
+  from: '2017-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      content: ASTM C943 - 17

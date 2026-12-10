@@ -1,0 +1,63 @@
+---
+id: ISO1292512024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (class L). Family C (gears)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications for lubricants for enclosed gear systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Lubricants, industrial oils and related products (class L). Family C (gears)
+    - Specifications for lubricants for enclosed gear systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/lubricants-industrial-oils-and-related-products-class-l-family-c-gears-specifications-for-lubricants-for-enclosed-gear-systems-3
+docidentifier:
+- content: ISO 12925-1:2024
+  type: BSI
+  primary: true
+docnumber: '12925'
+date:
+- type: published
+  from: '2024-05-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.100'
+    text: Lubricants, industrial oils and related products
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO 12925-1

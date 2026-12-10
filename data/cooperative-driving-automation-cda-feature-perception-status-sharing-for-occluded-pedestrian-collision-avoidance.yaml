@@ -1,0 +1,62 @@
+---
+id: SAEJ3251_2023082023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cooperative Driving Automation (Cda) Feature: Perception Status Sharing
+    For Occluded Pedestrian Collision Avoidance'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cooperative Driving Automation (Cda) Feature: Perception Status Sharing
+    For Occluded Pedestrian Collision Avoidance'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cooperative-driving-automation-cda-feature-perception-status-sharing-for-occluded-pedestrian-collision-avoidance
+docidentifier:
+- content: SAE J3251_202308:2023
+  type: BSI
+  primary: true
+docnumber: '3251'
+date:
+- type: published
+  from: '2023-08-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.80
+    text: Crash protection and restraint systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE J3251_202308

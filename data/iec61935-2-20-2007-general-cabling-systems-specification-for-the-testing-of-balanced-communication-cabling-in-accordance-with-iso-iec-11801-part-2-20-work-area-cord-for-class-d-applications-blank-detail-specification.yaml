@@ -1,0 +1,69 @@
+---
+id: IECPAS619352202007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC61935-2-20 : 2007 General cabling systems'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for the testing of balanced communication cabling in accordance
+    with ISO/IEC 11801
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-20: Work area cord for class D applications -- Blank detail specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC61935-2-20 : 2007 General cabling systems - Specification for the testing
+    of balanced communication cabling in accordance with ISO/IEC 11801 - Part 2-20:
+    Work area cord for class D applications - Blank detail specification'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec61935-2-20-2007-general-cabling-systems-specification-for-the-testing-of-balanced-communication-cabling-in-accordance-with-iso-iec-11801-part-2-20-work-area-cord-for-class-d-applications-blank-detail-specification
+docidentifier:
+- content: IEC PAS 61935-2-20:2007
+  type: BSI
+  primary: true
+docnumber: '61935'
+date:
+- type: published
+  from: '2007-05-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publicly-available-specification
+  flavor: bsi
+  ics:
+  - code: 33.120.20
+    text: Wires and symmetrical cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2007'
+      content: IEC PAS 61935-2-20

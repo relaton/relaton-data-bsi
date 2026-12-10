@@ -1,0 +1,63 @@
+---
+id: ISO921182018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optics and photonics. Optical coatings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Minimum requirements for coatings used for laser optics
+  type: title-main
+- language: en
+  script: Latn
+  content: Optics and photonics. Optical coatings - Minimum requirements for coatings
+    used for laser optics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optics-and-photonics-optical-coatings-minimum-requirements-for-coatings-used-for-laser-optics-1
+docidentifier:
+- content: ISO 9211-8:2018
+  type: BSI
+  primary: true
+docnumber: '9211'
+date:
+- type: published
+  from: '2018-12-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 9211-8

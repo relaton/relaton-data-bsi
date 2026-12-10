@@ -1,0 +1,63 @@
+---
+id: ISOIECTR15944142020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Business operational view
+  type: title-intro
+- language: en
+  script: Latn
+  content: Open-edi reference model and cloud computing architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Business operational view - Open-edi reference
+    model and cloud computing architecture
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-business-operational-view-open-edi-reference-model-and-cloud-computing-architecture
+docidentifier:
+- content: ISO/IEC TR 15944-14:2020
+  type: BSI
+  primary: true
+docnumber: '15944'
+date:
+- type: published
+  from: '2020-11-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO/IEC TR 15944-14

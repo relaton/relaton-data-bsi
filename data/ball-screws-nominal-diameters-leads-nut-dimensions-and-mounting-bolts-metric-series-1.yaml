@@ -1,0 +1,63 @@
+---
+id: ISO340822021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ball screws
+  type: title-intro
+- language: en
+  script: Latn
+  content: Nominal diameters, leads, nut dimensions and mounting bolts. Metric series
+  type: title-main
+- language: en
+  script: Latn
+  content: Ball screws - Nominal diameters, leads, nut dimensions and mounting bolts.
+    Metric series
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ball-screws-nominal-diameters-leads-nut-dimensions-and-mounting-bolts-metric-series-1
+docidentifier:
+- content: ISO 3408-2:2021
+  type: BSI
+  primary: true
+docnumber: '3408'
+date:
+- type: published
+  from: '2021-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.060.99
+    text: Other machine tool systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 3408-2

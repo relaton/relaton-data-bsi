@@ -1,0 +1,58 @@
+---
+id: ISO234352022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air quality. Test methods for snow depth sensors
+  type: title-main
+- language: en
+  script: Latn
+  content: Air quality. Test methods for snow depth sensors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/air-quality-test-methods-for-snow-depth-sensors-1
+docidentifier:
+- content: ISO 23435:2022
+  type: BSI
+  primary: true
+docnumber: '23435'
+date:
+- type: published
+  from: '2022-04-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO 23435

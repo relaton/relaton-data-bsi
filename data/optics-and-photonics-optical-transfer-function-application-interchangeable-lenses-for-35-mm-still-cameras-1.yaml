@@ -1,0 +1,63 @@
+---
+id: ISO933612010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optics and photonics. Optical transfer function. Application
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interchangeable lenses for 35 mm still cameras
+  type: title-main
+- language: en
+  script: Latn
+  content: Optics and photonics. Optical transfer function. Application - Interchangeable
+    lenses for 35 mm still cameras
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optics-and-photonics-optical-transfer-function-application-interchangeable-lenses-for-35-mm-still-cameras-1
+docidentifier:
+- content: ISO 9336-1:2010
+  type: BSI
+  primary: true
+docnumber: '9336'
+date:
+- type: published
+  from: '2010-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+  - project_number:
+      origyr: '2010'
+      content: ISO 9336-1

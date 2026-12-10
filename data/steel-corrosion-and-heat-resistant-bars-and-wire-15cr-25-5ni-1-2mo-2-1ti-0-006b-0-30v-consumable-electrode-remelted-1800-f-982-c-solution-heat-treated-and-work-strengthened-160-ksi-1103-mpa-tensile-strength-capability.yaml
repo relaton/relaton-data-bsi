@@ -1,0 +1,70 @@
+---
+id: SAEAMS5853E2024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion- And Heat-Resistant, Bars And Wire 15Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 25.5Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 1.2Mo -- 2.1Ti -- 0.006B -- 0.30V Consumable Electrode Remelted 1800 °F
+    (982 °C) Solution Heat Treated And Work-Strengthened 160 Ksi (1103 Mpa) Tensile
+    Strength Capability
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Corrosion- And Heat-Resistant, Bars And Wire 15Cr - 25.5Ni - 1.2Mo
+    - 2.1Ti - 0.006B - 0.30V Consumable Electrode Remelted 1800 °F (982 °C) Solution
+    Heat Treated And Work-Strengthened 160 Ksi (1103 Mpa) Tensile Strength Capability
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-and-heat-resistant-bars-and-wire-15cr-25-5ni-1-2mo-2-1ti-0-006b-0-30v-consumable-electrode-remelted-1800-f-982-c-solution-heat-treated-and-work-strengthened-160-ksi-1103-mpa-tensile-strength-capability
+docidentifier:
+- content: SAE AMS 5853E:2024
+  type: BSI
+  primary: true
+docnumber: '5853'
+date:
+- type: published
+  from: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: SAE AMS 5853E

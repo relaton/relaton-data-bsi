@@ -1,0 +1,76 @@
+---
+id: BS14321970
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for copper for electrical purposes. Strip with drawn or rolled
+    edges
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for copper for electrical purposes. Strip with drawn or rolled
+    edges
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-copper-for-electrical-purposes-strip-with-drawn-or-rolled-edges
+docidentifier:
+- content: BS 1432:1970
+  type: BSI
+  primary: true
+docnumber: '1432'
+date:
+- type: published
+  from: '1970-06-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1970'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '29.050'
+    text: Superconductivity and conducting materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1970'
+      content: BS 1432

@@ -1,0 +1,57 @@
+---
+id: ASTMC13606
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Sieve Analysis of Fine and Coarse Aggregates
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Sieve Analysis of Fine and Coarse Aggregates
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-sieve-analysis-of-fine-and-coarse-aggregates-4
+docidentifier:
+- content: ASTM C136 - 06
+  type: BSI
+  primary: true
+docnumber: '136'
+date:
+- type: published
+  from: '2006-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.30
+    text: Concrete and concrete products
+  structuredidentifier:
+  - project_number:
+      content: ASTM C136 - 06

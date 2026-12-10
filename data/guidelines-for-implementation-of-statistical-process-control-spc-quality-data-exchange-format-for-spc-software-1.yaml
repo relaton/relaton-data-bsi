@@ -1,0 +1,63 @@
+---
+id: ISOTR1146252023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for implementation of statistical process control (SPC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Quality data exchange format for SPC software
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for implementation of statistical process control (SPC) - Quality
+    data exchange format for SPC software
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-for-implementation-of-statistical-process-control-spc-quality-data-exchange-format-for-spc-software-1
+docidentifier:
+- content: ISO/TR 11462-5:2023
+  type: BSI
+  primary: true
+docnumber: '11462'
+date:
+- type: published
+  from: '2023-09-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO/TR 11462-5

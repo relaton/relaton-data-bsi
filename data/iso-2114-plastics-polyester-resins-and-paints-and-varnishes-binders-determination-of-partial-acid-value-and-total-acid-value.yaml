@@ -1,0 +1,66 @@
+---
+id: ISO21142000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 2114 Plastics. (polyester resins) and paints and varnishes (binders).
+    Determination of partial acid value and total acid value
+  type: title-main
+- language: en
+  script: Latn
+  content: ISO 2114 Plastics. (polyester resins) and paints and varnishes (binders).
+    Determination of partial acid value and total acid value
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-2114-plastics-polyester-resins-and-paints-and-varnishes-binders-determination-of-partial-acid-value-and-total-acid-value
+docidentifier:
+- content: ISO 2114:2000
+  type: BSI
+  primary: true
+docnumber: '2114'
+date:
+- type: published
+  from: '2000-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.100.01
+    text: Materials for the reinforcement of composites in general
+  - code: 83.080.10
+    text: Thermosetting materials
+  - code: '83.120'
+    text: Reinforced plastics
+  - code: 87.060.20
+    text: Binders
+  structuredidentifier:
+  - project_number:
+      origyr: '2000'
+      content: ISO 2114

@@ -1,0 +1,62 @@
+---
+id: ISOIEC1956662019A22025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technologies. JPEG systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: JPEG 360
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technologies. JPEG systems - JPEG 360
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technologies-jpeg-systems-jpeg-362
+docidentifier:
+- content: ISO/IEC 19566-6:2019+A2:2025
+  type: BSI
+  primary: true
+docnumber: '19566'
+date:
+- type: published
+  from: '2025-03-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.30
+    text: Coding of graphical and photographical information
+  structuredidentifier:
+  - project_number:
+      origyr: 2019+A2
+      content: ISO/IEC 19566-6

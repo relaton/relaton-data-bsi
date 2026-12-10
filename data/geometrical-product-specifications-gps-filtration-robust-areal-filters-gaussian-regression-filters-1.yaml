@@ -1,0 +1,63 @@
+---
+id: ISO16610712014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS). Filtration
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Robust areal filters: Gaussian regression filters'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS). Filtration - Robust areal filters:
+    Gaussian regression filters'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geometrical-product-specifications-gps-filtration-robust-areal-filters-gaussian-regression-filters-1
+docidentifier:
+- content: ISO 16610-71:2014
+  type: BSI
+  primary: true
+docnumber: '16610'
+date:
+- type: published
+  from: '2014-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO 16610-71

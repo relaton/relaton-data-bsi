@@ -1,0 +1,73 @@
+---
+id: ISO2113812020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics piping systems for non-pressure underground drainage and sewerage.
+    Structured-wall piping systems of unplasticized poly(vinyl chloride) (PVC-U),
+    polypropylene (PP) and polyethylene (PE)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Material specification and performance criteria…
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics piping systems for non-pressure underground drainage and sewerage.
+    Structured-wall piping systems of unplasticized poly(vinyl chloride) (PVC-U),
+    polypropylene (PP) and polyethylene (PE) - Material specification and performance
+    criteria…
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-piping-systems-for-non-pressure-underground-drainage-and-sewerage-structured-wall-piping-systems-of-unplasticized-polyvinyl-chloride-pvc-u-polypropylene-pp-and-polyethylene-pe-material-specification-and-performance-criteria
+docidentifier:
+- content: ISO 21138-1:2020
+  type: BSI
+  primary: true
+docnumber: '21138'
+date:
+- type: published
+  from: '2020-01-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 23.040.45
+    text: Plastics fittings
+  - code: 91.140.80
+    text: Drainage systems
+  - code: '93.030'
+    text: External sewage systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 21138-1

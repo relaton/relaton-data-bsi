@@ -1,0 +1,79 @@
+---
+id: BSEN75582008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aluminium and aluminium alloys. Extruded rod/bar, tube and profiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Porthole tubes, tolerances on dimensions and form
+  type: title-main
+- language: en
+  script: Latn
+  content: Aluminium and aluminium alloys. Extruded rod/bar, tube and profiles - Porthole
+    tubes, tolerances on dimensions and form
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aluminium-and-aluminium-alloys-extruded-rod-bar-tube-and-profiles-porthole-tubes-tolerances-on-dimensions-and-form
+docidentifier:
+- content: BS EN 755-8:2008
+  type: BSI
+  primary: true
+docnumber: '755'
+date:
+- type: published
+  from: '2008-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.150.10
+    text: Aluminium products
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: BS EN 755-8

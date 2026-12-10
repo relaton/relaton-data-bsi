@@ -1,0 +1,63 @@
+---
+id: ISO1065142002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO10651-4 : 2002 Lung ventilators for medical use'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4: Particular requirements for operator-powered resuscitators'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO10651-4 : 2002 Lung ventilators for medical use - Part 4: Particular
+    requirements for operator-powered resuscitators'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso10651-4-2002-lung-ventilators-for-medical-use-part-4-particular-requirements-for-operator-powered-resuscitators
+docidentifier:
+- content: ISO 10651-4:2002
+  type: BSI
+  primary: true
+docnumber: '10651'
+date:
+- type: published
+  from: '2002-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 10651-4

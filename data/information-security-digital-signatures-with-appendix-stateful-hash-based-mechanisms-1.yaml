@@ -1,0 +1,63 @@
+---
+id: ISOIEC1488842024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security. Digital signatures with appendix
+  type: title-intro
+- language: en
+  script: Latn
+  content: Stateful hash-based mechanisms
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security. Digital signatures with appendix - Stateful hash-based
+    mechanisms
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-security-digital-signatures-with-appendix-stateful-hash-based-mechanisms-1
+docidentifier:
+- content: ISO/IEC 14888-4:2024
+  type: BSI
+  primary: true
+docnumber: '14888'
+date:
+- type: published
+  from: '2024-06-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - project_number:
+      origyr: '2024'
+      content: ISO/IEC 14888-4

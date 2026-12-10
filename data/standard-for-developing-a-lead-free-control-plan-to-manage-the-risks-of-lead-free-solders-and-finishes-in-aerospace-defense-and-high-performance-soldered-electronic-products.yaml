@@ -1,0 +1,64 @@
+---
+id: SAEGEIASTD0005_1B2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard For Developing A Lead-Free Control Plan To Manage The Risks Of
+    Lead-Free Solders And Finishes In Aerospace, Defense, And High-Performance Soldered
+    Electronic Products
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard For Developing A Lead-Free Control Plan To Manage The Risks Of
+    Lead-Free Solders And Finishes In Aerospace, Defense, And High-Performance Soldered
+    Electronic Products
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-for-developing-a-lead-free-control-plan-to-manage-the-risks-of-lead-free-solders-and-finishes-in-aerospace-defense-and-high-performance-soldered-electronic-products
+docidentifier:
+- content: SAE GEIAS TD0005_1B:2023
+  type: BSI
+  primary: true
+docnumber: '0005'
+date:
+- type: published
+  from: '2023-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE GEIAS TD0005_1B

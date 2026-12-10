@@ -1,0 +1,78 @@
+---
+id: BSS1391968
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Specification for 1½ per cent nickel-chromium-molybdenum steel (110/130
+    kgf/mm<sup>2</sup> (70/83 tonf/in<sup>2</sup>): limiting ruling section 70 mm
+    (2¾ in))'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Specification for 1½ per cent nickel-chromium-molybdenum steel (110/130
+    kgf/mm<sup>2</sup> (70/83 tonf/in<sup>2</sup>): limiting ruling section 70 mm
+    (2¾ in))'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/specification-for-1-per-cent-nickel-chromium-molybdenum-steel-110-130-kgf-mm-sup-2-sup-70-83-tonf-in-sup-2-sup-limiting-ruling-section-70-mm-2-in
+docidentifier:
+- content: BS S 139:1968
+  type: BSI
+  primary: true
+docnumber: '139'
+date:
+- type: published
+  from: '1968-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1968'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '1968'
+      content: BS S 139

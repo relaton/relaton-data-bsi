@@ -1,0 +1,64 @@
+---
+id: ISO288022012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics of the physical environment. Assessment of environments by means
+    of an environmental survey involving physical measurements of the environment
+    and subjective responses of people
+  type: title-main
+- language: en
+  script: Latn
+  content: Ergonomics of the physical environment. Assessment of environments by means
+    of an environmental survey involving physical measurements of the environment
+    and subjective responses of people
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ergonomics-of-the-physical-environment-assessment-of-environments-by-means-of-an-environmental-survey-involving-physical-measurements-of-the-environment-and-subjective-responses-of-people-1
+docidentifier:
+- content: ISO 28802:2012
+  type: BSI
+  primary: true
+docnumber: '28802'
+date:
+- type: published
+  from: '2012-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.100'
+    text: Occupational safety. Industrial hygiene
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: ISO 28802

@@ -1,0 +1,65 @@
+---
+id: ISO1722512021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid biofuels. Fuel specifications and classes. General requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid biofuels. Fuel specifications and classes. General requirements -
+    General requirements
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/solid-biofuels-fuel-specifications-and-classes-general-requirements-general-requirements
+docidentifier:
+- content: ISO 17225-1:2021
+  type: BSI
+  primary: true
+docnumber: '17225'
+date:
+- type: published
+  from: '2021-06-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '27.190'
+    text: Biological sources and alternative sources of energy
+  - code: 75.160.40
+    text: Biofuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 17225-1

@@ -1,0 +1,59 @@
+---
+id: ASTMB43821
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Bronze-Base Powder Metallurgy (PM) Bearings
+    (Oil-Impregnated)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Bronze-Base Powder Metallurgy (PM) Bearings
+    (Oil-Impregnated)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-bronze-base-powder-metallurgy-pm-bearings-oil-impregnated
+docidentifier:
+- content: ASTM B438 - 21
+  type: BSI
+  primary: true
+docnumber: '438'
+date:
+- type: published
+  from: '2021-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.100.01
+    text: Bearings in general
+  structuredidentifier:
+  - project_number:
+      content: ASTM B438 - 21

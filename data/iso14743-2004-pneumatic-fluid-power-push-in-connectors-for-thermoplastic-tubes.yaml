@@ -1,0 +1,63 @@
+---
+id: ISO147432004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO14743 : 2004 Pneumatic Fluid Power'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Push-in connectors for thermoplastic tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO14743 : 2004 Pneumatic Fluid Power - Push-in connectors for thermoplastic
+    tubes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso14743-2004-pneumatic-fluid-power-push-in-connectors-for-thermoplastic-tubes
+docidentifier:
+- content: ISO 14743:2004
+  type: BSI
+  primary: true
+docnumber: '14743'
+date:
+- type: published
+  from: '2004-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.40
+    text: Piping and couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 14743

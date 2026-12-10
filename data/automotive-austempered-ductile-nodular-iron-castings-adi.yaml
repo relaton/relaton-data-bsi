@@ -1,0 +1,55 @@
+---
+id: SAEJ2477_2018012018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automotive Austempered Ductile (Nodular) Iron Castings (Adi)
+  type: title-main
+- language: en
+  script: Latn
+  content: Automotive Austempered Ductile (Nodular) Iron Castings (Adi)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automotive-austempered-ductile-nodular-iron-castings-adi
+docidentifier:
+- content: SAE J2477_201801:2018
+  type: BSI
+  primary: true
+docnumber: '2477'
+date:
+- type: published
+  from: '2018-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: SAE J2477_201801

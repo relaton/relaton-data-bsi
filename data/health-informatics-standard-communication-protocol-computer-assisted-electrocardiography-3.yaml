@@ -1,0 +1,76 @@
+---
+id: BSISO410642023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. Standard communication protocol. Computer-assisted
+    electrocardiography
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. Standard communication protocol. Computer-assisted
+    electrocardiography
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-standard-communication-protocol-computer-assisted-electrocardiography-3
+docidentifier:
+- content: BS ISO 41064:2023
+  type: BSI
+  primary: true
+docnumber: '41064'
+date:
+- type: published
+  from: '2023-06-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: BS ISO 41064

@@ -1,0 +1,64 @@
+---
+id: ISOIEC1116022013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Office equipment. Minimum information to be included
+    in specification sheets. Printers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Class 3 and Class 4 printers
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Office equipment. Minimum information to be included
+    in specification sheets. Printers - Class 3 and Class 4 printers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-office-equipment-minimum-information-to-be-included-in-specification-sheets-printers-class-3-and-class-4-printers-1
+docidentifier:
+- content: ISO/IEC 11160-2:2013
+  type: BSI
+  primary: true
+docnumber: '11160'
+date:
+- type: published
+  from: '2013-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO/IEC 11160-2

@@ -1,0 +1,68 @@
+---
+id: ISO1155332013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery. Laser processing machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Noise reduction and noise measurement methods for laser processing machines
+    and hand-held processing devices and associated auxiliary equipment (accuracy
+    grade 2)
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery. Laser processing machines - Noise reduction and noise
+    measurement methods for laser processing machines and hand-held processing devices
+    and associated auxiliary equipment (accuracy grade 2)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-of-machinery-laser-processing-machines-noise-reduction-and-noise-measurement-methods-for-laser-processing-machines-and-hand-held-processing-devices-and-associated-auxiliary-equipment-accuracy-grade-3
+docidentifier:
+- content: ISO 11553-3:2013
+  type: BSI
+  primary: true
+docnumber: '11553'
+date:
+- type: published
+  from: '2013-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 11553-3

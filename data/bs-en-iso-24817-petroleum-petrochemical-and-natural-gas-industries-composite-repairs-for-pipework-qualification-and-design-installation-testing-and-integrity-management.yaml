@@ -1,0 +1,83 @@
+---
+id: 2530529644DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS EN ISO 24817 Petroleum, petrochemical and natural gas industries
+  type: title-intro
+- language: en
+  script: Latn
+  content: Composite repairs for pipework
+  type: title-main
+- language: en
+  script: Latn
+  content: Qualification and design, installation, testing and integrity management
+  type: title-part
+- language: en
+  script: Latn
+  content: BS EN ISO 24817 Petroleum, petrochemical and natural gas industries — Composite
+    repairs for pipework — Qualification and design, installation, testing and integrity
+    management
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-en-iso-24817-petroleum-petrochemical-and-natural-gas-industries-composite-repairs-for-pipework-qualification-and-design-installation-testing-and-integrity-management
+docidentifier:
+- content: 25/30529644 DC
+  type: BSI
+  primary: true
+docnumber: '25'
+date:
+- type: published
+  from: '2025-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.180.20
+    text: Processing equipment
+  structuredidentifier:
+  - project_number:
+      content: 25/30529644 DC

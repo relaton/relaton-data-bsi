@@ -1,0 +1,81 @@
+---
+id: BSEN61784382017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks. Profiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Functional safety fieldbuses. Additional specifications for CFP 8
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial communication networks. Profiles - Functional safety fieldbuses.
+    Additional specifications for CFP 8
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-communication-networks-profiles-functional-safety-fieldbuses-additional-specifications-for-cfp-8
+docidentifier:
+- content: BS EN 61784-3-8:2017
+  type: BSI
+  primary: true
+docnumber: '61784'
+date:
+- type: published
+  from: '2018-04-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: BS EN 61784-3-8

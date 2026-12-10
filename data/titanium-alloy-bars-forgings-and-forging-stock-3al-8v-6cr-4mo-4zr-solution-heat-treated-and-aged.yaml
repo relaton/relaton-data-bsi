@@ -1,0 +1,67 @@
+---
+id: SAEAMS6921C2019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Titanium Alloy Bars, Forgings And Forging Stock 3Al
+  type: title-intro
+- language: en
+  script: Latn
+  content: 8V
+  type: title-main
+- language: en
+  script: Latn
+  content: 6Cr -- 4Mo -- 4Zr Solution Heat Treated And Aged
+  type: title-part
+- language: en
+  script: Latn
+  content: Titanium Alloy Bars, Forgings And Forging Stock 3Al - 8V - 6Cr - 4Mo -
+    4Zr Solution Heat Treated And Aged
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/titanium-alloy-bars-forgings-and-forging-stock-3al-8v-6cr-4mo-4zr-solution-heat-treated-and-aged
+docidentifier:
+- content: SAE AMS 6921C:2019
+  type: BSI
+  primary: true
+docnumber: '6921'
+date:
+- type: published
+  from: '2019-01-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.50
+    text: Titanium and titanium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: SAE AMS 6921C

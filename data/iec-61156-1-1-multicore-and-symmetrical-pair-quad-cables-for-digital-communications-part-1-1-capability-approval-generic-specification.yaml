@@ -1,0 +1,68 @@
+---
+id: IEC61156112001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'IEC 61156-1-1: Multicore and symmetrical pair/quad cables for digital
+    communications'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-1: Capability Approval'
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification
+  type: title-part
+- language: en
+  script: Latn
+  content: 'IEC 61156-1-1: Multicore and symmetrical pair/quad cables for digital
+    communications - Part 1-1: Capability Approval - Generic specification'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iec-61156-1-1-multicore-and-symmetrical-pair-quad-cables-for-digital-communications-part-1-1-capability-approval-generic-specification
+docidentifier:
+- content: IEC 61156-1-1:2001
+  type: BSI
+  primary: true
+docnumber: '61156'
+date:
+- type: published
+  from: '2001-02-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 33.120.20
+    text: Wires and symmetrical cables
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: IEC 61156-1-1

@@ -1,0 +1,81 @@
+---
+id: BSAU20621986
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Diagnostic systems for road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification for graphical symbols for diagnostic testers
+  type: title-main
+- language: en
+  script: Latn
+  content: Diagnostic systems for road vehicles - Specification for graphical symbols
+    for diagnostic testers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/diagnostic-systems-for-road-vehicles-specification-for-graphical-symbols-for-diagnostic-testers
+docidentifier:
+- content: BS AU 206-2:1986
+  type: BSI
+  primary: true
+docnumber: '206'
+date:
+- type: published
+  from: '1986-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: BS AU 206-2

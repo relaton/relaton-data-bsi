@@ -1,0 +1,74 @@
+---
+id: BSISO71981998
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cardiovascular implants. Tubular vascular prostheses
+  type: title-main
+- language: en
+  script: Latn
+  content: Cardiovascular implants. Tubular vascular prostheses
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cardiovascular-implants-tubular-vascular-prostheses
+docidentifier:
+- content: BS ISO 7198:1998
+  type: BSI
+  primary: true
+docnumber: '7198'
+date:
+- type: published
+  from: '1998-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: BS ISO 7198

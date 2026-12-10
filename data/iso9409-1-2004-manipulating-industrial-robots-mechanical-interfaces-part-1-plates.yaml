@@ -1,0 +1,67 @@
+---
+id: ISO940912004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9409-1 : 2004 Manipulating industrial robots'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Plates'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO9409-1 : 2004 Manipulating industrial robots - Mechanical interfaces
+    - Part 1: Plates'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9409-1-2004-manipulating-industrial-robots-mechanical-interfaces-part-1-plates
+docidentifier:
+- content: ISO 9409-1:2004
+  type: BSI
+  primary: true
+docnumber: '9409'
+date:
+- type: published
+  from: '2004-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 9409-1

@@ -1,0 +1,62 @@
+---
+id: IWA162015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International harmonized method(s) for a coherent quantification of CO2e
+    emissions of freight transport
+  type: title-main
+- language: en
+  script: Latn
+  content: International harmonized method(s) for a coherent quantification of CO2e
+    emissions of freight transport
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/international-harmonized-methods-for-a-coherent-quantification-of-co2e-emissions-of-freight-transport
+docidentifier:
+- content: IWA 16:2015
+  type: BSI
+  primary: true
+docnumber: '16'
+date:
+- type: published
+  from: '2015-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.40
+    text: Pollution, pollution control and conservation
+  - code: 55.180.99
+    text: Other standards related to freight distribution of goods
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: IWA 16

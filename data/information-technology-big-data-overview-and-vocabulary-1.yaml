@@ -1,0 +1,60 @@
+---
+id: ISOIEC205462019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Big data. Overview and vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Big data. Overview and vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-big-data-overview-and-vocabulary-1
+docidentifier:
+- content: ISO/IEC 20546:2019
+  type: BSI
+  primary: true
+docnumber: '20546'
+date:
+- type: published
+  from: '2019-02-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2019'
+      content: ISO/IEC 20546

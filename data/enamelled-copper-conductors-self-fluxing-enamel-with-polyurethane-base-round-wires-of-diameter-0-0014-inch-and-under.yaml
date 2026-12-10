@@ -1,0 +1,76 @@
+---
+id: BS31881A1963
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enamelled copper conductors (self fluxing enamel with polyurethane base).
+    Round wires of diameter 0.0014 inch and under
+  type: title-main
+- language: en
+  script: Latn
+  content: Enamelled copper conductors (self fluxing enamel with polyurethane base).
+    Round wires of diameter 0.0014 inch and under
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/enamelled-copper-conductors-self-fluxing-enamel-with-polyurethane-base-round-wires-of-diameter-0-0014-inch-and-under
+docidentifier:
+- content: BS 3188-1A:1963
+  type: BSI
+  primary: true
+docnumber: '3188'
+date:
+- type: published
+  from: '1963-11-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1963'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.060.10
+    text: Wires
+  structuredidentifier:
+  - project_number:
+      origyr: '1963'
+      content: BS 3188-1A

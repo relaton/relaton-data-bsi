@@ -1,0 +1,58 @@
+---
+id: ISO168132006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building environment design. Indoor environment. General principles
+  type: title-main
+- language: en
+  script: Latn
+  content: Building environment design. Indoor environment. General principles
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-environment-design-indoor-environment-general-principles
+docidentifier:
+- content: ISO 16813:2006
+  type: BSI
+  primary: true
+docnumber: '16813'
+date:
+- type: published
+  from: '2006-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 16813

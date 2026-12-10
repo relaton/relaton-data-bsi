@@ -1,0 +1,58 @@
+---
+id: SAEJ1696_2017042017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Fuel Filter Test Fluid
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Fuel Filter Test Fluid
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-fuel-filter-test-fluid
+docidentifier:
+- content: SAE J1696_201704:2017
+  type: BSI
+  primary: true
+docnumber: '1696'
+date:
+- type: published
+  from: '2017-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE J1696_201704

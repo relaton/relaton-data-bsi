@@ -1,0 +1,66 @@
+---
+id: ISO221982006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 22198 Textiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fabrics
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of width and length
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 22198 Textiles - Fabrics - Determination of width and length
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-22198-textiles-fabrics-determination-of-width-and-length
+docidentifier:
+- content: ISO 22198:2006
+  type: BSI
+  primary: true
+docnumber: '22198'
+date:
+- type: published
+  from: '2006-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.30
+    text: Textile fabrics
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 22198

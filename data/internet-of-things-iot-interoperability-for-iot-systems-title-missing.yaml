@@ -1,0 +1,64 @@
+---
+id: ISOIEC2182332021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Internet of things (IoT). Interoperability for IoT systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Title missing
+  type: title-main
+- language: en
+  script: Latn
+  content: Internet of things (IoT). Interoperability for IoT systems - Title missing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/internet-of-things-iot-interoperability-for-iot-systems-title-missing
+docidentifier:
+- content: ISO/IEC 21823-3:2021
+  type: BSI
+  primary: true
+docnumber: '21823'
+date:
+- type: published
+  from: '2023-03-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO/IEC 21823-3

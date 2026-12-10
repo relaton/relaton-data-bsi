@@ -1,0 +1,68 @@
+---
+id: ISO1852722021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eye and face protection for sports use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for eye protectors for squash and eye protectors for racquetball
+    and squash 57
+  type: title-main
+- language: en
+  script: Latn
+  content: Eye and face protection for sports use - Requirements for eye protectors
+    for squash and eye protectors for racquetball and squash 57
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/eye-and-face-protection-for-sports-use-requirements-for-eye-protectors-for-squash-and-eye-protectors-for-racquetball-and-squash-58
+docidentifier:
+- content: ISO 18527-2:2021
+  type: BSI
+  primary: true
+docnumber: '18527'
+date:
+- type: published
+  from: '2021-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.340.20
+    text: Head protective equipment
+  - code: 97.220.30
+    text: Indoor sports equipment
+  - code: 97.220.40
+    text: Outdoor and water sports equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 18527-2

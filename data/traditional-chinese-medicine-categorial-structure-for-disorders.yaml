@@ -1,0 +1,64 @@
+---
+id: ISOTS63042022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traditional Chinese medicine
+  type: title-intro
+- language: en
+  script: Latn
+  content: Categorial structure for disorders
+  type: title-main
+- language: en
+  script: Latn
+  content: Traditional Chinese medicine - Categorial structure for disorders
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/traditional-chinese-medicine-categorial-structure-for-disorders
+docidentifier:
+- content: ISO/TS 6304:2022
+  type: BSI
+  primary: true
+docnumber: '6304'
+date:
+- type: published
+  from: '2022-05-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.11
+    text: Health care technology (Vocabularies)
+  - code: 11.020.99
+    text: Other standards related to health care in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: ISO/TS 6304

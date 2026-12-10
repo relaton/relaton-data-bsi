@@ -1,0 +1,78 @@
+---
+id: BSEN156622008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Foods of plant origin. Determination of pesticide residues using GC-MS
+    and/or LC-MS/MS following acetonitrile extraction/partitioning and clean-up by
+    dispersive SPE. QuEChERS-method
+  type: title-main
+- language: en
+  script: Latn
+  content: Foods of plant origin. Determination of pesticide residues using GC-MS
+    and/or LC-MS/MS following acetonitrile extraction/partitioning and clean-up by
+    dispersive SPE. QuEChERS-method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/foods-of-plant-origin-determination-of-pesticide-residues-using-gc-ms-and-or-lc-ms-ms-following-acetonitrile-extraction-partitioning-and-clean-up-by-dispersive-spe-quechers-method
+docidentifier:
+- content: BS EN 15662:2008
+  type: BSI
+  primary: true
+docnumber: '15662'
+date:
+- type: published
+  from: '2008-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.050'
+    text: General methods of tests and analysis for food products
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: BS EN 15662

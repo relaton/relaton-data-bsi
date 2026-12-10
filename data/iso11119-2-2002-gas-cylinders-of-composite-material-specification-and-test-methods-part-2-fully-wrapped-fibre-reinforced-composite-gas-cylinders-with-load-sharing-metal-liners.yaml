@@ -1,0 +1,68 @@
+---
+id: ISO1111922002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO11119-2 : 2002 Gas cylinders of composite material- Specification and
+    test methods'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Fully-wrapped fibre reinforced composite gas cylinders with load
+    sharing metal liners'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO11119-2 : 2002 Gas cylinders of composite material- Specification and
+    test methods - Part 2: Fully-wrapped fibre reinforced composite gas cylinders
+    with load sharing metal liners'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso11119-2-2002-gas-cylinders-of-composite-material-specification-and-test-methods-part-2-fully-wrapped-fibre-reinforced-composite-gas-cylinders-with-load-sharing-metal-liners
+docidentifier:
+- content: ISO 11119-2:2002
+  type: BSI
+  primary: true
+docnumber: '11119'
+date:
+- type: published
+  from: '2002-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.020.30
+    text: Pressure vessels
+  - code: 23.020.35
+    text: Gas cylinders
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 11119-2

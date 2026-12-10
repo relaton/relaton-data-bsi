@@ -1,0 +1,60 @@
+---
+id: SAEAMS4860F2015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manganese Bronze, Sand And Centrifugal Castings 58Cu ? 39Zn ? 1.2Fe ? 1.0Al
+    ? 0.80Mn As Cast
+  type: title-main
+- language: en
+  script: Latn
+  content: Manganese Bronze, Sand And Centrifugal Castings 58Cu ? 39Zn ? 1.2Fe ? 1.0Al
+    ? 0.80Mn As Cast
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/manganese-bronze-sand-and-centrifugal-castings-58cu-39zn-1-2fe-1-0al-0-80mn-as-cast
+docidentifier:
+- content: SAE AMS 4860F:2015
+  type: BSI
+  primary: true
+docnumber: '4860'
+date:
+- type: published
+  from: '2015-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.99
+    text: Other materials
+  structuredidentifier:
+  - project_number:
+      origyr: '2015'
+      content: SAE AMS 4860F

@@ -1,0 +1,58 @@
+---
+id: ISO122572008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO12257 : 2008 Aerospace. Internal six-lobe drives. Metric series'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO12257 : 2008 Aerospace. Internal six-lobe drives. Metric series'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso12257-2008-aerospace-internal-six-lobe-drives-metric-series
+docidentifier:
+- content: ISO 12257:2008
+  type: BSI
+  primary: true
+docnumber: '12257'
+date:
+- type: published
+  from: '2008-07-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.20
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 12257

@@ -1,0 +1,58 @@
+---
+id: CWA507142020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reference model for distribution application for microgrids
+  type: title-main
+- language: en
+  script: Latn
+  content: Reference model for distribution application for microgrids
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/reference-model-for-distribution-application-for-microgrids
+docidentifier:
+- content: CWA 50714:2020
+  type: BSI
+  primary: true
+docnumber: '50714'
+date:
+- type: published
+  from: '2020-08-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: CWA 50714

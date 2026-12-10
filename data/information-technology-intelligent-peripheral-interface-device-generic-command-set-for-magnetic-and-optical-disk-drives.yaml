@@ -1,0 +1,79 @@
+---
+id: BSEN2931831994
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Intelligent Peripheral Interface
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device generic command set for magnetic and optical disk drives
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Intelligent Peripheral Interface - Device generic
+    command set for magnetic and optical disk drives
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-intelligent-peripheral-interface-device-generic-command-set-for-magnetic-and-optical-disk-drives
+docidentifier:
+- content: BS EN 29318-3:1994
+  type: BSI
+  primary: true
+docnumber: '29318'
+date:
+- type: published
+  from: '1991-06-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: BS EN 29318-3

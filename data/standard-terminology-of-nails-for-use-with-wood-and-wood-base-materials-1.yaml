@@ -1,0 +1,59 @@
+---
+id: ASTMF54722
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Terminology of Nails for Use with Wood and Wood-Base Materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Terminology of Nails for Use with Wood and Wood-Base Materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-terminology-of-nails-for-use-with-wood-and-wood-base-materials-1
+docidentifier:
+- content: ASTM F547 - 22
+  type: BSI
+  primary: true
+docnumber: '547'
+date:
+- type: published
+  from: '2022-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.21
+    text: Mechanical systems and components for general use (Vocabularies)
+  - code: 21.060.50
+    text: Pins, nails
+  structuredidentifier:
+  - project_number:
+      content: ASTM F547 - 22

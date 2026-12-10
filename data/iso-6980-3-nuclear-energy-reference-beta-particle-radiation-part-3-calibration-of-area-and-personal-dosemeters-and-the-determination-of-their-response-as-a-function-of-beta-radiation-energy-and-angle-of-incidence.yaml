@@ -1,0 +1,69 @@
+---
+id: ISO698032006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 6980-3 Nuclear energy
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference beta-particle radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Calibration of area and personal dosemeters and the determination
+    of their response as a function of beta radiation energy and angle of incidence'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 6980-3 Nuclear energy - Reference beta-particle radiation - Part 3:
+    Calibration of area and personal dosemeters and the determination of their response
+    as a function of beta radiation energy and angle of incidence'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-6980-3-nuclear-energy-reference-beta-particle-radiation-part-3-calibration-of-area-and-personal-dosemeters-and-the-determination-of-their-response-as-a-function-of-beta-radiation-energy-and-angle-of-incidence
+docidentifier:
+- content: ISO 6980-3:2006
+  type: BSI
+  primary: true
+docnumber: '6980'
+date:
+- type: published
+  from: '2006-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO 6980-3

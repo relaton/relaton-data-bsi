@@ -1,0 +1,63 @@
+---
+id: ISO1568632002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15686-3 : 2002 Buildings and constructed assets- Service life planning'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Performance audits and reviews'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO15686-3 : 2002 Buildings and constructed assets- Service life planning
+    - Part 3: Performance audits and reviews'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15686-3-2002-buildings-and-constructed-assets-service-life-planning-part-3-performance-audits-and-reviews
+docidentifier:
+- content: ISO 15686-3:2002
+  type: BSI
+  primary: true
+docnumber: '15686'
+date:
+- type: published
+  from: '2002-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 15686-3

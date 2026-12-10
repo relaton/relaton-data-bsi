@@ -1,0 +1,58 @@
+---
+id: SAEARP5757A2016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines For Engine Component Tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines For Engine Component Tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-for-engine-component-tests
+docidentifier:
+- content: SAE ARP 5757A:2016
+  type: BSI
+  primary: true
+docnumber: '5757'
+date:
+- type: published
+  from: '2016-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.050'
+    text: Aerospace engines and propulsion systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: SAE ARP 5757A

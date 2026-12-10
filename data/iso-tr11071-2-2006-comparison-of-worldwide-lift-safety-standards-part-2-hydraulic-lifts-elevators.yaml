@@ -1,0 +1,63 @@
+---
+id: ISOTR1107122006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/TR11071-2 : 2006 Comparison of worldwide lift safety standards'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Hydraulic lifts (elevators)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/TR11071-2 : 2006 Comparison of worldwide lift safety standards - Part
+    2: Hydraulic lifts (elevators)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-tr11071-2-2006-comparison-of-worldwide-lift-safety-standards-part-2-hydraulic-lifts-elevators
+docidentifier:
+- content: ISO/TR 11071-2:2006
+  type: BSI
+  primary: true
+docnumber: '11071'
+date:
+- type: published
+  from: '2006-04-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+  - project_number:
+      origyr: '2006'
+      content: ISO/TR 11071-2

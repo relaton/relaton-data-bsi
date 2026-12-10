@@ -1,0 +1,58 @@
+---
+id: SAEAS5191C2023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fitting, Elbow, 45°, Internal Straight Thread Port
+  type: title-main
+- language: en
+  script: Latn
+  content: Fitting, Elbow, 45°, Internal Straight Thread Port
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fitting-elbow-45-internal-straight-thread-port
+docidentifier:
+- content: SAE AS 5191C:2023
+  type: BSI
+  primary: true
+docnumber: '5191'
+date:
+- type: published
+  from: '2023-12-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE AS 5191C

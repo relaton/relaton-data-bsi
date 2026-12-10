@@ -1,0 +1,63 @@
+---
+id: ISO94131998AMD12001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO9413 AMD1 (10/01) Tyre valves-Dimensions and designation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Amendment 1: Addition of valves using ISO core chamber No. 3'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO9413 AMD1 (10/01) Tyre valves-Dimensions and designation - Amendment
+    1: Addition of valves using ISO core chamber No. 3'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9413-amd1-10-01-tyre-valves-dimensions-and-designation-amendment-1-addition-of-valves-using-iso-core-chamber-no-3
+docidentifier:
+- content: ISO 9413:1998/AMD 1:2001
+  type: BSI
+  primary: true
+docnumber: '9413'
+date:
+- type: published
+  from: '2001-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.01
+    text: Tyres in general
+  structuredidentifier:
+  - project_number:
+      origyr: 1998/AMD 1
+      content: ISO 9413

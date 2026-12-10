@@ -1,0 +1,66 @@
+---
+id: ISO103031082005CDROMEd1
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration. Product data representation
+    and exchange.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Integrated application resource: Parameterization and constraints for
+    explicit geometric product models'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial automation systems and integration. Product data representation
+    and exchange. - Integrated application resource: Parameterization and constraints
+    for explicit geometric product models'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-automation-systems-and-integration-product-data-representation-and-exchange-integrated-application-resource-parameterization-and-constraints-for-explicit-geometric-product-models
+docidentifier:
+- content: ISO 10303-108:2005 CD-ROM Ed 1
+  type: BSI
+  primary: true
+docnumber: '10303'
+date:
+- type: published
+  from: '2005-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - project_number:
+      origyr: 2005 CD-ROM Ed 1
+      content: ISO 10303-108

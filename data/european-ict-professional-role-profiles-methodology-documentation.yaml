@@ -1,0 +1,62 @@
+---
+id: CWA1645832018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: European ICT professional role profiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methodology documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: European ICT professional role profiles - Methodology documentation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/european-ict-professional-role-profiles-methodology-documentation
+docidentifier:
+- content: CWA 16458-3:2018
+  type: BSI
+  primary: true
+docnumber: '16458'
+date:
+- type: published
+  from: '2018-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CEN
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: CWA 16458-3

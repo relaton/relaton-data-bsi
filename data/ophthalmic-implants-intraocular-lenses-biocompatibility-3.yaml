@@ -1,0 +1,62 @@
+---
+id: ISO1197952020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ophthalmic implants. Intraocular lenses
+  type: title-intro
+- language: en
+  script: Latn
+  content: Biocompatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Ophthalmic implants. Intraocular lenses - Biocompatibility
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ophthalmic-implants-intraocular-lenses-biocompatibility-3
+docidentifier:
+- content: ISO 11979-5:2020
+  type: BSI
+  primary: true
+docnumber: '11979'
+date:
+- type: published
+  from: '2020-09-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: ISO 11979-5

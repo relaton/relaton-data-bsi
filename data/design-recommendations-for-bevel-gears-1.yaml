@@ -1,0 +1,58 @@
+---
+id: ISOTR228492011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design recommendations for bevel gears
+  type: title-main
+- language: en
+  script: Latn
+  content: Design recommendations for bevel gears
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/design-recommendations-for-bevel-gears-1
+docidentifier:
+- content: ISO/TR 22849:2011
+  type: BSI
+  primary: true
+docnumber: '22849'
+date:
+- type: published
+  from: '2011-04-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+  - project_number:
+      origyr: '2011'
+      content: ISO/TR 22849

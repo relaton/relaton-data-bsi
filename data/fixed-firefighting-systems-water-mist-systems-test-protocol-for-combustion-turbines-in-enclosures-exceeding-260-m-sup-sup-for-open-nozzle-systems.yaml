@@ -1,0 +1,80 @@
+---
+id: BSEN14972142021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fixed firefighting systems. Water mist systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test protocol for combustion turbines in enclosures exceeding 260 m<sup>³</sup>
+    for open nozzle systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Fixed firefighting systems. Water mist systems - Test protocol for combustion
+    turbines in enclosures exceeding 260 m<sup>³</sup> for open nozzle systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fixed-firefighting-systems-water-mist-systems-test-protocol-for-combustion-turbines-in-enclosures-exceeding-260-m-sup-sup-for-open-nozzle-systems
+docidentifier:
+- content: BS EN 14972-14:2021
+  type: BSI
+  primary: true
+docnumber: '14972'
+date:
+- type: published
+  from: '2023-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: BS EN 14972-14

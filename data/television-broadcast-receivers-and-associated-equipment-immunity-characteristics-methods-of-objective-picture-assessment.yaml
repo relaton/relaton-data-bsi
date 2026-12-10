@@ -1,0 +1,60 @@
+---
+id: CISPRTR292020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Television broadcast receivers and associated equipment. Immunity characteristics.
+    Methods of objective picture assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: Television broadcast receivers and associated equipment. Immunity characteristics.
+    Methods of objective picture assessment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/television-broadcast-receivers-and-associated-equipment-immunity-characteristics-methods-of-objective-picture-assessment
+docidentifier:
+- content: CISPR TR 29:2020
+  type: BSI
+  primary: true
+docnumber: '29'
+date:
+- type: published
+  from: '2020-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: IEC
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: IEC
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: CISPR TR 29

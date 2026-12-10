@@ -1,0 +1,61 @@
+---
+id: ASTMF1795002024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Specification for Pressure-Reducing Valves for Air or Nitrogen
+    Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Specification for Pressure-Reducing Valves for Air or Nitrogen
+    Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-specification-for-pressure-reducing-valves-for-air-or-nitrogen-systems-1
+docidentifier:
+- content: ASTM F1795 - 00(2024)
+  type: BSI
+  primary: true
+docnumber: '1795'
+date:
+- type: published
+  from: '2024-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.060.20
+    text: Ball and plug valves
+  - code: 47.020.30
+    text: Piping systems
+  structuredidentifier:
+  - project_number:
+      content: ASTM F1795 - 00(2024)

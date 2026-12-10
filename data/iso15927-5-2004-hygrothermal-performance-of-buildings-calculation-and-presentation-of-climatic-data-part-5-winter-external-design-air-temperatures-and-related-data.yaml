@@ -1,0 +1,70 @@
+---
+id: ISO1592752004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO15927-5 : 2004 Hygrothermal performance of buildings'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation and presentation of climatic data
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 5. Winter external design air temperatures and related data
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO15927-5 : 2004 Hygrothermal performance of buildings - Calculation
+    and presentation of climatic data - Part 5. Winter external design air temperatures
+    and related data'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso15927-5-2004-hygrothermal-performance-of-buildings-calculation-and-presentation-of-climatic-data-part-5-winter-external-design-air-temperatures-and-related-data
+docidentifier:
+- content: ISO 15927-5:2004
+  type: BSI
+  primary: true
+docnumber: '15927'
+date:
+- type: published
+  from: '2004-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 15927-5

@@ -1,0 +1,64 @@
+---
+id: ISOIEC1550422003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC15504-2 : 2003 Software Engineering process Assessment -stallation
+    of lifts'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Performing An Assessment.'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC15504-2 : 2003 Software Engineering process Assessment -stallation
+    of lifts - Part 2: Performing An Assessment.'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-iec15504-2-2003-software-engineering-process-assessment-stallation-of-lifts-part-2-performing-an-assessment
+docidentifier:
+- content: ISO/IEC 15504-2:2003
+  type: BSI
+  primary: true
+docnumber: '15504'
+date:
+- type: published
+  from: '2003-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: ISO/IEC 15504-2

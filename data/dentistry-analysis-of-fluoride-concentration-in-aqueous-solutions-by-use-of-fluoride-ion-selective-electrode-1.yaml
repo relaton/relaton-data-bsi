@@ -1,0 +1,62 @@
+---
+id: ISO194482018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry. Analysis of fluoride concentration in aqueous solutions by use
+    of fluoride ion-selective electrode
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry. Analysis of fluoride concentration in aqueous solutions by use
+    of fluoride ion-selective electrode
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/dentistry-analysis-of-fluoride-concentration-in-aqueous-solutions-by-use-of-fluoride-ion-selective-electrode-1
+docidentifier:
+- content: ISO 19448:2018
+  type: BSI
+  primary: true
+docnumber: '19448'
+date:
+- type: published
+  from: '2018-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.70
+    text: Cosmetics. Toiletries
+  - code: '97.170'
+    text: Body care equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: ISO 19448

@@ -1,0 +1,83 @@
+---
+id: BSEN6133132014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protective devices against diagnostic medical X-radiation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Protective clothing, eyewear and protective patient shields
+  type: title-main
+- language: en
+  script: Latn
+  content: Protective devices against diagnostic medical X-radiation - Protective
+    clothing, eyewear and protective patient shields
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/protective-devices-against-diagnostic-medical-x-radiation-protective-clothing-eyewear-and-protective-patient-shields
+docidentifier:
+- content: BS EN 61331-3:2014
+  type: BSI
+  primary: true
+docnumber: '61331'
+date:
+- type: published
+  from: '2014-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  - code: '13.280'
+    text: Radiation protection
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: BS EN 61331-3

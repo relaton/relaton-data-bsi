@@ -1,0 +1,83 @@
+---
+id: BSEN6180042003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements. Rating specifications for a.c. power drive systems
+    above 1000 V a.c. and not exceeding 35 kV
+  type: title-main
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems - General requirements.
+    Rating specifications for a.c. power drive systems above 1000 V a.c. and not exceeding
+    35 kV
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/adjustable-speed-electrical-power-drive-systems-general-requirements-rating-specifications-for-a-c-power-drive-systems-above-1000-v-a-c-and-not-exceeding-35-kv
+docidentifier:
+- content: BS EN 61800-4:2003
+  type: BSI
+  primary: true
+docnumber: '61800'
+date:
+- type: published
+  from: '2003-02-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.160.30
+    text: Motors
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - project_number:
+      origyr: '2003'
+      content: BS EN 61800-4

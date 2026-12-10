@@ -1,0 +1,63 @@
+---
+id: ISO1185522021
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building environment design. Embedded radiant heating and cooling systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the design heating and cooling capacity
+  type: title-main
+- language: en
+  script: Latn
+  content: Building environment design. Embedded radiant heating and cooling systems
+    - Determination of the design heating and cooling capacity
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-environment-design-embedded-radiant-heating-and-cooling-systems-determination-of-the-design-heating-and-cooling-capacity-2
+docidentifier:
+- content: ISO 11855-2:2021
+  type: BSI
+  primary: true
+docnumber: '11855'
+date:
+- type: published
+  from: '2021-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2021'
+      content: ISO 11855-2

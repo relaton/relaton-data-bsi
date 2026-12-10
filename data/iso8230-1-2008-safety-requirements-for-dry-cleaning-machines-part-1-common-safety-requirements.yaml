@@ -1,0 +1,63 @@
+---
+id: ISO823012008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8230-1 : 2008 Safety requirements for dry-cleaning. machines'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1. Common safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8230-1 : 2008 Safety requirements for dry-cleaning. machines - Part
+    1. Common safety requirements'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8230-1-2008-safety-requirements-for-dry-cleaning-machines-part-1-common-safety-requirements
+docidentifier:
+- content: ISO 8230-1:2008
+  type: BSI
+  primary: true
+docnumber: '8230'
+date:
+- type: published
+  from: '2008-09-22'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '97.060'
+    text: Laundry appliances
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO 8230-1

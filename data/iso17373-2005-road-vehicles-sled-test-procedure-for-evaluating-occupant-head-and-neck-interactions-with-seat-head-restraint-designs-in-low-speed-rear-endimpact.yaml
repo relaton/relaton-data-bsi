@@ -1,0 +1,65 @@
+---
+id: ISO173732005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO17373 : 2005 Road vehicles'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sled test procedure for evaluating occupant head and neck interactions
+    with seat/head restraint designs in low speed rear endimpact
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO17373 : 2005 Road vehicles - Sled test procedure for evaluating occupant
+    head and neck interactions with seat/head restraint designs in low speed rear
+    endimpact'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso17373-2005-road-vehicles-sled-test-procedure-for-evaluating-occupant-head-and-neck-interactions-with-seat-head-restraint-designs-in-low-speed-rear-endimpact
+docidentifier:
+- content: ISO 17373:2005
+  type: BSI
+  primary: true
+docnumber: '17373'
+date:
+- type: published
+  from: '2005-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 17373

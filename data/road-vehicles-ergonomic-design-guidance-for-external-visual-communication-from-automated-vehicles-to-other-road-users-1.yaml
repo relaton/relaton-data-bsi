@@ -1,0 +1,62 @@
+---
+id: ISOPAS237352025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. Ergonomic design guidance for external visual communication
+    from automated vehicles to other road users
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. Ergonomic design guidance for external visual communication
+    from automated vehicles to other road users
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-ergonomic-design-guidance-for-external-visual-communication-from-automated-vehicles-to-other-road-users-1
+docidentifier:
+- content: ISO/PAS 23735:2025
+  type: BSI
+  primary: true
+docnumber: '23735'
+date:
+- type: published
+  from: '2025-03-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO/PAS 23735

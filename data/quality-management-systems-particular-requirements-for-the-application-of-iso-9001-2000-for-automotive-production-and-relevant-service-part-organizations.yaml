@@ -1,0 +1,80 @@
+---
+id: PDISOTS169492002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quality management systems. Particular requirements for the application
+    of ISO 9001:2000 for automotive production and relevant service part organizations
+  type: title-main
+- language: en
+  script: Latn
+  content: Quality management systems. Particular requirements for the application
+    of ISO 9001:2000 for automotive production and relevant service part organizations
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/quality-management-systems-particular-requirements-for-the-application-of-iso-9001-2000-for-automotive-production-and-relevant-service-part-organizations
+docidentifier:
+- content: PD ISO/TS 16949:2002
+  type: BSI
+  primary: true
+docnumber: '16949'
+date:
+- type: published
+  from: '2002-03-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: PD ISO/TS 16949

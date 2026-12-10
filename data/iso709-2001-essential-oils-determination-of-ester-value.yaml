@@ -1,0 +1,62 @@
+---
+id: ISO7092001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO709 : 2001 Essential oils'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of ester value
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO709 : 2001 Essential oils - Determination of ester value'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso709-2001-essential-oils-determination-of-ester-value
+docidentifier:
+- content: ISO 709:2001
+  type: BSI
+  primary: true
+docnumber: '709'
+date:
+- type: published
+  from: '2001-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.60
+    text: Essential oils
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 709

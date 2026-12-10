@@ -1,0 +1,55 @@
+---
+id: SAEJ341A_1973021973
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Truck And Bus Tire Performance Requirements And Test Procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: Truck And Bus Tire Performance Requirements And Test Procedures
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/truck-and-bus-tire-performance-requirements-and-test-procedures
+docidentifier:
+- content: SAE J341A_197302:1973
+  type: BSI
+  primary: true
+docnumber: '341'
+date:
+- type: published
+  from: '1973-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1973'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1973'
+      content: SAE J341A_197302

@@ -1,0 +1,64 @@
+---
+id: ISO36332002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics piping systems for soil waste discharge (Low and high temperature)
+    inside buildings. Unplasticized poly(viylchloride) (PVC-U)
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastics piping systems for soil waste discharge (Low and high temperature)
+    inside buildings. Unplasticized poly(viylchloride) (PVC-U)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-piping-systems-for-soil-waste-discharge-low-and-high-temperature-inside-buildings-unplasticized-polyviylchloride-pvc-u
+docidentifier:
+- content: ISO 3633:2002
+  type: BSI
+  primary: true
+docnumber: '3633'
+date:
+- type: published
+  from: '2002-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  - code: 91.140.80
+    text: Drainage systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 3633

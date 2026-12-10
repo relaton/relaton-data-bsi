@@ -1,0 +1,61 @@
+---
+id: ASTMF843982008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Test Method for Assessing the Color Strength and Dispersibility
+    of Alkali Blue Pigment in Hot Melt Carbon Copy Paper Ink
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Test Method for Assessing the Color Strength and Dispersibility
+    of Alkali Blue Pigment in Hot Melt Carbon Copy Paper Ink
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/standard-test-method-for-assessing-the-color-strength-and-dispersibility-of-alkali-blue-pigment-in-hot-melt-carbon-copy-paper-ink
+docidentifier:
+- content: ASTM F843 - 98(2008)
+  type: BSI
+  primary: true
+docnumber: '843'
+date:
+- type: published
+  from: '2008-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ASTM
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ASTM
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  - code: '87.080'
+    text: Inks. Printing inks
+  structuredidentifier:
+  - project_number:
+      content: ASTM F843 - 98(2008)

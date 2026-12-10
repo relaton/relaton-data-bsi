@@ -1,0 +1,58 @@
+---
+id: ISOTS252372008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics. Pseudonymization
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics. Pseudonymization
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/health-informatics-pseudonymization-2
+docidentifier:
+- content: ISO/TS 25237:2008
+  type: BSI
+  primary: true
+docnumber: '25237'
+date:
+- type: published
+  from: '2008-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - project_number:
+      origyr: '2008'
+      content: ISO/TS 25237

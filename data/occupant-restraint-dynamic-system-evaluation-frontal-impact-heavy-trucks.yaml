@@ -1,0 +1,59 @@
+---
+id: SAEJ2418_2020112020
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Occupant Restraint Dynamic System Evaluation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Frontal Impact Heavy Trucks
+  type: title-main
+- language: en
+  script: Latn
+  content: Occupant Restraint Dynamic System Evaluation - Frontal Impact Heavy Trucks
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/occupant-restraint-dynamic-system-evaluation-frontal-impact-heavy-trucks
+docidentifier:
+- content: SAE J2418_202011:2020
+  type: BSI
+  primary: true
+docnumber: '2418'
+date:
+- type: published
+  from: '2020-11-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2020'
+      content: SAE J2418_202011

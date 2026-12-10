@@ -1,0 +1,55 @@
+---
+id: SAEAMS2461B2025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plating, Zinc-Nickel Alloy (12 To 16% Ni)
+  type: title-main
+- language: en
+  script: Latn
+  content: Plating, Zinc-Nickel Alloy (12 To 16% Ni)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plating-zinc-nickel-alloy-12-to-16-ni
+docidentifier:
+- content: SAE AMS 2461B:2025
+  type: BSI
+  primary: true
+docnumber: '2461'
+date:
+- type: published
+  from: '2025-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: SAE AMS 2461B

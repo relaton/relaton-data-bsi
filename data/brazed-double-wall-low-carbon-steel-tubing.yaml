@@ -1,0 +1,58 @@
+---
+id: SAEJ527_2017102017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Brazed Double Wall Low-Carbon Steel Tubing
+  type: title-main
+- language: en
+  script: Latn
+  content: Brazed Double Wall Low-Carbon Steel Tubing
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/brazed-double-wall-low-carbon-steel-tubing
+docidentifier:
+- content: SAE J527_201710:2017
+  type: BSI
+  primary: true
+docnumber: '527'
+date:
+- type: published
+  from: '1983-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.10
+    text: Iron and steel pipes
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: SAE J527_201710

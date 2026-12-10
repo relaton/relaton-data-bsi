@@ -1,0 +1,68 @@
+---
+id: ISO1627612025
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Corrosion protection of steel structures by protective paint systems. Assessment
+    of, and acceptance criteria for, the adhesion/cohesion (fracture strength) of
+    a coating
+  type: title-intro
+- language: en
+  script: Latn
+  content: "- Part 1: Pull-off testing"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Corrosion protection of steel structures by protective paint systems.
+    Assessment of, and acceptance criteria for, the adhesion/cohesion (fracture strength)
+    of a coating — - Part 1: Pull-off testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/corrosion-protection-of-steel-structures-by-protective-paint-systems-assessment-of-and-acceptance-criteria-for-the-adhesion-cohesion-fracture-strength-of-a-coating-part-1-pull-off-testing
+docidentifier:
+- content: ISO 16276-1:2025
+  type: BSI
+  primary: true
+docnumber: '16276'
+date:
+- type: published
+  from: '2025-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '87.020'
+    text: Paint coating processes
+  - code: 91.080.13
+    text: Steel structures
+  structuredidentifier:
+  - project_number:
+      origyr: '2025'
+      content: ISO 16276-1

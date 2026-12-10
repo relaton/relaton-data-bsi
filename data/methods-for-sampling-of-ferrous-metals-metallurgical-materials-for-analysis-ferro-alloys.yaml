@@ -1,0 +1,76 @@
+---
+id: BS183721952
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for sampling of ferrous metals & metallurgical materials for analysis.
+    Ferro alloys
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for sampling of ferrous metals & metallurgical materials for analysis.
+    Ferro alloys
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/methods-for-sampling-of-ferrous-metals-metallurgical-materials-for-analysis-ferro-alloys
+docidentifier:
+- content: BS 1837-2:1952
+  type: BSI
+  primary: true
+docnumber: '1837'
+date:
+- type: published
+  from: '1952-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1952'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.100'
+    text: Ferroalloys
+  structuredidentifier:
+  - project_number:
+      origyr: '1952'
+      content: BS 1837-2

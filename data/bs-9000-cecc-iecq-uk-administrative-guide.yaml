@@ -1,0 +1,74 @@
+---
+id: PD90041989
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS 9000, CECC & IECQ UK administrative guide
+  type: title-main
+- language: en
+  script: Latn
+  content: BS 9000, CECC & IECQ UK administrative guide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-9000-cecc-iecq-uk-administrative-guide
+docidentifier:
+- content: PD 9004:1989
+  type: BSI
+  primary: true
+docnumber: '9004'
+date:
+- type: published
+  from: '1989-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: '01.120'
+    text: Standardization. General rules
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: PD 9004

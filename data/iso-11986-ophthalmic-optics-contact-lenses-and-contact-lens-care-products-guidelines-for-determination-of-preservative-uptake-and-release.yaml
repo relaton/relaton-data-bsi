@@ -1,0 +1,67 @@
+---
+id: ISO119861999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 11986 Ophthalmic optics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Contact lenses and contact lens care products
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for determination of preservative uptake and release
+  type: title-part
+- language: en
+  script: Latn
+  content: ISO 11986 Ophthalmic optics - Contact lenses and contact lens care products
+    - Guidelines for determination of preservative uptake and release
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-11986-ophthalmic-optics-contact-lenses-and-contact-lens-care-products-guidelines-for-determination-of-preservative-uptake-and-release
+docidentifier:
+- content: ISO 11986:1999
+  type: BSI
+  primary: true
+docnumber: '11986'
+date:
+- type: published
+  from: '1999-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.70
+    text: Ophthalmic equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 11986

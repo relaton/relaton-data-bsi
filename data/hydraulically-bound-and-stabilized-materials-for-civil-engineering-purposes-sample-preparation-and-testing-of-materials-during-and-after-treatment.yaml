@@ -1,0 +1,81 @@
+---
+id: BS192422018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulically bound and stabilized materials for civil engineering purposes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sample preparation and testing of materials during and after treatment
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulically bound and stabilized materials for civil engineering purposes
+    - Sample preparation and testing of materials during and after treatment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulically-bound-and-stabilized-materials-for-civil-engineering-purposes-sample-preparation-and-testing-of-materials-during-and-after-treatment
+docidentifier:
+- content: BS 1924-2:2018
+  type: BSI
+  primary: true
+docnumber: '1924'
+date:
+- type: published
+  from: '2018-03-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.01
+    text: Construction materials in general
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - project_number:
+      origyr: '2018'
+      content: BS 1924-2

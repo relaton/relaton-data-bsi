@@ -1,0 +1,65 @@
+---
+id: ISO115611999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Draft British Standard <Standard number> Ageing of thermal insulation materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the long-term change in thermal resistance of closed-cell
+    plastics (accelerated laboratory test methods)
+  type: title-main
+- language: en
+  script: Latn
+  content: Draft British Standard <Standard number> Ageing of thermal insulation materials
+    - Determination of the long-term change in thermal resistance of closed-cell plastics
+    (accelerated laboratory test methods)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/draft-british-standard-standard-number-ageing-of-thermal-insulation-materials-determination-of-the-long-term-change-in-thermal-resistance-of-closed-cell-plastics-accelerated-laboratory-test-methods
+docidentifier:
+- content: ISO 11561:1999
+  type: BSI
+  primary: true
+docnumber: '11561'
+date:
+- type: published
+  from: '1999-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.100.60
+    text: Thermal and sound insulating materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 11561

@@ -1,0 +1,63 @@
+---
+id: ISO89962004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO8996 : 2004 Ergonomics of the thermal environment'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of metabolic rate
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO8996 : 2004 Ergonomics of the thermal environment - Determination of
+    metabolic rate'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso8996-2004-ergonomics-of-the-thermal-environment-determination-of-metabolic-rate
+docidentifier:
+- content: ISO 8996:2004
+  type: BSI
+  primary: true
+docnumber: '8996'
+date:
+- type: published
+  from: '2004-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 8996

@@ -1,0 +1,80 @@
+---
+id: BSIECIEEE62271370822012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standard practice for the measurement of sound pressure levels on alternating
+    current circuit-breakers
+  type: title-main
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear - Standard practice for the measurement
+    of sound pressure levels on alternating current circuit-breakers
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/high-voltage-switchgear-and-controlgear-standard-practice-for-the-measurement-of-sound-pressure-levels-on-alternating-current-circuit-breakers
+docidentifier:
+- content: BS IEC/IEEE 62271-37-082:2012
+  type: BSI
+  primary: true
+docnumber: '62271'
+date:
+- type: published
+  from: '2012-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: BS IEC/IEEE 62271-37-082

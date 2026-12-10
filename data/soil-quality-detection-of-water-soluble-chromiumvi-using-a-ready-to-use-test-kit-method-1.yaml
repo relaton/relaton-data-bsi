@@ -1,0 +1,60 @@
+---
+id: ISOTR181052014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Detection of water soluble chromium(VI) using a ready-to-use
+    test-kit method
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Detection of water soluble chromium(VI) using a ready-to-use
+    test-kit method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-detection-of-water-soluble-chromiumvi-using-a-ready-to-use-test-kit-method-1
+docidentifier:
+- content: ISO/TR 18105:2014
+  type: BSI
+  primary: true
+docnumber: '18105'
+date:
+- type: published
+  from: '2014-05-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2014'
+      content: ISO/TR 18105

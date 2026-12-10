@@ -1,0 +1,67 @@
+---
+id: ISO961432002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9614-3 : 2002 Acoustics'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of sound power levels of noise sources using sound intensity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Precision method for measurement by scanning'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO9614-3 : 2002 Acoustics - Determination of sound power levels of noise
+    sources using sound intensity - Part 3: Precision method for measurement by scanning'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9614-3-2002-acoustics-determination-of-sound-power-levels-of-noise-sources-using-sound-intensity-part-3-precision-method-for-measurement-by-scanning
+docidentifier:
+- content: ISO 9614-3:2002
+  type: BSI
+  primary: true
+docnumber: '9614'
+date:
+- type: published
+  from: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2002'
+      content: ISO 9614-3

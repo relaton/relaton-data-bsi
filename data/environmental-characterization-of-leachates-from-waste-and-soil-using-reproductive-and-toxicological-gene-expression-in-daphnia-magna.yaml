@@ -1,0 +1,80 @@
+---
+id: PDCENTS178832022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental characterization of leachates from waste and soil using reproductive
+    and toxicological gene expression in Daphnia magna
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental characterization of leachates from waste and soil using reproductive
+    and toxicological gene expression in Daphnia magna
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/environmental-characterization-of-leachates-from-waste-and-soil-using-reproductive-and-toxicological-gene-expression-in-daphnia-magna
+docidentifier:
+- content: PD CEN/TS 17883:2022
+  type: BSI
+  primary: true
+docnumber: '17883'
+date:
+- type: published
+  from: '2023-01-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  ics:
+  - code: 13.030.01
+    text: Wastes in general
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  - code: 13.080.99
+    text: Other standards related to soil quality
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: PD CEN/TS 17883

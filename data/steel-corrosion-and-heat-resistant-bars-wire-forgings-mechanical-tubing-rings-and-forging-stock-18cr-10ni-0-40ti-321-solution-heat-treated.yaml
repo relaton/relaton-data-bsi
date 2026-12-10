@@ -1,0 +1,68 @@
+---
+id: SAEAMS5645T2022
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel, Corrosion and Heat Resistant, Bars, Wire, Forgings, Mechanical Tubing,
+    Rings and Forging Stock 18Cr
+  type: title-intro
+- language: en
+  script: Latn
+  content: 10Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 0.40Ti (321) Solution Heat Treated
+  type: title-part
+- language: en
+  script: Latn
+  content: Steel, Corrosion and Heat Resistant, Bars, Wire, Forgings, Mechanical Tubing,
+    Rings and Forging Stock 18Cr - 10Ni - 0.40Ti (321) Solution Heat Treated
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/steel-corrosion-and-heat-resistant-bars-wire-forgings-mechanical-tubing-rings-and-forging-stock-18cr-10ni-0-40ti-321-solution-heat-treated
+docidentifier:
+- content: SAE AMS 5645T:2022
+  type: BSI
+  primary: true
+docnumber: '5645'
+date:
+- type: published
+  from: '2022-01-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.025.10
+    text: Steels
+  structuredidentifier:
+  - project_number:
+      origyr: '2022'
+      content: SAE AMS 5645T

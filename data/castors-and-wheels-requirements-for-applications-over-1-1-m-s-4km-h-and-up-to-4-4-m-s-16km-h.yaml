@@ -1,0 +1,60 @@
+---
+id: ISO228842004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Castors and wheels. Requirements for applications over 1,1 m/s (4km/h)
+    and up to 4,4 m/s (16km/h)
+  type: title-main
+- language: en
+  script: Latn
+  content: Castors and wheels. Requirements for applications over 1,1 m/s (4km/h)
+    and up to 4,4 m/s (16km/h)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/castors-and-wheels-requirements-for-applications-over-1-1-m-s-4km-h-and-up-to-4-4-m-s-16km-h
+docidentifier:
+- content: ISO 22884:2004
+  type: BSI
+  primary: true
+docnumber: '22884'
+date:
+- type: published
+  from: '2004-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+  - project_number:
+      origyr: '2004'
+      content: ISO 22884

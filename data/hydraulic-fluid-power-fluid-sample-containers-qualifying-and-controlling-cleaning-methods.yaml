@@ -1,0 +1,60 @@
+---
+id: ISO37221976
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic fluid power. Fluid sample containers. Qualifying and controlling
+    cleaning methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic fluid power. Fluid sample containers. Qualifying and controlling
+    cleaning methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-fluid-power-fluid-sample-containers-qualifying-and-controlling-cleaning-methods
+docidentifier:
+- content: ISO 3722:1976
+  type: BSI
+  primary: true
+docnumber: '3722'
+date:
+- type: published
+  from: '1976-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.99
+    text: Other fluid power system components
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: ISO 3722

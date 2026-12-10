@@ -1,0 +1,84 @@
+---
+id: 2630396513DC
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BS ISO 24146-2 Ships and marine technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Shipboard waste on inland navigation vessels
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Arrangement and management of waste reception stations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'BS ISO 24146-2 Ships and marine technology — Shipboard waste on inland
+    navigation vessels - Part 2: Arrangement and management of waste reception stations'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/bs-iso-24146-2-ships-and-marine-technology-shipboard-waste-on-inland-navigation-vessels-part-2-arrangement-and-management-of-waste-reception-stations
+docidentifier:
+- content: 26/30396513 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-07-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.020.99
+    text: Other standards related to environmental protection
+  - code: 47.020.99
+    text: Other standards related to shipbuilding and marine structures
+  structuredidentifier:
+  - project_number:
+      content: 26/30396513 DC

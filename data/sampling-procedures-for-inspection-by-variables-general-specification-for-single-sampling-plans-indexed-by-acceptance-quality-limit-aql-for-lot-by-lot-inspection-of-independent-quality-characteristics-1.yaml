@@ -1,0 +1,65 @@
+---
+id: ISO395122013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sampling procedures for inspection by variables
+  type: title-intro
+- language: en
+  script: Latn
+  content: General specification for single sampling plans indexed by acceptance quality
+    limit (AQL) for lot-by-lot inspection of independent quality characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampling procedures for inspection by variables - General specification
+    for single sampling plans indexed by acceptance quality limit (AQL) for lot-by-lot
+    inspection of independent quality characteristics
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sampling-procedures-for-inspection-by-variables-general-specification-for-single-sampling-plans-indexed-by-acceptance-quality-limit-aql-for-lot-by-lot-inspection-of-independent-quality-characteristics-1
+docidentifier:
+- content: ISO 3951-2:2013
+  type: BSI
+  primary: true
+docnumber: '3951'
+date:
+- type: published
+  from: '2013-08-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - project_number:
+      origyr: '2013'
+      content: ISO 3951-2

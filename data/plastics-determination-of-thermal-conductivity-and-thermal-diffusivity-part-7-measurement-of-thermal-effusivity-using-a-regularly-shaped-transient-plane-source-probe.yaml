@@ -1,0 +1,65 @@
+---
+id: ISO2200772023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics. Determination of thermal conductivity and thermal diffusivity.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7: Measurement of thermal effusivity using a regularly-shaped transient
+    plane source probe'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Plastics. Determination of thermal conductivity and thermal diffusivity.
+    - Part 7: Measurement of thermal effusivity using a regularly-shaped transient
+    plane source probe'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-determination-of-thermal-conductivity-and-thermal-diffusivity-part-7-measurement-of-thermal-effusivity-using-a-regularly-shaped-transient-plane-source-probe
+docidentifier:
+- content: ISO 22007-7:2023
+  type: BSI
+  primary: true
+docnumber: '22007'
+date:
+- type: published
+  from: '2023-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: ISO 22007-7

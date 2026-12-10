@@ -1,0 +1,60 @@
+---
+id: SAEARP62902023
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines For The Development Of Architectures For Integrated Vehicle
+    Health Management Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines For The Development Of Architectures For Integrated Vehicle
+    Health Management Systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/guidelines-for-the-development-of-architectures-for-integrated-vehicle-health-management-systems
+docidentifier:
+- content: SAE ARP 6290:2023
+  type: BSI
+  primary: true
+docnumber: '6290'
+date:
+- type: published
+  from: '2023-05-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.30
+    text: Indicating and control devices
+  structuredidentifier:
+  - project_number:
+      origyr: '2023'
+      content: SAE ARP 6290

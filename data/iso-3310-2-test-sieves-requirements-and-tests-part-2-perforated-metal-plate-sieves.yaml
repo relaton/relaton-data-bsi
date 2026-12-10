@@ -1,0 +1,67 @@
+---
+id: ISO331021999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ISO 3310-2 Test sieves
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements and tests
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Perforated metal plate sieves'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO 3310-2 Test sieves - Requirements and tests - Part 2: Perforated metal
+    plate sieves'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso-3310-2-test-sieves-requirements-and-tests-part-2-perforated-metal-plate-sieves
+docidentifier:
+- content: ISO 3310-2:1999
+  type: BSI
+  primary: true
+docnumber: '3310'
+date:
+- type: published
+  from: '1999-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '19.120'
+    text: Particle size analysis. Sieving
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 3310-2

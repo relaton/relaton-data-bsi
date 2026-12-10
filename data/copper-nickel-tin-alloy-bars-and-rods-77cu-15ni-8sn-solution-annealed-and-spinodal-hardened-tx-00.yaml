@@ -1,0 +1,71 @@
+---
+id: SAEAMS4596B2010R18
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper Nickel Tin Alloy, Bars and Rods, 77Cu
+  type: title-intro
+- language: en
+  script: Latn
+  content: 15Ni
+  type: title-main
+- language: en
+  script: Latn
+  content: 8Sn, Solution Annealed and Spinodal Hardened (TX 00)
+  type: title-part
+- language: en
+  script: Latn
+  content: Copper Nickel Tin Alloy, Bars and Rods, 77Cu - 15Ni - 8Sn, Solution Annealed
+    and Spinodal Hardened (TX 00)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/copper-nickel-tin-alloy-bars-and-rods-77cu-15ni-8sn-solution-annealed-and-spinodal-hardened-tx-00
+docidentifier:
+- content: SAE AMS 4596B:2010 (R18)
+  type: BSI
+  primary: true
+docnumber: '4596'
+date:
+- type: published
+  from: '2010-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.30
+    text: Copper and copper alloys
+  - code: 77.120.40
+    text: Nickel, chromium and their alloys
+  - code: 77.120.60
+    text: Lead, zinc, tin and their alloys
+  structuredidentifier:
+  - project_number:
+      origyr: 2010 (R18)
+      content: SAE AMS 4596B

@@ -1,0 +1,63 @@
+---
+id: ISO1486912001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality. Determination of total trace element content
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digestion with hydrofluoric and perchloric acids
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality. Determination of total trace element content - Digestion
+    with hydrofluoric and perchloric acids
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/soil-quality-determination-of-total-trace-element-content-digestion-with-hydrofluoric-and-perchloric-acids
+docidentifier:
+- content: ISO 14869-1:2001
+  type: BSI
+  primary: true
+docnumber: '14869'
+date:
+- type: published
+  from: '2001-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.10
+    text: Chemical characteristics of soils
+  structuredidentifier:
+  - project_number:
+      origyr: '2001'
+      content: ISO 14869-1

@@ -1,0 +1,69 @@
+---
+id: ISO85722005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO857-2 : 2005 Welding and allied processes'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2 : Soldering and brazing processes and related terms'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO857-2 : 2005 Welding and allied processes - Vocabulary - Part 2 : Soldering
+    and brazing processes and related terms'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso857-2-2005-welding-and-allied-processes-vocabulary-part-2-soldering-and-brazing-processes-and-related-terms
+docidentifier:
+- content: ISO 857-2:2005
+  type: BSI
+  primary: true
+docnumber: '857'
+date:
+- type: published
+  from: '2005-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.25
+    text: Manufacturing engineering (Vocabularies)
+  - code: 25.160.50
+    text: Brazing and soldering
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 857-2

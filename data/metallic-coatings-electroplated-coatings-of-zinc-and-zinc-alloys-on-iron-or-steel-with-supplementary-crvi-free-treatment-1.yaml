@@ -1,0 +1,60 @@
+---
+id: ISO195982016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic coatings. Electroplated coatings of zinc and zinc alloys on iron
+    or steel with supplementary Cr(VI)-free treatment
+  type: title-main
+- language: en
+  script: Latn
+  content: Metallic coatings. Electroplated coatings of zinc and zinc alloys on iron
+    or steel with supplementary Cr(VI)-free treatment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/metallic-coatings-electroplated-coatings-of-zinc-and-zinc-alloys-on-iron-or-steel-with-supplementary-crvi-free-treatment-1
+docidentifier:
+- content: ISO 19598:2016
+  type: BSI
+  primary: true
+docnumber: '19598'
+date:
+- type: published
+  from: '2016-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.220.40
+    text: Metallic coatings
+  structuredidentifier:
+  - project_number:
+      origyr: '2016'
+      content: ISO 19598

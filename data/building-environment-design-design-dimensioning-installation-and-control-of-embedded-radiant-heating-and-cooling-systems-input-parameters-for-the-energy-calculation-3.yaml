@@ -1,0 +1,65 @@
+---
+id: ISO1185572019Amd12024
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building environment design. Design, dimensioning, installation and control
+    of embedded radiant heating and cooling systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Input parameters for the energy calculation
+  type: title-main
+- language: en
+  script: Latn
+  content: Building environment design. Design, dimensioning, installation and control
+    of embedded radiant heating and cooling systems - Input parameters for the energy
+    calculation
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/building-environment-design-design-dimensioning-installation-and-control-of-embedded-radiant-heating-and-cooling-systems-input-parameters-for-the-energy-calculation-3
+docidentifier:
+- content: ISO 11855-7:2019/Amd 1:2024
+  type: BSI
+  primary: true
+docnumber: '11855'
+date:
+- type: published
+  from: '2024-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: 2019/Amd.1
+      content: ISO 11855-7

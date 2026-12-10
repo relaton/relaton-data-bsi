@@ -1,0 +1,66 @@
+---
+id: ISO1468812017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Identification and classification
+    of soil
+  type: title-intro
+- language: en
+  script: Latn
+  content: Identification and description
+  type: title-main
+- language: en
+  script: Latn
+  content: Geotechnical investigation and testing. Identification and classification
+    of soil - Identification and description
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/geotechnical-investigation-and-testing-identification-and-classification-of-soil-identification-and-description-2
+docidentifier:
+- content: ISO 14688-1:2017
+  type: BSI
+  primary: true
+docnumber: '14688'
+date:
+- type: published
+  from: '2017-12-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.080.05
+    text: Examination of soils in general
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - project_number:
+      origyr: '2017'
+      content: ISO 14688-1

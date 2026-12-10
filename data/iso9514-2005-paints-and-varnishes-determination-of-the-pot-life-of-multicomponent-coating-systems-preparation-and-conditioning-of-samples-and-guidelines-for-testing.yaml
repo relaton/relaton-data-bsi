@@ -1,0 +1,68 @@
+---
+id: ISO95142005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO9514 : 2005 Paints and varnishes'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the pot-life of multicomponent coating systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Preparation and conditioning of samples and guidelines for testing
+  type: title-part
+- language: en
+  script: Latn
+  content: 'ISO9514 : 2005 Paints and varnishes - Determination of the pot-life of
+    multicomponent coating systems - Preparation and conditioning of samples and guidelines
+    for testing'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/iso9514-2005-paints-and-varnishes-determination-of-the-pot-life-of-multicomponent-coating-systems-preparation-and-conditioning-of-samples-and-guidelines-for-testing
+docidentifier:
+- content: ISO 9514:2005
+  type: BSI
+  primary: true
+docnumber: '9514'
+date:
+- type: published
+  from: '2005-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  structuredidentifier:
+  - project_number:
+      origyr: '2005'
+      content: ISO 9514

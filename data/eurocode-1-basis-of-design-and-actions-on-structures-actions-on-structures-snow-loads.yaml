@@ -1,0 +1,81 @@
+---
+id: DDENV1991231996
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eurocode 1. Basis of design and actions on structures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Actions on structures. Snow loads
+  type: title-main
+- language: en
+  script: Latn
+  content: Eurocode 1. Basis of design and actions on structures - Actions on structures.
+    Snow loads
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/eurocode-1-basis-of-design-and-actions-on-structures-actions-on-structures-snow-loads
+docidentifier:
+- content: DD ENV 1991-2-3:1996
+  type: BSI
+  primary: true
+docnumber: '1991'
+date:
+- type: published
+  from: '1996-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 91.080.01
+    text: Structures of buildings in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: DD ENV 1991-2-3

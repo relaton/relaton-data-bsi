@@ -1,0 +1,62 @@
+---
+id: SAEJ1290_2012072012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automotive Hydraulic Brake System
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metric Tube Connections
+  type: title-main
+- language: en
+  script: Latn
+  content: Automotive Hydraulic Brake System - Metric Tube Connections
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/automotive-hydraulic-brake-system-metric-tube-connections
+docidentifier:
+- content: SAE J1290_201207:2012
+  type: BSI
+  primary: true
+docnumber: '1290'
+date:
+- type: published
+  from: '2012-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      name:
+      - content: SAE
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.40
+    text: Braking systems
+  structuredidentifier:
+  - project_number:
+      origyr: '2012'
+      content: SAE J1290_201207
