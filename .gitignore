@@ -1,10 +1,9 @@
-/.bundle/
-/data/
-/index-v1.yaml
-/index-v2.yaml
-/index-v1.zip
-/index-v2.zip
-*.gem
 Gemfile.lock
-coverage/
+.vscode/
+.claude/
+.bundle/
+.omo/
+tmp/
+spec/examples.txt
+*.gem
 .DS_Store
