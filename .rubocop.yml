@@ -1,0 +1,6 @@
+AllCops:
+  TargetRubyVersion: 3.2
+  NewCops: disable
+  SuggestExtensions: false
+Layout/LineLength:
+  Max: 100

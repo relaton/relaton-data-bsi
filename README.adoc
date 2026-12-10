@@ -1,0 +1,46 @@
+= relaton-data-bsi
+
+Relaton records for the British Standards Institution catalogue, built from
+the BSI Shopify storefront's Algolia search index — the same index the
+`relaton` gem's BSI flavor queries through `Relaton::Bsi::HitCollection`.
+
+== Layout
+
+- `lib/bsi_fetcher.rb` — the fetcher. `Catalog` walks the Algolia
+  `shopify_products` index with a `numericFilters: ["id > cursor"]` cursor
+  (~188 pages of 1000 for ~188k records; the search-only key cannot
+  `browse` and paginates at most one page per query). `Build` maps each hit
+  onto `Relaton::Bsi::ItemData` with the flavor's own model classes,
+  mirroring `Relaton::Bsi::Scraper` for every field the catalogue carries;
+  the Scraper's GraphQL-only enrichment (abstract, committee contributor,
+  ISBN docid) has no catalogue counterpart and is absent. The printed
+  identifier is the catalogue's `primaryDesignator` (first variant), with
+  the flavor's `HitCollection` suffix cleanup (`LOOSELEAF`,
+  `(A5 LAMINATED)`, `- TC`) applied before the pubid parse. A record whose
+  designator defeats the pubid grammar stays when its product row is a
+  standard — the grammar's gaps are reported, not a reason to drop real
+  standards — and marketing kits are dropped outright. `Indexer` builds
+  index-v1 (string docid) and index-v2 (structured `Pubid::Bsi`) in one
+  pass over `data/*.yaml`, then zips each.
+- `crawler.rb` — the entry point the shared crawler workflow runs; it
+  commits `index*.yaml` / `index*.zip`. Flags: `--force` (re-map
+  everything), `--limit N` (map at most N records), `--reindex` (skip the
+  walk).
+- `check_data.rb` — round-trip validator over `data/` (run by
+  check-index.yml before publish).
+
+== Usage
+
+    bundle install
+    bundle exec ruby crawler.rb            # full walk + index
+    bundle exec ruby crawler.rb --limit 2000
+    bundle exec ruby crawler.rb --reindex
+    bundle exec rake                       # specs
+
+== Provenance
+
+Records are keyed by the catalogue's URL handle
+(`https://shop.bsigroup.com/products/<handle>`, served today by
+https://knowledge.bsigroup.com) and stamped `fetched:` with the crawl date.
+The daily crawl re-maps only records whose catalogue `updated_at` moved past
+their stored `fetched:` date.
