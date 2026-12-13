@@ -1,0 +1,60 @@
+---
+id: ISO102681993
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Earth-moving machinery. Retarders for dumpers and tractor-scrapers. Performance
+    tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth-moving machinery. Retarders for dumpers and tractor-scrapers. Performance
+    tests
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/earth-moving-machinery-retarders-for-dumpers-and-tractor-scrapers-performance-tests
+docidentifier:
+- content: ISO 10268:1993
+  type: BSI
+  primary: true
+docnumber: '10268'
+date:
+- type: published
+  from: '1993-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: ISO 10268

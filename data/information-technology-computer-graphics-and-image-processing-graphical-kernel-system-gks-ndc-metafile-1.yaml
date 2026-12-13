@@ -1,0 +1,64 @@
+---
+id: ISOIEC794221997
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Computer graphics and image processing. Graphical
+    Kernel System (GKS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: NDC metafile
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Computer graphics and image processing. Graphical
+    Kernel System (GKS) - NDC metafile
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-computer-graphics-and-image-processing-graphical-kernel-system-gks-ndc-metafile-1
+docidentifier:
+- content: ISO/IEC 7942-2:1997
+  type: BSI
+  primary: true
+docnumber: '7942'
+date:
+- type: published
+  from: '1997-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.140'
+    text: Computer graphics
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: ISO/IEC 7942-2

@@ -1,0 +1,67 @@
+---
+id: ISO10361984
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textile machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dyeing and finishing machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Definition of left and right sides
+  type: title-part
+- language: en
+  script: Latn
+  content: Textile machinery — Dyeing and finishing machines — Definition of left
+    and right sides
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textile-machinery-dyeing-and-finishing-machines-definition-of-left-and-right-sides
+docidentifier:
+- content: ISO 1036:1984
+  type: BSI
+  primary: true
+docnumber: '1036'
+date:
+- type: published
+  from: '1984-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.50
+    text: Dyeing and finishing equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1984'
+      content: ISO 1036

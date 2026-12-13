@@ -1,0 +1,67 @@
+---
+id: ISO105Z051996
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests for colour fastness
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part Z05: Determination of the dusting behaviour of dyes'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Textiles — Tests for colour fastness - Part Z05: Determination of the
+    dusting behaviour of dyes'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-tests-for-colour-fastness-part-z05-determination-of-the-dusting-behaviour-of-dyes
+docidentifier:
+- content: ISO 105-Z05:1996
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '1996-08-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: ISO 105-Z05

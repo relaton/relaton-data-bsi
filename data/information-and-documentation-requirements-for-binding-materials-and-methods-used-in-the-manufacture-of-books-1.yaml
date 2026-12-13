@@ -1,0 +1,64 @@
+---
+id: ISO118001998
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for binding materials and methods used in the manufacture
+    of books
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation - Requirements for binding materials and
+    methods used in the manufacture of books
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-documentation-requirements-for-binding-materials-and-methods-used-in-the-manufacture-of-books-1
+docidentifier:
+- content: ISO 11800:1998
+  type: BSI
+  primary: true
+docnumber: '11800'
+date:
+- type: published
+  from: '1998-04-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.140.40
+    text: Publishing
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 11800

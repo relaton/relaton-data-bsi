@@ -1,0 +1,63 @@
+---
+id: ISO105J021997
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles. Tests for colour fastness
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumental assessment of relative whiteness
+  type: title-main
+- language: en
+  script: Latn
+  content: Textiles. Tests for colour fastness - Instrumental assessment of relative
+    whiteness
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-tests-for-colour-fastness-instrumental-assessment-of-relative-whiteness-1
+docidentifier:
+- content: ISO 105-J02:1997
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '1997-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: ISO 105-J02

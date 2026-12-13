@@ -1,0 +1,58 @@
+---
+id: ISO87411997
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Grooved pins. Half-length reverse-taper grooved
+  type: title-main
+- language: en
+  script: Latn
+  content: Grooved pins. Half-length reverse-taper grooved
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/grooved-pins-half-length-reverse-taper-grooved-2
+docidentifier:
+- content: ISO 8741:1997
+  type: BSI
+  primary: true
+docnumber: '8741'
+date:
+- type: published
+  from: '1997-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.50
+    text: Pins, nails
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: ISO 8741

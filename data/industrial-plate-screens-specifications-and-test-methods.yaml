@@ -1,0 +1,62 @@
+---
+id: ISO106301994
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial plate screens
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications and test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial plate screens - Specifications and test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-plate-screens-specifications-and-test-methods
+docidentifier:
+- content: ISO 10630:1994
+  type: BSI
+  primary: true
+docnumber: '10630'
+date:
+- type: published
+  from: '1994-07-28'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '73.120'
+    text: Equipment for processing of minerals
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: ISO 10630

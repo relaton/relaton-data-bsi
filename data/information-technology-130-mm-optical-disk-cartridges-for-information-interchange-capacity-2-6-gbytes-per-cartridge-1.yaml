@@ -1,0 +1,67 @@
+---
+id: ISOIEC145171996
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: 130 mm optical disk cartridges for information interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Capacity: 2,6 Gbytes per cartridge'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology — 130 mm optical disk cartridges for information
+    interchange - Capacity: 2,6 Gbytes per cartridge'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-130-mm-optical-disk-cartridges-for-information-interchange-capacity-2-6-gbytes-per-cartridge-1
+docidentifier:
+- content: ISO/IEC 14517:1996
+  type: BSI
+  primary: true
+docnumber: '14517'
+date:
+- type: published
+  from: '1996-12-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.220.30
+    text: Optical storage devices
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: ISO/IEC 14517

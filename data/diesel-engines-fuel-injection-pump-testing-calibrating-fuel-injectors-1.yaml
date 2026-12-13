@@ -1,0 +1,58 @@
+---
+id: ISO146811998
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Diesel engines. Fuel injection pump testing. Calibrating fuel injectors
+  type: title-main
+- language: en
+  script: Latn
+  content: Diesel engines. Fuel injection pump testing. Calibrating fuel injectors
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/diesel-engines-fuel-injection-pump-testing-calibrating-fuel-injectors-1
+docidentifier:
+- content: ISO 14681:1998
+  type: BSI
+  primary: true
+docnumber: '14681'
+date:
+- type: published
+  from: '1998-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 14681

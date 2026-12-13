@@ -1,0 +1,60 @@
+---
+id: ISO65981985
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fertilizers. Determination of phosphorus content. Quinoline phosphomolybdate
+    gravimetric method
+  type: title-main
+- language: en
+  script: Latn
+  content: Fertilizers. Determination of phosphorus content. Quinoline phosphomolybdate
+    gravimetric method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fertilizers-determination-of-phosphorus-content-quinoline-phosphomolybdate-gravimetric-method
+docidentifier:
+- content: ISO 6598:1985
+  type: BSI
+  primary: true
+docnumber: '6598'
+date:
+- type: published
+  from: '1985-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.080'
+    text: Fertilizers
+  structuredidentifier:
+  - project_number:
+      origyr: '1985'
+      content: ISO 6598

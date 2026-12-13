@@ -1,0 +1,68 @@
+---
+id: ISO30421992
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cinematography
+  type: title-intro
+- language: en
+  script: Latn
+  content: Labelling of containers for raw-stock motion-picture films and magnetic
+    films
+  type: title-main
+- language: en
+  script: Latn
+  content: Minimum information specifications
+  type: title-part
+- language: en
+  script: Latn
+  content: Cinematography — Labelling of containers for raw-stock motion-picture films
+    and magnetic films - Minimum information specifications
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cinematography-labelling-of-containers-for-raw-stock-motion-picture-films-and-magnetic-films-minimum-information-specifications
+docidentifier:
+- content: ISO 3042:1992
+  type: BSI
+  primary: true
+docnumber: '3042'
+date:
+- type: published
+  from: '1992-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.060.20
+    text: Motion picture films. Cartridges
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: ISO 3042

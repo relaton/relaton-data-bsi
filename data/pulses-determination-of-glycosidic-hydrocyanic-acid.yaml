@@ -1,0 +1,62 @@
+---
+id: ISO21641975
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Pulses
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of glycosidic hydrocyanic acid
+  type: title-main
+- language: en
+  script: Latn
+  content: Pulses — Determination of glycosidic hydrocyanic acid
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/pulses-determination-of-glycosidic-hydrocyanic-acid
+docidentifier:
+- content: ISO 2164:1975
+  type: BSI
+  primary: true
+docnumber: '2164'
+date:
+- type: published
+  from: '1975-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1975'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '67.060'
+    text: Cereals, pulses and derived products
+  structuredidentifier:
+  - project_number:
+      origyr: '1975'
+      content: ISO 2164

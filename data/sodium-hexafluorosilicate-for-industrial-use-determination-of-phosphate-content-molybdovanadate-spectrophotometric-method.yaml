@@ -1,0 +1,60 @@
+---
+id: ISO54401978
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sodium hexafluorosilicate for industrial use. Determination of phosphate
+    content. Molybdovanadate spectrophotometric method
+  type: title-main
+- language: en
+  script: Latn
+  content: Sodium hexafluorosilicate for industrial use. Determination of phosphate
+    content. Molybdovanadate spectrophotometric method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sodium-hexafluorosilicate-for-industrial-use-determination-of-phosphate-content-molybdovanadate-spectrophotometric-method
+docidentifier:
+- content: ISO 5440:1978
+  type: BSI
+  primary: true
+docnumber: '5440'
+date:
+- type: published
+  from: '1978-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1978'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.060.50
+    text: Salts
+  structuredidentifier:
+  - project_number:
+      origyr: '1978'
+      content: ISO 5440

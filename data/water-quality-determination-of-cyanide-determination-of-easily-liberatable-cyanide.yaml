@@ -1,0 +1,63 @@
+---
+id: ISO670321984
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Determination of cyanide
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of easily liberatable cyanide
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Determination of cyanide - Determination of easily liberatable
+    cyanide
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-cyanide-determination-of-easily-liberatable-cyanide
+docidentifier:
+- content: ISO 6703-2:1984
+  type: BSI
+  primary: true
+docnumber: '6703'
+date:
+- type: published
+  from: '1984-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1984'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '1984'
+      content: ISO 6703-2

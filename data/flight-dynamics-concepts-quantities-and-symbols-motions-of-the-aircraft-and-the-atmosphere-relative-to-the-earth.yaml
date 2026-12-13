@@ -1,0 +1,69 @@
+---
+id: ISO115121985
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flight dynamics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Concepts, quantities and symbols
+  type: title-main
+- language: en
+  script: Latn
+  content: Motions of the aircraft and the atmosphere relative to the Earth
+  type: title-part
+- language: en
+  script: Latn
+  content: Flight dynamics — Concepts, quantities and symbols - Motions of the aircraft
+    and the atmosphere relative to the Earth
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/flight-dynamics-concepts-quantities-and-symbols-motions-of-the-aircraft-and-the-atmosphere-relative-to-the-earth
+docidentifier:
+- content: ISO 1151-2:1985
+  type: BSI
+  primary: true
+docnumber: '1151'
+date:
+- type: published
+  from: '1985-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1985'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '01.060'
+    text: Quantities and units
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1985'
+      content: ISO 1151-2

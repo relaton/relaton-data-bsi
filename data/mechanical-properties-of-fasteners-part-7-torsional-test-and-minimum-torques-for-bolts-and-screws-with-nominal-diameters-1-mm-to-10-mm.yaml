@@ -1,0 +1,64 @@
+---
+id: ISO89871992
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical properties of fasteners
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7: Torsional test and minimum torques for bolts and screws with nominal
+    diameters 1 mm to 10 mm'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Mechanical properties of fasteners - Part 7: Torsional test and minimum
+    torques for bolts and screws with nominal diameters 1 mm to 10 mm'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/mechanical-properties-of-fasteners-part-7-torsional-test-and-minimum-torques-for-bolts-and-screws-with-nominal-diameters-1-mm-to-10-mm
+docidentifier:
+- content: ISO 898-7:1992
+  type: BSI
+  primary: true
+docnumber: '898'
+date:
+- type: published
+  from: '1992-11-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.10
+    text: Bolts, screws, studs
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: ISO 898-7

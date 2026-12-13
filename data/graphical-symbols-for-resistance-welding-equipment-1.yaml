@@ -1,0 +1,60 @@
+---
+id: ISO72861986
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Graphical symbols for resistance welding equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Graphical symbols for resistance welding equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/graphical-symbols-for-resistance-welding-equipment-1
+docidentifier:
+- content: ISO 7286:1986
+  type: BSI
+  primary: true
+docnumber: '7286'
+date:
+- type: published
+  from: '1986-11-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: ISO 7286

@@ -1,0 +1,63 @@
+---
+id: ISO355011997
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cigarettes. Determination of loss of tobacco from the ends
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method using a rotating cylindrical cage
+  type: title-main
+- language: en
+  script: Latn
+  content: Cigarettes. Determination of loss of tobacco from the ends - Method using
+    a rotating cylindrical cage
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/cigarettes-determination-of-loss-of-tobacco-from-the-ends-method-using-a-rotating-cylindrical-cage
+docidentifier:
+- content: ISO 3550-1:1997
+  type: BSI
+  primary: true
+docnumber: '3550'
+date:
+- type: published
+  from: '1997-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.160'
+    text: Tobacco, tobacco products and related equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: ISO 3550-1

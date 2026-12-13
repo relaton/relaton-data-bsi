@@ -1,0 +1,67 @@
+---
+id: ISO34231975
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sulphuric acid and oleums for industrial use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of sulphur dioxide content
+  type: title-main
+- language: en
+  script: Latn
+  content: Iodometric method
+  type: title-part
+- language: en
+  script: Latn
+  content: Sulphuric acid and oleums for industrial use — Determination of sulphur
+    dioxide content — Iodometric method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sulphuric-acid-and-oleums-for-industrial-use-determination-of-sulphur-dioxide-content-iodometric-method
+docidentifier:
+- content: ISO 3423:1975
+  type: BSI
+  primary: true
+docnumber: '3423'
+date:
+- type: published
+  from: '1975-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1975'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.060.30
+    text: Acids
+  structuredidentifier:
+  - project_number:
+      origyr: '1975'
+      content: ISO 3423

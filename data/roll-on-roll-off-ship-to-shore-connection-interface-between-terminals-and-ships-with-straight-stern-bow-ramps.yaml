@@ -1,0 +1,63 @@
+---
+id: ISO68121983
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Roll on/Roll off ship-to-shore connection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interface between terminals and ships with straight stern/bow ramps
+  type: title-main
+- language: en
+  script: Latn
+  content: Roll on/Roll off ship-to-shore connection — Interface between terminals
+    and ships with straight stern/bow ramps
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/roll-on-roll-off-ship-to-shore-connection-interface-between-terminals-and-ships-with-straight-stern-bow-ramps
+docidentifier:
+- content: ISO 6812:1983
+  type: BSI
+  primary: true
+docnumber: '6812'
+date:
+- type: published
+  from: '1983-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.10
+    text: Hulls and their structure elements
+  structuredidentifier:
+  - project_number:
+      origyr: '1983'
+      content: ISO 6812

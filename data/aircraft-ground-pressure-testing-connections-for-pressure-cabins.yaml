@@ -1,0 +1,64 @@
+---
+id: ISO111987
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ground pressure testing connections for pressure cabins
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft - Ground pressure testing connections for pressure cabins
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-ground-pressure-testing-connections-for-pressure-cabins
+docidentifier:
+- content: ISO 11:1987
+  type: BSI
+  primary: true
+docnumber: '11'
+date:
+- type: published
+  from: '1987-01-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 11

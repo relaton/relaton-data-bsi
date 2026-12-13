@@ -1,0 +1,58 @@
+---
+id: ISO2451998
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Lockwire. Diameters
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Lockwire. Diameters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-lockwire-diameters
+docidentifier:
+- content: ISO 245:1998
+  type: BSI
+  primary: true
+docnumber: '245'
+date:
+- type: published
+  from: '1998-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.50
+    text: Washers and other locking elements
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 245

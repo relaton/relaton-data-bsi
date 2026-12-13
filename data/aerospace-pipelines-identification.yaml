@@ -1,0 +1,58 @@
+---
+id: ISO121987
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Pipelines. Identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Pipelines. Identification
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-pipelines-identification
+docidentifier:
+- content: ISO 12:1987
+  type: BSI
+  primary: true
+docnumber: '12'
+date:
+- type: published
+  from: '1987-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.080'
+    text: Aerospace fluid systems and components
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 12

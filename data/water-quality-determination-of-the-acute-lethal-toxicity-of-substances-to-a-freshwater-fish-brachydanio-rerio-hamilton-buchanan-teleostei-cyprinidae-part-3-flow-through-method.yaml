@@ -1,0 +1,69 @@
+---
+id: ISO734631996
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the acute lethal toxicity of substances to a freshwater
+    fish [Brachydanio rerio Hamilton-Buchanan (Teleostei, Cyprinidae)]
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Flow-through method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality — Determination of the acute lethal toxicity of substances
+    to a freshwater fish [Brachydanio rerio Hamilton-Buchanan (Teleostei, Cyprinidae)]
+    - Part 3: Flow-through method'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-the-acute-lethal-toxicity-of-substances-to-a-freshwater-fish-brachydanio-rerio-hamilton-buchanan-teleostei-cyprinidae-part-3-flow-through-method
+docidentifier:
+- content: ISO 7346-3:1996
+  type: BSI
+  primary: true
+docnumber: '7346'
+date:
+- type: published
+  from: '1996-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: ISO 7346-3

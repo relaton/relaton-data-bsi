@@ -1,0 +1,60 @@
+---
+id: ISO61211988
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface active agents. Technical alkane sulfonates. Determination of alkane
+    monosulfonates content by direct two-phase titration
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface active agents. Technical alkane sulfonates. Determination of alkane
+    monosulfonates content by direct two-phase titration
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/surface-active-agents-technical-alkane-sulfonates-determination-of-alkane-monosulfonates-content-by-direct-two-phase-titration
+docidentifier:
+- content: ISO 6121:1988
+  type: BSI
+  primary: true
+docnumber: '6121'
+date:
+- type: published
+  from: '1986-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+  - project_number:
+      origyr: '1988'
+      content: ISO 6121

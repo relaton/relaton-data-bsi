@@ -1,0 +1,67 @@
+---
+id: ISO1411976
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textile machinery and accessories
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pirn winders and cross winders
+  type: title-main
+- language: en
+  script: Latn
+  content: Definition of left and right sides
+  type: title-part
+- language: en
+  script: Latn
+  content: Textile machinery and accessories — Pirn winders and cross winders — Definition
+    of left and right sides
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textile-machinery-and-accessories-pirn-winders-and-cross-winders-definition-of-left-and-right-sides
+docidentifier:
+- content: ISO 141:1976
+  type: BSI
+  primary: true
+docnumber: '141'
+date:
+- type: published
+  from: '1976-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.120.20
+    text: Winding machines and equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: ISO 141

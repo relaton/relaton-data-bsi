@@ -285474,6 +285474,26 @@
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
+      number: '18584'
+      part: '1'
+      year: '2025'
+      copublishers:
+      - IEC
+  :file: data/information-technology-test-methods-for-on-card-biometric-comparison-applications-general-principles-and-specifications-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '18584'
+      part: '2'
+      year: '2025'
+      copublishers:
+      - IEC
+  :file: data/information-technology-test-methods-for-on-card-biometric-comparison-applications-work-sharing-mechanism-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
       number: '18587'
       year: '2017'
   :file: data/translation-services-post-editing-of-machine-translation-output-requirements.yaml
@@ -289181,6 +289201,15 @@
       part: '1'
       year: '2018'
   :file: data/mining-and-earth-moving-machinery-rock-drill-rigs-and-rock-reinforcement-rigs-vocabulary.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '18758'
+        year: '2026'
+  :file: data/mining-and-earth-moving-machinery-rock-drill-rigs-and-rock-reinforcement-rigs-safety-requirements-2.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -297455,6 +297484,16 @@
             number: '19157'
             year: '2013'
   :file: data/geographic-information-data-quality.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '19157'
+        part: '3'
+        year: '2026'
+  :file: data/geographic-information-data-quality-data-quality-measures-register.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -322937,6 +322976,18 @@
         number: '20443'
         year: '2018'
   :file: data/health-informatics-identification-of-medicinal-products-implementation-guidelines-for-iso-11615-data-elements-and-structures-for-the-unique-identification-and-exchange-of-regulated-medicinal-product-information.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      publisher: CEN
+      adopted:
+        _type: pubid:iso:technical-specification
+        number: '20443'
+        year: '2026'
+  :file: data/health-informatics-identification-of-medicinal-products-implementation-for-iso-11615-data-elements-and-structures-for-the-unique-identification-and-exchange-of-regulated-medicinal-product-information.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -378804,6 +378855,23 @@
   :file: data/medical-devices-guidance-on-the-application-of-iso-14972.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
     base:
       _type: pubid:bsi:adopted-european-norm
       publisher:
@@ -410695,6 +410763,26 @@
       copublishers:
       - IEC
   :file: data/information-technology-document-description-and-processing-languages-office-open-xml-file-formats-markup-compatibility-and-extensibility.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '29500'
+      part: '1'
+      year: '2026'
+      copublishers:
+      - IEC
+  :file: data/document-description-and-processing-languages-office-open-xml-file-formats-fundamentals-and-markup-language-reference.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '29500'
+      part: '4'
+      year: '2026'
+      copublishers:
+      - IEC
+  :file: data/document-description-and-processing-languages-office-open-xml-file-formats-transitional-migration-features.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -446144,6 +446232,11 @@
     number: '30488724'
     year: '2024'
   :file: data/bs-iso-5017-dense-shaped-refractory-products-determination-of-bulk-density-apparent-porosity-and-true-porosity-26.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30488730'
+    year: '2026'
+  :file: data/draft-bs-en-iso-19443-quality-management-systems-specific-requirements-for-the-application-of-iso-9001-2015-by-organizations-in-the-supply-chain-of-the-nuclear-energy-sector-supplying-products-and-services-important-to-nuclear-safety-itns.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30488734'
@@ -498119,6 +498212,15 @@
       number: '37190'
       year: '2025'
   :file: data/guidance-for-practical-implementation-of-iso-37155-series-for-supervising-at-each-life-cycle-phase-of-smart-community-infrastructures.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '37194'
+      year: '2026'
+      copublishers:
+      - IEC
+  :file: data/smart-community-infrastructures-disaster-risk-reduction-guidance-for-the-process-of-selecting-seismometer-systems-suitable-for-specific-purposes.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -602629,6 +602731,14 @@
     part: '1'
     year: '1981'
   :file: data/emergency-exit-devices-specification-for-panic-bolts-and-panic-latches-mechanically-operated-by-a-horizontal-push-bar.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '5725'
+      part: '6'
+      year: '2026'
+  :file: data/accuracy-trueness-and-precision-of-measurement-methods-and-results-use-in-practice-of-accuracy-values-1.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '5726'

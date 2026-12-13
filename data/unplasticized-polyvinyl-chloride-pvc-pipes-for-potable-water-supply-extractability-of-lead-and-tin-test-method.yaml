@@ -1,0 +1,64 @@
+---
+id: ISO31141977
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Unplasticized polyvinyl chloride (PVC) pipes for potable water supply.
+    Extractability of lead and tin. Test method
+  type: title-main
+- language: en
+  script: Latn
+  content: Unplasticized polyvinyl chloride (PVC) pipes for potable water supply.
+    Extractability of lead and tin. Test method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/unplasticized-polyvinyl-chloride-pvc-pipes-for-potable-water-supply-extractability-of-lead-and-tin-test-method
+docidentifier:
+- content: ISO 3114:1977
+  type: BSI
+  primary: true
+docnumber: '3114'
+date:
+- type: published
+  from: '1973-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1973'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.040.20
+    text: Plastics pipes
+  - code: 91.140.60
+    text: Water supply systems
+  - code: '93.025'
+    text: External water conveyance systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1977'
+      content: ISO 3114

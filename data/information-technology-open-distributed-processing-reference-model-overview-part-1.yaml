@@ -1,0 +1,67 @@
+---
+id: ISOIEC1074611998
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Open Distributed Processing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Reference model: Overview -- Part 1:'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology — Open Distributed Processing — Reference model:
+    Overview - Part 1:'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-open-distributed-processing-reference-model-overview-part-1
+docidentifier:
+- content: ISO/IEC 10746-1:1998
+  type: BSI
+  primary: true
+docnumber: '10746'
+date:
+- type: published
+  from: '1998-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO/IEC 10746-1

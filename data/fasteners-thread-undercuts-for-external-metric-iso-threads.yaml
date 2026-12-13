@@ -1,0 +1,62 @@
+---
+id: ISO47551983
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fasteners
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thread undercuts for external metric ISO threads
+  type: title-main
+- language: en
+  script: Latn
+  content: Fasteners - Thread undercuts for external metric ISO threads
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fasteners-thread-undercuts-for-external-metric-iso-threads
+docidentifier:
+- content: ISO 4755:1983
+  type: BSI
+  primary: true
+docnumber: '4755'
+date:
+- type: published
+  from: '1983-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1983'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1983'
+      content: ISO 4755

@@ -1,0 +1,62 @@
+---
+id: ISO25621973
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Modular units for machine tool construction
+  type: title-intro
+- language: en
+  script: Latn
+  content: Slide units
+  type: title-main
+- language: en
+  script: Latn
+  content: Modular units for machine tool construction — Slide units
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/modular-units-for-machine-tool-construction-slide-units
+docidentifier:
+- content: ISO 2562:1973
+  type: BSI
+  primary: true
+docnumber: '2562'
+date:
+- type: published
+  from: '1973-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1973'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.060.10
+    text: Modular units and other devices
+  structuredidentifier:
+  - project_number:
+      origyr: '1973'
+      content: ISO 2562

@@ -1,0 +1,67 @@
+---
+id: ISO79341989
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stationary source emissions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of the mass concentration of sulfur dioxide
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydrogen peroxide/barium perchlorate/Thorin method
+  type: title-part
+- language: en
+  script: Latn
+  content: Stationary source emissions — Determination of the mass concentration of
+    sulfur dioxide - Hydrogen peroxide/barium perchlorate/Thorin method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/stationary-source-emissions-determination-of-the-mass-concentration-of-sulfur-dioxide-hydrogen-peroxide-barium-perchlorate-thorin-method
+docidentifier:
+- content: ISO 7934:1989
+  type: BSI
+  primary: true
+docnumber: '7934'
+date:
+- type: published
+  from: '1989-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.40
+    text: Stationary source emissions
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 7934

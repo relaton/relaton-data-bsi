@@ -1,0 +1,66 @@
+---
+id: ISO62511996
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Liquefied petroleum gases
+  type: title-intro
+- language: en
+  script: Latn
+  content: Corrosiveness to copper
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper strip test
+  type: title-part
+- language: en
+  script: Latn
+  content: Liquefied petroleum gases — Corrosiveness to copper - Copper strip test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/liquefied-petroleum-gases-corrosiveness-to-copper-copper-strip-test-1
+docidentifier:
+- content: ISO 6251:1996
+  type: BSI
+  primary: true
+docnumber: '6251'
+date:
+- type: published
+  from: '1996-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.30
+    text: Gaseous fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: ISO 6251

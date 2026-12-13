@@ -1,0 +1,63 @@
+---
+id: ISO89571996
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hebrew alphabet coded character sets for bibliographic information interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation - Hebrew alphabet coded character sets for
+    bibliographic information interchange
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-and-documentation-hebrew-alphabet-coded-character-sets-for-bibliographic-information-interchange-1
+docidentifier:
+- content: ISO 8957:1996
+  type: BSI
+  primary: true
+docnumber: '8957'
+date:
+- type: published
+  from: '1996-12-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.040.10
+    text: Coding of character sets
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: ISO 8957

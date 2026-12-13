@@ -1,0 +1,62 @@
+---
+id: ISO780521987
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial plate screens
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2: Thickness below 3 mm'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial plate screens - Part 2: Thickness below 3 mm'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/industrial-plate-screens-part-2-thickness-below-3-mm
+docidentifier:
+- content: ISO 7805-2:1987
+  type: BSI
+  primary: true
+docnumber: '7805'
+date:
+- type: published
+  from: '1987-11-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '73.120'
+    text: Equipment for processing of minerals
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 7805-2

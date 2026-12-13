@@ -1,0 +1,64 @@
+---
+id: ISO34251975
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sulphur for industrial use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of ash at 850-900 degrees C and of residue at 200 degrees
+    C
+  type: title-main
+- language: en
+  script: Latn
+  content: Sulphur for industrial use — Determination of ash at 850-900 degrees C
+    and of residue at 200 degrees C
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/sulphur-for-industrial-use-determination-of-ash-at-850-900-degrees-c-and-of-residue-at-200-degrees-c
+docidentifier:
+- content: ISO 3425:1975
+  type: BSI
+  primary: true
+docnumber: '3425'
+date:
+- type: published
+  from: '1975-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1975'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.060.10
+    text: Chemical elements
+  structuredidentifier:
+  - project_number:
+      origyr: '1975'
+      content: ISO 3425

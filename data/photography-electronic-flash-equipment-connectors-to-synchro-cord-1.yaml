@@ -1,0 +1,66 @@
+---
+id: ISO85811994
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photography
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic flash equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors to synchro-cord
+  type: title-part
+- language: en
+  script: Latn
+  content: Photography — Electronic flash equipment - Connectors to synchro-cord
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/photography-electronic-flash-equipment-connectors-to-synchro-cord-1
+docidentifier:
+- content: ISO 8581:1994
+  type: BSI
+  primary: true
+docnumber: '8581'
+date:
+- type: published
+  from: '1994-03-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 37.040.10
+    text: Photographic equipment. Projectors
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: ISO 8581

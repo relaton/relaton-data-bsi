@@ -1,0 +1,62 @@
+---
+id: ISO78971991
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Agricultural tractors. Test procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Axle power determination
+  type: title-main
+- language: en
+  script: Latn
+  content: Agricultural tractors. Test procedures - Axle power determination
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/agricultural-tractors-test-procedures-axle-power-determination
+docidentifier:
+- content: ISO 789-7:1991
+  type: BSI
+  primary: true
+docnumber: '789'
+date:
+- type: published
+  from: '1991-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: ISO 789-7

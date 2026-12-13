@@ -1,0 +1,63 @@
+---
+id: ISO629321998
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum products. Determination of saponification number
+  type: title-intro
+- language: en
+  script: Latn
+  content: Potentiometric titration method
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum products. Determination of saponification number - Potentiometric
+    titration method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-products-determination-of-saponification-number-potentiometric-titration-method
+docidentifier:
+- content: ISO 6293-2:1998
+  type: BSI
+  primary: true
+docnumber: '6293'
+date:
+- type: published
+  from: '1998-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 6293-2

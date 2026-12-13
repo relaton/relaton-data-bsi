@@ -1,0 +1,63 @@
+---
+id: ISO6781976
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Straight bevel gears for general engineering and heavy engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Modules and diametral pitches
+  type: title-main
+- language: en
+  script: Latn
+  content: Straight bevel gears for general engineering and heavy engineering — Modules
+    and diametral pitches
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/straight-bevel-gears-for-general-engineering-and-heavy-engineering-modules-and-diametral-pitches
+docidentifier:
+- content: ISO 678:1976
+  type: BSI
+  primary: true
+docnumber: '678'
+date:
+- type: published
+  from: '1976-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '21.200'
+    text: Gears
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: ISO 678

@@ -1,0 +1,62 @@
+---
+id: ISO37901976
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fishing nets
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of elongation of netting yarns
+  type: title-main
+- language: en
+  script: Latn
+  content: Fishing nets - Determination of elongation of netting yarns
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fishing-nets-determination-of-elongation-of-netting-yarns
+docidentifier:
+- content: ISO 3790:1976
+  type: BSI
+  primary: true
+docnumber: '3790'
+date:
+- type: published
+  from: '1976-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '65.150'
+    text: Fishing and fish breeding
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: ISO 3790

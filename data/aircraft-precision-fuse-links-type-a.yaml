@@ -1,0 +1,58 @@
+---
+id: ISO15481976
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft. Precision fuse-links. Type A
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft. Precision fuse-links. Type A
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-precision-fuse-links-type-a
+docidentifier:
+- content: ISO 1548:1976
+  type: BSI
+  primary: true
+docnumber: '1548'
+date:
+- type: published
+  from: '1976-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1976'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - project_number:
+      origyr: '1976'
+      content: ISO 1548

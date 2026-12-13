@@ -1,0 +1,66 @@
+---
+id: ISO62641998
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic fluid power
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pressure-relief valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Mounting surfaces
+  type: title-part
+- language: en
+  script: Latn
+  content: Hydraulic fluid power — Pressure-relief valves - Mounting surfaces
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/hydraulic-fluid-power-pressure-relief-valves-mounting-surfaces-1
+docidentifier:
+- content: ISO 6264:1998
+  type: BSI
+  primary: true
+docnumber: '6264'
+date:
+- type: published
+  from: '1998-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 23.100.50
+    text: Control components
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 6264

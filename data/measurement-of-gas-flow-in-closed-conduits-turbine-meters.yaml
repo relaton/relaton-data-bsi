@@ -1,0 +1,62 @@
+---
+id: ISO99511993
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of gas flow in closed conduits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Turbine meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of gas flow in closed conduits - Turbine meters
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-gas-flow-in-closed-conduits-turbine-meters
+docidentifier:
+- content: ISO 9951:1993
+  type: BSI
+  primary: true
+docnumber: '9951'
+date:
+- type: published
+  from: '1993-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: ISO 9951

@@ -1,0 +1,60 @@
+---
+id: ISO3371981
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles. 50 semi-trailer fifth wheel coupling pin. Basic and mounting/interchangeability
+    dimensions
+  type: title-main
+- language: en
+  script: Latn
+  content: Road vehicles. 50 semi-trailer fifth wheel coupling pin. Basic and mounting/interchangeability
+    dimensions
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/road-vehicles-50-semi-trailer-fifth-wheel-coupling-pin-basic-and-mounting-interchangeability-dimensions
+docidentifier:
+- content: ISO 337:1981
+  type: BSI
+  primary: true
+docnumber: '337'
+date:
+- type: published
+  from: '1981-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 43.040.70
+    text: Couplings
+  structuredidentifier:
+  - project_number:
+      origyr: '1981'
+      content: ISO 337

@@ -1,0 +1,63 @@
+---
+id: ISO970321994
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signaux d'alarme pour l'anesthésie et les soins respiratoires
+  type: title-intro
+- language: en
+  script: Latn
+  content: Signaux d'alarme auditifs
+  type: title-main
+- language: en
+  script: Latn
+  content: Signaux d'alarme pour l'anesthésie et les soins respiratoires - Signaux
+    d'alarme auditifs
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/signaux-dalarme-pour-lanesthesie-et-les-soins-respiratoires-signaux-dalarme-auditifs
+docidentifier:
+- content: ISO 9703-2:1994
+  type: BSI
+  primary: true
+docnumber: '9703'
+date:
+- type: published
+  from: '1994-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 11.040.10
+    text: Anaesthetic, respiratory and reanimation equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: ISO 9703-2

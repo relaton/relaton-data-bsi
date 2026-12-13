@@ -1,0 +1,58 @@
+---
+id: ISO30131997
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum products. Determination of the freezing point of aviation fuels
+  type: title-main
+- language: en
+  script: Latn
+  content: Petroleum products. Determination of the freezing point of aviation fuels
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/petroleum-products-determination-of-the-freezing-point-of-aviation-fuels
+docidentifier:
+- content: ISO 3013:1997
+  type: BSI
+  primary: true
+docnumber: '3013'
+date:
+- type: published
+  from: '1979-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1979'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 75.160.20
+    text: Liquid fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: ISO 3013

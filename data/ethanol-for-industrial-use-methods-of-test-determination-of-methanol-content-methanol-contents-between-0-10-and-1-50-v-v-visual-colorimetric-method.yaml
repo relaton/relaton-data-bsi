@@ -1,0 +1,65 @@
+---
+id: ISO138881981
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ethanol for industrial use. Methods of test
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of methanol content (methanol contents between 0,10 and 1,50
+    % (V/V)). Visual colorimetric method
+  type: title-main
+- language: en
+  script: Latn
+  content: Ethanol for industrial use. Methods of test - Determination of methanol
+    content (methanol contents between 0,10 and 1,50 % (V/V)). Visual colorimetric
+    method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ethanol-for-industrial-use-methods-of-test-determination-of-methanol-content-methanol-contents-between-0-10-and-1-50-v-v-visual-colorimetric-method
+docidentifier:
+- content: ISO 1388-8:1981
+  type: BSI
+  primary: true
+docnumber: '1388'
+date:
+- type: published
+  from: '1981-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.080.60
+    text: Alcohols. Ethers
+  structuredidentifier:
+  - project_number:
+      origyr: '1981'
+      content: ISO 1388-8

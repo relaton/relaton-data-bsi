@@ -1,0 +1,69 @@
+---
+id: ISO365111998
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of resistance to intergranular corrosion of stainless steels
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1: Austenitic and ferritic-austenitic (duplex) stainless steels'
+  type: title-main
+- language: en
+  script: Latn
+  content: Corrosion test in nitric acid medium by measurement of loss in mass (Huey
+    test)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Determination of resistance to intergranular corrosion of stainless steels
+    - Part 1: Austenitic and ferritic-austenitic (duplex) stainless steels — Corrosion
+    test in nitric acid medium by measurement of loss in mass (Huey test)'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-resistance-to-intergranular-corrosion-of-stainless-steels-part-1-austenitic-and-ferritic-austenitic-duplex-stainless-steels-corrosion-test-in-nitric-acid-medium-by-measurement-of-loss-in-mass-huey-test
+docidentifier:
+- content: ISO 3651-1:1998
+  type: BSI
+  primary: true
+docnumber: '3651'
+date:
+- type: published
+  from: '1998-05-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 3651-1
