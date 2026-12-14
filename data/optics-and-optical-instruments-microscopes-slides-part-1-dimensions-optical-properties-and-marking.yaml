@@ -1,0 +1,67 @@
+---
+id: ISO803711986
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optics and optical instruments
+  type: title-intro
+- language: en
+  script: Latn
+  content: Microscopes
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Slides -- Part 1: Dimensions, optical properties and marking'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optics and optical instruments — Microscopes — Slides - Part 1: Dimensions,
+    optical properties and marking'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/optics-and-optical-instruments-microscopes-slides-part-1-dimensions-optical-properties-and-marking
+docidentifier:
+- content: ISO 8037-1:1986
+  type: BSI
+  primary: true
+docnumber: '8037'
+date:
+- type: published
+  from: '1986-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1986'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '37.020'
+    text: Optical equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1986'
+      content: ISO 8037-1

@@ -1,0 +1,58 @@
+---
+id: ISO91401998
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace. Nuts, plain or slotted (castellated). Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace. Nuts, plain or slotted (castellated). Test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-nuts-plain-or-slotted-castellated-test-methods
+docidentifier:
+- content: ISO 9140:1998
+  type: BSI
+  primary: true
+docnumber: '9140'
+date:
+- type: published
+  from: '1998-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 9140

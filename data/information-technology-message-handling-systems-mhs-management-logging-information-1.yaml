@@ -1,0 +1,63 @@
+---
+id: ISOIEC1158831997
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Message Handling Systems (MHS) management: Logging information'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology - Message Handling Systems (MHS) management: Logging
+    information'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-message-handling-systems-mhs-management-logging-information-1
+docidentifier:
+- content: ISO/IEC 11588-3:1997
+  type: BSI
+  primary: true
+docnumber: '11588'
+date:
+- type: published
+  from: '1997-08-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: ISO/IEC 11588-3

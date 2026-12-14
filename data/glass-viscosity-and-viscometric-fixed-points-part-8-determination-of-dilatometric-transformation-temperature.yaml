@@ -1,0 +1,67 @@
+---
+id: ISO788481987
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glass
+  type: title-intro
+- language: en
+  script: Latn
+  content: Viscosity and viscometric fixed points
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Determination of (dilatometric) transformation temperature'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Glass — Viscosity and viscometric fixed points - Part 8: Determination
+    of (dilatometric) transformation temperature'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glass-viscosity-and-viscometric-fixed-points-part-8-determination-of-dilatometric-transformation-temperature
+docidentifier:
+- content: ISO 7884-8:1987
+  type: BSI
+  primary: true
+docnumber: '7884'
+date:
+- type: published
+  from: '1987-11-26'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1987'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.040.01
+    text: Glass in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1987'
+      content: ISO 7884-8

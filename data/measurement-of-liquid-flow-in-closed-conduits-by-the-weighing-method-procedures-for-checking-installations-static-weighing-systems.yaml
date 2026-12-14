@@ -1,0 +1,64 @@
+---
+id: ISO936811990
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of liquid flow in closed conduits by the weighing method. Procedures
+    for checking installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Static weighing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of liquid flow in closed conduits by the weighing method. Procedures
+    for checking installations - Static weighing systems
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/measurement-of-liquid-flow-in-closed-conduits-by-the-weighing-method-procedures-for-checking-installations-static-weighing-systems
+docidentifier:
+- content: ISO 9368-1:1990
+  type: BSI
+  primary: true
+docnumber: '9368'
+date:
+- type: published
+  from: '1990-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - project_number:
+      origyr: '1990'
+      content: ISO 9368-1

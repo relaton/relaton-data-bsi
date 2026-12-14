@@ -1,0 +1,60 @@
+---
+id: ISO149111998
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Determination of dissolved Li+, Na+, NH4+, K+, Mn2+, Ca2+,
+    Mg2+, Sr2+ and Ba2+ using ion chromatography. Method for water and waste water
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Determination of dissolved Li+, Na+, NH4+, K+, Mn2+, Ca2+,
+    Mg2+, Sr2+ and Ba2+ using ion chromatography. Method for water and waste water
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-determination-of-dissolved-li-na-nh4-k-mn2-ca2-mg2-sr2-and-ba2-using-ion-chromatography-method-for-water-and-waste-water
+docidentifier:
+- content: ISO 14911:1998
+  type: BSI
+  primary: true
+docnumber: '14911'
+date:
+- type: published
+  from: '1998-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 14911

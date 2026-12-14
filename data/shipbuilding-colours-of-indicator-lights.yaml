@@ -1,0 +1,58 @@
+---
+id: ISO24121982
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shipbuilding. Colours of indicator lights
+  type: title-main
+- language: en
+  script: Latn
+  content: Shipbuilding. Colours of indicator lights
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/shipbuilding-colours-of-indicator-lights
+docidentifier:
+- content: ISO 2412:1982
+  type: BSI
+  primary: true
+docnumber: '2412'
+date:
+- type: published
+  from: '1982-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1982'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1982'
+      content: ISO 2412

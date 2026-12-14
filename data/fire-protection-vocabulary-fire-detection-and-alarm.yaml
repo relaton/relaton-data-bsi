@@ -1,0 +1,64 @@
+---
+id: ISO842131989
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire protection. Vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fire detection and alarm
+  type: title-main
+- language: en
+  script: Latn
+  content: Fire protection. Vocabulary - Fire detection and alarm
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fire-protection-vocabulary-fire-detection-and-alarm
+docidentifier:
+- content: ISO 8421-3:1989
+  type: BSI
+  primary: true
+docnumber: '8421'
+date:
+- type: published
+  from: '1989-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1989'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.13
+    text: Environment. Health protection. Safety (Vocabularies)
+  - code: 13.220.01
+    text: Protection against fire in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1989'
+      content: ISO 8421-3

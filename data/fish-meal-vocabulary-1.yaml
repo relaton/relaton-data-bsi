@@ -1,0 +1,64 @@
+---
+id: ISO70881981
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fish-meal
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Fish-meal - Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fish-meal-vocabulary-1
+docidentifier:
+- content: ISO 7088:1981
+  type: BSI
+  primary: true
+docnumber: '7088'
+date:
+- type: published
+  from: '1981-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1981'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.65
+    text: Agriculture (Vocabularies)
+  - code: '65.120'
+    text: Animal feeding stuffs
+  structuredidentifier:
+  - project_number:
+      origyr: '1981'
+      content: ISO 7088

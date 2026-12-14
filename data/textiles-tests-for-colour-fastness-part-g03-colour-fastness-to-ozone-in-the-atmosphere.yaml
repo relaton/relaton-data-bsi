@@ -1,0 +1,67 @@
+---
+id: ISO105G031993
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Textiles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests for colour fastness
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part G03: Colour fastness to ozone in the atmosphere'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Textiles — Tests for colour fastness - Part G03: Colour fastness to ozone
+    in the atmosphere'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/textiles-tests-for-colour-fastness-part-g03-colour-fastness-to-ozone-in-the-atmosphere
+docidentifier:
+- content: ISO 105-G03:1993
+  type: BSI
+  primary: true
+docnumber: '105'
+date:
+- type: published
+  from: '1993-09-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 59.080.01
+    text: Textiles in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: ISO 105-G03

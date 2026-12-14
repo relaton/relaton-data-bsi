@@ -1,0 +1,67 @@
+---
+id: ISO518311998
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Resistance welding equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrode adaptors, male taper 1:10
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Conical fixing, taper 1:10'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Resistance welding equipment — Electrode adaptors, male taper 1:10 - Part
+    1: Conical fixing, taper 1:10'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/resistance-welding-equipment-electrode-adaptors-male-taper-1-10-part-1-conical-fixing-taper-1-10
+docidentifier:
+- content: ISO 5183-1:1998
+  type: BSI
+  primary: true
+docnumber: '5183'
+date:
+- type: published
+  from: '1998-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Under Review
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 5183-1

@@ -1,0 +1,60 @@
+---
+id: ISO23311974
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fork lift trucks. Hook-on type fork arms. Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Fork lift trucks. Hook-on type fork arms. Vocabulary
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/fork-lift-trucks-hook-on-type-fork-arms-vocabulary
+docidentifier:
+- content: ISO 2331:1974
+  type: BSI
+  primary: true
+docnumber: '2331'
+date:
+- type: published
+  from: '1974-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1974'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.040.53
+    text: Materials handling equipment (Vocabularies)
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+  - project_number:
+      origyr: '1974'
+      content: ISO 2331

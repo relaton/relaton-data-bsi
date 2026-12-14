@@ -1,0 +1,64 @@
+---
+id: ISO119951996
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft
+  type: title-intro
+- language: en
+  script: Latn
+  content: Stability requirements for loading and servicing equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft - Stability requirements for loading and servicing equipment
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-stability-requirements-for-loading-and-servicing-equipment
+docidentifier:
+- content: ISO 11995:1996
+  type: BSI
+  primary: true
+docnumber: '11995'
+date:
+- type: published
+  from: '1996-06-13'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '49.100'
+    text: Ground service and maintenance equipment
+  - code: '49.120'
+    text: Cargo equipment
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: ISO 11995

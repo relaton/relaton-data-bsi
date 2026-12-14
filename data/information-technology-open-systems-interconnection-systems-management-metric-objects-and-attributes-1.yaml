@@ -1,0 +1,63 @@
+---
+id: ISOIEC10164111994
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. Open Systems Interconnection. Systems Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metric objects and attributes
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. Open Systems Interconnection. Systems Management
+    - Metric objects and attributes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-open-systems-interconnection-systems-management-metric-objects-and-attributes-1
+docidentifier:
+- content: ISO/IEC 10164-11:1994
+  type: BSI
+  primary: true
+docnumber: '10164'
+date:
+- type: published
+  from: '1994-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: ISO/IEC 10164-11

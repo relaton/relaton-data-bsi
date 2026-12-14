@@ -1,0 +1,62 @@
+---
+id: ISO100661991
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flexible cellular polymeric materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of creep in compression
+  type: title-main
+- language: en
+  script: Latn
+  content: Flexible cellular polymeric materials - Determination of creep in compression
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/flexible-cellular-polymeric-materials-determination-of-creep-in-compression-1
+docidentifier:
+- content: ISO 10066:1991
+  type: BSI
+  primary: true
+docnumber: '10066'
+date:
+- type: published
+  from: '1991-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '83.100'
+    text: Cellular materials
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: ISO 10066

@@ -1,0 +1,62 @@
+---
+id: ISO98351993
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ambient air
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of a black smoke index
+  type: title-main
+- language: en
+  script: Latn
+  content: Ambient air - Determination of a black smoke index
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ambient-air-determination-of-a-black-smoke-index
+docidentifier:
+- content: ISO 9835:1993
+  type: BSI
+  primary: true
+docnumber: '9835'
+date:
+- type: published
+  from: '1993-03-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '1993'
+      content: ISO 9835

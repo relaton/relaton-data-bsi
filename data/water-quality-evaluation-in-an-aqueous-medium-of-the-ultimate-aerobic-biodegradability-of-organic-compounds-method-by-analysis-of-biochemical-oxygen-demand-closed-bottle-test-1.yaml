@@ -1,0 +1,62 @@
+---
+id: ISO107071994
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality. Evaluation in an aqueous medium of the "ultimate" aerobic
+    biodegradability of organic compounds. Method by analysis of biochemical oxygen
+    demand (closed bottle test)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality. Evaluation in an aqueous medium of the "ultimate" aerobic
+    biodegradability of organic compounds. Method by analysis of biochemical oxygen
+    demand (closed bottle test)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/water-quality-evaluation-in-an-aqueous-medium-of-the-ultimate-aerobic-biodegradability-of-organic-compounds-method-by-analysis-of-biochemical-oxygen-demand-closed-bottle-test-1
+docidentifier:
+- content: ISO 10707:1994
+  type: BSI
+  primary: true
+docnumber: '10707'
+date:
+- type: published
+  from: '1994-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: ISO 10707

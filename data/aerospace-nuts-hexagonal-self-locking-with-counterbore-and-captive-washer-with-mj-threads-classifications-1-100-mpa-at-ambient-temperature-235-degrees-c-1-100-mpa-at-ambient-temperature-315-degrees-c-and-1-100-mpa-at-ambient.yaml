@@ -1,0 +1,64 @@
+---
+id: ISO85381999
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Aerospace. Nuts, hexagonal, self-locking, with counterbore and captive
+    washer, with MJ threads, classifications: 1 100 MPa (at ambient temperature)/235
+    degrees C, 1 100 MPa (at ambient temperature)/315 degrees C and 1 100 MPa (at
+    ambient…'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Aerospace. Nuts, hexagonal, self-locking, with counterbore and captive
+    washer, with MJ threads, classifications: 1 100 MPa (at ambient temperature)/235
+    degrees C, 1 100 MPa (at ambient temperature)/315 degrees C and 1 100 MPa (at
+    ambient…'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aerospace-nuts-hexagonal-self-locking-with-counterbore-and-captive-washer-with-mj-threads-classifications-1-100-mpa-at-ambient-temperature-235-degrees-c-1-100-mpa-at-ambient-temperature-315-degrees-c-and-1-100-mpa-at-ambient
+docidentifier:
+- content: ISO 8538:1999
+  type: BSI
+  primary: true
+docnumber: '8538'
+date:
+- type: published
+  from: '1990-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1990'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 49.030.30
+    text: Nuts
+  structuredidentifier:
+  - project_number:
+      origyr: '1999'
+      content: ISO 8538

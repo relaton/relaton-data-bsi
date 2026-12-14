@@ -1,0 +1,69 @@
+---
+id: ISO23531972
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnesium and its alloys
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of manganese in magnesium alloys containing zirconium, rare
+    earths, thorium and silver
+  type: title-main
+- language: en
+  script: Latn
+  content: Periodate photometric method
+  type: title-part
+- language: en
+  script: Latn
+  content: Magnesium and its alloys — Determination of manganese in magnesium alloys
+    containing zirconium, rare earths, thorium and silver — Periodate photometric
+    method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/magnesium-and-its-alloys-determination-of-manganese-in-magnesium-alloys-containing-zirconium-rare-earths-thorium-and-silver-periodate-photometric-method
+docidentifier:
+- content: ISO 2353:1972
+  type: BSI
+  primary: true
+docnumber: '2353'
+date:
+- type: published
+  from: '1972-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1972'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 77.120.20
+    text: Magnesium and magnesium alloys
+  structuredidentifier:
+  - project_number:
+      origyr: '1972'
+      content: ISO 2353

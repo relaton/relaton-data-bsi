@@ -1,0 +1,60 @@
+---
+id: ISO10651991
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-ionic surface-active agents obtained from ethylene oxide and mixed
+    non-ionic surface-active agents. Determination of cloud point
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-ionic surface-active agents obtained from ethylene oxide and mixed
+    non-ionic surface-active agents. Determination of cloud point
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/non-ionic-surface-active-agents-obtained-from-ethylene-oxide-and-mixed-non-ionic-surface-active-agents-determination-of-cloud-point
+docidentifier:
+- content: ISO 1065:1991
+  type: BSI
+  primary: true
+docnumber: '1065'
+date:
+- type: published
+  from: '1991-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1991'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.40
+    text: Surface active agents
+  structuredidentifier:
+  - project_number:
+      origyr: '1991'
+      content: ISO 1065

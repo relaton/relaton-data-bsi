@@ -1,0 +1,67 @@
+---
+id: ISO67681998
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ambient air
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of mass concentration of nitrogen dioxide
+  type: title-main
+- language: en
+  script: Latn
+  content: Modified Griess-Saltzman method
+  type: title-part
+- language: en
+  script: Latn
+  content: Ambient air — Determination of mass concentration of nitrogen dioxide -
+    Modified Griess-Saltzman method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/ambient-air-determination-of-mass-concentration-of-nitrogen-dioxide-modified-griess-saltzman-method-1
+docidentifier:
+- content: ISO 6768:1998
+  type: BSI
+  primary: true
+docnumber: '6768'
+date:
+- type: published
+  from: '1998-07-23'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO 6768

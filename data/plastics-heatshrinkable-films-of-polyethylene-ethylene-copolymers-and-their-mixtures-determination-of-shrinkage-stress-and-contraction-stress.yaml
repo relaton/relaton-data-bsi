@@ -1,0 +1,67 @@
+---
+id: ISO146161997
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Heatshrinkable films of polyethylene, ethylene copolymers and their mixtures
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of shrinkage stress and contraction stress
+  type: title-part
+- language: en
+  script: Latn
+  content: Plastics — Heatshrinkable films of polyethylene, ethylene copolymers and
+    their mixtures - Determination of shrinkage stress and contraction stress
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/plastics-heatshrinkable-films-of-polyethylene-ethylene-copolymers-and-their-mixtures-determination-of-shrinkage-stress-and-contraction-stress
+docidentifier:
+- content: ISO 14616:1997
+  type: BSI
+  primary: true
+docnumber: '14616'
+date:
+- type: published
+  from: '1997-07-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.10
+    text: Films and sheets
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: ISO 14616

@@ -1,0 +1,62 @@
+---
+id: ISO1034511992
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glass. Determination of stress-optical coefficient
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tensile test
+  type: title-main
+- language: en
+  script: Latn
+  content: Glass. Determination of stress-optical coefficient - Tensile test
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/glass-determination-of-stress-optical-coefficient-tensile-test
+docidentifier:
+- content: ISO 10345-1:1992
+  type: BSI
+  primary: true
+docnumber: '10345'
+date:
+- type: published
+  from: '1992-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1992'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 81.040.01
+    text: Glass in general
+  structuredidentifier:
+  - project_number:
+      origyr: '1992'
+      content: ISO 10345-1

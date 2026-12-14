@@ -1,0 +1,62 @@
+---
+id: ISO115991997
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of gas porosity and gas permeability of hydraulic binders
+    containing embedded radioactive waste
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of gas porosity and gas permeability of hydraulic binders
+    containing embedded radioactive waste
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/determination-of-gas-porosity-and-gas-permeability-of-hydraulic-binders-containing-embedded-radioactive-waste-1
+docidentifier:
+- content: ISO 11599:1997
+  type: BSI
+  primary: true
+docnumber: '11599'
+date:
+- type: published
+  from: '1997-12-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.40
+    text: Installations and equipment for waste disposal and treatment
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - project_number:
+      origyr: '1997'
+      content: ISO 11599

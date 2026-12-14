@@ -1,0 +1,69 @@
+---
+id: ISOIEC101731998
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Telecommunications and information exchange between systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface connector and contact assignments for ISDN primary rate access
+    connector located at reference points S and T
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology — Telecommunications and information exchange between
+    systems - Interface connector and contact assignments for ISDN primary rate access
+    connector located at reference points S and T
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-telecommunications-and-information-exchange-between-systems-interface-connector-and-contact-assignments-for-isdn-primary-rate-access-connector-located-at-reference-points-s-and-t-1
+docidentifier:
+- content: ISO/IEC 10173:1998
+  type: BSI
+  primary: true
+docnumber: '10173'
+date:
+- type: published
+  from: '1998-12-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 35.100.10
+    text: Physical layer
+  structuredidentifier:
+  - project_number:
+      origyr: '1998'
+      content: ISO/IEC 10173

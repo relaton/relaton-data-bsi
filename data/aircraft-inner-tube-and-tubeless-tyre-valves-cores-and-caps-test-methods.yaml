@@ -1,0 +1,58 @@
+---
+id: ISO94751994
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aircraft inner tube and tubeless tyre valves. Cores and caps. Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Aircraft inner tube and tubeless tyre valves. Cores and caps. Test methods
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/aircraft-inner-tube-and-tubeless-tyre-valves-cores-and-caps-test-methods
+docidentifier:
+- content: ISO 9475:1994
+  type: BSI
+  primary: true
+docnumber: '9475'
+date:
+- type: published
+  from: '1994-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.160.20
+    text: Aircraft tyres
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: ISO 9475

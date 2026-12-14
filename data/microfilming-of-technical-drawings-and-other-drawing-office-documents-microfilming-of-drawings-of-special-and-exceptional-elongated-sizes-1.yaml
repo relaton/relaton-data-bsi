@@ -1,0 +1,65 @@
+---
+id: ISO327241994
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microfilming of technical drawings and other drawing office documents
+  type: title-intro
+- language: en
+  script: Latn
+  content: Microfilming of drawings of special and exceptional elongated sizes
+  type: title-main
+- language: en
+  script: Latn
+  content: Microfilming of technical drawings and other drawing office documents -
+    Microfilming of drawings of special and exceptional elongated sizes
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/microfilming-of-technical-drawings-and-other-drawing-office-documents-microfilming-of-drawings-of-special-and-exceptional-elongated-sizes-1
+docidentifier:
+- content: ISO 3272-4:1994
+  type: BSI
+  primary: true
+docnumber: '3272'
+date:
+- type: published
+  from: '1994-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 01.100.01
+    text: Technical drawings in general
+  - code: '37.080'
+    text: Document imaging applications
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: ISO 3272-4

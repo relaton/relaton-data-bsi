@@ -1,0 +1,60 @@
+---
+id: ISO102361995
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Carbonaceous materials for the production of aluminium. Green coke and
+    calcined coke for electrodes. Determination of bulk density (tapped)
+  type: title-main
+- language: en
+  script: Latn
+  content: Carbonaceous materials for the production of aluminium. Green coke and
+    calcined coke for electrodes. Determination of bulk density (tapped)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/carbonaceous-materials-for-the-production-of-aluminium-green-coke-and-calcined-coke-for-electrodes-determination-of-bulk-density-tapped
+docidentifier:
+- content: ISO 10236:1995
+  type: BSI
+  primary: true
+docnumber: '10236'
+date:
+- type: published
+  from: '1995-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 71.100.10
+    text: Materials for aluminium production
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: ISO 10236

@@ -140793,6 +140793,32 @@
     year: '1947'
   :file: data/gas-meter-cupboards.yaml
 - :id:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1396'
+          year: '2023'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1396'
+        year: '2023'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2026'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1396'
+          year: '2023'
+  :file: data/aluminium-and-aluminium-alloys-coil-coated-sheet-and-strip-for-general-applications-specifications-4.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -378872,6 +378898,23 @@
   :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
     base:
       _type: pubid:bsi:adopted-european-norm
       publisher:
@@ -460390,6 +460433,11 @@
   :file: data/iso-9448-1-tools-for-pressing-guide-bushes-part-1-forms.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30529434'
+    year: '2026'
+  :file: data/iso-9448-2-tools-for-pressing-guide-bushes-part-2-form-a-gliding-bushes-plain-type-1.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30529437'
     year: '2026'
   :file: data/iso-9448-3-tools-for-pressing-guide-bushes-part-3-form-b-ball-cage-bushes-plain-type-1.yaml
@@ -460408,6 +460456,16 @@
     number: '30529455'
     year: '2026'
   :file: data/iso-9448-9-tools-for-pressing-guide-bushes-part-9-form-b-ball-cage-bushes-plain-type-2.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30529458'
+    year: '2026'
+  :file: data/iso-9448-10-tools-for-pressing-guide-bushes-part-10-form-e-gliding-bushes-flanged-type-2.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30529461'
+    year: '2026'
+  :file: data/iso-9448-11-tools-for-pressing-guide-bushes-part-11-form-f-ball-cage-bushes-flanged-type-2.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30529480'
@@ -463433,6 +463491,11 @@
     number: '30548275'
     year: '2026'
   :file: data/iso-7440-2-road-vehicles-fuel-injection-equipment-testing-part-2-orifice-plate-flow-measurement.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30548278'
+    year: '2026'
+  :file: data/iso-4093-diesel-engines-fuel-injection-pumps-high-pressure-pipes-for-testing.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30548449'

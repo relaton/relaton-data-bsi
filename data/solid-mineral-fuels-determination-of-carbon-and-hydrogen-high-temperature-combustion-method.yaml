@@ -1,0 +1,62 @@
+---
+id: ISO6091996
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid mineral fuels. Determination of carbon and hydrogen. High temperature
+    combustion method
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid mineral fuels. Determination of carbon and hydrogen. High temperature
+    combustion method
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/solid-mineral-fuels-determination-of-carbon-and-hydrogen-high-temperature-combustion-method
+docidentifier:
+- content: ISO 609:1996
+  type: BSI
+  primary: true
+docnumber: '609'
+date:
+- type: published
+  from: '1996-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: '73.040'
+    text: Coals
+  - code: 75.160.10
+    text: Solid fuels
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: ISO 609

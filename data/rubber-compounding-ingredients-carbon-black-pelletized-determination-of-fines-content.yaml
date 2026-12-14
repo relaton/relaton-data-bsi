@@ -1,0 +1,67 @@
+---
+id: ISO14351996
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber compounding ingredients
+  type: title-intro
+- language: en
+  script: Latn
+  content: Carbon black (pelletized)
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of fines content
+  type: title-part
+- language: en
+  script: Latn
+  content: Rubber compounding ingredients — Carbon black (pelletized) - Determination
+    of fines content
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-compounding-ingredients-carbon-black-pelletized-determination-of-fines-content
+docidentifier:
+- content: ISO 1435:1996
+  type: BSI
+  primary: true
+docnumber: '1435'
+date:
+- type: published
+  from: '1996-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.040.20
+    text: Rubber compounding ingredients
+  structuredidentifier:
+  - project_number:
+      origyr: '1996'
+      content: ISO 1435

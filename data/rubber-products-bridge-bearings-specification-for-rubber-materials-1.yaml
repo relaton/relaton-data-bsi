@@ -1,0 +1,60 @@
+---
+id: ISO64461994
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rubber products. Bridge bearings. Specification for rubber materials
+  type: title-main
+- language: en
+  script: Latn
+  content: Rubber products. Bridge bearings. Specification for rubber materials
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/rubber-products-bridge-bearings-specification-for-rubber-materials-1
+docidentifier:
+- content: ISO 6446:1994
+  type: BSI
+  primary: true
+docnumber: '6446'
+date:
+- type: published
+  from: '1994-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: ISO
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      name:
+      - content: ISO
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 83.140.99
+    text: Other rubber and plastics products
+  - code: '93.040'
+    text: Bridge construction
+  structuredidentifier:
+  - project_number:
+      origyr: '1994'
+      content: ISO 6446
