@@ -3581,6 +3581,8 @@
   :file: data/adjustable-speed-electrical-power-drive-systems-safety-requirements-electrical-thermal-and-energy.yaml
 - :id: BS EN 61800-5-2:2007
   :file: data/adjustable-speed-electrical-power-drive-systems-safety-requirements-functional-1.yaml
+- :id: BS EN 61800-5-2:2017+A1:2026
+  :file: data/adjustable-speed-electrical-power-drive-systems-safety-requirements-functional-2.yaml
 - :id: BS EN IEC 61800-5-3:2023
   :file: data/adjustable-speed-electrical-power-drive-systems-safety-requirements-functional-electrical-and-environmental-requirements-for-encoders-1.yaml
 - :id: BS EN 61800-5-2:2017
@@ -30829,6 +30831,8 @@
   :file: data/bs-en-62841-4-1-2020-ab-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-4-1-particular-requirements-for-chain-saws.yaml
 - :id: 26/30575494 DC
   :file: data/bs-en-62841-4-12-2026-praa-2026-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-4-12-particular-requirements-for-robotic-lawnmowers.yaml
+- :id: 26/30577756 DC
+  :file: data/bs-en-62841-4-13-2026-aa-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-4-13-particular-requirements-for-pruning-shears.yaml
 - :id: 21/30437045 DC
   :file: data/bs-en-62841-4-2-amd-aa-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-4-2-particular-requirements-for-hedge-trimmers.yaml
 - :id: 20/30406684 DC
@@ -37325,6 +37329,8 @@
   :file: data/bs-en-iso-astm-52961-additive-manufacturing-of-polymers-environment-health-and-safety-general-principles-for-use-of-polymers-with-material-extrusion.yaml
 - :id: 25/30543982 DC
   :file: data/bs-en-iso-astm-52966-additive-manufacturing-qualification-principles-framework-for-categorizing-resources-and-process-capabilities.yaml
+- :id: 26/30577748 DC
+  :file: data/bs-en-iso-astm-52970-additive-manufacturing-data-capturing-and-structure-for-pbf-lb-m-machine-data.yaml
 - :id: 26/30563526 DC
   :file: data/bs-en-iso-astm-52971-additive-manufacturing-nondestructive-testing-and-evaluation-guideline-for-dimensional-measurements-based-on-cone-beam-x-ray-computed-tomography.yaml
 - :id: 24/30486153 DC
@@ -37587,6 +37593,8 @@
   :file: data/bs-hd-60364-4-42-2025-aa-low-voltage-electrical-installations-part-4-42-protection-for-safety-protection-against-thermal-effects.yaml
 - :id: 25/30528371 DC
   :file: data/bs-hd-60364-4-43-2023-praa-2025low-voltage-electrical-installations-part-4-43-protection-for-safety-protection-against-overcurrent.yaml
+- :id: 26/30577753 DC
+  :file: data/bs-hd-60364-7-712-2025-aa-low-voltage-electrical-installations-part-7-712-requirements-for-special-installations-or-locations-solar-photovoltaic-pv-power-supply-systems.yaml
 - :id: 24/30488529 DC
   :file: data/bs-hd-60364-7-725-low-voltage-electrical-installations-part-7-725-requirements-for-special-installations-or-locations-resilient-power-supply-system.yaml
 - :id: 24/30493220 DC
@@ -82347,6 +82355,10 @@
   :file: data/en-6049-006-aerospace-series-electrical-cables-installation-protection-sleeve-in-meta-aramid-fibres-part-006-self-wrapping-protective-sleeve-flexible-post-installation-product-standard.yaml
 - :id: 26/30575277 DC
   :file: data/en-6049-009-aerospace-series-electrical-cables-installation-protection-sleeve-in-meta-aramid-fibres-part-009-self-wrapping-fire-protection-sleeve-flexible-post-installation-operating-temperature-from-55-c-to-260-c-product-standard.yaml
+- :id: 26/30577762 DC
+  :file: data/en-61643-21-2026-praa-2026-low-voltage-surge-protective-devices-part-21-surge-protective-devices-connected-to-telecommunications-and-signalling-networks-requirements-and-test-methods.yaml
+- :id: 26/30577759 DC
+  :file: data/en-61730-2-2018-praa-2026-photovoltaic-pv-module-safety-qualification-part-2-requirements-for-testing.yaml
 - :id: 26/30565930 DC
   :file: data/en-619-continuous-handling-equipment-and-systems-safety-requirements-for-equipment-for-mechanical-handling-of-unit-loads.yaml
 - :id: 26/30570508 DC
@@ -269375,12 +269387,16 @@
   :file: data/standard-classification-for-serviceability-of-an-office-facility-for-layout-and-building-factors-1.yaml
 - :id: ASTM E1664 - 19
   :file: data/standard-classification-for-serviceability-of-an-office-facility-for-layout-and-building-factors.yaml
+- :id: ASTM E1669 - 26
+  :file: data/standard-classification-for-serviceability-of-an-office-facility-for-location-access-and-wayfinding-1.yaml
 - :id: ASTM E1669 - 95a(2018)
   :file: data/standard-classification-for-serviceability-of-an-office-facility-for-location-access-and-wayfinding.yaml
 - :id: ASTM E1701 - 95(2018)
   :file: data/standard-classification-for-serviceability-of-an-office-facility-for-manageability.yaml
 - :id: ASTM E1670 - 95a(2018)
   :file: data/standard-classification-for-serviceability-of-an-office-facility-for-management-of-operations-and-maintenance-1.yaml
+- :id: ASTM E1670 - 26
+  :file: data/standard-classification-for-serviceability-of-an-office-facility-for-management-of-operations-and-maintenance-2.yaml
 - :id: ASTM E1670 - 95a(2012)
   :file: data/standard-classification-for-serviceability-of-an-office-facility-for-management-of-operations-and-maintenance.yaml
 - :id: ASTM E1661 - 95a(2018)
@@ -270025,6 +270041,8 @@
   :file: data/standard-consumer-safety-specification-for-bassinets-and-cradles-11.yaml
 - :id: ASTM F2194 - 26
   :file: data/standard-consumer-safety-specification-for-bassinets-and-cradles-12.yaml
+- :id: ASTM F2194 - 26e1
+  :file: data/standard-consumer-safety-specification-for-bassinets-and-cradles-13.yaml
 - :id: ASTM F2194 - 22e1
   :file: data/standard-consumer-safety-specification-for-bassinets-and-cradles-2.yaml
 - :id: ASTM F2194 - 25
@@ -271681,6 +271699,8 @@
   :file: data/standard-guide-for-characterization-of-radioactive-and-or-hazardous-wastes-for-thermal-treatment.yaml
 - :id: ASTM C1682 - 21
   :file: data/standard-guide-for-characterization-of-spent-nuclear-fuel-in-support-of-interim-storage-transportation-and-geologic-repository-disposal-1.yaml
+- :id: ASTM C1682 - 21(2026)
+  :file: data/standard-guide-for-characterization-of-spent-nuclear-fuel-in-support-of-interim-storage-transportation-and-geologic-repository-disposal-2.yaml
 - :id: ASTM C1682 - 17
   :file: data/standard-guide-for-characterization-of-spent-nuclear-fuel-in-support-of-interim-storage-transportation-and-geologic-repository-disposal.yaml
 - :id: ASTM F2212 - 25
@@ -271963,6 +271983,8 @@
   :file: data/standard-guide-for-conducting-a-stability-test-lightweight-survey-and-inclining-experiment-to-determine-the-light-ship-displacement-and-centers-of-gravity-of-a-vessel-1.yaml
 - :id: ASTM F1321 - 14(2021)
   :file: data/standard-guide-for-conducting-a-stability-test-lightweight-survey-and-inclining-experiment-to-determine-the-light-ship-displacement-and-centers-of-gravity-of-a-vessel-2.yaml
+- :id: ASTM F1321 - 21(2026)
+  :file: data/standard-guide-for-conducting-a-stability-test-lightweight-survey-and-inclining-experiment-to-determine-the-light-ship-displacement-and-centers-of-gravity-of-a-vessel-3.yaml
 - :id: ASTM F1321 - 21
   :file: data/standard-guide-for-conducting-a-stability-test-lightweight-survey-and-inclining-experiment-to-determine-the-light-ship-displacement-and-centers-of-gravity-of-a-vessel.yaml
 - :id: ASTM E1197 - 12
@@ -272745,6 +272767,8 @@
   :file: data/standard-guide-for-determining-volatile-and-nonvolatile-content-of-paint-and-related-coatings.yaml
 - :id: ASTM D4139 - 04(2020)
   :file: data/standard-guide-for-determining-volatile-and-nonvolatile-content-of-pigments-1.yaml
+- :id: ASTM D4139 - 04(2026)
+  :file: data/standard-guide-for-determining-volatile-and-nonvolatile-content-of-pigments-2.yaml
 - :id: ASTM D4139 - 04(2014)
   :file: data/standard-guide-for-determining-volatile-and-nonvolatile-content-of-pigments.yaml
 - :id: ASTM E2506 - 15
@@ -273455,6 +273479,8 @@
   :file: data/standard-guide-for-evaluating-test-method-capability-and-fitness-for-use.yaml
 - :id: ASTM D7480 - 21
   :file: data/standard-guide-for-evaluating-the-attributes-of-a-forest-management-plan-1.yaml
+- :id: ASTM D7480 - 26
+  :file: data/standard-guide-for-evaluating-the-attributes-of-a-forest-management-plan-2.yaml
 - :id: ASTM D7480 - 08(2014)
   :file: data/standard-guide-for-evaluating-the-attributes-of-a-forest-management-plan.yaml
 - :id: ASTM F2102 - 13
@@ -274985,6 +275011,8 @@
   :file: data/standard-guide-for-monitoring-of-suspended-sediment-concentration-in-open-channel-flow-using-optical-instrumentation.yaml
 - :id: ASTM D6145 - 97(2026)
   :file: data/standard-guide-for-monitoring-sediment-in-watersheds-1.yaml
+- :id: ASTM D6145 - 97(2002)
+  :file: data/standard-guide-for-monitoring-sediment-in-watersheds-2.yaml
 - :id: ASTM D6145 - 97(2018)
   :file: data/standard-guide-for-monitoring-sediment-in-watersheds.yaml
 - :id: ASTM E2956 - 23
@@ -275153,6 +275181,8 @@
   :file: data/standard-guide-for-on-line-monitoring-of-total-organic-carbon-in-water-by-oxidation-and-detection-of-resulting-carbon-dioxide.yaml
 - :id: ASTM D3864 - 12
   :file: data/standard-guide-for-on-line-monitoring-systems-for-water-analysis-1.yaml
+- :id: ASTM D3864 - 26
+  :file: data/standard-guide-for-on-line-monitoring-systems-for-water-analysis-2.yaml
 - :id: ASTM D3864 - 12(2021)
   :file: data/standard-guide-for-on-line-monitoring-systems-for-water-analysis.yaml
 - :id: ASTM E1160 - 13
@@ -276187,6 +276217,8 @@
   :file: data/standard-guide-for-selecting-an-appropriate-electronic-thermometer-for-replacing-mercury-thermometers-in-d04-road-and-paving-standards.yaml
 - :id: ASTM F3700 - 26
   :file: data/standard-guide-for-selecting-and-applying-analytical-methods-to-evaluate-pfas-in-consumer-and-related-products-1.yaml
+- :id: ASTM F3700 - 26e1
+  :file: data/standard-guide-for-selecting-and-applying-analytical-methods-to-evaluate-pfas-in-consumer-and-related-products-2.yaml
 - :id: ASTM F3700 - 25
   :file: data/standard-guide-for-selecting-and-applying-analytical-methods-to-evaluate-pfas-in-consumer-and-related-products.yaml
 - :id: ASTM E1848 - 96(2014)
@@ -276851,6 +276883,8 @@
   :file: data/standard-guide-for-spiking-into-aqueous-samples-2.yaml
 - :id: ASTM D5810 - 96(2026)
   :file: data/standard-guide-for-spiking-into-aqueous-samples-3.yaml
+- :id: ASTM D5810 - 96(2001)
+  :file: data/standard-guide-for-spiking-into-aqueous-samples-4.yaml
 - :id: ASTM D5810 - 96(2021)
   :file: data/standard-guide-for-spiking-into-aqueous-samples.yaml
 - :id: ASTM D5788 - 95(2024)
@@ -278537,6 +278571,8 @@
   :file: data/standard-performance-specifications-and-test-methods-for-hand-worn-metal-detectors-used-in-safety-and-security.yaml
 - :id: ASTM F3566 - 22
   :file: data/standard-performance-specifications-and-test-methods-for-walk-through-metal-detectors-used-in-safety-and-security.yaml
+- :id: ASTM D6091 - 03
+  :file: data/standard-practice-for-99-95-interlaboratory-detection-estimate-ide-for-analytical-methods-with-negligible-calibration-error-1.yaml
 - :id: ASTM D6091 - 07(2014)
   :file: data/standard-practice-for-99-95-interlaboratory-detection-estimate-ide-for-analytical-methods-with-negligible-calibration-error.yaml
 - :id: ASTM D4259 - 88(2012)
@@ -279031,6 +279067,8 @@
   :file: data/standard-practice-for-application-of-thermoluminescence-dosimetry-tld-systems-for-determining-absorbed-dose-in-radiation-hardness-testing-of-electronic-devices.yaml
 - :id: ASTM D899 - 00(2013)
   :file: data/standard-practice-for-applied-weight-per-unit-area-of-liquid-adhesive-1.yaml
+- :id: ASTM D899 - 00(2026)
+  :file: data/standard-practice-for-applied-weight-per-unit-area-of-liquid-adhesive-2.yaml
 - :id: ASTM D899 - 00(2018)
   :file: data/standard-practice-for-applied-weight-per-unit-area-of-liquid-adhesive.yaml
 - :id: ASTM F3804 - 26
@@ -279072,9 +279110,11 @@
 - :id: ASTM D6299 - 26a
   :file: data/standard-practice-for-applying-statistical-quality-assurance-and-control-charting-techniques-to-evaluate-analytical-measurement-system-performance-18.yaml
 - :id: ASTM D6299 - 26b
-  :file: data/standard-practice-for-applying-statistical-quality-assurance-and-control-charting-techniques-to-evaluate-analytical-measurement-system-performance-20.yaml
+  :file: data/standard-practice-for-applying-statistical-quality-assurance-and-control-charting-techniques-to-evaluate-analytical-measurement-system-performance-19.yaml
 - :id: ASTM D6299 - 22e1
   :file: data/standard-practice-for-applying-statistical-quality-assurance-and-control-charting-techniques-to-evaluate-analytical-measurement-system-performance-2.yaml
+- :id: ASTM D6299 - 26c
+  :file: data/standard-practice-for-applying-statistical-quality-assurance-and-control-charting-techniques-to-evaluate-analytical-measurement-system-performance-20.yaml
 - :id: ASTM D6299 - 23
   :file: data/standard-practice-for-applying-statistical-quality-assurance-and-control-charting-techniques-to-evaluate-analytical-measurement-system-performance-3.yaml
 - :id: ASTM D6299 - 23e1
@@ -279619,6 +279659,8 @@
   :file: data/standard-practice-for-calculation-of-supersaturation-of-barium-sulfate-strontium-sulfate-and-calcium-sulfate-dihydrate-gypsum-in-brackish-water-seawater-and-brines.yaml
 - :id: ASTM E2022 - 16
   :file: data/standard-practice-for-calculation-of-weighting-factors-for-tristimulus-integration-1.yaml
+- :id: ASTM E2022 - 16(2026)
+  :file: data/standard-practice-for-calculation-of-weighting-factors-for-tristimulus-integration-2.yaml
 - :id: ASTM E2022 - 16(2021)
   :file: data/standard-practice-for-calculation-of-weighting-factors-for-tristimulus-integration.yaml
 - :id: ASTM D6318 - 24
@@ -279841,6 +279883,8 @@
   :file: data/standard-practice-for-certificate-programs.yaml
 - :id: ASTM D6362 - 98(2013)
   :file: data/standard-practice-for-certificates-of-reference-materials-for-water-analysis-1.yaml
+- :id: ASTM D6362 - 98(2003)
+  :file: data/standard-practice-for-certificates-of-reference-materials-for-water-analysis-2.yaml
 - :id: ASTM D6362 - 98(2018)
   :file: data/standard-practice-for-certificates-of-reference-materials-for-water-analysis.yaml
 - :id: ASTM E2833 - 12(2025)
@@ -281487,6 +281531,8 @@
   :file: data/standard-practice-for-determination-of-resistance-of-factory-applied-coatings-on-wood-products-to-stains-and-reagents-1.yaml
 - :id: ASTM D3023 - 98(2017)
   :file: data/standard-practice-for-determination-of-resistance-of-factory-applied-coatings-on-wood-products-to-stains-and-reagents.yaml
+- :id: ASTM F3447 - 26e1
+  :file: data/standard-practice-for-determination-of-sample-sizes-and-the-corresponding-comparative-statistical-analysis-of-test-data-for-arthroplasty-medical-implant-static-test-methods-which-generate-measurable-or-quantitative-values-1.yaml
 - :id: ASTM F3447 - 26
   :file: data/standard-practice-for-determination-of-sample-sizes-and-the-corresponding-comparative-statistical-analysis-of-test-data-for-arthroplasty-medical-implant-static-test-methods-which-generate-measurable-or-quantitative-values.yaml
 - :id: ASTM C1057 - 22
@@ -281995,6 +282041,8 @@
   :file: data/standard-practice-for-determining-the-performance-of-oil-water-separators-subjected-to-a-sudden-release.yaml
 - :id: ASTM D6104 - 97(2024)
   :file: data/standard-practice-for-determining-the-performance-of-oil-water-separators-subjected-to-surface-run-off-1.yaml
+- :id: ASTM D6104 - 97
+  :file: data/standard-practice-for-determining-the-performance-of-oil-water-separators-subjected-to-surface-run-off-2.yaml
 - :id: ASTM D6104 - 97(2017)e1
   :file: data/standard-practice-for-determining-the-performance-of-oil-water-separators-subjected-to-surface-run-off.yaml
 - :id: ASTM F2668 - 16(2022)
@@ -282129,6 +282177,8 @@
   :file: data/standard-practice-for-determining-yield-of-solid-ink-sticks.yaml
 - :id: ASTM D5541 - 24
   :file: data/standard-practice-for-developing-a-stage-discharge-relation-for-open-channel-flow-1.yaml
+- :id: ASTM D5541 - 94(2003)
+  :file: data/standard-practice-for-developing-a-stage-discharge-relation-for-open-channel-flow-2.yaml
 - :id: ASTM D5541 - 94(2014)
   :file: data/standard-practice-for-developing-a-stage-discharge-relation-for-open-channel-flow.yaml
 - :id: ASTM E2467 - 05(2024)
@@ -282793,6 +282843,8 @@
   :file: data/standard-practice-for-evaluating-adhesive-and-the-effects-of-plasticizer-found-within-polyvinyl-chloride-backed-floor-coverings.yaml
 - :id: ASTM D6998 - 11
   :file: data/standard-practice-for-evaluating-aggregate-coating-using-emulsified-asphalts-1.yaml
+- :id: ASTM D6998 - 19(2026)
+  :file: data/standard-practice-for-evaluating-aggregate-coating-using-emulsified-asphalts-2.yaml
 - :id: ASTM D6998 - 19
   :file: data/standard-practice-for-evaluating-aggregate-coating-using-emulsified-asphalts.yaml
 - :id: ASTM D5327 - 97(2013)
@@ -285679,6 +285731,8 @@
   :file: data/standard-practice-for-measuring-payback-for-investments-in-buildings-and-building-systems.yaml
 - :id: ASTM E809 - 08(2013)
   :file: data/standard-practice-for-measuring-photometric-characteristics-of-retroreflectors-1.yaml
+- :id: ASTM E809 - 21(2026)
+  :file: data/standard-practice-for-measuring-photometric-characteristics-of-retroreflectors-2.yaml
 - :id: ASTM E809 - 21
   :file: data/standard-practice-for-measuring-photometric-characteristics-of-retroreflectors.yaml
 - :id: ASTM E341 - 08(2015)
@@ -285945,6 +285999,8 @@
   :file: data/standard-practice-for-minimum-structural-design-loading-for-underground-precast-concrete-utility-structures.yaml
 - :id: ASTM D6999 - 12
   :file: data/standard-practice-for-miscibility-of-emulsified-asphalts-1.yaml
+- :id: ASTM D6999 - 19(2026)
+  :file: data/standard-practice-for-miscibility-of-emulsified-asphalts-2.yaml
 - :id: ASTM D6999 - 19
   :file: data/standard-practice-for-miscibility-of-emulsified-asphalts.yaml
 - :id: API MPMS CH.8.3:2019
@@ -285971,6 +286027,8 @@
   :file: data/standard-practice-for-modified-salt-spray-fog-testing.yaml
 - :id: ASTM D7870/D7870M - 13
   :file: data/standard-practice-for-moisture-conditioning-compacted-asphalt-mixture-specimens-by-using-hydrostatic-pore-pressure-1.yaml
+- :id: ASTM D7870/D7870M - 26
+  :file: data/standard-practice-for-moisture-conditioning-compacted-asphalt-mixture-specimens-by-using-hydrostatic-pore-pressure-2.yaml
 - :id: ASTM D7870/D7870M - 20
   :file: data/standard-practice-for-moisture-conditioning-compacted-asphalt-mixture-specimens-by-using-hydrostatic-pore-pressure.yaml
 - :id: ASTM D7954/D7954M - 15A
@@ -286725,6 +286783,8 @@
   :file: data/standard-practice-for-preparation-of-chromium-for-electroplating-with-chromium.yaml
 - :id: ASTM D609 - 17(2022)
   :file: data/standard-practice-for-preparation-of-cold-rolled-steel-panels-for-testing-paint-varnish-conversion-coatings-and-related-coating-products-1.yaml
+- :id: ASTM D609 - 17(2026)
+  :file: data/standard-practice-for-preparation-of-cold-rolled-steel-panels-for-testing-paint-varnish-conversion-coatings-and-related-coating-products-2.yaml
 - :id: ASTM D609 - 17
   :file: data/standard-practice-for-preparation-of-cold-rolled-steel-panels-for-testing-paint-varnish-conversion-coatings-and-related-coating-products.yaml
 - :id: ASTM D8079 - 23
@@ -287889,6 +287949,8 @@
   :file: data/standard-practice-for-reporting-visual-observations-of-oil-on-water.yaml
 - :id: ASTM D8008 - 15
   :file: data/standard-practice-for-representative-field-sampling-of-traffic-paints-1.yaml
+- :id: ASTM D8008 - 20(2026)
+  :file: data/standard-practice-for-representative-field-sampling-of-traffic-paints-2.yaml
 - :id: ASTM D8008 - 20
   :file: data/standard-practice-for-representative-field-sampling-of-traffic-paints.yaml
 - :id: ASTM D896 - 04(2025)
@@ -287911,6 +287973,8 @@
   :file: data/standard-practice-for-resistance-to-wind-driven-rain-for-exterior-coatings-applied-on-masonry.yaml
 - :id: ASTM E3397 - 23
   :file: data/standard-practice-for-resonance-testing-using-the-impulse-excitation-method.yaml
+- :id: ASTM F3620 - 22(2026)
+  :file: data/standard-practice-for-respiratory-protection-respirator-use-physical-qualifications-for-personnel-1.yaml
 - :id: ASTM F3620 - 22
   :file: data/standard-practice-for-respiratory-protection-respirator-use-physical-qualifications-for-personnel.yaml
 - :id: ASTM F3387 - 19
@@ -287957,6 +288021,8 @@
   :file: data/standard-practice-for-rubber-and-rubber-latices-nomenclature-3.yaml
 - :id: ASTM D1418 - 10a
   :file: data/standard-practice-for-rubber-and-rubber-latices-nomenclature-4.yaml
+- :id: ASTM D1418 - 22(2026)
+  :file: data/standard-practice-for-rubber-and-rubber-latices-nomenclature-5.yaml
 - :id: ASTM D1418 - 17
   :file: data/standard-practice-for-rubber-and-rubber-latices-nomenclature.yaml
 - :id: ASTM D5406 - 22
@@ -288587,6 +288653,8 @@
   :file: data/standard-practice-for-sampling-pressurized-gas-for-gas-analysis.yaml
 - :id: ASTM C50/C50M - 13
   :file: data/standard-practice-for-sampling-sample-preparation-packaging-and-marking-of-lime-and-limestone-products-1.yaml
+- :id: ASTM C50/C50M - 13(2025)
+  :file: data/standard-practice-for-sampling-sample-preparation-packaging-and-marking-of-lime-and-limestone-products-2.yaml
 - :id: ASTM C50/C50M - 13(2019)
   :file: data/standard-practice-for-sampling-sample-preparation-packaging-and-marking-of-lime-and-limestone-products.yaml
 - :id: ASTM E2548 - 26
@@ -289775,6 +289843,8 @@
   :file: data/standard-practice-for-the-application-of-spray-applied-polymeric-liners-inside-pipelines-for-potable-water.yaml
 - :id: ASTM E3307 - 24
   :file: data/standard-practice-for-the-collection-and-preservation-of-organic-gunshot-residue-ogsr.yaml
+- :id: ASTM D6301 - 98
+  :file: data/standard-practice-for-the-collection-of-samples-of-filterable-and-nonfilterable-matter-in-water-1.yaml
 - :id: ASTM D6301 - 03
   :file: data/standard-practice-for-the-collection-of-samples-of-filterable-and-nonfilterable-matter-in-water.yaml
 - :id: ISO 13520:2002
@@ -289845,6 +289915,8 @@
   :file: data/standard-practice-for-the-prediction-of-contaminant-adsorption-on-gac-in-aqueous-systems-using-rapid-small-scale-column-tests.yaml
 - :id: ASTM D1141 - 98(2013)
   :file: data/standard-practice-for-the-preparation-of-substitute-ocean-water.yaml
+- :id: ASTM D5905 - 98(2003)
+  :file: data/standard-practice-for-the-preparation-of-substitute-wastewater-1.yaml
 - :id: ASTM D5905 - 98(2018)
   :file: data/standard-practice-for-the-preparation-of-substitute-wastewater.yaml
 - :id: ASTM D7784 - 12
@@ -289857,6 +289929,8 @@
   :file: data/standard-practice-for-the-recognition-of-impaired-or-retired-property-assets.yaml
 - :id: ASTM F2599 - 16
   :file: data/standard-practice-for-the-sectional-repair-of-damaged-pipe-by-means-of-an-inverted-cured-in-place-liner.yaml
+- :id: ASTM D6326 - 98(2003)
+  :file: data/standard-practice-for-the-selection-of-maximum-transit-rate-ratios-and-depths-for-the-u-s-series-of-isokinetic-suspended-sediment-samplers-1.yaml
 - :id: ASTM D6326 - 08(2014)
   :file: data/standard-practice-for-the-selection-of-maximum-transit-rate-ratios-and-depths-for-the-u-s-series-of-isokinetic-suspended-sediment-samplers.yaml
 - :id: ASTM E1997 - 15(2021)
@@ -290367,6 +290441,8 @@
   :file: data/standard-practice-for-use-of-qualitative-chemical-spot-test-kits-for-detection-of-lead-in-dry-paint-films-3.yaml
 - :id: ASTM E1753 - 19
   :file: data/standard-practice-for-use-of-qualitative-chemical-spot-test-kits-for-detection-of-lead-in-dry-paint-films.yaml
+- :id: ASTM D6156 - 97
+  :file: data/standard-practice-for-use-of-reversed-phase-high-performance-liquid-chromatographic-systems-withdrawn-2007.yaml
 - :id: ASTM D8249 - 19(2024)
   :file: data/standard-practice-for-use-of-rotary-kiln-produced-porous-ceramic-as-a-mineral-amendment-in-topsoil-used-for-landscaping-and-related-purposes-1.yaml
 - :id: ASTM D8249 - 19
@@ -291497,6 +291573,8 @@
   :file: data/standard-specification-and-test-methods-for-absorbable-plates-and-screws-for-internal-fixation-implants-1.yaml
 - :id: ASTM F2502 - 17
   :file: data/standard-specification-and-test-methods-for-absorbable-plates-and-screws-for-internal-fixation-implants.yaml
+- :id: ASTM F1541 - 26
+  :file: data/standard-specification-and-test-methods-for-external-skeletal-fixation-devices-10.yaml
 - :id: ASTM F1541 - 24
   :file: data/standard-specification-and-test-methods-for-external-skeletal-fixation-devices-9.yaml
 - :id: ASTM F1541 - 17
@@ -293233,6 +293311,8 @@
   :file: data/standard-specification-for-automatic-shut-off-valves-also-known-as-excess-flow-valves-efv-for-air-or-nitrogen-service-1.yaml
 - :id: ASTM F1793 - 97(2021)
   :file: data/standard-specification-for-automatic-shut-off-valves-also-known-as-excess-flow-valves-efv-for-air-or-nitrogen-service.yaml
+- :id: ASTM D4814 - 26a
+  :file: data/standard-specification-for-automotive-gasoline.yaml
 - :id: ASTM A159 - 83(2024)
   :file: data/standard-specification-for-automotive-gray-iron-castings-1.yaml
 - :id: ASTM A159 - 83(2015)
@@ -293453,6 +293533,8 @@
   :file: data/standard-specification-for-balls-bearings-ferrous-and-nonferrous-for-use-in-bearings-valves-and-bearing-applications.yaml
 - :id: ASTM D602 - 81(2012)
   :file: data/standard-specification-for-barium-sulfate-pigments-1.yaml
+- :id: ASTM D602 - 81(2026)
+  :file: data/standard-specification-for-barium-sulfate-pigments-2.yaml
 - :id: ASTM D602 - 81(2019)
   :file: data/standard-specification-for-barium-sulfate-pigments.yaml
 - :id: ASTM F3502 - 22a
@@ -294467,6 +294549,8 @@
   :file: data/standard-specification-for-chemical-resistant-sulfur-mortar.yaml
 - :id: ASTM D6154 - 15(2021)e1
   :file: data/standard-specification-for-chemically-modified-asphalt-cement-for-use-in-pavement-construction-1.yaml
+- :id: ASTM D6154 - 26
+  :file: data/standard-specification-for-chemically-modified-asphalt-cement-for-use-in-pavement-construction-2.yaml
 - :id: ASTM D6154 - 15
   :file: data/standard-specification-for-chemically-modified-asphalt-cement-for-use-in-pavement-construction.yaml
 - :id: ASTM C466 - 03(2012)
@@ -296075,6 +296159,8 @@
   :file: data/standard-specification-for-cpt-fluoropolymer-molding-and-extrusion-materials.yaml
 - :id: ASTM D5078/D5078M - 11(2016)
   :file: data/standard-specification-for-crack-filler-hot-applied-for-asphalt-concrete-and-portland-cement-concrete-pavements-1.yaml
+- :id: ASTM D5078/D5078M - 11(2026)
+  :file: data/standard-specification-for-crack-filler-hot-applied-for-asphalt-concrete-and-portland-cement-concrete-pavements-2.yaml
 - :id: ASTM D5078/D5078M - 11(2021)
   :file: data/standard-specification-for-crack-filler-hot-applied-for-asphalt-concrete-and-portland-cement-concrete-pavements.yaml
 - :id: ASTM F1831 - 24
@@ -298715,6 +298801,8 @@
   :file: data/standard-specification-for-food-waste-pulper-without-waterpress-assembly.yaml
 - :id: ASTM F1818 - 15(2022)
   :file: data/standard-specification-for-foot-protection-for-chainsaw-users-1.yaml
+- :id: ASTM F1818 - 15(2026)
+  :file: data/standard-specification-for-foot-protection-for-chainsaw-users-2.yaml
 - :id: ASTM F1818 - 15
   :file: data/standard-specification-for-foot-protection-for-chainsaw-users.yaml
 - :id: ASTM F717 - 10
@@ -300035,6 +300123,8 @@
   :file: data/standard-specification-for-high-silicon-molybdenum-ferritic-iron-castings.yaml
 - :id: ASTM D8463/D8463M - 26
   :file: data/standard-specification-for-high-solids-content-cold-liquid-applied-elastomeric-silyl-terminated-polymer-based-waterproofing-membrane-for-use-with-separate-wearing-course-1.yaml
+- :id: ASTM D8463/D8463M - 26a
+  :file: data/standard-specification-for-high-solids-content-cold-liquid-applied-elastomeric-silyl-terminated-polymer-based-waterproofing-membrane-for-use-with-separate-wearing-course-2.yaml
 - :id: ASTM D8463/D8463M - 23
   :file: data/standard-specification-for-high-solids-content-cold-liquid-applied-elastomeric-silyl-terminated-polymer-based-waterproofing-membrane-for-use-with-separate-wearing-course.yaml
 - :id: ASTM C836/C836M - 18(2022)
@@ -302557,6 +302647,8 @@
   :file: data/standard-specification-for-natural-pozzolan-for-use-in-concrete.yaml
 - :id: ASTM D3722 - 05(2011)
   :file: data/standard-specification-for-natural-red-and-brown-iron-oxide-pigments-1.yaml
+- :id: ASTM D3722 - 05(2026)
+  :file: data/standard-specification-for-natural-red-and-brown-iron-oxide-pigments-2.yaml
 - :id: ASTM D3722 - 05(2019)
   :file: data/standard-specification-for-natural-red-and-brown-iron-oxide-pigments.yaml
 - :id: ASTM D2227 - 96(2015)
@@ -305547,6 +305639,8 @@
   :file: data/standard-specification-for-raw-and-burnt-sienna-pigments.yaml
 - :id: ASTM D763 - 06(2012)
   :file: data/standard-specification-for-raw-and-burnt-umber-pigments-1.yaml
+- :id: ASTM D763 - 06(2026)
+  :file: data/standard-specification-for-raw-and-burnt-umber-pigments-2.yaml
 - :id: ASTM D763 - 06(2019)
   :file: data/standard-specification-for-raw-and-burnt-umber-pigments.yaml
 - :id: ASTM C1945 - 24e1
@@ -307371,6 +307465,8 @@
   :file: data/standard-specification-for-soft-rectangular-and-square-bare-copper-wire-for-electrical-conductors.yaml
 - :id: ASTM F1441 - 03(2022)
   :file: data/standard-specification-for-soft-tissue-expander-devices-1.yaml
+- :id: ASTM F1441 - 26
+  :file: data/standard-specification-for-soft-tissue-expander-devices-2.yaml
 - :id: ASTM F1441 - 03(2014)
   :file: data/standard-specification-for-soft-tissue-expander-devices.yaml
 - :id: ASTM D4028/D4028M - 13(2021)
@@ -308773,6 +308869,8 @@
   :file: data/standard-specification-for-strippable-removable-coatings-to-mitigate-spread-of-radioactive-contamination.yaml
 - :id: ASTM D1649 - 01(2012)
   :file: data/standard-specification-for-strontium-chromate-pigment-1.yaml
+- :id: ASTM D1649 - 01(2026)
+  :file: data/standard-specification-for-strontium-chromate-pigment-2.yaml
 - :id: ASTM D1649 - 01(2019)
   :file: data/standard-specification-for-strontium-chromate-pigment.yaml
 - :id: ASTM A325M - 09
@@ -309035,6 +309133,8 @@
   :file: data/standard-specification-for-synthetic-fiber-reinforced-concrete-culvert-storm-drain-and-sewer-pipe.yaml
 - :id: ASTM D3721 - 05(2011)
   :file: data/standard-specification-for-synthetic-red-iron-oxide-pigment-1.yaml
+- :id: ASTM D3721 - 05(2026)
+  :file: data/standard-specification-for-synthetic-red-iron-oxide-pigment-2.yaml
 - :id: ASTM D3721 - 05(2019)
   :file: data/standard-specification-for-synthetic-red-iron-oxide-pigment.yaml
 - :id: ASTM F2157 - 09(2024)
@@ -311025,6 +311125,8 @@
   :file: data/standard-specification-for-zinc-x2013-coated-galvanized-carbon-steel-wire.yaml
 - :id: ASTM D478 - 02(2012)
   :file: data/standard-specification-for-zinc-yellow-zinc-chromate-pigments-1.yaml
+- :id: ASTM D478 - 02(2026)
+  :file: data/standard-specification-for-zinc-yellow-zinc-chromate-pigments-2.yaml
 - :id: ASTM D478 - 02(2019)
   :file: data/standard-specification-for-zinc-yellow-zinc-chromate-pigments.yaml
 - :id: ASTM B6 - 18
@@ -311102,13 +311204,15 @@
 - :id: ASTM D3992 - 94(2012)e1
   :file: data/standard-specifications-for-fineness-of-wool-top-or-mohair-top-and-assignment-of-grade.yaml
 - :id: ASTM F887 - 23
-  :file: data/standard-specifications-for-personal-climbing-equipment-5.yaml
+  :file: data/standard-specifications-for-personal-climbing-equipment-1.yaml
 - :id: ASTM F887 - 13
   :file: data/standard-specifications-for-personal-climbing-equipment-2.yaml
 - :id: ASTM F887 - 16
   :file: data/standard-specifications-for-personal-climbing-equipment-3.yaml
 - :id: ASTM F887 - 18
   :file: data/standard-specifications-for-personal-climbing-equipment-4.yaml
+- :id: ASTM F887 - 26
+  :file: data/standard-specifications-for-personal-climbing-equipment-5.yaml
 - :id: ASTM F887 - 20
   :file: data/standard-specifications-for-personal-climbing-equipment.yaml
 - :id: ASTM E2057 - 10(2015)
@@ -311675,6 +311779,8 @@
   :file: data/standard-terminology-for-surgical-tissue-dressing-pick-up-forceps-thumb-type-1.yaml
 - :id: ASTM F1638 - 95(2016)E1
   :file: data/standard-terminology-for-surgical-tissue-dressing-pick-up-forceps-thumb-type.yaml
+- :id: ASTM E2114 - 26
+  :file: data/standard-terminology-for-sustainability-1.yaml
 - :id: ASTM E2114 - 21
   :file: data/standard-terminology-for-sustainability-relative-to-the-performance-of-buildings-1.yaml
 - :id: ASTM E2114 - 08
@@ -311957,6 +312063,8 @@
   :file: data/standard-terminology-relating-to-agricultural-tank-mix-adjuvants-2.yaml
 - :id: ASTM E1519 - 16
   :file: data/standard-terminology-relating-to-agricultural-tank-mix-adjuvants-3.yaml
+- :id: ASTM E1519 - 26
+  :file: data/standard-terminology-relating-to-agricultural-tank-mix-adjuvants-4.yaml
 - :id: ASTM E1519 - 16(2020)
   :file: data/standard-terminology-relating-to-agricultural-tank-mix-adjuvants.yaml
 - :id: ASTM B881 - 09
@@ -314673,6 +314781,8 @@
   :file: data/standard-test-method-for-apparent-viscosity-flow-of-roofing-bitumens-using-the-parallel-plate-plastometer.yaml
 - :id: ASTM D2556 - 14
   :file: data/standard-test-method-for-apparent-viscosity-of-adhesives-having-shear-rate-dependent-flow-properties-using-rotational-viscometry-1.yaml
+- :id: ASTM D2556 - 14(2026)
+  :file: data/standard-test-method-for-apparent-viscosity-of-adhesives-having-shear-rate-dependent-flow-properties-using-rotational-viscometry-2.yaml
 - :id: ASTM D2556 - 14(2018)
   :file: data/standard-test-method-for-apparent-viscosity-of-adhesives-having-shear-rate-dependent-flow-properties-using-rotational-viscometry.yaml
 - :id: ASTM D4957 - 18
@@ -314681,6 +314791,8 @@
   :file: data/standard-test-method-for-apparent-viscosity-of-asphalt-emulsion-residues-and-non-newtonian-bitumens-by-vacuum-capillary-viscometer.yaml
 - :id: ASTM D5293 - 17a
   :file: data/standard-test-method-for-apparent-viscosity-of-engine-oils-and-base-stocks-between-10-c-and-35-c-using-cold-cranking-simulator-1.yaml
+- :id: ASTM D5293 - 26
+  :file: data/standard-test-method-for-apparent-viscosity-of-engine-oils-and-base-stocks-between-10-c-and-35-c-using-cold-cranking-simulator-2.yaml
 - :id: ASTM D5293 - 15
   :file: data/standard-test-method-for-apparent-viscosity-of-engine-oils-and-base-stocks-between-10-c-and-35-c-using-cold-cranking-simulator.yaml
 - :id: ASTM D5293 - 10e1
@@ -315285,6 +315397,8 @@
   :file: data/standard-test-method-for-blocking-point-of-potentially-adhesive-layers-1.yaml
 - :id: ASTM D1146 - 00(2018)
   :file: data/standard-test-method-for-blocking-point-of-potentially-adhesive-layers-2.yaml
+- :id: ASTM D1146 - 00(2026)
+  :file: data/standard-test-method-for-blocking-point-of-potentially-adhesive-layers-3.yaml
 - :id: ASTM D1146 - 00(2018)e1
   :file: data/standard-test-method-for-blocking-point-of-potentially-adhesive-layers.yaml
 - :id: ASTM D4946 - 89(2025)
@@ -318023,6 +318137,8 @@
   :file: data/standard-test-method-for-density-of-a-sheet-gasket-material.yaml
 - :id: ASTM D1875 - 03(2013)
   :file: data/standard-test-method-for-density-of-adhesives-in-fluid-form-1.yaml
+- :id: ASTM D1875 - 03(2026)
+  :file: data/standard-test-method-for-density-of-adhesives-in-fluid-form-2.yaml
 - :id: ASTM D1875 - 03(2018)
   :file: data/standard-test-method-for-density-of-adhesives-in-fluid-form.yaml
 - :id: ASTM D2950/D2950M - 22
@@ -320277,6 +320393,8 @@
   :file: data/standard-test-method-for-determination-of-residue-composition-in-liquefied-petroleum-gas-lpg-using-automated-thermal-desorption-gas-chromatography-atd-gc.yaml
 - :id: ASTM D7403 - 09(2017)
   :file: data/standard-test-method-for-determination-of-residue-of-emulsified-asphalt-by-low-temperature-vacuum-distillation-1.yaml
+- :id: ASTM D7403 - 19(2026)
+  :file: data/standard-test-method-for-determination-of-residue-of-emulsified-asphalt-by-low-temperature-vacuum-distillation-2.yaml
 - :id: ASTM D7403 - 19
   :file: data/standard-test-method-for-determination-of-residue-of-emulsified-asphalt-by-low-temperature-vacuum-distillation.yaml
 - :id: ASTM D6012 - 03(2021)
@@ -321107,6 +321225,8 @@
   :file: data/standard-test-method-for-determination-of-turbo-charger-deposits-by-thermo-oxidation-engine-oil-simulation-test.yaml
 - :id: ASTM C1855 - 18
   :file: data/standard-test-method-for-determination-of-uranium-and-plutonium-concentration-in-aqueous-solutions-using-hybrid-k-edge-densitometry-and-x-ray-fluorescence.yaml
+- :id: ASTM C1855 - 26
+  :file: data/standard-test-method-for-determination-of-uranium-and-plutonium-mass-concentration-in-aqueous-solutions-using-hybrid-k-edge-densitometry-and-x-ray-fluorescence.yaml
 - :id: ASTM C1380 - 04(2011)
   :file: data/standard-test-method-for-determination-of-uranium-content-and-isotopic-composition-by-isotope-dilution-mass-spectrometry.yaml
 - :id: ASTM C1254 - 13
@@ -323719,6 +323839,8 @@
   :file: data/standard-test-method-for-dryness-of-propane-valve-freeze-method.yaml
 - :id: ASTM D113/D113M - 17(2023)e1
   :file: data/standard-test-method-for-ductility-of-asphalt-materials-1.yaml
+- :id: ASTM D113/D113M - 26
+  :file: data/standard-test-method-for-ductility-of-asphalt-materials-2.yaml
 - :id: ASTM D113 - 17
   :file: data/standard-test-method-for-ductility-of-asphalt-materials.yaml
 - :id: ASTM D113 - 07
@@ -325909,6 +326031,8 @@
   :file: data/standard-test-method-for-ferrous-debris-quantification.yaml
 - :id: ASTM D3872 - 05(2011)
   :file: data/standard-test-method-for-ferrous-iron-in-iron-oxides-1.yaml
+- :id: ASTM D3872 - 05(2026)
+  :file: data/standard-test-method-for-ferrous-iron-in-iron-oxides-2.yaml
 - :id: ASTM D3872 - 05(2019)
   :file: data/standard-test-method-for-ferrous-iron-in-iron-oxides.yaml
 - :id: ASTM D8184 - 18
@@ -326025,6 +326149,8 @@
   :file: data/standard-test-method-for-filament-bind-of-single-fibers-in-synthetic-turf-2.yaml
 - :id: ASTM F3383 - 19a
   :file: data/standard-test-method-for-filament-bind-of-single-fibers-in-synthetic-turf.yaml
+- :id: ASTM D1579 - 01(2026)
+  :file: data/standard-test-method-for-filler-content-of-phenol-resorcinol-and-melamine-adhesives-1.yaml
 - :id: ASTM D1579 - 01(2018)
   :file: data/standard-test-method-for-filler-content-of-phenol-resorcinol-and-melamine-adhesives.yaml
 - :id: ASTM D7834 - 13(2024)
@@ -326233,6 +326359,8 @@
   :file: data/standard-test-method-for-flash-point-by-continuously-closed-cup-cccfp-tester-1.yaml
 - :id: ASTM D6450 - 12
   :file: data/standard-test-method-for-flash-point-by-continuously-closed-cup-cccfp-tester-2.yaml
+- :id: ASTM D6450 - 26
+  :file: data/standard-test-method-for-flash-point-by-continuously-closed-cup-cccfp-tester-3.yaml
 - :id: ASTM D6450 - 16A
   :file: data/standard-test-method-for-flash-point-by-continuously-closed-cup-cccfp-tester.yaml
 - :id: ASTM D7094 - 23
@@ -326569,6 +326697,8 @@
   :file: data/standard-test-method-for-formability-of-zinc-rich-primer-chromate-complex-coatings-on-steel-1.yaml
 - :id: ASTM D4146 - 10(2018)
   :file: data/standard-test-method-for-formability-of-zinc-rich-primer-chromate-complex-coatings-on-steel.yaml
+- :id: ASTM D6303 - 98
+  :file: data/standard-test-method-for-formaldehyde-in-water-withdrawn-2007.yaml
 - :id: ASTM D3546 - 05(2026)
   :file: data/standard-test-method-for-formic-acid-in-glacial-acetic-acid-1.yaml
 - :id: ASTM D3546 - 05(2011)
@@ -326669,6 +326799,8 @@
   :file: data/standard-test-method-for-freeze-thaw-resistance-of-polymer-floor-polishes.yaml
 - :id: ASTM D2243 - 95(2014)
   :file: data/standard-test-method-for-freeze-thaw-resistance-of-water-borne-coatings-1.yaml
+- :id: ASTM D2243 - 20(2026)
+  :file: data/standard-test-method-for-freeze-thaw-resistance-of-water-borne-coatings-2.yaml
 - :id: ASTM D2243 - 20
   :file: data/standard-test-method-for-freeze-thaw-resistance-of-water-borne-coatings.yaml
 - :id: ASTM D5678 - 17(2023)
@@ -328797,6 +328929,8 @@
   :file: data/standard-test-method-for-low-level-sodium-in-high-purity-water-by-graphite-furnace-atomic-absorption-spectroscopy-1.yaml
 - :id: ASTM D6071 - 13
   :file: data/standard-test-method-for-low-level-sodium-in-high-purity-water-by-graphite-furnace-atomic-absorption-spectroscopy-2.yaml
+- :id: ASTM D6071 - 96(2000)
+  :file: data/standard-test-method-for-low-level-sodium-in-high-purity-water-by-graphite-furnace-atomic-absorption-spectroscopy-3.yaml
 - :id: ASTM D6071 - 14
   :file: data/standard-test-method-for-low-level-sodium-in-high-purity-water-by-graphite-furnace-atomic-absorption-spectroscopy.yaml
 - :id: ASTM D4517 - 15(2023)
@@ -328901,6 +329035,8 @@
   :file: data/standard-test-method-for-luminous-reflectance-factor-of-acoustical-materials-by-use-of-integrating-sphere-reflectometers-1.yaml
 - :id: ASTM E1477 - 98a(2013)
   :file: data/standard-test-method-for-luminous-reflectance-factor-of-acoustical-materials-by-use-of-integrating-sphere-reflectometers-2.yaml
+- :id: ASTM E1477 - 98a(2026)
+  :file: data/standard-test-method-for-luminous-reflectance-factor-of-acoustical-materials-by-use-of-integrating-sphere-reflectometers-3.yaml
 - :id: ASTM E1477 - 98A(2017)e1
   :file: data/standard-test-method-for-luminous-reflectance-factor-of-acoustical-materials-by-use-of-integrating-sphere-reflectometers.yaml
 - :id: ASTM D5459 - 95(2025)
@@ -329163,6 +329299,8 @@
   :file: data/standard-test-method-for-measurement-of-cut-resistance-to-chainsaw-in-lower-body-legs-protective-clothing.yaml
 - :id: ASTM F1458 - 15(2022)
   :file: data/standard-test-method-for-measurement-of-cut-resistance-to-chainsaw-of-foot-protective-devices-1.yaml
+- :id: ASTM F1458 - 15(2026)
+  :file: data/standard-test-method-for-measurement-of-cut-resistance-to-chainsaw-of-foot-protective-devices-2.yaml
 - :id: ASTM F1458 - 15
   :file: data/standard-test-method-for-measurement-of-cut-resistance-to-chainsaw-of-foot-protective-devices.yaml
 - :id: ASTM D8028 - 17(2024)
@@ -329583,6 +329721,8 @@
   :file: data/standard-test-method-for-measurement-of-purgeable-organic-compounds-in-water-by-capillary-column-gas-chromatography-mass-spectrometry-1.yaml
 - :id: ASTM D5790 - 18(2026)
   :file: data/standard-test-method-for-measurement-of-purgeable-organic-compounds-in-water-by-capillary-column-gas-chromatography-mass-spectrometry-2.yaml
+- :id: ASTM D5790 - 95(2001)
+  :file: data/standard-test-method-for-measurement-of-purgeable-organic-compounds-in-water-by-capillary-column-gas-chromatography-mass-spectrometry-3.yaml
 - :id: ASTM D5790 - 18
   :file: data/standard-test-method-for-measurement-of-purgeable-organic-compounds-in-water-by-capillary-column-gas-chromatography-mass-spectrometry.yaml
 - :id: ASTM F2182 - 11a
@@ -329777,6 +329917,8 @@
   :file: data/standard-test-method-for-measurements-of-internal-stresses-in-organic-coatings-by-cantilever-beam-method-1.yaml
 - :id: ASTM D6991 - 05(2010)
   :file: data/standard-test-method-for-measurements-of-internal-stresses-in-organic-coatings-by-cantilever-beam-method-2.yaml
+- :id: ASTM D6991 - 17(2026)
+  :file: data/standard-test-method-for-measurements-of-internal-stresses-in-organic-coatings-by-cantilever-beam-method-3.yaml
 - :id: ASTM D6991 - 17e1
   :file: data/standard-test-method-for-measurements-of-internal-stresses-in-organic-coatings-by-cantilever-beam-method.yaml
 - :id: ASTM G174 - 22
@@ -331641,6 +331783,8 @@
   :file: data/standard-test-method-for-multielement-determination-of-used-and-unused-lubricating-oils-and-base-oils-by-inductively-coupled-plasma-atomic-emission-spectrometry-icp-aes.yaml
 - :id: ASTM D3434 - 00(2013)
   :file: data/standard-test-method-for-multiple-cycle-accelerated-aging-test-automatic-boil-test-for-exterior-wet-use-wood-adhesives-1.yaml
+- :id: ASTM D3434 - 00(2026)
+  :file: data/standard-test-method-for-multiple-cycle-accelerated-aging-test-automatic-boil-test-for-exterior-wet-use-wood-adhesives-2.yaml
 - :id: ASTM D3434 - 00(2018)
   :file: data/standard-test-method-for-multiple-cycle-accelerated-aging-test-automatic-boil-test-for-exterior-wet-use-wood-adhesives.yaml
 - :id: ASTM D7405 - 24
@@ -331873,6 +332017,8 @@
   :file: data/standard-test-method-for-nonvolatile-content-of-liquid-phenol-resorcinol-and-melamine-adhesives-1.yaml
 - :id: ASTM D1582 - 98(2017)
   :file: data/standard-test-method-for-nonvolatile-content-of-liquid-phenol-resorcinol-and-melamine-adhesives.yaml
+- :id: ASTM D1490 - 01(2026)
+  :file: data/standard-test-method-for-nonvolatile-content-of-urea-formaldehyde-resin-solutions-1.yaml
 - :id: ASTM D1490 - 01(2018)
   :file: data/standard-test-method-for-nonvolatile-content-of-urea-formaldehyde-resin-solutions.yaml
 - :id: ASTM D1353 - 13(2021)
@@ -332085,6 +332231,8 @@
   :file: data/standard-test-method-for-on-line-measurement-of-low-level-dissolved-oxygen-in-water-2.yaml
 - :id: ASTM D5462 - 21
   :file: data/standard-test-method-for-on-line-measurement-of-low-level-dissolved-oxygen-in-water.yaml
+- :id: ASTM D6502 - 99
+  :file: data/standard-test-method-for-on-line-measurement-of-low-level-particulate-and-dissolved-metals-in-water-by-x-ray-fluorescence-xrf-1.yaml
 - :id: ASTM D6502 - 99(2003)
   :file: data/standard-test-method-for-on-line-measurement-of-low-level-particulate-and-dissolved-metals-in-water-by-x-ray-fluorescence-xrf.yaml
 - :id: ASTM D6569 - 23
@@ -333261,6 +333409,8 @@
   :file: data/standard-test-method-for-pocket-reinforcement-2.yaml
 - :id: ASTM D7506/D7506M - 17
   :file: data/standard-test-method-for-pocket-reinforcement.yaml
+- :id: ASTM E132 - 17(2025)e1
+  :file: data/standard-test-method-for-poisson-s-ratio-at-room-temperature-1.yaml
 - :id: ASTM E132 - 17
   :file: data/standard-test-method-for-poisson-s-ratio-at-room-temperature.yaml
 - :id: ASTM E132 - 04(2010)
@@ -333499,12 +333649,16 @@
   :file: data/standard-test-method-for-precipitated-silica-surface-area-by-multipoint-bet-nitrogen-adsorption-1.yaml
 - :id: ASTM D1993 - 22(2026)
   :file: data/standard-test-method-for-precipitated-silica-surface-area-by-multipoint-bet-nitrogen-adsorption-2.yaml
+- :id: ASTM D1993 - 26
+  :file: data/standard-test-method-for-precipitated-silica-surface-area-by-multipoint-bet-nitrogen-adsorption-3.yaml
 - :id: ASTM D1993 - 18
   :file: data/standard-test-method-for-precipitated-silica-surface-area-by-multipoint-bet-nitrogen-adsorption.yaml
 - :id: ASTM D6738 - 11
   :file: data/standard-test-method-for-precipitated-silica-volatile-content-1.yaml
 - :id: ASTM D6738 - 15
   :file: data/standard-test-method-for-precipitated-silica-volatile-content-2.yaml
+- :id: ASTM D6738 - 26
+  :file: data/standard-test-method-for-precipitated-silica-volatile-content-3.yaml
 - :id: ASTM D6738 - 15(2023)
   :file: data/standard-test-method-for-precipitated-silica-volatile-content.yaml
 - :id: ASTM D6738 - 15(2019)
@@ -334063,6 +334217,8 @@
   :file: data/standard-test-method-for-rating-grain-size-and-frequency-of-abnormally-large-grains-in-cemented-tungsten-carbides-hardmetals.yaml
 - :id: ASTM D3720 - 90(2011)
   :file: data/standard-test-method-for-ratio-of-anatase-to-rutile-in-titanium-dioxide-pigments-by-x-ray-diffraction-1.yaml
+- :id: ASTM D3720 - 90(2026)
+  :file: data/standard-test-method-for-ratio-of-anatase-to-rutile-in-titanium-dioxide-pigments-by-x-ray-diffraction-2.yaml
 - :id: ASTM D3720 - 90(2019)
   :file: data/standard-test-method-for-ratio-of-anatase-to-rutile-in-titanium-dioxide-pigments-by-x-ray-diffraction.yaml
 - :id: ASTM D7196 - 16
@@ -334573,6 +334729,8 @@
   :file: data/standard-test-method-for-resistance-to-penetration-and-backface-deformation-for-ballistic-resistant-torso-body-armor-and-shoot-packs-5.yaml
 - :id: ASTM E3107/E3107M - 20
   :file: data/standard-test-method-for-resistance-to-penetration-and-backface-deformation-for-ballistic-resistant-torso-body-armor-and-shoot-packs.yaml
+- :id: ASTM D5581 - 25
+  :file: data/standard-test-method-for-resistance-to-plastic-flow-of-asphalt-mixtures-using-marshall-apparatus-6-in-diameter-specimen-1.yaml
 - :id: ASTM D5581 -25
   :file: data/standard-test-method-for-resistance-to-plastic-flow-of-asphalt-mixtures-using-marshall-apparatus-6-in-diameter-specimen.yaml
 - :id: ASTM D5581 - 07A(2021)e1
@@ -335402,6 +335560,8 @@
 - :id: API MPMS CH.10.8:2005
   :file: data/standard-test-method-for-sediment-in-crude-oil-by-membrane-filtration-3.yaml
 - :id: ASTM D4807 - 26
+  :file: data/standard-test-method-for-sediment-in-crude-oil-by-membrane-filtration-4.yaml
+- :id: ASTM D4807 - 26a
   :file: data/standard-test-method-for-sediment-in-crude-oil-by-membrane-filtration-5.yaml
 - :id: ASTM D4807 - 05(2020)
   :file: data/standard-test-method-for-sediment-in-crude-oil-by-membrane-filtration.yaml
@@ -335827,6 +335987,8 @@
   :file: data/standard-test-method-for-silica-ph-value-1.yaml
 - :id: ASTM D6739 - 11(2015)
   :file: data/standard-test-method-for-silica-ph-value-2.yaml
+- :id: ASTM D6739 - 26
+  :file: data/standard-test-method-for-silica-ph-value-3.yaml
 - :id: ASTM D6739 - 20(2025)
   :file: data/standard-test-method-for-silica-ph-value.yaml
 - :id: ASTM D6845 - 18
@@ -335847,6 +336009,8 @@
   :file: data/standard-test-method-for-silica-precipitated-hydrated-sears-number-3.yaml
 - :id: ASTM D8016 - 22(2026)
   :file: data/standard-test-method-for-silica-precipitated-hydrated-sears-number-4.yaml
+- :id: ASTM D8016 - 26
+  :file: data/standard-test-method-for-silica-precipitated-hydrated-sears-number-5.yaml
 - :id: ASTM D8016 - 18e1
   :file: data/standard-test-method-for-silica-precipitated-hydrated-sears-number.yaml
 - :id: ASTM D6845 - 20
@@ -336289,6 +336453,8 @@
   :file: data/standard-test-method-for-specific-gravity-and-absorption-of-rock-for-erosion-control-1.yaml
 - :id: ASTM D6473 - 15
   :file: data/standard-test-method-for-specific-gravity-and-absorption-of-rock-for-erosion-control.yaml
+- :id: ASTM D70/D70M - 26
+  :file: data/standard-test-method-for-specific-gravity-and-density-of-semi-solid-asphalt-binder-pycnometer-method-1.yaml
 - :id: ASTM D70/D70M - 21
   :file: data/standard-test-method-for-specific-gravity-and-density-of-semi-solid-asphalt-binder-pycnometer-method.yaml
 - :id: ASTM D3142/D3142M - 25
@@ -337265,6 +337431,8 @@
   :file: data/standard-test-method-for-tensile-properties-of-glass-fiber-strands-yarns-and-rovings-used-in-reinforced-plastics.yaml
 - :id: ASTM D2370 - 98(2010)
   :file: data/standard-test-method-for-tensile-properties-of-organic-coatings-1.yaml
+- :id: ASTM D2370 - 16(2026)
+  :file: data/standard-test-method-for-tensile-properties-of-organic-coatings-2.yaml
 - :id: ASTM D2370 - 16
   :file: data/standard-test-method-for-tensile-properties-of-organic-coatings.yaml
 - :id: ASTM D828 - 22
@@ -338526,6 +338694,8 @@
 - :id: ASTM E1922/E1922M - 22
   :file: data/standard-test-method-for-translaminar-fracture-toughness-of-laminated-and-pultruded-polymer-matrix-composite-materials.yaml
 - :id: ASTM E1348 - 22
+  :file: data/standard-test-method-for-transmittance-and-color-by-spectrophotometry-using-hemispherical-geometry-1.yaml
+- :id: ASTM E1348 - 22(2026)
   :file: data/standard-test-method-for-transmittance-and-color-by-spectrophotometry-using-hemispherical-geometry-2.yaml
 - :id: ASTM E1348 - 15E1
   :file: data/standard-test-method-for-transmittance-and-color-by-spectrophotometry-using-hemispherical-geometry.yaml
@@ -340319,6 +340489,8 @@
   :file: data/standard-test-methods-for-analysis-of-sulfuric-acid.yaml
 - :id: ASTM D3280 - 85(2014)
   :file: data/standard-test-methods-for-analysis-of-white-zinc-pigments-1.yaml
+- :id: ASTM D3280 - 85(2026)
+  :file: data/standard-test-methods-for-analysis-of-white-zinc-pigments-2.yaml
 - :id: ASTM D3280 - 85(2020)
   :file: data/standard-test-methods-for-analysis-of-white-zinc-pigments.yaml
 - :id: ASTM E870 - 24
@@ -341535,6 +341707,8 @@
   :file: data/standard-test-methods-for-determining-the-chemical-resistance-of-concrete-products-to-acid-attack.yaml
 - :id: ASTM D6038 - 14
   :file: data/standard-test-methods-for-determining-the-compatibility-of-resin-solvent-mixtures-by-precipitation-temperature-cloud-point-1.yaml
+- :id: ASTM D6038 - 21(2026)
+  :file: data/standard-test-methods-for-determining-the-compatibility-of-resin-solvent-mixtures-by-precipitation-temperature-cloud-point-2.yaml
 - :id: ASTM D6038 - 21
   :file: data/standard-test-methods-for-determining-the-compatibility-of-resin-solvent-mixtures-by-precipitation-temperature-cloud-point.yaml
 - :id: ASTM D6035/D6035M - 19
@@ -342225,6 +342399,8 @@
   :file: data/standard-test-methods-for-gross-leakage-of-liquids-from-containers-with-threaded-or-lug-style-closures.yaml
 - :id: ASTM D4366 - 16
   :file: data/standard-test-methods-for-hardness-of-organic-coatings-by-pendulum-damping-tests-1.yaml
+- :id: ASTM D4366 - 16(2026)
+  :file: data/standard-test-methods-for-hardness-of-organic-coatings-by-pendulum-damping-tests-2.yaml
 - :id: ASTM D4366 - 16(2021)
   :file: data/standard-test-methods-for-hardness-of-organic-coatings-by-pendulum-damping-tests.yaml
 - :id: ASTM D5499 - 94(2013)
@@ -342525,6 +342701,8 @@
   :file: data/standard-test-methods-for-magnet-wire-enamels-1.yaml
 - :id: ASTM D3288/D3288M - 20
   :file: data/standard-test-methods-for-magnet-wire-enamels.yaml
+- :id: ASTM D522/D522M - 17(2026)
+  :file: data/standard-test-methods-for-mandrel-bend-test-of-attached-organic-coatings-1.yaml
 - :id: ASTM D522 - 93a(2008)
   :file: data/standard-test-methods-for-mandrel-bend-test-of-attached-organic-coatings-2.yaml
 - :id: ASTM D522/D522M - 17
@@ -342979,6 +343157,8 @@
   :file: data/standard-test-methods-for-pasted-mica-used-in-electrical-insulation.yaml
 - :id: ASTM D3926 - 05(2011)
   :file: data/standard-test-methods-for-percent-solids-in-titanium-dioxide-slurries-1.yaml
+- :id: ASTM D3926 - 05(2026)
+  :file: data/standard-test-methods-for-percent-solids-in-titanium-dioxide-slurries-2.yaml
 - :id: ASTM D3926 - 05(2019)
   :file: data/standard-test-methods-for-percent-solids-in-titanium-dioxide-slurries.yaml
 - :id: ASTM E251 - 20a
@@ -342989,6 +343169,8 @@
   :file: data/standard-test-methods-for-performance-of-glazing-in-permanent-railing-systems-guards-and-balustrades.yaml
 - :id: ASTM E935 - 21
   :file: data/standard-test-methods-for-performance-of-permanent-metal-railing-systems-and-rails-for-buildings-1.yaml
+- :id: ASTM E935 - 26
+  :file: data/standard-test-methods-for-performance-of-permanent-metal-railing-systems-and-rails-for-buildings-2.yaml
 - :id: ASTM E935 - 13e1
   :file: data/standard-test-methods-for-performance-of-permanent-metal-railing-systems-and-rails-for-buildings.yaml
 - :id: ASTM F1521 - 12
@@ -343621,6 +343803,8 @@
   :file: data/standard-test-methods-for-rubber-property-compression-set.yaml
 - :id: ASTM D623 - 07(2014)
   :file: data/standard-test-methods-for-rubber-property-heat-generation-and-flexing-fatigue-in-compression-1.yaml
+- :id: ASTM D623 - 07(2026)
+  :file: data/standard-test-methods-for-rubber-property-heat-generation-and-flexing-fatigue-in-compression-2.yaml
 - :id: ASTM D623 - 07(2019)e1
   :file: data/standard-test-methods-for-rubber-property-heat-generation-and-flexing-fatigue-in-compression.yaml
 - :id: ASTM D3346 - 17(2022)
@@ -344097,6 +344281,8 @@
   :file: data/standard-test-methods-for-strength-properties-of-prefabricated-architectural-acoustical-tile-or-lay-in-ceiling-panels-1.yaml
 - :id: ASTM C367/C367M - 16
   :file: data/standard-test-methods-for-strength-properties-of-prefabricated-architectural-acoustical-tile-or-lay-in-ceiling-panels-2.yaml
+- :id: ASTM C367/C367M - 22(2026)
+  :file: data/standard-test-methods-for-strength-properties-of-prefabricated-architectural-acoustical-tile-or-lay-in-ceiling-panels-3.yaml
 - :id: ASTM C367/C367M - 16(2021)
   :file: data/standard-test-methods-for-strength-properties-of-prefabricated-architectural-acoustical-tile-or-lay-in-ceiling-panels.yaml
 - :id: ASTM D2061 - 07(2021)
@@ -344463,6 +344649,8 @@
   :file: data/standard-test-methods-for-void-content-of-reinforced-plastics.yaml
 - :id: ASTM D5403 - 93(2021)
   :file: data/standard-test-methods-for-volatile-content-of-radiation-curable-materials-1.yaml
+- :id: ASTM D5403 - 93(2026)
+  :file: data/standard-test-methods-for-volatile-content-of-radiation-curable-materials-2.yaml
 - :id: ASTM D5403 - 93(2013)
   :file: data/standard-test-methods-for-volatile-content-of-radiation-curable-materials.yaml
 - :id: ASTM D1203 - 21

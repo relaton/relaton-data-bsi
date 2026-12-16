@@ -382275,6 +382275,23 @@
   :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
     base:
       _type: pubid:bsi:adopted-european-norm
       publisher:
@@ -473774,6 +473791,31 @@
     number: '30577568'
     year: '2026'
   :file: data/bs-en-iso-15384-protective-clothing-for-firefighters-laboratory-test-methods-and-performance-requirements-for-wildland-firefighting-clothing-2.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30577748'
+    year: '2026'
+  :file: data/bs-en-iso-astm-52970-additive-manufacturing-data-capturing-and-structure-for-pbf-lb-m-machine-data.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30577753'
+    year: '2026'
+  :file: data/bs-hd-60364-7-712-2025-aa-low-voltage-electrical-installations-part-7-712-requirements-for-special-installations-or-locations-solar-photovoltaic-pv-power-supply-systems.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30577756'
+    year: '2026'
+  :file: data/bs-en-62841-4-13-2026-aa-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-4-13-particular-requirements-for-pruning-shears.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30577759'
+    year: '2026'
+  :file: data/en-61730-2-2018-praa-2026-photovoltaic-pv-module-safety-qualification-part-2-requirements-for-testing.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30577762'
+    year: '2026'
+  :file: data/en-61643-21-2026-praa-2026-low-voltage-surge-protective-devices-part-21-surge-protective-devices-connected-to-telecommunications-and-signalling-networks-requirements-and-test-methods.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -713222,6 +713264,35 @@
       part: '8'
       year: '2010'
   :file: data/adjustable-speed-electrical-power-drive-systems-specification-of-voltage-on-the-power-interface.yaml
+- :id:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '61800'
+          part: 5-2
+          year: '2017'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '61800'
+        part: 5-2
+        year: '2017'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2026'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '61800'
+          part: 5-2
+          year: '2017'
+  :file: data/adjustable-speed-electrical-power-drive-systems-safety-requirements-functional-2.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:

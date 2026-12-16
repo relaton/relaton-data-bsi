@@ -1,7 +1,7 @@
 ---
 id: BS31711968
 schema_version: v1.5.6
-fetched: '2026-12-10'
+fetched: '2026-12-16'
 type: standard
 title:
 - language: en
@@ -65,6 +65,11 @@ ext:
   doctype:
     content: standard
   flavor: bsi
+  ics:
+  - code: '11.180'
+    text: Aids for disabled or handicapped persons
+  - code: 11.180.15
+    text: Aids for deaf and hearing impaired people
   structuredidentifier:
   - project_number:
       origyr: '1968'

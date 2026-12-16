@@ -1,7 +1,7 @@
 ---
-id: ASTMD480726
+id: ASTMD480726a
 schema_version: v1.5.6
-fetched: '2026-12-10'
+fetched: '2026-12-16'
 type: standard
 title:
 - language: en
@@ -16,13 +16,13 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/standard-test-method-for-sediment-in-crude-oil-by-membrane-filtration-5
 docidentifier:
-- content: ASTM D4807 - 26
+- content: ASTM D4807 - 26a
   type: BSI
   primary: true
 docnumber: '4807'
 date:
 - type: published
-  from: '2026-06-01'
+  from: '2026-11-01'
 contributor:
 - role:
   - type: publisher
@@ -54,4 +54,4 @@ ext:
     text: Crude petroleum
   structuredidentifier:
   - project_number:
-      content: ASTM D4807 - 26
+      content: ASTM D4807 - 26a
