@@ -43730,6 +43730,16 @@
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '11300'
+        part: '2'
+        year: '2026'
+  :file: data/piping-systems-for-rehabilitation-of-underground-drains-sewers-and-water-supply-networks-thermoset-composite-materials.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
       _type: pubid:cencenelec:european-norm
       number: '113000'
       year: '1993'
@@ -51073,6 +51083,16 @@
       number: '116204'
       year: '1995'
   :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-electromechanical-all-or-nothing-sealed-relays-for-aggressive-industrial-application.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:bundled-identifier
+      number: '116205'
+      year: '1996'
+      bundle_numbers:
+      - '116206'
+      - '116207'
+  :file: data/harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-hermetically-sealed-relays-for-severe-static-environmental-conditions-116205-for-severe-mobile-environmental-conditions-116206-for-severe.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -127545,6 +127565,14 @@
       year: '2002'
   :file: data/footwear-test-methods-for-uppers-lining-and-insocks-tear-strength.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '13571'
+      part: '1'
+      year: '2026'
+  :file: data/life-threatening-components-of-fire-guidelines-for-method-based-on-tenability-endpoints-for-the-estimation-of-time-to-compromised-escape-capability-from-exposure-to-smoke-toxicants.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -128129,6 +128157,13 @@
       number: '13587'
       year: '2012'
   :file: data/three-statistical-approaches-for-the-assessment-and-interpretation-of-measurement-uncertainty.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13587'
+      year: '2026'
+  :file: data/bitumens-and-bituminous-binders-determination-of-the-tensile-properties-of-bituminous-binders-by-the-tensile-test-method.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -284943,6 +284978,16 @@
   :file: data/hydraulic-fluid-power-cleanliness-of-parts-and-components-inspection-document-and-principles-related-to-contaminant-collection-analysis-and-data-reporting.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-report
+      number: '18414'
+      year: '2026'
+      publisher: CEN
+  :file: data/territorial-resilience-development-review-of-concepts-methods-tools.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
@@ -313794,6 +313839,16 @@
         year: '2006'
   :file: data/uk-national-annex-to-eurocode-3-design-of-structures-steel-bridges.yaml
 - :id:
+    _type: pubid:bsi:national-annex
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1993'
+        part: 1-13
+        year: '2024'
+  :file: data/uk-national-annex-to-eurocode-3-design-of-steel-structures-beams-with-large-web-openings.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
@@ -320271,6 +320326,110 @@
       number: '20105'
       year: '2015'
   :file: data/space-data-and-information-transfer-systems-operation-of-cfdp-over-encapsulation-service.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: B02
+      year: '1993'
+  :file: data/textiles-tests-for-colour-fastness-colour-fastness-artificial-light-xenon-arc-fading-lamp-test.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: N01
+      year: '1995'
+  :file: data/textiles-tests-for-colour-fastness-colour-fastness-to-bleaching-hypochlorite.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: C06
+      year: '1993'
+  :file: data/textiles-tests-for-colour-fastness-colour-fastness-to-domestic-and-commercial-laundering-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: C01
+      year: '1993'
+  :file: data/textiles-tests-for-colour-fastness-colour-fastness-to-washing-test-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: C02
+      year: '1993'
+  :file: data/textiles-tests-for-colour-fastness-colour-fastness-to-washing-test-2.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: C03
+      year: '1993'
+  :file: data/textiles-tests-for-colour-fastness-colour-fastness-to-washing-test-3.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: C04
+      year: '1993'
+  :file: data/textiles-tests-for-colour-fastness-colour-fastness-to-washing-test-4.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: C05
+      year: '1993'
+  :file: data/textiles-tests-for-colour-fastness-colour-fastness-to-washing-test-5.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: A01
+      year: '1993'
+  :file: data/textiles-tests-for-colour-fastness-general-principles-of-testing-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: A02
+      year: '1993'
+  :file: data/textiles-tests-for-colour-fastness-grey-scale-for-assessing-change-in-colour-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: A02
+      year: '1995'
+  :file: data/textiles-tests-for-colour-fastness-grey-scale-for-assessing-change-in-colour.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: A03
+      year: '1993'
+  :file: data/textiles-tests-for-colour-fastness-grey-scale-for-assessing-staining-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '20105'
+      part: A03
+      year: '1995'
+  :file: data/textiles-tests-for-colour-fastness-grey-scale-for-assessing-staining-2.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -349180,6 +349339,14 @@
       year: '2019'
   :file: data/diesel-engines-nox-reduction-agent-aus-32-test-methods.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '22241'
+      part: '1'
+      year: '2026'
+  :file: data/diesel-engines-nox-reduction-agent-aus-32-quality-requirements-3.yaml
+- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -367770,6 +367937,13 @@
       year: '2021'
   :file: data/ships-and-marine-technology-marine-environment-protection-specification-for-collecting-data-on-ships-fuel-oil-consumption.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '23765'
+      year: '2026'
+  :file: data/ships-and-marine-technology-marine-environment-protection-specification-for-collecting-data-on-ships-fuel-oil-consumption-2.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -382084,6 +382258,23 @@
   :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
     base:
       _type: pubid:bsi:adopted-european-norm
       publisher:
@@ -383027,6 +383218,13 @@
         part: '2'
         year: '2017'
   :file: data/thermoplastics-pipes-and-fittings-vicat-softening-temperature-test-conditions-for-unplasticized-polyvinyl-chloride-pvc-u-or-chlorinated-polyvinyl-chloride-pvc-c-pipes-and-fittings-and-for-high-impact-resistance-poly-vinyl-chloride-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '25072'
+      year: '2026'
+  :file: data/corrosion-of-metals-and-alloys-guidance-and-requirements-for-drawing-regional-corrosion-maps-detailed-measurements-of-corrosion-and-interpolation-method.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -384797,6 +384995,14 @@
       part: '2'
       year: '1994'
   :file: data/pulps-laboratory-beating-pfi-mill-method-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '25264'
+      part: '1'
+      year: '2026'
+  :file: data/sustainable-mobility-and-transportation-photovoltaic-power-supply-management-for-mobility-role-model.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -389679,6 +389885,102 @@
       part: '219'
       year: '2002'
   :file: data/elements-of-electrical-and-optical-connection-test-methods-voltage-strength-for-insulated-terminal-lugs-and-in-line-splices.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: D1
+      year: '1992'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-acceleration-steady-state-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: B2
+      year: '1994'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-contact-resistance-at-rated-current-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: B1
+      year: '1992'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-contact-resistance-low-level-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: B9
+      year: '1994'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-current-temperature-derating-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: B4
+      year: '1994'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-discontinuity-of-contacts-in-the-microsecond-range-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: B3
+      year: '1994'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-electrical-continuity-at-microvolt-level-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: C1
+      year: '1992'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-endurance-at-temperature-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: A2
+      year: '1994'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-examination-of-dimensions-and-mass-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: B5
+      year: '1994'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-housing-shell-electrical-continuity-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: B6
+      year: '1994'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-measurement-of-insulation-resistance.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: B8
+      year: '1994'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-temperature-rise-due-to-rated-current-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '2591'
+      part: B7
+      year: '1994'
+  :file: data/elements-of-electrical-and-optical-connection-test-methods-voltage-proof-test-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -411500,6 +411802,15 @@
       copublishers:
       - IEC
   :file: data/information-technology-office-equipment-method-for-measuring-digital-copying-productivity-of-a-single-one-sided-original.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '29183'
+      year: '2026'
+      copublishers:
+      - IEC
+  :file: data/information-technology-office-equipment-method-for-measuring-digital-copying-productivity-for-a-single-one-sided-original-2.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -457738,9 +458049,19 @@
   :file: data/bs-iso-32000-2-2020-amd-1-document-management-portable-document-format-part-2-pdf-2-0-amendment-1.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30504956'
+    year: '2026'
+  :file: data/bs-en-iso-19285-non-destructive-testing-of-welds-phased-array-ultrasonic-testing-paut-acceptance-levels.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30504964'
     year: '2026'
   :file: data/bs-en-iso-11666-non-destructive-testing-of-welds-ultrasonic-testing-acceptance-levels.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30504968'
+    year: '2026'
+  :file: data/bs-en-iso-15626-non-destructive-testing-of-welds-time-of-flight-diffraction-technique-tofd-acceptance-levels.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30504972'
@@ -466292,6 +466613,11 @@
   :file: data/bs-en-iso-17186-leather-physical-and-mechanical-tests-determination-of-surface-coating-thickness.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30546259'
+    year: '2026'
+  :file: data/bs-en-iso-3378-leather-physical-and-mechanical-tests-determination-of-resistance-to-grain-cracking-and-grain-crack-index.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30546271'
     year: '2026'
   :file: data/bs-en-iso-3377-1-leather-physical-and-mechanical-tests-part-1-determination-of-single-edge-tear-load.yaml
@@ -466445,6 +466771,11 @@
     number: '30546512'
     year: '2026'
   :file: data/bs-en-iso-8351-1-packaging-method-of-specification-for-sacks-part-1-paper-sacks.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30546524'
+    year: '2026'
+  :file: data/bs-iso-iec-10373-6-2025-amd-1-cards-and-security-devices-for-personal-identification-test-methods-part-6-contactless-proximity-objects-amendment-1-relay-attack-protection-mechanisms-and-corrections-on-rfu-analysis-tools-and-pcd-type-b.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30546779'
@@ -467614,6 +467945,11 @@
     number: '30550268'
     year: '2026'
   :file: data/iso-9613-2-2024-damd-1-acoustics-attenuation-of-sound-during-propagation-outdoors-part-2-engineering-method-for-the-prediction-of-sound-pressure-levels-outdoors-amendment-1.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30550277'
+    year: '2026'
+  :file: data/bs-en-iso-25792-microbiology-of-the-food-chain-detection-of-hepatitis-e-virus-in-liver-liver-products-and-meat-products-using-real-time-rt-pcr.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30550463'
@@ -468804,6 +469140,11 @@
     number: '30554966'
     year: '2026'
   :file: data/bs-en-50726-3-emergency-and-danger-systems-part-3-emergency-and-danger-response-systems-edrs-risk-management-file-and-examples-for-applications.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30555008'
+    year: '2026'
+  :file: data/bs-iso-925-coal-and-coke-determination-of-carbonate-carbon-content-gravimetric-method.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30555018'
@@ -471071,6 +471412,11 @@
   :file: data/bs-iso-11452-8-road-vehicles-component-test-methods-for-electrical-disturbances-from-narrowband-radiated-electromagnetic-energy-part-8-immunity-to-magnetic-fields-2.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30564597'
+    year: '2026'
+  :file: data/bs-iso-iec-ieee-15289-systems-and-software-engineering-content-of-life-cycle-information-items-documentation.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30564656'
     year: '2026'
   :file: data/en-13126-5-building-hardware-hardware-for-windows-and-door-height-windows-requirements-and-test-methods-part-5-devices-that-restrict-the-opening-of-windows-and-door-height-windows.yaml
@@ -472810,6 +473156,11 @@
   :file: data/bs-iso-iec-14543-5-106-information-technology-home-electronic-system-hes-architecture-part-5-106-intelligent-grouping-and-resource-sharing-for-hes-class-2-and-class-3-home-networked-fitness-exercise-equipment-system-architecture.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30571574'
+    year: '2026'
+  :file: data/iso-26471-traditional-chinese-medicine-curcuma-wenyujin-curcuma-longa-curcuma-kwangsiensis-and-curcuma-phaeocaulis-root.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30571627'
     year: '2026'
   :file: data/bs-iso-23193-traditional-chinese-medicine-lycium-barbarum-and-lycium-chinense-fruit-1.yaml
@@ -472893,6 +473244,11 @@
     number: '30572263'
     year: '2026'
   :file: data/bs-en-54-34-fire-detection-and-fire-alarm-systems-part-34-video-fire-detectors.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30572308'
+    year: '2026'
+  :file: data/bs-iso-14707-surface-chemical-analysis-glow-discharge-optical-emission-spectrometry-gd-oes-introduction-to-use.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30572314'
@@ -603170,6 +603526,14 @@
     year: '1978'
   :file: data/specification-for-photographic-grade-boric-acid.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '5565'
+      part: '1'
+      year: '2026'
+  :file: data/vanilla-i-vanilla-planifolia-i-andrews-syn-i-vanilla-fragrans-i-ames-and-i-vanilla-x-tahitensis-i-jw-moore-specification.yaml
+- :id:
     _type: pubid:bsi:british-standard
     number: '5566'
     year: '1978'
@@ -605450,6 +605814,13 @@
     number: '5627'
     year: '1984'
   :file: data/specification-for-plastics-connectors-for-use-with-horizontal-outlet-vitreous-china-wc-pans.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '5627'
+      year: '2026'
+  :file: data/paper-and-board-determination-of-smoothness-bekk-method-2.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '5628'
@@ -614889,6 +615260,14 @@
     number: '5843'
     year: '1980'
   :file: data/specification-for-dimensions-of-126-size-cartridges-film-and-backing-paper.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '5843'
+      part: '6'
+      year: '2026'
+  :file: data/aerospace-list-of-equivalent-terms-standard-atmosphere.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '5844'
@@ -656576,6 +656955,16 @@
       year: '1998'
   :file: data/specification-for-plastic-films-for-electrical-purposes-specifications-for-individual-materials-requirements-for-polycarbonate-pc-films-used-for-electrical-insulation.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60674'
+      part: 3-4
+      year: '1995'
+      range_sep: to
+      range_end: '6'
+  :file: data/specification-for-plastic-films-for-electrical-purposes-specifications-for-individual-materials-requirements-for-polyimide-films-used-for-electrical-insulation.yaml
+- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -657970,6 +658359,126 @@
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-343
+      year: '2002'
+      range_sep: to
+      range_end: '345'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-expandable-braided-ethylene-chlorotrifluoroethylene-e-ctfe-textile-sleeving-uncoated.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-340
+      year: '1994'
+      range_sep: to
+      range_end: '342'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-expandable-braided-polyethylene-terephthalate-textile-sleeving-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-340
+      year: '2003'
+      range_sep: to
+      range_end: '342'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-expandable-braided-polyethylene-terephthalate-textile-sleeving.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-145
+      year: '2001'
+      range_sep: to
+      range_end: '147'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-extruded-ptfe-sleeving.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-100
+      year: '2002'
+      range_sep: to
+      range_end: '105'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-extruded-pvc-sleeving-extruded-pvc-sleeving.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-403
+      year: '2002'
+      range_sep: to
+      range_end: '405'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-glass-textile-sleeving-with-acrylic-based-coating.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-406
+      year: '2003'
+      range_sep: to
+      range_end: '408'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-glass-textile-sleeving-with-pvc-coating.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-400
+      year: '2002'
+      range_sep: to
+      range_end: '402'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-glass-textile-sleeving-with-silicone-elastomer-coating.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-240
+      year: '2002'
+      range_sep: to
+      range_end: '243'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-heat-shrinkable-ptfe-sleeving.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-420
+      year: '2002'
+      range_sep: to
+      range_end: '422'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-polyethylene-terephthalate-textile-sleeving-with-acrylic-based-coating.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-343
+      year: '1994'
+      range_sep: to
+      range_end: '345'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-sheets-expandable-braided-ethylene-chlorotrifluoroethylene-e-ctfe-textile-sleeving-uncoated.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-range
+      number: '60684'
+      part: 3-121
+      year: '2001'
+      range_sep: to
+      range_end: '124'
+  :file: data/specification-for-flexible-insulating-sleeving-specification-requirements-for-individual-types-of-sleeving-specifications-for-individual-types-of-sleeving-extruded-silicone-sleeving.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iec:international-standard
@@ -659270,6 +659779,72 @@
       part: 7-3
       year: '2011'
   :file: data/fire-hazard-testing-toxicity-of-fire-effluent-use-and-interpretation-of-test-results.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-identifier
+      number: '60695'
+      part: 2-4
+      year: '1993'
+      sheet_number: '0'
+  :file: data/fire-hazard-testing-diffusion-type-and-premixed-type-flame-test-methods.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-identifier
+      number: '60695'
+      part: 2-4
+      year: '1993'
+      sheet_number: '1'
+  :file: data/fire-hazard-testing-test-methods-1-kw-nominal-pre-mixed-test-flame-and-guidance.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: DD
+    base:
+      _type: pubid:cencenelec:sheet-identifier
+      number: '60695'
+      part: 2-4
+      year: '1996'
+      publisher: ENV
+      sheet_number: '2'
+  :file: data/fire-hazard-testing-test-methods-500-w-nominal-test-flames-and-guidance.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-identifier
+      number: '60695'
+      part: 2-1
+      year: '1997'
+      sheet_number: '1'
+  :file: data/fire-hazard-testing-test-methods-glow-wire-end-product-test-and-guidance.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-identifier
+      number: '60695'
+      part: 2-1
+      year: '1996'
+      sheet_number: '2'
+  :file: data/fire-hazard-testing-test-methods-glow-wire-flammability-test-on-materials.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-identifier
+      number: '60695'
+      part: 2-1
+      year: '1996'
+      sheet_number: '3'
+  :file: data/fire-hazard-testing-test-methods-glow-wire-ignitability-test-on-materials.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-identifier
+      number: '60695'
+      part: 2-1
+      year: '1997'
+      sheet_number: '0'
+  :file: data/fire-hazard-testing-test-methods-glow-wire-test-methods-general.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -707319,6 +707894,15 @@
     part: '2'
     year: '1984'
   :file: data/methods-for-volumetric-measurement-of-liquid-hydrocarbons-turbine-meter-systems.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:sheet-identifier
+      number: '61690'
+      part: '1'
+      year: '2000'
+      sheet_number: '2'
+  :file: data/electronic-design-interchange-format-edif-part-1-version-3-0-0-part-2-version-4-0-0-cd-rom.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -765189,6 +765773,16 @@
         year: '2011'
   :file: data/specification-for-studs-for-rugby-football-boots.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '63668'
+      part: '1'
+      year: '2026'
+  :file: data/autonomous-wireless-power-transmission-wpt-on-moving-devices-which-support-multimedia-and-service-general.yaml
+- :id:
     _type: pubid:bsi:british-standard
     number: '6367'
     year: '1983'
@@ -765352,6 +765946,15 @@
     number: '6373'
     year: '1985'
   :file: data/glossary-of-terms-relating-to-burning-behaviour-of-textiles-and-textile-products.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '63739'
+      year: '2026'
+  :file: data/specific-rules-for-life-cycle-assessment-of-control-gears-for-light-sources.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '6374'
@@ -809317,6 +809920,13 @@
     number: '748'
     year: '1963'
   :file: data/specification-for-haemacytometer-counting-chambers-and-dilution-pipettes.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '748'
+      year: '2026'
+  :file: data/playing-field-equipment-football-goals-functional-and-safety-requirements-test-methods-3.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -880258,6 +880868,15 @@
         number: '9994'
         year: '2019'
   :file: data/lighters-safety-specification.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '9994'
+        year: '2026'
+  :file: data/lighters-safety-specifications-1.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
