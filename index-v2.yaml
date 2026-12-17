@@ -382292,6 +382292,23 @@
   :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
     base:
       _type: pubid:bsi:adopted-european-norm
       publisher:
@@ -457631,6 +457648,11 @@
   :file: data/bs-en-iso-18388-technical-product-documentation-tpd-relief-grooves-types-and-dimensioning.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30503062'
+    year: '2026'
+  :file: data/bs-en-iso-12001-acoustics-noise-emitted-by-machinery-and-equipment-rules-for-the-drafting-and-presentation-of-a-noise-test-code.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30503070'
     year: '2025'
   :file: data/bs-en-iso-15936-soil-waste-treated-biowaste-and-sludge-determination-of-total-organic-carbon-toc-by-dry-combustion.yaml
@@ -458069,6 +458091,11 @@
     number: '30504956'
     year: '2026'
   :file: data/bs-en-iso-19285-non-destructive-testing-of-welds-phased-array-ultrasonic-testing-paut-acceptance-levels.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30504960'
+    year: '2026'
+  :file: data/bs-en-iso-22825-non-destructive-testing-of-welds-ultrasonic-testing-testing-of-welds-in-austenitic-steels-and-nickel-based-alloys.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30504964'
@@ -468449,6 +468476,11 @@
   :file: data/draft-bs-en-iec-63267-3-81-amd1-amendment-1-fibre-optic-interconnecting-devices-and-passive-components-connector-optical-interfaces-for-enhanced-macro-bend-multimode-fibre-part-3-81-connector-parameters-of-physically-contacting-50-μm.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30552002'
+    year: '2026'
+  :file: data/bs-en-iec-60794-1-1-amd1-amendment-1-optical-fibre-cables-part-1-1-generic-specification-general.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30552012'
     year: '2026'
   :file: data/bs-iso-iec-14763-6-information-technology-implementation-and-operation-of-customer-premises-cabling-part-6-best-practices-for-installation-and-quality-control-of-cabling-systems.yaml
@@ -469022,6 +469054,11 @@
     number: '30554537'
     year: '2026'
   :file: data/draft-bs-8298-2-design-and-installation-of-natural-stone-cladding-and-lining-part-2-traditional-handset-external-cladding-code-of-practice.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30554539'
+    year: '2026'
+  :file: data/bs-8298-4-design-and-installation-of-natural-stone-cladding-and-lining-stone-cladding-on-rainscreen-support-systems-code-of-practice.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30554547'
@@ -473816,6 +473853,41 @@
     number: '30577762'
     year: '2026'
   :file: data/en-61643-21-2026-praa-2026-low-voltage-surge-protective-devices-part-21-surge-protective-devices-connected-to-telecommunications-and-signalling-networks-requirements-and-test-methods.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30578185'
+    year: '2026'
+  :file: data/bs-en-iec-62932-4-1-flow-batteries-for-stationary-applications-part-4-1-electrolyte-for-vanadium-flow-batteries-specification-and-safety.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30578189'
+    year: '2026'
+  :file: data/bs-iec-62024-1-high-frequency-inductive-components-electrical-characteristics-and-measuring-methods-part-1-nanohenry-range-chip-inductor.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30578197'
+    year: '2026'
+  :file: data/bs-en-iec-61753-451-07-fibre-optic-interconnecting-devices-and-passive-components-performance-standard-part-451-07-terminal-for-category-a-outdoor-aerial-environment-1.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30578198'
+    year: '2026'
+  :file: data/bs-en-iec-61753-451-08-fibre-optic-interconnecting-devices-and-passive-components-performance-standard-part-451-08-sealed-terminals-for-category-g-outdoor-ground-environment-1.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30578204'
+    year: '2026'
+  :file: data/bs-iec-60335-2-7-amd1-amendment-1-household-and-similar-electrical-appliances-safety-part-2-7-particular-requirements-for-washing-machines.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30578208'
+    year: '2026'
+  :file: data/bs-iec-60335-2-11-amd1-amendment-1-household-and-similar-electrical-appliances-safety-part-2-11-particular-requirements-for-tumble-dryers.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30578220'
+    year: '2026'
+  :file: data/bs-iso-iec-11801-5-amd1-amendment-1-information-technology-generic-cabling-for-customer-premises-part-5-data-centres.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -725422,6 +725494,38 @@
             number: '62115'
             year: '2005'
   :file: data/electric-toys-safety.yaml
+- :id:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62115'
+            year: '2020'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '62115'
+          year: '2020'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2026'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62115'
+            year: '2020'
+  :file: data/electric-toys-safety-4.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
