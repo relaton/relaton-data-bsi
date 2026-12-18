@@ -145,6 +145,8 @@
   :file: data/2-per-cent-nickel-chromium-molybdenum-steel-55-65-tonf-sq-in-limiting-ruling-section-6-in.yaml
 - :id: BS 4T 26:1948
   :file: data/20-ton-steel-tubes-suitable-for-welding.yaml
+- :id: BS IEC 63507:2026
+  :file: data/200-mev-to-400-mev-superconducting-proton-cyclotron-general-requirements-and-test-methods.yaml
 - :id: API PUBL 2379:2001
   :file: data/2000-survey-on-petroleum-industry-occupational-injuries-illness-and-fatalities-summary-report-aggregate-data-only.yaml
 - :id: API PUBL 2380:2002
@@ -19997,6 +19999,8 @@
   :file: data/automation-systems-and-integration-oil-and-gas-interoperability-overview-and-fundamental-principles-1.yaml
 - :id: ISO/TS 18101-1:2019
   :file: data/automation-systems-and-integration-oil-and-gas-interoperability-overview-and-fundamental-principles.yaml
+- :id: ISO 23726-3:2026
+  :file: data/automation-systems-and-integration-ontology-based-interoperability-part-3-industrial-data-ontology.yaml
 - :id: BS ISO 14649-14:2013
   :file: data/automation-systems-and-integration-physical-device-control-data-model-for-computerized-numerical-controllers-process-data-for-sink-electrical-discharge-machining-sink-edm-1.yaml
 - :id: ISO 14649-14:2013
@@ -20170,7 +20174,7 @@
 - :id: BS EN 14214:2003
   :file: data/automotive-fuels-fatty-acid-methylesters-fame-for-diesel-engines-requirements-and-test-methods.yaml
 - :id: BS EN 16709:2024
-  :file: data/automotive-fuels-high-fame-diesel-fuel-b20-and-b30-requirements-and-test-methods-2.yaml
+  :file: data/automotive-fuels-high-fame-diesel-fuel-b20-and-b30-requirements-and-test-methods-3.yaml
 - :id: BS EN 16709:2015+A1:2018
   :file: data/automotive-fuels-high-fame-diesel-fuel-b20-and-b30-requirements-and-test-methods.yaml
 - :id: PD CEN/TR 16557:2013
@@ -28501,6 +28505,8 @@
   :file: data/bs-en-18413-mobile-concrete-pumps-with-placing-boom-and-stationary-placing-booms-load-assumptions.yaml
 - :id: 26/30560680 DC
   :file: data/bs-en-18443-1-instrumental-odour-monitoring-systems-ioms-part-1-definitions-and-general-aspects.yaml
+- :id: 26/30560685 DC
+  :file: data/bs-en-18443-2-instrumental-odour-monitoring-systems-ioms-part-2-technical-specifications-and-qa-qc-requirements.yaml
 - :id: 25/30501230 DC
   :file: data/bs-en-1846-3-firefighting-and-rescue-service-vehicles-part-3-permanently-installed-equipment-safety-and-performance.yaml
 - :id: 26/30571022 DC
@@ -32737,6 +32743,8 @@
   :file: data/bs-en-iec-61300-3-27-fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-part-3-27-examinations-and-measurements-method-for-measurement-of-guidehole-and-fibre-hole-core-position-of-rectangular.yaml
 - :id: 24/30491004 DC
   :file: data/bs-en-iec-61300-3-30-fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-part-3-30-examinations-and-measurements-endface-geometry-of-rectangular-ferrule.yaml
+- :id: 26/30578196 DC
+  :file: data/bs-en-iec-61300-3-34-fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-part-3-34-examinations-and-measurements-attenuation-and-return-loss-of-random-mated-connectors-1.yaml
 - :id: 26/30568864 DC
   :file: data/bs-en-iec-61300-3-34-fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-part-3-34-examinations-and-measurements-attenuation-and-return-loss-of-random-mated-connectors.yaml
 - :id: 26/30566059 DC
@@ -35575,6 +35583,8 @@
   :file: data/bs-en-iso-15653-metallic-materials-method-of-test-for-the-determination-of-quasistatic-fracture-toughness-of-welds.yaml
 - :id: 26/30546393 DC
   :file: data/bs-en-iso-15702-leather-tests-for-colour-fastness-colour-fastness-to-machine-washing.yaml
+- :id: 26/30546397 DC
+  :file: data/bs-en-iso-15703-leather-tests-for-colour-fastness-colour-fastness-to-mild-washing.yaml
 - :id: 24/30477201 DC
   :file: data/bs-en-iso-15708-4-non-destructive-testing-radiation-methods-for-computed-tomography-part-4-qualification.yaml
 - :id: 25/30490512 DC
@@ -36877,6 +36887,8 @@
   :file: data/bs-en-iso-5403-1-leather-determination-of-water-resistance-of-flexible-leather-part-1-repeated-linear-compression-penetrometer.yaml
 - :id: 26/30506475 DC
   :file: data/bs-en-iso-5403-2-leather-determination-of-water-resistance-of-flexible-leather-part-2-repeated-angular-compression-maeser.yaml
+- :id: 26/30546267 DC
+  :file: data/bs-en-iso-5404-leather-physical-test-methods-determination-of-water-resistance-of-heavy-leathers.yaml
 - :id: 24/30482425 DC
   :file: data/bs-en-iso-544-welding-consumables-technical-delivery-conditions-for-filler-materials-and-fluxes-type-of-product-dimensions-tolerances-and-markings.yaml
 - :id: 20/30389062 DC
@@ -42065,6 +42077,8 @@
   :file: data/bs-iso-6706-plastics-laboratory-ware-graduated-measuring-cylinders.yaml
 - :id: 24/30457124 DC
   :file: data/bs-iso-6721-10-plastics-determination-of-dynamic-mechanical-properties-part-10-complex-shear-viscosity-using-a-parallel-plate-and-a-cone-and-plate-oscillatory-rheometer.yaml
+- :id: 26/30565719 DC
+  :file: data/bs-iso-6743-1-lubricants-industrial-oils-and-related-products-class-l-classification-part-1-family-a-total-loss-systems.yaml
 - :id: 26/30565725 DC
   :file: data/bs-iso-6743-13-lubricants-industrial-oils-and-related-products-class-l-classification-part-13-family-g-slideways.yaml
 - :id: 26/30565722 DC
@@ -61327,6 +61341,8 @@
   :file: data/conventions-concerning-electric-circuits.yaml
 - :id: BS EN 50250:1999
   :file: data/conversion-adaptors-for-industrial-use-1.yaml
+- :id: BS EN 50250:2002+A2:2026
+  :file: data/conversion-adaptors-for-industrial-use-2.yaml
 - :id: BS EN 50250:2002+A1:2015
   :file: data/conversion-adaptors-for-industrial-use.yaml
 - :id: Conversion Chart for Height and Weight
@@ -64897,6 +64913,8 @@
   :file: data/cryogenic-vessels-static-vacuum-insulated-vessels-part-1-design-fabrication-inspection-and-tests-1.yaml
 - :id: BS ISO 21009-1:2008
   :file: data/cryogenic-vessels-static-vacuum-insulated-vessels-part-1-design-fabrication-inspection-and-tests.yaml
+- :id: ISO 21028-1:2026
+  :file: data/cryogenic-vessels-toughness-requirements-for-materials-at-cryogenic-temperature-part-1-temperatures-below-80-c.yaml
 - :id: ISO 21028-1:2004
   :file: data/cryogenic-vessels-toughness-requirements-for-materials-at-cryogenic-temperature-temperatures-below-80-c-1.yaml
 - :id: ISO 21028-1:2016
@@ -67219,6 +67237,10 @@
   :file: data/dentistry-fluoride-varnishes.yaml
 - :id: ISO 13504:2012
   :file: data/dentistry-general-requirements-for-instruments-and-related-accessories-used-in-dental-implant-placement-and-treatment-1.yaml
+- :id: BS EN ISO 13504:2026
+  :file: data/dentistry-general-requirements-for-instruments-and-related-accessories-used-in-dental-implant-placement-and-treatment-2.yaml
+- :id: ISO 13504:2026
+  :file: data/dentistry-general-requirements-for-instruments-and-related-accessories-used-in-dental-implant-placement-and-treatment-3.yaml
 - :id: BS EN ISO 13504:2012
   :file: data/dentistry-general-requirements-for-instruments-and-related-accessories-used-in-dental-implant-placement-and-treatment.yaml
 - :id: BS EN ISO 4865-1:2023
@@ -77835,6 +77857,8 @@
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-transportable-planers-and-thicknessers-1.yaml
 - :id: IEC 62841-3-8:2024
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-transportable-single-spindle-vertical-moulders.yaml
+- :id: BS EN IEC 62841-3-17:2026+A11:2026
+  :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-transportable-table-masonry-saws-1.yaml
 - :id: IEC 62841-3-17:2026
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-transportable-table-masonry-saws.yaml
 - :id: BS EN 62841-3-1:2014+A12:2021
@@ -85785,6 +85809,8 @@
   :file: data/eub-superhub-a-harmonization-of-kpis-for-supporting-the-next-generation-of-epcs.yaml
 - :id: SAE AIR 6464:2020
   :file: data/eurocae-sae-wg80-ae-7afc-hydrogen-fuel-cells-aircraft-fuel-cell-safety-guidelines.yaml
+- :id: BS EN 1991-1-7:2025+A1:2026
+  :file: data/eurocode-1-actions-on-structures-accidental-actions.yaml
 - :id: BS EN 1991-1-6:2026
   :file: data/eurocode-1-actions-on-structures-actions-during-execution.yaml
 - :id: BS EN 1991-1-8:2026
@@ -85795,6 +85821,8 @@
   :file: data/eurocode-1-actions-on-structures-actions-induced-by-cranes-and-machines.yaml
 - :id: BS EN 1991-1-2:2024
   :file: data/eurocode-1-actions-on-structures-actions-on-structures-exposed-to-fire.yaml
+- :id: BS EN 1991-1-9:2025+A1:2026
+  :file: data/eurocode-1-actions-on-structures-atmospheric-icing-1.yaml
 - :id: BS EN 1991-1-9:2025
   :file: data/eurocode-1-actions-on-structures-atmospheric-icing.yaml
 - :id: BS EN 1991-1-7:2006+A1:2014
@@ -85815,10 +85843,14 @@
   :file: data/eurocode-1-actions-on-structures-silos-and-tanks-1.yaml
 - :id: BS EN 1991-4:2006
   :file: data/eurocode-1-actions-on-structures-silos-and-tanks.yaml
+- :id: BS EN 1991-1-3:2025+A1:2026
+  :file: data/eurocode-1-actions-on-structures-snow-loads-1.yaml
 - :id: BS EN 1991-1-3:2025
   :file: data/eurocode-1-actions-on-structures-snow-loads.yaml
 - :id: BS EN 1991-1-1:2025
   :file: data/eurocode-1-actions-on-structures-specific-weight-of-materials-self-weight-of-construction-works-and-imposed-loads-for-buildings.yaml
+- :id: BS EN 1991-1-5:2025+A1:2026
+  :file: data/eurocode-1-actions-on-structures-thermal-actions-1.yaml
 - :id: BS EN 1991-1-5:2025
   :file: data/eurocode-1-actions-on-structures-thermal-actions.yaml
 - :id: BS EN 1991-2:2023
@@ -86103,6 +86135,8 @@
   :file: data/eurocode-9-design-of-aluminium-structures-shell-structures.yaml
 - :id: BS EN 1999-1-2:2023
   :file: data/eurocode-9-design-of-aluminium-structures-structural-fire-design-1.yaml
+- :id: BS EN 1999-1-2:2023+A1:2026
+  :file: data/eurocode-9-design-of-aluminium-structures-structural-fire-design-2.yaml
 - :id: BS EN 1999-1-2:2007
   :file: data/eurocode-9-design-of-aluminium-structures-structural-fire-design.yaml
 - :id: DD ENV 1999-2:2000
@@ -86993,6 +87027,8 @@
   :file: data/explosive-atmospheres-electrostatic-hazards-guidance.yaml
 - :id: BS EN 60079-32-2:2015
   :file: data/explosive-atmospheres-electrostatics-hazards-tests.yaml
+- :id: ISO/IEC 80079-38:2026
+  :file: data/explosive-atmospheres-equipment-and-components-in-explosive-atmospheres-in-underground-mines-1.yaml
 - :id: BS EN ISO/IEC 80079-38:2016+A1:2018
   :file: data/explosive-atmospheres-equipment-and-components-in-explosive-atmospheres-in-underground-mines.yaml
 - :id: PD IEC TS 60079-46:2017
@@ -98437,6 +98473,8 @@
   :file: data/fluid-power-connectors-and-associated-components-nominal-outside-diameters-of-tubes-and-nominal-hose-sizes.yaml
 - :id: SAE J2254_199509:1995
   :file: data/fluid-power-piping-cleaning-process.yaml
+- :id: BS ISO 18582-3:2026
+  :file: data/fluid-power-specification-of-reference-dictionary-definitions-of-classes-and-properties-of-hydraulics.yaml
 - :id: ISO 18582-2:2018
   :file: data/fluid-power-specification-of-reference-dictionary-definitions-of-classes-and-properties-of-pneumatics-1.yaml
 - :id: BS ISO 18582-2:2018
@@ -103909,6 +103947,8 @@
   :file: data/gel-permeation-chromatography-gpc-water-as-eluent-1.yaml
 - :id: ISO 13885-3:2020
   :file: data/gel-permeation-chromatography-gpc-water-as-eluent-2.yaml
+- :id: ISO/IEC Guide 79:2026
+  :file: data/gender-responsive-standards-guidance-for-standards-developers.yaml
 - :id: PD 6468:1972
   :file: data/general-arrangement-and-details-of-automatic-intruder-alarm-terminating-equipment-in-police-stations.yaml
 - :id: CP 1006:1955
@@ -131505,6 +131545,8 @@
   :file: data/information-technology-coded-representation-of-immersive-media-part-15-conformance-testing-for-versatile-video-coding.yaml
 - :id: ISO/IEC 23090-16:2025
   :file: data/information-technology-coded-representation-of-immersive-media-part-16-reference-software-for-versatile-video-coding.yaml
+- :id: ISO/IEC 23090-19:2026
+  :file: data/information-technology-coded-representation-of-immersive-media-part-19-reference-software-for-v-pcc-1.yaml
 - :id: ISO/IEC 23090-19:2023
   :file: data/information-technology-coded-representation-of-immersive-media-part-19-reference-software-for-v-pcc.yaml
 - :id: ISO/IEC 23090-2:2023
@@ -131531,6 +131573,8 @@
   :file: data/information-technology-coded-representation-of-immersive-media-part-33-conformance-and-reference-software-for-haptics-coding.yaml
 - :id: ISO/IEC 23090-34:2025
   :file: data/information-technology-coded-representation-of-immersive-media-part-34-immersive-audio-reference-software.yaml
+- :id: ISO/IEC 23090-35:2026
+  :file: data/information-technology-coded-representation-of-immersive-media-part-35-conformance-and-reference-software-for-low-latency-low-complexity-lidar-coding.yaml
 - :id: ISO/IEC 23090-4:2025
   :file: data/information-technology-coded-representation-of-immersive-media-part-4-mpeg-i-immersive-audio.yaml
 - :id: ISO/IEC 23090-5:2025
@@ -133893,6 +133937,8 @@
   :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-high-efficiency-video-coding-7.yaml
 - :id: ISO/IEC 23008-2:2015/Amd 1:2015
   :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-high-efficiency-video-coding-8.yaml
+- :id: ISO/IEC 23008-2:2026
+  :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-high-efficiency-video-coding-9.yaml
 - :id: BS ISO/IEC 23008-2:2015+A1:2015
   :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-high-efficiency-video-coding.yaml
 - :id: ISO/IEC 23008-12:2025+A1:2025
@@ -134703,6 +134749,8 @@
   :file: data/information-technology-jpeg-ai-learning-based-image-coding-system-file-format.yaml
 - :id: ISO/IEC 6048-1:2025
   :file: data/information-technology-jpeg-ai-learning-based-image-coding-system-part-1-core-coding-system.yaml
+- :id: ISO/IEC 6048-4:2026
+  :file: data/information-technology-jpeg-ai-learning-based-image-coding-system-part-4-conformance.yaml
 - :id: ISO/IEC 6048-2:2026
   :file: data/information-technology-jpeg-ai-learning-based-image-coding-system-profiling.yaml
 - :id: ISO/IEC TR 19566-9:2024
@@ -135471,6 +135519,8 @@
   :file: data/information-technology-mpeg-video-technologies-film-grain-synthesis-technology-for-video-applications.yaml
 - :id: ISO/IEC 23002-4:2010
   :file: data/information-technology-mpeg-video-technologies-part-4-video-tool-library.yaml
+- :id: ISO/IEC 23002-7:2026
+  :file: data/information-technology-mpeg-video-technologies-part-7-versatile-supplemental-enhancement-information-messages-for-coded-video-bitstreams.yaml
 - :id: ISO/IEC 23002-5:2013
   :file: data/information-technology-mpeg-video-technologies-reconfigurable-media-coding-conformance-and-reference-software-1.yaml
 - :id: ISO/IEC 23002-5:2017
@@ -136989,6 +137039,8 @@
   :file: data/information-technology-plenoptic-image-coding-system-jpeg-pleno-holography-200.yaml
 - :id: ISO/IEC 21794-2:2021
   :file: data/information-technology-plenoptic-image-coding-system-jpeg-pleno-light-field-coding.yaml
+- :id: ISO/IEC 21794-2:2026
+  :file: data/information-technology-plenoptic-image-coding-system-jpeg-pleno-part-2-light-field-coding.yaml
 - :id: ISO/IEC 21794-6:2025
   :file: data/information-technology-plenoptic-image-coding-system-jpeg-pleno-part-6-learning-based-point-cloud-coding.yaml
 - :id: ISO/IEC 21794-4:2022
@@ -142037,6 +142089,8 @@
   :file: data/installation-of-thermal-energy-meters-guidelines-for-the-selection-installation-and-operation-of-thermal-energy-meters-1.yaml
 - :id: PD CEN/TR 13582:2021
   :file: data/installation-of-thermal-energy-meters-guidelines-for-the-selection-installation-and-operation-of-thermal-energy-meters.yaml
+- :id: BS 5970:2026
+  :file: data/installation-of-thermal-insulation-systems-on-pipework-ductwork-and-associated-equipment-for-all-applications-in-the-temperature-range-of-40-c-to-700-c-code-of-practice.yaml
 - :id: API RP 1615:2011
   :file: data/installation-of-underground-petroleum-storage-systems.yaml
 - :id: SAE AS 18259:1997
@@ -142871,6 +142925,8 @@
   :file: data/integration-engineering-for-system-effectiveness.yaml
 - :id: CWA 18498-2:2026
   :file: data/integration-of-additive-manufacturing-into-conventional-production-for-aluminium-body-in-white-components-guidelines-for-environmental-and-economic-assessment.yaml
+- :id: CWA 18498-1:2026
+  :file: data/integration-of-additive-manufacturing-into-conventional-production-for-aluminium-body-in-white-components-guidelines-for-manufacturing-and-structural-performance-validation.yaml
 - :id: PD IEC TS 63107:2020
   :file: data/integration-of-internal-arc-fault-mitigation-systems-in-power-switchgear-and-controlgear-assemblies-psc-assemblies-according-to-iec-61439-2.yaml
 - :id: SAE AIR 5080:2012
@@ -146863,6 +146919,8 @@
   :file: data/iso-1409-plastics-rubber-polymer-dispersions-and-rubber-latices-natural-and-synthetic-determination-of-surface-tension-by-the-ring-method.yaml
 - :id: 25/30498961 DC
   :file: data/iso-14092-adaptation-to-climate-change-requirements-and-guidance-on-adaptation-planning-for-local-governments-and-communities.yaml
+- :id: 26/30499252 DC
+  :file: data/iso-14094-adaptation-to-climate-change-requirements-and-guidance-for-monitoring-evaluation-and-learning.yaml
 - :id: ISO 14114:1999
   :file: data/iso-14114-gas-welding-equipment-acetylene-manifold-systems-for-welding-cutting-and-allied-processes-general-requirements.yaml
 - :id: ISO 14116:2008
@@ -147757,6 +147815,8 @@
   :file: data/iso-22088-5-plastics-determination-of-resistance-to-environmental-stress-cracking-esc-part-5-constant-tensile-deformation-method.yaml
 - :id: ISO 22088-6:2006
   :file: data/iso-22088-6-plastics-determination-of-resistance-to-environmental-stress-cracking-esc-part-6-slow-strain-rate-method.yaml
+- :id: 26/30531120 DC
+  :file: data/iso-2211-liquid-chemical-products-measurement-of-colour-in-hazen-units-platinum-cobalt-scale.yaml
 - :id: ISO 22198:2006
   :file: data/iso-22198-textiles-fabrics-determination-of-width-and-length.yaml
 - :id: ISO 22241-1:2006
@@ -147931,6 +147991,8 @@
   :file: data/iso-25383-biotechnology-single-cell-sequencing-part-1-requirements-for-data-processing-of-rna-sequencing-for-eukaryotic-cells.yaml
 - :id: 26/30502738 DC
   :file: data/iso-25392-1-jewellery-and-precious-metals-test-methods-part-1-resistance-to-the-exposure-to-damp-heat.yaml
+- :id: 25/30512165 DC
+  :file: data/iso-25403-innovative-logistics-esg-for-logistics-framework-and-factors.yaml
 - :id: 26/30505527 DC
   :file: data/iso-25416-ships-and-marine-technology-jacking-system-appliance-on-self-elevating-unit-safety-protection.yaml
 - :id: 26/30512062 DC
@@ -147963,6 +148025,8 @@
   :file: data/iso-26021-1-road-vehicles-end-of-life-activation-of-on-board-pyrotechnic-devices-part-1-general-information-and-use-case-definition.yaml
 - :id: 26/30546494 DC
   :file: data/iso-26053-1-railway-applications-drivers-cab-part-1-anthropometric-parameters-and-assessment-of-visibility-for-main-line-vehicles.yaml
+- :id: 26/30554036 DC
+  :file: data/iso-26279-hardware-for-furniture-strength-and-durability-of-slide-fittings-for-sliding-doors-and-roll-fronts.yaml
 - :id: 26/30558094 DC
   :file: data/iso-26310-design-requirements-for-electronic-electrical-architecture-of-inland-electric-vessels.yaml
 - :id: ISO 26428-1:2008
@@ -157837,6 +157901,8 @@
   :file: data/leather-physical-and-mechanical-tests-determination-of-surface-coating-thickness-1.yaml
 - :id: ISO 17186:2011
   :file: data/leather-physical-and-mechanical-tests-determination-of-surface-coating-thickness-2.yaml
+- :id: ISO 17186:2026
+  :file: data/leather-physical-and-mechanical-tests-determination-of-surface-coating-thickness-3.yaml
 - :id: BS EN ISO 17186:2011
   :file: data/leather-physical-and-mechanical-tests-determination-of-surface-coating-thickness.yaml
 - :id: BS EN ISO 3377-2:2002
@@ -158007,6 +158073,8 @@
   :file: data/leather-tests-for-colour-fastness-change-in-colour-with-accelerated-ageing-1.yaml
 - :id: ISO 17228:2015
   :file: data/leather-tests-for-colour-fastness-change-in-colour-with-accelerated-ageing-2.yaml
+- :id: ISO 17228:2026
+  :file: data/leather-tests-for-colour-fastness-change-in-colour-with-accelerated-ageing-3.yaml
 - :id: BS EN ISO 17228:2015
   :file: data/leather-tests-for-colour-fastness-change-in-colour-with-accelerated-ageing.yaml
 - :id: BS EN ISO 11643:1998
@@ -158397,6 +158465,8 @@
   :file: data/life-threatening-components-of-fire-guidelines-for-the-estimation-of-time-to-compromised-tenability-in-fires.yaml
 - :id: ISO/TR 13571-2:2016
   :file: data/life-threatening-components-of-fire-methodology-and-examples-of-tenability-assessment.yaml
+- :id: ISO 13571-5:2026
+  :file: data/life-threatening-components-of-fire-part-5-heat-smoke-obscuration-and-mass-loss-models.yaml
 - :id: BS EN 14144:2025
   :file: data/lifebuoys-requirements-tests-1.yaml
 - :id: BS EN 14144:2003
@@ -162505,6 +162575,8 @@
   :file: data/magnesium-and-magnesium-alloys-determination-of-nickel-inductively-coupled-plasma-optical-emission-spectrometric-method.yaml
 - :id: ISO 1975:1973
   :file: data/magnesium-and-magnesium-alloys-determination-of-silicon-spectrophotometric-method-with-the-reduced-silicomolybdic-complex.yaml
+- :id: BS ISO 22233:2026
+  :file: data/magnesium-and-magnesium-alloys-magnesium-alloy-die-castings.yaml
 - :id: BS EN 1753:2019
   :file: data/magnesium-and-magnesium-alloys-magnesium-alloy-ingots-and-castings-1.yaml
 - :id: BS EN 1753:1997
@@ -163965,6 +164037,8 @@
   :file: data/maritime-works-code-of-practice-for-the-design-of-shipyards-and-sea-locks.yaml
 - :id: BS 6349-4:2026
   :file: data/maritime-works-design-of-fendering-and-mooring-systems-code-of-practice.yaml
+- :id: BS 6349-1-2:2026
+  :file: data/maritime-works-general-code-of-practice-for-assessment-of-actions-1.yaml
 - :id: BS 6349-1-2:2016+A1:2017
   :file: data/maritime-works-general-code-of-practice-for-assessment-of-actions.yaml
 - :id: BS 6349-1-3:2021
@@ -187087,6 +187161,8 @@
   :file: data/nuclear-facilities-instrumentation-important-to-safety-spent-fuel-pool-instrumentation.yaml
 - :id: BS IEC 60951-3:2022
   :file: data/nuclear-facilities-instrumentation-systems-important-to-safety-radiation-monitoring-for-accident-and-post-accident-conditions-equipment-for-continuous-high-range-area-gamma-monitoring.yaml
+- :id: BS IEC 60951-2:2026
+  :file: data/nuclear-facilities-instrumentation-systems-important-to-safety-radiation-monitoring-for-accident-and-post-accident-conditions-equipment-for-continuous-off-line-monitoring-of-radioactivity-in-gaseous-effluents-and-ventilation-air.yaml
 - :id: BS IEC 60951-1:2022
   :file: data/nuclear-facilities-instrumentation-systems-important-to-safety-radiation-monitoring-for-accident-and-post-accident-conditions-general-requirements.yaml
 - :id: ISO 15080:2001
@@ -187163,10 +187239,14 @@
   :file: data/nuclear-fuel-technology-guidelines-for-ceramographic-preparation-of-uo-sub-2-sub-sintered-pellets-for-microstructure-examination.yaml
 - :id: BS EN ISO 16793:2021
   :file: data/nuclear-fuel-technology-guidelines-for-ceramographic-preparation-of-uo2-sintered-pellets-for-microstructure-examination.yaml
+- :id: ISO 12800:2026
+  :file: data/nuclear-fuel-technology-guidelines-on-the-measurement-of-the-specific-surface-area-of-uranium-dioxide-and-plutonium-dioxide-powders-by-the-bet-method.yaml
 - :id: ISO 12800:2017
   :file: data/nuclear-fuel-technology-guidelines-on-the-measurement-of-the-specific-surface-area-of-uranium-oxide-powders-by-the-bet-method-1.yaml
 - :id: BS EN ISO 12800:2019
   :file: data/nuclear-fuel-technology-guidelines-on-the-measurement-of-the-specific-surface-area-of-uranium-oxide-powders-by-the-bet-method.yaml
+- :id: ISO 11483:2026
+  :file: data/nuclear-fuel-technology-preparation-of-plutonium-sources-and-determination-of-238pu-239pu-isotope-ratio-by-alpha-spectrometry.yaml
 - :id: ISO 11483:2005
   :file: data/nuclear-fuel-technology-preparation-of-plutonium-sources-and-determination-of-238pu-239pu-isotope-ration-by-alpha-spectrometry.yaml
 - :id: ISO 6863:2024
@@ -217135,6 +217215,8 @@
   :file: data/railway-applications-brake-indicators-pneumatically-operated-brake-indicators.yaml
 - :id: BS EN 15220:2016
   :file: data/railway-applications-brake-indicators.yaml
+- :id: ISO 24221:2024+A1:2026
+  :file: data/railway-applications-brake-system-general-requirements.yaml
 - :id: BS EN 15625:2021
   :file: data/railway-applications-braking-automatic-variable-load-sensing-devices-1.yaml
 - :id: BS EN 15625:2008+A1:2010
@@ -219563,6 +219645,8 @@
   :file: data/reaction-to-fire-tests-for-building-products-determination-of-the-heat-of-combustion.yaml
 - :id: BS EN ISO 1182:2002
   :file: data/reaction-to-fire-tests-for-building-products-non-combustibility-test.yaml
+- :id: ISO 13785-1:2026
+  :file: data/reaction-to-fire-tests-for-facades-part-1-intermediate-scale-test.yaml
 - :id: BS EN ISO 9239-1:2025
   :file: data/reaction-to-fire-tests-for-floorings-determination-of-the-burning-behaviour-using-a-radiant-heat-source-1.yaml
 - :id: ISO 9239-1:2010
@@ -228255,6 +228339,8 @@
   :file: data/road-vehicles-measurement-techniques-in-impact-tests-instrumentation-2.yaml
 - :id: ISO 6487:2012
   :file: data/road-vehicles-measurement-techniques-in-impact-tests-instrumentation-3.yaml
+- :id: ISO 6487:2015
+  :file: data/road-vehicles-measurement-techniques-in-impact-tests-instrumentation-4.yaml
 - :id: BS ISO 6487:2002+A1:2008
   :file: data/road-vehicles-measurement-techniques-in-impact-tests-instrumentation.yaml
 - :id: ISO 8721:2010
@@ -230267,6 +230353,8 @@
   :file: data/roofing-and-cladding-products-from-metal-sheet-specification-for-fully-supported-products-of-aluminium-sheet.yaml
 - :id: BS EN 508-1:2014
   :file: data/roofing-and-cladding-products-from-metal-sheet-specification-for-self-supporting-of-steel-aluminium-or-stainless-steel-sheet-steel.yaml
+- :id: BS EN 508-2:2026
+  :file: data/roofing-and-cladding-products-from-metal-sheet-specification-for-self-supporting-products-of-steel-aluminium-or-stainless-steel-sheet-aluminium-1.yaml
 - :id: BS EN 508-2:2019
   :file: data/roofing-and-cladding-products-from-metal-sheet-specification-for-self-supporting-products-of-steel-aluminium-or-stainless-steel-sheet-aluminium.yaml
 - :id: BS EN 508-3:2021+A1:2023
@@ -244921,6 +245009,8 @@
   :file: data/small-craft-hull-construction-and-scantlings-materials-thermosetting-resins-glass-fibre-reinforcement-reference-laminate-1.yaml
 - :id: BS EN ISO 12215-1:2018
   :file: data/small-craft-hull-construction-and-scantlings-materials-thermosetting-resins-glass-fibre-reinforcement-reference-laminate.yaml
+- :id: ISO 12215-9:2026
+  :file: data/small-craft-hull-construction-and-scantlings-part-9-sailing-craft-appendages.yaml
 - :id: ISO 12215-10:2020
   :file: data/small-craft-hull-construction-and-scantlings-rig-loads-and-rig-attachment-in-sailing-craft-1.yaml
 - :id: BS EN ISO 12215-10:2020
@@ -301657,10 +301747,10 @@
   :file: data/standard-specification-for-low-carbon-nickel-chromium-molybdenum-low-carbon-nickel-chromium-molybdenum-copper-low-carbon-nickel-chromium-molybdenum-tantalum-low-carbon-nickel-chromium-molybdenum-tungsten-and-low-carbon-nickel.yaml
 - :id: ASTM B575 - 17(2023)
   :file: data/standard-specification-for-low-carbon-nickel-chromium-molybdenum-low-carbon-nickel-chromium-molybdenum-copper-low-carbon-nickel-chromium-molybdenum-tantalum-low-carbon-nickel-chromium-molybdenum-tungsten-and-low-carbon.yaml
-- :id: ASTM B574 - 15
-  :file: data/standard-specification-for-low-carbon-nickel-chromium-molybdenum-low-carbon-nickel-molybdenum-chromium-low-carbon-nickel-molybdenum-chromium-tantalum-low-carbon-nickel-chromium-molybdenum-copper-and-low-carbon-2.yaml
 - :id: ASTM B574 - 23
   :file: data/standard-specification-for-low-carbon-nickel-chromium-molybdenum-low-carbon-nickel-molybdenum-chromium-low-carbon-nickel-molybdenum-chromium-tantalum-low-carbon-nickel-chromium-molybdenum-copper-and-low-carbon-3.yaml
+- :id: ASTM B574 - 15
+  :file: data/standard-specification-for-low-carbon-nickel-chromium-molybdenum-low-carbon-nickel-molybdenum-chromium-low-carbon-nickel-molybdenum-chromium-tantalum-low-carbon-nickel-chromium-molybdenum-copper-and-low-carbon-2.yaml
 - :id: ASTM B574 - 10
   :file: data/standard-specification-for-low-carbon-nickel-chromium-molybdenum-low-carbon-nickel-molybdenum-chromium-low-carbon-nickel-molybdenum-chromium-tantalum-low-carbon-nickel-chromium-molybdenum-copper-and-low-carbon-nickel-chromium.yaml
 - :id: ASTM B574 - 17
@@ -341655,6 +341745,8 @@
   :file: data/standard-test-methods-for-determining-average-grain-size-3.yaml
 - :id: ASTM E112 - 96(2004)e2
   :file: data/standard-test-methods-for-determining-average-grain-size-4.yaml
+- :id: ASTM E112 - 25e1
+  :file: data/standard-test-methods-for-determining-average-grain-size-5.yaml
 - :id: ASTM E1382 - 97(2023)
   :file: data/standard-test-methods-for-determining-average-grain-size-using-semiautomatic-and-automatic-image-analysis-1.yaml
 - :id: ASTM E1382 - 97(2010)
@@ -352533,6 +352625,8 @@
   :file: data/systems-and-software-engineering-life-cycle-management-part-6-system-and-software-integration.yaml
 - :id: ISO/IEC/IEEE 24748-7:2026
   :file: data/systems-and-software-engineering-life-cycle-management-part-7-application-of-systems-engineering-on-defence-programs.yaml
+- :id: ISO/IEC/IEEE 24748-8:2026
+  :file: data/systems-and-software-engineering-life-cycle-management-part-8-technical-reviews-and-audits-on-defence-programs.yaml
 - :id: ISO/IEC/IEEE 24748-5:2017
   :file: data/systems-and-software-engineering-life-cycle-management-software-development-planning-1.yaml
 - :id: BS ISO/IEC/IEEE 24748-5:2017
@@ -362631,6 +362725,8 @@
   :file: data/time-relays-and-coupling-relays-for-industrial-and-residential-use-requirements-and-tests.yaml
 - :id: BS EN 61812-1:2011
   :file: data/time-relays-for-industrial-and-residential-use-requirements-and-tests.yaml
+- :id: IEC/IEEE 60802:2026
+  :file: data/time-sensitive-networking-profile-for-industrial-automation.yaml
 - :id: SAE AS 6802A:2023
   :file: data/time-triggered-ethernet.yaml
 - :id: BS ISO 4168:2002
@@ -364265,6 +364361,8 @@
   :file: data/tourism-and-related-services-bareboat-charter-supplementary-charter-services-and-experiences-1.yaml
 - :id: BS ISO 22876:2021
   :file: data/tourism-and-related-services-bareboat-charter-supplementary-charter-services-and-experiences.yaml
+- :id: ISO 18980:2026
+  :file: data/tourism-and-related-services-camping-tourism-requirements-and-recommendations-for-campsite-facilities-and-services.yaml
 - :id: ISO 5103:2023
   :file: data/tourism-and-related-services-dry-stack-boat-storage-minimum-requirements-for-operations-and-service-provision.yaml
 - :id: ISO/PAS 24969:2025
@@ -365027,8 +365125,12 @@
   :file: data/traditional-chinese-medicine-categories-of-traditional-chinese-medicine-tcm-clinical-terminological-systems-1.yaml
 - :id: BS ISO 19465:2017
   :file: data/traditional-chinese-medicine-categories-of-traditional-chinese-medicine-tcm-clinical-terminological-systems.yaml
+- :id: ISO/TS 25427:2026
+  :file: data/traditional-chinese-medicine-chuzhen-instruments.yaml
 - :id: ISO 19851:2025
   :file: data/traditional-chinese-medicine-cinnamomum-cassia-branch.yaml
+- :id: ISO 25490:2026
+  :file: data/traditional-chinese-medicine-citrus-reticulata-pericarp.yaml
 - :id: ISO/TS 23030:2020
   :file: data/traditional-chinese-medicine-clinical-document-specification-for-prescription-of-traditional-chinese-medicine-decoction-pieces.yaml
 - :id: ISO 20333:2017
@@ -365053,6 +365155,8 @@
   :file: data/traditional-chinese-medicine-coding-system-of-formulae.yaml
 - :id: ISO 22585:2022
   :file: data/traditional-chinese-medicine-codonopsis-pilosula-root.yaml
+- :id: ISO 25660:2026
+  :file: data/traditional-chinese-medicine-coix-lacryma-jobi-var-ma-yuen-seed.yaml
 - :id: ISO/TS 20498-3:2020
   :file: data/traditional-chinese-medicine-computerized-tongue-image-analysis-system-colour-chart.yaml
 - :id: ISO 20498-1:2019
@@ -365083,6 +365187,8 @@
   :file: data/traditional-chinese-medicine-crocus-sativus-stigma.yaml
 - :id: ISO 25115:2026
   :file: data/traditional-chinese-medicine-cultivated-cistanche-deserticola-stem.yaml
+- :id: ISO 25657:2026
+  :file: data/traditional-chinese-medicine-curculigo-orchioides-rhizome.yaml
 - :id: ISO 9299:2024
   :file: data/traditional-chinese-medicine-curcuma-longa-rhizome.yaml
 - :id: ISO 25099:2026
@@ -365119,8 +365225,12 @@
   :file: data/traditional-chinese-medicine-dioscorea-opposita-rhizome.yaml
 - :id: ISO 21292:2020
   :file: data/traditional-chinese-medicine-electric-heating-moxibustion-equipment.yaml
+- :id: ISO 18615-1:2026
+  :file: data/traditional-chinese-medicine-electric-radial-pulse-tonometric-devices-part-1-general-requirements.yaml
 - :id: ISO 9306:2023
   :file: data/traditional-chinese-medicine-ephedra-sinica-ephedra-intermedia-and-ephedra-equisetina-herbaceous-stem.yaml
+- :id: ISO 20255:2026
+  :file: data/traditional-chinese-medicine-epimedium-brevicorum-epimedium-sagittatum-epimedium-pubescens-and-epimedium-koreanum-herb.yaml
 - :id: ISO 24066:2026
   :file: data/traditional-chinese-medicine-euodia-syn-evodia-or-tetradium-fruit.yaml
 - :id: ISO 4754:2022
@@ -365135,6 +365245,8 @@
   :file: data/traditional-chinese-medicine-gastrodia-elata-tuber.yaml
 - :id: ISO 24825:2026
   :file: data/traditional-chinese-medicine-general-principles-for-the-establishment-of-herbal-reference-substances.yaml
+- :id: ISO 24996:2026
+  :file: data/traditional-chinese-medicine-general-requirements-and-recommendations-for-the-basic-safety-and-essential-performance-of-the-transcutaneous-electrical-acupoint-stimulators.yaml
 - :id: ISO 23723:2021
   :file: data/traditional-chinese-medicine-general-requirements-for-herbal-raw-material-and-materia-medica.yaml
 - :id: BS ISO 19610:2017
@@ -365143,6 +365255,8 @@
   :file: data/traditional-chinese-medicine-general-requirements-for-industrial-manufacturing-process-of-red-ginseng-panax-ginseng-c-a-meyer.yaml
 - :id: ISO 23419:2021
   :file: data/traditional-chinese-medicine-general-requirements-for-manufacturing-procedures-and-quality-assurance-of-granules.yaml
+- :id: ISO 21366:2026
+  :file: data/traditional-chinese-medicine-general-requirements-for-smokeless-moxibustion-devices-1.yaml
 - :id: ISO 21366:2019
   :file: data/traditional-chinese-medicine-general-requirements-for-smokeless-moxibustion-devices.yaml
 - :id: ISO 24571:2022
@@ -365181,6 +365295,8 @@
   :file: data/traditional-chinese-medicine-gua-sha-instruments-1.yaml
 - :id: BS ISO 20308:2017
   :file: data/traditional-chinese-medicine-gua-sha-instruments.yaml
+- :id: ISO 21300:2026
+  :file: data/traditional-chinese-medicine-guidelines-and-specification-for-chinese-materia-medica-1.yaml
 - :id: ISO 21300:2019
   :file: data/traditional-chinese-medicine-guidelines-and-specification-for-chinese-materia-medica.yaml
 - :id: ISO 18665:2022
@@ -365257,6 +365373,8 @@
   :file: data/traditional-chinese-medicine-platycodon-grandiflorus-root.yaml
 - :id: ISO 5106:2025
   :file: data/traditional-chinese-medicine-polygala-tenuifolia-and-polygala-sibirica-root.yaml
+- :id: ISO 25661:2026
+  :file: data/traditional-chinese-medicine-polygonatum-kingianum-polygonatum-sibiricum-and-polygonatum-cyrtonema-rhizome.yaml
 - :id: ISO 19047:2025
   :file: data/traditional-chinese-medicine-polygonum-multiflorum-root.yaml
 - :id: ISO 9319:2024
@@ -365265,6 +365383,8 @@
   :file: data/traditional-chinese-medicine-priority-list-of-single-herbal-medicines-for-developing-standards-1.yaml
 - :id: ISO/TR 23975:2019
   :file: data/traditional-chinese-medicine-priority-list-of-single-herbal-medicines-for-developing-standards.yaml
+- :id: ISO/TS 22358:2026
+  :file: data/traditional-chinese-medicine-procedure-for-reporting-indoor-air-quality-when-combusting-moxibustion-devices.yaml
 - :id: ISO 23962:2021
   :file: data/traditional-chinese-medicine-processed-i-aconitum-carmichaelii-i-lateral-root.yaml
 - :id: ISO 24976:2026
@@ -367271,6 +367391,8 @@
   :file: data/uk-national-annex-to-eurocode-9-design-of-aluminium-structures-structural-fire-design.yaml
 - :id: NA to BS EN 1999-1-3:2007+A1:2011
   :file: data/uk-national-annex-to-eurocode-9-design-of-aluminium-structures-structures-susceptible-to-fatigue.yaml
+- :id: NA TO BS EN 1990-2:2026
+  :file: data/uk-national-annex-to-eurocode-basis-of-structural-and-geotechnical-design-assessment-of-existing-structures.yaml
 - :id: NA to BS EN 1990-1:2023+A1:2026
   :file: data/uk-national-annex-to-eurocode-basis-of-structural-and-geotechnical-design-new-structures.yaml
 - :id: SAE ARP 1621C:2017
@@ -374393,6 +374515,8 @@
   :file: data/wheat-rye-and-respective-flours-durum-wheat-and-durum-wheat-semolina-determination-of-the-falling-number-according-to-hagberg-perten.yaml
 - :id: ISO 3093:2009
   :file: data/wheat-rye-and-their-flours-durum-wheat-and-durum-wheat-semolina-determination-of-the-falling-number-according-to-hagberg-perten-1.yaml
+- :id: ISO 3093:2009/Amd 1:2026
+  :file: data/wheat-rye-and-their-flours-durum-wheat-and-durum-wheat-semolina-determination-of-the-falling-number-according-to-hagberg-perten-amendment-1.yaml
 - :id: BS EN ISO 3093:2009
   :file: data/wheat-rye-and-their-flours-durum-wheat-and-durum-wheat-semolina-determination-of-the-falling-number-according-to-hagberg-perten.yaml
 - :id: BS ISO 7970:2011

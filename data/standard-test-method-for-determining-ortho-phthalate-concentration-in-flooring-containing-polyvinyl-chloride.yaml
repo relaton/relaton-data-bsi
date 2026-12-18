@@ -1,7 +1,7 @@
 ---
 id: ASTMF341420
 schema_version: v1.5.6
-fetched: '2026-12-10'
+fetched: '2026-12-18'
 type: standard
 title:
 - language: en
@@ -37,7 +37,7 @@ script:
 - Latn
 status:
   stage:
-    content: Current
+    content: Withdrawn
 copyright:
 - from: '2020'
   owner:
@@ -52,6 +52,8 @@ ext:
     content: standard
   flavor: bsi
   ics:
+  - code: 83.080.20
+    text: Thermoplastic materials
   - code: '97.150'
     text: Floor coverings
   structuredidentifier:
