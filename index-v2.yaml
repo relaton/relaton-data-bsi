@@ -26215,6 +26215,13 @@
       year: '1993'
   :file: data/light-gauge-metal-containers-round-open-top-cans-cans-for-liquid-products-with-added-gas-defined-by-their-nominal-filling-volumes.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '10655'
+      year: '2026'
+  :file: data/methods-for-analysis-of-lithium-hexafluorophosphate-determination-of-metal-ions-content-by-inductively-coupled-plasma-optical-emission-spectrometry-icp-oes-1.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -246064,6 +246071,16 @@
   :file: data/stationary-source-emissions-manual-and-automatic-determination-of-velocity-and-volume-flow-rate-in-ducts-manual-reference-method.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '16911'
+        part: '1'
+        year: '2026'
+  :file: data/stationary-source-emissions-manual-and-automatic-determination-of-velocity-and-volume-flow-rate-of-waste-gas-in-ducts-manual-reference-method.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
     publisher:
       body: PD
     base:
@@ -253218,6 +253235,15 @@
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '17186'
+        year: '2026'
+  :file: data/leather-physical-and-mechanical-tests-determination-of-surface-coating-thickness-4.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
       _type: pubid:cencenelec:european-norm
       number: '17187'
       year: '2020'
@@ -255136,6 +255162,15 @@
       number: '17228'
       year: '2019'
   :file: data/plastics-bio-based-polymers-plastics-and-plastics-products-terminology-characteristics-and-communication.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '17228'
+        year: '2026'
+  :file: data/leather-tests-for-colour-fastness-change-in-colour-with-accelerated-ageing-4.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -281217,6 +281252,20 @@
   :file: data/plastics-piping-systems-multilayer-piping-systems-for-outdoor-gas-installations-specifications-for-systems.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18225'
+      year: '2026'
+  :file: data/feather-and-down-composition-labelling-of-processed-feathers-and-down-blended-with-other-materials-for-filling-purposes.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18226'
+      year: '2026'
+  :file: data/feather-and-down-test-methods-determination-of-the-quantitative-composition-of-feather-and-down-blended-with-other-materials.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
     publisher:
       body: PD
     base:
@@ -281411,6 +281460,13 @@
         number: '18233'
         year: '2006'
   :file: data/acoustics-application-of-new-measurement-methods-in-building-and-room-acoustics.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18233'
+      year: '2026'
+  :file: data/determination-of-characteristic-load-resistance-and-characteristic-plate-stiffness-of-plate-anchors-in-the-etics-kit.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -285625,6 +285681,16 @@
       number: '18442'
       year: '2016'
   :file: data/space-data-and-information-transfer-systems-space-link-extension-application-program-interface-for-return-all-frames-service.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-report
+      number: '18442'
+      year: '2026'
+      publisher: CEN
+  :file: data/stationary-source-emissions-diffuse-emissions-measurement-methods-overview-of-standards-and-other-documents.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -316282,6 +316348,35 @@
           part: 1-2
           year: '2023'
   :file: data/eurocode-9-design-of-aluminium-structures-structural-fire-design-2.yaml
+- :id:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1999'
+          part: 1-4
+          year: '2023'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1999'
+        part: 1-4
+        year: '2023'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2026'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1999'
+          part: 1-4
+          year: '2023'
+  :file: data/eurocode-9-design-of-aluminium-structures-cold-formed-structural-sheeting-2.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -382374,6 +382469,23 @@
         number: '24971'
         year: '2020'
   :file: data/medical-devices-guidance-on-the-application-of-iso-14972.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
     publisher:
@@ -458184,6 +458296,11 @@
   :file: data/bs-en-iso-14114-gas-welding-equipment-acetylene-manifold-systems-for-welding-cutting-and-allied-processes-general-requirements.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30504688'
+    year: '2026'
+  :file: data/iso-8238-sustainable-mining-and-mine-closure-social-aspects.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30504702'
     year: '2024'
   :file: data/bs-en-iec-62087-1-audio-video-and-related-equipment-determination-of-power-consumption-general-200.yaml
@@ -466768,6 +466885,11 @@
   :file: data/draft-bs-en-iec-61058-1-2-ed2-switches-for-appliances.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30545758'
+    year: '2026'
+  :file: data/bs-6423-maintenance-of-low-voltage-switchgear-and-controlgear-and-their-assemblies-code-of-practice.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30545779'
     year: '2025'
   :file: data/bs-en-iec-62443-4-1-security-for-industrial-automation-and-control-systems-part-4-1-secure-product-development-lifecycle-requirements.yaml
@@ -471397,6 +471519,11 @@
   :file: data/bs-en-iec-60335-2-42-aa-household-and-similar-electrical-appliances-safety-part-2-42-particular-requirements-for-commercial-electric-forced-convection-ovens-steam-cookers-and-steam-convection-ovens.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30563614'
+    year: '2026'
+  :file: data/draft-bs-10900-provision-of-counter-terrorism-consultancy-services-code-of-practice.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30563912'
     year: '2026'
   :file: data/bs-en-438-2-high-pressure-decorative-laminates-hpl-sheets-based-on-thermosetting-resins-usually-called-laminates-part-2-determination-of-properties.yaml
@@ -472857,6 +472984,11 @@
   :file: data/bs-en-12350-6-testing-fresh-concrete-part-6-density.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30569265'
+    year: '2026'
+  :file: data/en-14960-4-2025-pra1-inflatable-play-equipment-part-4-additional-safety-requirements-and-test-methods-for-bungee-runs.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30569268'
     year: '2026'
   :file: data/bs-en-1891-personal-protective-equipment-for-the-prevention-of-falls-from-a-height-low-stretch-kernmantel-ropes.yaml
@@ -472925,6 +473057,11 @@
     number: '30569428'
     year: '2026'
   :file: data/en-16802-2-foodstuffs-determination-of-elements-and-their-chemical-species-part-2-determination-of-arsenic-species-in-foodstuffs-by-anion-exchange-hplc-icp-ms.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30569431'
+    year: '2026'
+  :file: data/en-13799-lpg-equipment-and-accessories-contents-gauges-for-liquefied-petroleum-gas-lpg-pressure-vessels.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30569472'
@@ -473186,6 +473323,11 @@
   :file: data/en-81-21-safety-rules-for-the-construction-and-installation-of-lifts-lifts-for-the-transport-of-persons-and-goods-part-21-new-passenger-and-goods-passenger-lifts-in-existing-building.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30570511'
+    year: '2026'
+  :file: data/en-413-2-masonry-cement-part-2-test-methods.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30570604'
     year: '2026'
   :file: data/bs-iec-62523-radiation-protection-instrumentation-cargo-vehicle-radiographic-inspection-system-2.yaml
@@ -473354,6 +473496,11 @@
     number: '30571306'
     year: '2026'
   :file: data/en-18473-industrial-commercial-and-garage-doors-gates-and-barriers-environmental-product-declarations-product-category-rules-complementary-to-en-15804-for-industrial-commercial-and-garage-doors-gates-and-barriers.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30571309'
+    year: '2026'
+  :file: data/en-1704-plastics-piping-systems-thermoplastics-valves-test-method-for-the-integrity-of-a-valve-after-temperature-cycling-under-bending.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30571312'
@@ -473979,6 +474126,21 @@
     number: '30576493'
     year: '2026'
   :file: data/bs-en-iec-61400-15-2-wind-energy-generation-systems-part-15-2-framework-for-assessment-and-reporting-of-the-wind-resource-and-energy-yield.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30576976'
+    year: '2026'
+  :file: data/en-6135-aerospace-series-cap-protective-non-metallic-for-tubes-ends-without-fittings-inch-series.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30576986'
+    year: '2026'
+  :file: data/en-6138-aerospace-series-cap-protective-non-metallic-for-fitting-ends-3-000-psi-hydraulic-systems.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30577001'
+    year: '2026'
+  :file: data/en-2997-002-aerospace-series-connectors-electrical-circular-coupled-by-threaded-ring-fire-resistant-or-non-fire-resistant-operating-temperatures-65-c-to-175-c-continuous-200-c-continuous-260-c-peak-part-002-specification-of.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30577120'
@@ -594580,6 +594742,14 @@
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
+      number: '54'
+      part: '26'
+      year: '2026'
+  :file: data/fire-detection-and-fire-alarm-systems-carbon-monoxide-detectors-point-detectors-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '540'
       year: '1993'
   :file: data/clinical-investigation-of-medical-devices-for-human-subjects.yaml
@@ -613643,6 +613813,13 @@
     year: '2002'
     prefix: 5F
   :file: data/cotton-thread-for-aerospace-purposes.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '58'
+      year: '2026'
+  :file: data/bitumens-and-bituminous-binders-sampling-of-bituminous-binders.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
