@@ -382607,6 +382607,23 @@
   :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
     base:
       _type: pubid:bsi:adopted-european-norm
       publisher:
