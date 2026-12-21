@@ -382624,6 +382624,23 @@
   :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
     base:
       _type: pubid:bsi:adopted-european-norm
       publisher:
@@ -458166,6 +458183,11 @@
     number: '30503349'
     year: '2026'
   :file: data/bs-iso-30441-human-resource-management-workplace-wellbeing-guidelines-for-thriving-workplaces.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30503352'
+    year: '2026'
+  :file: data/bs-iso-iec-16248-information-technology-learning-education-and-training-let-access-for-all-afa-cognitive-access-core-properties.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30503356'
