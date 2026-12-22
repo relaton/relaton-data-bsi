@@ -91519,6 +91519,15 @@
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '12800'
+        year: '2026'
+  :file: data/nuclear-fuel-technology-guidelines-on-the-measurement-of-the-specific-surface-area-of-uranium-dioxide-and-plutonium-dioxide-powders-by-the-bet-method-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
       _type: pubid:cencenelec:european-norm
       number: '12801'
       year: '2000'
@@ -284550,6 +284559,16 @@
       year: '2013'
   :file: data/space-data-and-information-transfer-systems-spacecraft-onboard-interface-services-rfid-based-inventory-management-systems.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '18382'
+      year: '2026'
+      publisher: CEN
+  :file: data/packaging-design-for-recycling-for-plastic-packaging-products-guideline-for-design-for-recycling-of-rigid-packaging-made-of-biodegradable-plastics.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -284563,6 +284582,16 @@
       number: '18383'
       year: '2015'
   :file: data/photography-digital-cameras-specification-guideline.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '18383'
+      year: '2026'
+      publisher: CEN
+  :file: data/packaging-design-for-recycling-for-plastic-packaging-products-guideline-for-design-for-recycling-of-flexible-packaging-made-of-biodegradable-plastics.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -284713,6 +284742,26 @@
         number: '18395'
         year: '2007'
   :file: data/animal-and-vegetable-fats-and-oils-determination-of-monoacylglycerols-diacylglycerols-triacylglycerols-and-glycerol-by-high-performance-size-exclusion-chromatography-hpsec.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '18395'
+      year: '2026'
+      publisher: CEN
+  :file: data/packaging-design-for-recycling-for-plastic-packaging-products-recyclability-evaluation-process-for-rigid-packaging-made-of-biodegradable-plastics.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '18396'
+      year: '2026'
+      publisher: CEN
+  :file: data/packaging-design-for-recycling-for-plastic-packaging-products-recyclability-evaluation-process-for-flexible-packaging-made-of-biodegradable-plastics.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -367801,6 +367850,14 @@
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
+      number: '23726'
+      part: '3'
+      year: '2026'
+  :file: data/automation-systems-and-integration-ontology-based-interoperability-industrial-data-ontology.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
       number: '23729'
       year: '2022'
   :file: data/surface-chemical-analysis-atomic-force-microscopy-guideline-for-restoration-procedure-for-atomic-force-microscopy-images-dilated-by-finite-probe-size.yaml
@@ -382641,6 +382698,23 @@
   :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
     base:
       _type: pubid:bsi:adopted-european-norm
       publisher:
@@ -383110,6 +383184,16 @@
       part: '1'
       year: '2026'
   :file: data/soil-quality-responses-of-higher-plants-to-environmental-stresses-methods-to-assess-physiological-parameters.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:technical-specification
+      number: '25008'
+      part: '2'
+      year: '2026'
+  :file: data/soil-quality-responses-of-higher-plants-to-environmental-stresses-methods-to-assess-the-enzyme-activities-of-the-antioxidant-defence-system.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -385616,6 +385700,15 @@
       number: '25319'
       year: '2026'
   :file: data/determination-of-metallic-fe-in-reduced-iron-sponge-iron-and-briquette-iron-iii-chloride-titrimetric-method.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '25325'
+        year: '2026'
+  :file: data/requirements-for-the-training-of-citizen-science-divers-1.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -453347,6 +453440,11 @@
   :file: data/draft-of-bs-iso-281-2007-amd-1-rolling-bearings-dynamic-load-ratings-and-rating-life-amendment-1.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30494296'
+    year: '2026'
+  :file: data/en-437-1-test-gases-test-pressures-part-1-appliance-categories.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30494360'
     year: '2025'
   :file: data/draft-bs-8599-1-a1-workplace-first-aid-kits-specification-for-the-contents-of-workplace-first-aid-kits.yaml
@@ -473367,6 +473465,11 @@
   :file: data/en-413-2-masonry-cement-part-2-test-methods.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30570537'
+    year: '2026'
+  :file: data/en-17860-1-2024-pra1-cycles-carrier-cycles-part-1-vocabulary.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30570604'
     year: '2026'
   :file: data/bs-iec-62523-radiation-protection-instrumentation-cargo-vehicle-radiographic-inspection-system-2.yaml
@@ -473445,6 +473548,16 @@
     number: '30570814'
     year: '2026'
   :file: data/en-17998-earth-moving-machinery-safety-demolition-machinery.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30570821'
+    year: '2026'
+  :file: data/en-12875-5-mechanical-dishwashing-resistance-of-utensils-part-5-rapid-test-for-ceramic-catering-articles.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30570824'
+    year: '2026'
+  :file: data/en-12875-4-mechanical-dishwashing-resistance-of-utensils-part-4-rapid-test-for-domestic-ceramic-articles.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30570827'
@@ -473552,6 +473665,11 @@
   :file: data/en-13231-2-railway-applications-infrastructure-acceptance-of-works-part-2-acceptance-of-reprofiling-rails-in-plain-line-switches-crossings-and-expansion-device.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30571337'
+    year: '2026'
+  :file: data/en-15198-methodology-for-the-ignition-risk-assessment-of-non-electrical-equipment-and-components-for-intended-use-in-potentially-explosive-atmospheres.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30571418'
     year: '2026'
   :file: data/bs-iso-25525-2-unmanned-store-part-2-conditions-for-monitoring-store-operations.yaml
@@ -473620,6 +473738,11 @@
     number: '30571492'
     year: '2026'
   :file: data/bs-iso-iec-14543-5-106-information-technology-home-electronic-system-hes-architecture-part-5-106-intelligent-grouping-and-resource-sharing-for-hes-class-2-and-class-3-home-networked-fitness-exercise-equipment-system-architecture.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30571519'
+    year: '2026'
+  :file: data/en-12953-13-shell-boilers-part-13-operating-instructions.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30571574'
@@ -473855,6 +473978,11 @@
     number: '30573061'
     year: '2026'
   :file: data/bs-en-iec-60794-1-124-optical-fibre-cables-part-1-124-generic-specification-basic-optical-cable-test-procedures-mechanical-tests-methods-installation-test-for-microduct-cabling-method-e24-1.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30573149'
+    year: '2026'
+  :file: data/en-1272-child-care-articles-table-mounted-chairs-safety-requirements-and-test-methods.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30573156'
@@ -474172,9 +474300,39 @@
   :file: data/en-6135-aerospace-series-cap-protective-non-metallic-for-tubes-ends-without-fittings-inch-series.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30576979'
+    year: '2026'
+  :file: data/en-6136-aerospace-series-cap-protective-non-metallic-for-fitting-ends-220-psi-hydraulic-systems.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30576982'
+    year: '2026'
+  :file: data/en-6137-aerospace-series-plug-protective-non-metallic-for-fitting-ends-220-psi-hydraulic-systems.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30576986'
     year: '2026'
   :file: data/en-6138-aerospace-series-cap-protective-non-metallic-for-fitting-ends-3-000-psi-hydraulic-systems.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30576989'
+    year: '2026'
+  :file: data/en-6139-aerospace-series-cap-protective-non-metallic-for-en-6123-fitting-ends.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30576992'
+    year: '2026'
+  :file: data/en-6140-aerospace-series-plug-protective-non-metallic-for-nas1760-fitting-ends-and-sae-as33649-boss-ports.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30576995'
+    year: '2026'
+  :file: data/en-6141-aerospace-series-plug-protective-non-metallic-for-en-6123-fitting-ends.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30576998'
+    year: '2026'
+  :file: data/en-2591-415-aerospace-series-elements-of-electrical-and-optical-connection-test-methods-part-415-test-probe-damage-female-contacts.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30577001'
@@ -708391,6 +708549,16 @@
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iec:international-standard
+        number: '61675'
+        part: '2'
+        year: '2026'
+  :file: data/radionuclide-imaging-devices-characteristics-and-test-conditions-gamma-cameras-for-planar-wholebody-and-spect-imaging.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
         number: '61676'
         year: '2023'
   :file: data/medical-electrical-equipment-dosimetric-instruments-used-for-non-invasive-measurement-of-x-ray-tube-voltage-in-diagnostic-radiology-3.yaml
@@ -771816,6 +771984,13 @@
     number: '6487'
     year: '1984'
   :file: data/specification-for-split-pin-holes-and-wire-holes-in-bolts-screws-and-studs.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '6487'
+      year: '2026'
+  :file: data/road-vehicles-measurement-techniques-in-impact-tests-instrumentation-6.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '6488'
@@ -851580,6 +851755,13 @@
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
+      _type: pubid:cencenelec:european-norm
+      number: '878'
+      year: '2026'
+  :file: data/chemicals-used-for-treatment-of-water-intended-for-human-consumption-aluminium-sulfate-3.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iso:international-standard
@@ -853258,6 +853440,13 @@
     year: '1973'
   :file: data/specification-for-aggregates-from-natural-sources-for-concrete-including-granolitic-metric-units.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '882'
+      year: '2026'
+  :file: data/chemicals-used-for-treatment-of-water-intended-for-human-consumption-sodium-aluminate-3.yaml
+- :id:
     _type: pubid:bsi:publicly-available-specification
     number: '8820'
     year: '2016'
@@ -854517,6 +854706,13 @@
     number: '887'
     year: '1982'
   :file: data/specification-for-precision-vernier-callipers.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '887'
+      year: '2026'
+  :file: data/chemicals-used-for-treatment-of-water-intended-for-human-consumption-aluminium-iron-iii-sulfate-3.yaml
 - :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -862884,6 +863080,13 @@
     number: '913'
     year: '1973'
   :file: data/specification-for-wood-preservation-by-means-of-pressure-creosoting.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '913'
+      year: '2026'
+  :file: data/gymnastic-equipment-general-safety-requirements-and-test-methods-4.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
