@@ -76070,6 +76070,30 @@
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
+      number: '12390'
+      part: '10'
+      year: '2026'
+  :file: data/testing-hardened-concrete-determination-of-the-carbonation-resistance-of-concrete-at-atmospheric-levels-of-carbon-dioxide-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '12390'
+      part: '11'
+      year: '2026'
+  :file: data/testing-hardened-concrete-determination-of-the-chloride-resistance-of-concrete-unidirectional-diffusion-2.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '12390'
+      part: '12'
+      year: '2026'
+  :file: data/testing-of-hardened-concrete-determination-of-the-carbonation-resistance-of-concrete-accelerated-carbonation-method.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '12391'
       part: '1'
       year: '2003'
@@ -215945,6 +215969,16 @@
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
+      number: '15944'
+      part: '18'
+      year: '2026'
+      copublishers:
+      - IEC
+  :file: data/information-technology-business-operational-view-common-principles-and-rules-for-the-unambiguous-identification-and-assignment-of-identifiers-in-business-transactions.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
       number: '15945'
       year: '2002'
       copublishers:
@@ -308892,6 +308926,16 @@
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
+      number: '19770'
+      part: '5'
+      year: '2026'
+      copublishers:
+      - IEC
+  :file: data/information-technology-it-asset-management-vocabulary.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
       number: '19772'
       year: '2020'
       copublishers:
@@ -315795,6 +315839,16 @@
         part: '6'
         year: '2005'
   :file: data/uk-national-annex-to-eurocode-8-design-of-structures-for-earthquake-resistance-towers-masts-and-chimneys.yaml
+- :id:
+    _type: pubid:bsi:national-annex
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1998'
+        part: 1-1
+        year: '2024'
+  :file: data/national-annex-to-bs-en-1998-1-1-2024-eurocode-8-design-of-structures-for-earthquake-resistance-general-rules-and-seismic-action.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -344609,6 +344663,16 @@
       - IEC
       - IEEE
   :file: data/systems-and-software-engineering-guidelines-for-the-utilization-of-iso-iec-ieee-15288-in-the-context-of-system-of-systems-sos.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '21840'
+      year: '2026'
+      copublishers:
+      - IEC
+      - IEEE
+  :file: data/systems-and-software-engineering-guidelines-for-the-utilization-of-iso-iec-ieee-15288-in-the-context-of-system-of-systems-sos-3.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -375622,6 +375686,15 @@
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
+      number: '24383'
+      year: '2026'
+      copublishers:
+      - IEC
+  :file: data/information-technology-physical-network-security-for-the-accommodation-of-customer-premises-cabling-infrastructure-and-information-technology-equipment-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
       number: '24384'
       year: '2024'
   :file: data/water-quality-determination-of-chromiumvi-and-chromiumiii-in-water-method-using-liquid-chromatography-with-inductively-coupled-plasma-mass-spectrometry-lc-icp-ms-after-chelating-pretreatment.yaml
@@ -381714,6 +381787,13 @@
         year: '2017'
   :file: data/petroleum-petrochemical-and-natural-gas-industries-composite-repairs-for-pipework-qualification-and-design-installation-testing-and-inspection.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '24819'
+      year: '2026'
+  :file: data/plastics-experimental-characterisation-of-the-compaction-response-of-fibrous-reinforcements-for-liquid-composite-moulding-1.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -382526,6 +382606,23 @@
         number: '24971'
         year: '2020'
   :file: data/medical-devices-guidance-on-the-application-of-iso-14972.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
     publisher:
@@ -393294,6 +393391,15 @@
     part: '1'
     year: '1955'
   :file: data/tests-for-use-in-tha-approval-of-welders-manual-metal-arc-and-oxy-acetylene-welding-of-mild-steel-and-low-alloy-steel-sheets-plates-and-sections.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '26450'
+      year: '2026'
+      copublishers:
+      - IEC
+  :file: data/information-technology-eclipse-dataspace-protocol-dsp-1.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -451545,6 +451651,11 @@
   :file: data/bs-iso-1629-rubber-and-latices-nomenclature.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30491056'
+    year: '2026'
+  :file: data/iso-1496-3-series-1-freight-containers-specification-and-testing-part-3-tank-containers-for-liquids-gases-and-pressurized-dry-bulk.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30491062'
     year: '2025'
   :file: data/bs-iso-7617-2-plastics-coated-fabrics-for-upholstery-part-2-specification-for-pvc-coated-woven-fabrics.yaml
@@ -457451,6 +457562,11 @@
     number: '30502067'
     year: '2026'
   :file: data/iso-8472-3-biotechnology-data-interoperability-for-stem-cell-data-part-3-schema-of-the-database-structure.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30502073'
+    year: '2026'
+  :file: data/bs-iso-31000-risk-management-guidelines.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30502076'
@@ -469304,6 +469420,11 @@
     number: '30553965'
     year: '2026'
   :file: data/iso-17644-bivalve-molluscs-determination-of-paralytic-shellfish-toxins-high-performance-liquid-chromatography-tandem-mass-spectrometry-hplc-ms-ms-method.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30553972'
+    year: '2026'
+  :file: data/iso-26093-cili-juice-specification-and-test-methods.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30554013'
@@ -621869,6 +621990,16 @@
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iec:international-standard
+        number: '60034'
+        part: '14'
+        year: '2026'
+  :file: data/rotating-electrical-machines-mechanical-vibration-of-certain-machines-with-shaft-heights-56-mm-and-higher-measurement-evaluation-and-limits-of-vibration-severity-2.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
         number: '60038'
         year: '2011'
   :file: data/cenelec-standard-voltages.yaml
@@ -652833,6 +652964,17 @@
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iec:international-standard
+        number: '60598'
+        part: '2'
+        subpart: '1'
+        year: '2026'
+  :file: data/luminaires-particular-requirements-fixed-general-purpose-luminaires-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
         number: '60599'
         year: '2022'
   :file: data/mineral-oil-filled-electrical-equipment-in-service-guidance-on-the-interpretation-of-dissolved-and-free-gases-analysis-3.yaml
@@ -660606,6 +660748,17 @@
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60695'
+        part: '11'
+        subpart: '2'
+        year: '2026'
+  :file: data/fire-hazard-testing-test-flames-1-kw-pre-mixed-flame-apparatus-confirmatory-test-arrangement-and-guidance-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
       _type: pubid:cencenelec:european-norm
       number: '607'
       year: '1996'
@@ -661487,6 +661640,28 @@
       part: 2-5
       year: '1995'
   :file: data/test-code-for-the-determination-of-airborne-acoustical-noise-emitted-by-household-and-similar-electrical-appliances-room-heaters-of-the-storage-type.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60704'
+        part: '2'
+        subpart: '8'
+        year: '2026'
+  :file: data/household-and-similar-electrical-appliances-test-code-for-the-determination-of-airborne-acoustical-noise-particular-requirements-for-electric-shavers-hair-clippers-or-trimmers-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60704'
+        part: '2'
+        subpart: '7'
+        year: '2026'
+  :file: data/household-and-similar-electrical-appliances-test-code-for-the-determination-of-airborne-acoustical-noise-particular-requirements-for-fans-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
