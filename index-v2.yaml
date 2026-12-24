@@ -78398,6 +78398,14 @@
       year: '2000'
   :file: data/fibre-cement-flat-sheets-product-specifications-and-test-methods.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '12467'
+      part: '2'
+      year: '2026'
+  :file: data/chemical-analysis-of-lithium-composite-oxides-determination-of-trace-elemental-impurities-by-inductively-coupled-plasma-optical-emission-spectrometry.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -152567,6 +152575,13 @@
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
+      number: '1422'
+      year: '2026'
+  :file: data/sterilizers-for-medical-purposes-ethylene-oxide-sterilizers-requirements-and-test-methods-2.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '14220'
       year: '2006'
   :file: data/timber-and-wood-based-materials-in-external-windows-external-door-leaves-and-external-doorframes-requirements-and-specifications.yaml
@@ -177199,6 +177214,13 @@
     number: '1490'
     year: '1970'
   :file: data/specification-for-aluminium-and-aluminium-alloy-ingots-and-castings.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1490'
+      year: '2026'
+  :file: data/building-valves-combined-temperature-and-pressure-relief-valves-tests-and-requirements-1.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -253131,6 +253153,13 @@
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
+      number: '17180'
+      year: '2026'
+  :file: data/sterilizers-for-medical-purposes-low-temperature-vaporized-hydrogen-peroxide-sterilizers-requirements-and-testing.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '17181'
       year: '2019'
   :file: data/lubricants-determination-of-aerobic-biological-degradation-of-fully-formulated-lubricants-in-an-aqueous-solution-test-method-based-on-co2-production.yaml
@@ -272368,6 +272397,14 @@
       year: '2024'
       publisher: CEN
   :file: data/district-heating-pipes-factory-made-flexible-pipe-systems-classification-requirements-and-test-methods-for-bonded-or-non-bonded-system-with-thermoplastic-reinforced-service-pipes-trsp.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '17889'
+      part: '3'
+      year: '2026'
+  :file: data/ceramic-tiling-systems-sustainability-for-ceramic-tiles-and-installation-materials-requirements-for-the-application-and-verification-of-iso-17889-1-and-17889-2.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '1789'
@@ -293909,6 +293946,13 @@
       year: '2017'
   :file: data/hydraulic-fluid-power-test-methods-for-couplings-actuated-with-or-without-tools.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '18869'
+      year: '2026'
+  :file: data/hydraulic-fluid-power-test-methods-for-couplings-actuated-with-or-without-tools-3.yaml
+- :id:
     _type: pubid:bsi:flex
     number: '1887'
     year: '2024'
@@ -314140,6 +314184,17 @@
         part: 1-13
         year: '2024'
   :file: data/uk-national-annex-to-eurocode-3-design-of-steel-structures-beams-with-large-web-openings.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '1993'
+      part: 1-901
+      year: '2026'
+      publisher: CEN
+  :file: data/eurocode-3-design-of-steel-structures-fatigue-design-of-orthotropic-bridge-decks-with-the-hot-spot-stress-method.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -335296,6 +335351,15 @@
       number: '21037'
       year: '2026'
   :file: data/adhesives-guideline-for-separating-adhesively-bonded-joints-enabling-repair-and-improving-recycling.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '21037'
+        year: '2026'
+  :file: data/adhesives-guideline-for-separating-adhesively-bonded-joints-enabling-repair-and-improving-recycling-2.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -358771,6 +358835,14 @@
       year: '2008'
   :file: data/industrial-trucks-verification-of-stability-trucks-operating-with-offset-load-offset-determined-by-utilisation-stability-tests.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '22915'
+      part: '4'
+      year: '2026'
+  :file: data/industrial-trucks-verification-of-stability-pallet-stacking-trucks-double-stackers-and-order-picking-trucks-with-operator-position-elevating-up-to-and-including-1-200-mm-lift-height.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -381836,6 +381908,13 @@
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
+      number: '24823'
+      year: '2026'
+  :file: data/plastics-test-method-for-the-experimental-characterisation-of-out-of-plane-permeability-of-fibrous-reinforcements-for-liquid-composite-moulding-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
       number: '24824'
       part: '4'
       year: '2021'
@@ -382606,6 +382685,23 @@
         number: '24971'
         year: '2020'
   :file: data/medical-devices-guidance-on-the-application-of-iso-14972.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
+    publisher:
+      body: PD
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: PD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-report
+          number: '24971'
+          year: '2020'
+    format: abbr
+  :file: data/expert-commentary-for-pd-cen-iso-tr-24971-2020-medical-devices-guidance-on-the-application-of-iso-14971.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
     publisher:
@@ -404193,6 +404289,16 @@
       number: '28033'
       year: '1993'
   :file: data/rubber-and-plastics-hose-determination-of-adhesion-between-components.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '28033'
+      part: '4'
+      year: '2026'
+      copublishers:
+      - IEC
+  :file: data/information-security-fully-homomorphic-encryption-mechanisms-for-arithmetic-based-on-look-up-table-evaluation-1.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -441231,6 +441337,11 @@
   :file: data/bs-eniso-iec-19896-3-information-security-cybersecurity-and-privacy-protection-requirements-for-the-competence-of-it-security-conformance-assessment-body-personnel-part-3-knowledge-and-skills-requirements-for-iso-iec-15408-evaluators-and.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30469439'
+    year: '2026'
+  :file: data/draft-bs-en-82079-1-preparation-of-information-for-use-instructions-for-use-of-products-part-1-principles-and-general-requirements.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30469447'
     year: '2023'
   :file: data/bs-en-iec-61300-3-46-fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-part-3-46-examinations-and-measurements-bore-diameter-in-rectangular-ferrules.yaml
@@ -458144,6 +458255,11 @@
   :file: data/draft-bs-en-iso-9053-1-acoustics-determination-of-airflow-resistance-part-1-static-airflow-method.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30502882'
+    year: '2026'
+  :file: data/bs-iso-16110-2-hydrogen-generators-using-fuel-processing-technologies-part-2-test-methods-for-performance.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30502885'
     year: '2025'
   :file: data/bs-en-iso-19743-solid-biofuels-determination-of-content-of-heavy-extraneous-materials-larger-than-3-15-mm.yaml
@@ -464533,6 +464649,11 @@
   :file: data/bs-iso-7173-furniture-chairs-and-stools-determination-of-strength-durability-and-stability.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30528140'
+    year: '2026'
+  :file: data/bs-iso-25708-natural-gas-upstream-area-determination-of-carbonate-rock-dissolution-performance-core-plug-flooding-method.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30528143'
     year: '2025'
   :file: data/bs-iso-21886-space-systems-configuration-management.yaml
@@ -469945,6 +470066,11 @@
     number: '30555491'
     year: '2026'
   :file: data/draft-bs-iso-8858-1-coal-froth-flotation-testing-part-1-laboratory-procedure.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30555494'
+    year: '2026'
+  :file: data/iso-10086-1-coal-methods-for-evaluating-flocculants-for-use-in-coal-preparation-part-1-basic-parameters.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30555500'
@@ -548599,6 +548725,13 @@
   :file: data/specification-for-paper-covered-copper-conductors-rectangular-conductors.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '4653'
+      year: '2026'
+  :file: data/ferronickel-determination-of-carbon-sulfur-silicon-phosphorus-nickel-cobalt-chromium-and-copper-contents-spark-emission-spectrometric-method-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
     base:
@@ -591586,6 +591719,13 @@
     part: '5'
     year: '1976'
   :file: data/specification-for-gas-heated-catering-equipment-steaming-ovens.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '5314'
+      year: '2026'
+  :file: data/fertilizers-determination-of-ammoniacal-nitrogen-content-titrimetric-method-after-distillation-2.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '5315'
@@ -662752,6 +662892,16 @@
       year: '2014'
   :file: data/cable-networks-for-television-signals-sound-signals-and-interactive-services-system-performance-of-forward-paths.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60728'
+        part: '103'
+        year: '2026'
+  :file: data/cable-networks-for-television-signals-sound-signals-and-interactive-services-active-wideband-equipment-for-cable-networks-with-digital-signals-only.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -698747,6 +698897,17 @@
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iec:international-standard
+        number: '61300'
+        part: '2'
+        subpart: '21'
+        year: '2026'
+  :file: data/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-tests-composite-temperature-humidity-cyclic-test-2.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
         number: '61302'
         year: '1996'
   :file: data/electrical-insulating-materials-method-to-evaluate-the-resistance-to-tracking-and-erosion-rotating-wheel-dip-test.yaml
@@ -724681,6 +724842,16 @@
             year: '2021'
   :file: data/electricity-metering-equipment-particular-requirements-static-meters-for-reactive-energy-classes-2-and-4.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62053'
+      part: '25'
+      year: '2026'
+  :file: data/electricity-metering-equipment-particular-requirements-digital-revenue-meters-for-ac-active-energy-class-0-01-d-and-ac-reactive-energy-class-0-01-d.yaml
+- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -726363,6 +726534,38 @@
             number: '62115'
             year: '2020'
   :file: data/electric-toys-safety-4.yaml
+- :id:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62115'
+            year: '2020'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '62115'
+          year: '2020'
+    - _type: pubid:bsi:amendment
+      number: '12'
+      year: '2026'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62115'
+            year: '2020'
+  :file: data/electric-toys-safety-5.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -754985,6 +755188,15 @@
             year: '2017'
   :file: data/photovoltaic-power-generating-systems-emc-requirements-and-test-methods-for-power-conversion-equipment.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '62920'
+        year: '2026'
+  :file: data/photovoltaic-power-generating-systems-emc-requirements-and-test-methods-for-power-conversion-equipment-2.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
@@ -765940,6 +766152,15 @@
         year: '2026'
   :file: data/switching-device-for-islanding-sdfi-1.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '63553'
+        year: '2026'
+  :file: data/fully-flexible-organic-light-emitting-diode-oled-panels-for-general-lighting-performance-requirements.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
@@ -766597,6 +766818,15 @@
       number: '63602'
       year: '2026'
   :file: data/guidelines-for-representing-switching-losses-of-sic-mosfets-in-datasheets.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '63604'
+      year: '2026'
+  :file: data/performance-of-power-electronic-transformer-for-flexible-transmission-and-distribution-systems.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '6361'
@@ -849055,6 +849285,16 @@
       part: '3'
       year: '2026'
   :file: data/extracorporeal-systems-for-blood-purification-plasmafilters-5.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '8637'
+        part: '2'
+        year: '2026'
+  :file: data/extracorporeal-systems-for-blood-purification-extracorporeal-blood-and-fluid-circuits-for-haemodialysers-haemodiafilters-haemofilters-and-haemoconcentrators-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
