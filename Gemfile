@@ -18,6 +18,11 @@ gem "pubid",
     git: "https://github.com/metanorma/pubid.git",
     branch: "main"
 
+# relaton-fetch is the producer side: the shared crawler.yml (relaton/support)
+# runs `bundle exec relaton-fetch <dataset>` while this Gemfile names the gem,
+# instead of `bundle exec ruby crawler.rb`. Revert this line to roll back.
+gem "relaton-fetch", git: "https://github.com/relaton/relaton-fetch.git", branch: "main"
+
 # relaton main depends on rubyzip ~> 3.7 (relaton#264); match it —
 # crawler.rb compresses index*.yaml → index*.zip.
 gem "rubyzip", "~> 3.7"
