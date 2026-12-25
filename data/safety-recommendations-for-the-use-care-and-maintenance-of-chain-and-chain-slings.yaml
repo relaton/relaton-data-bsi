@@ -1,0 +1,73 @@
+---
+id: PD854a1951
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety recommendations for the use, care and maintenance of chain and chain
+    slings
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety recommendations for the use, care and maintenance of chain and chain
+    slings
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/safety-recommendations-for-the-use-care-and-maintenance-of-chain-and-chain-slings
+docidentifier:
+- content: PD 854a:1951
+  type: BSI
+  primary: true
+docnumber: '854'
+date:
+- type: published
+  from: '1951-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1951'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: publication
+  flavor: bsi
+  structuredidentifier:
+  - project_number:
+      origyr: '1951'
+      content: PD 854a

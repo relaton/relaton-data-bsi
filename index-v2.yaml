@@ -1260,6 +1260,12 @@
   :file: data/tickit-guide.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
+    number: '1'
+    year: '2013'
+    prefix: 3SP
+  :file: data/specification-shackles-carbon-steel-cadmium-plated-for-aircraft.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
     number: '10'
     year: '1917'
     prefix: S
@@ -2927,6 +2933,76 @@
     year: '1982'
     iteration: '31'
   :file: data/universal-decimal-classification-second-english-full-edition-statistics-demography-population-studies.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '1000'
+    supplement_year: 1974
+    supplement_word: Auxiliaries
+  :file: data/universal-decimal-classification-english-full-edition-auxiliary-signs-and-subdivisions-except-those-of-place.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    iteration: 71+73
+    base:
+      _type: pubid:bsi:british-standard
+      number: '1000'
+    supplement_number: 1e
+    supplement_year: 2001
+    supplement_word: Aux
+  :file: data/universal-decimal-classification-english-full-edition-auxiliary-table-1e-71-73-common-auxiliaries-of-place-for-canada-and-the-united-states-of-america-extended-edition.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '1000'
+    supplement_number: I(e)-1
+    supplement_year: 1980
+    separator: " "
+    supplement_word: Auxiliaries
+  :file: data/universal-decimal-classification-english-full-edition-auxiliary-table-ie-common-auxiliaries-of-place-1-2.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '1000'
+    supplement_number: I(e)-2
+    supplement_year: 1988
+    separator: " "
+    supplement_word: Auxiliaries
+  :file: data/universal-decimal-classification-english-full-edition-auxiliary-table-ie-common-auxiliaries-of-place-3-4-ancient-world-modern-europe.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '1000'
+    supplement_number: I(e)-3
+    supplement_year: 1993
+    separator: " "
+    supplement_word: Auxiliaries
+  :file: data/universal-decimal-classification-english-full-edition-auxiliary-table-ie-common-auxiliaries-of-place-5-9-asia-africa-the-americas-pacific-and-circumpolar-territories.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1000'
+    year: '1980'
+    iteration: 62/62-9
+  :file: data/universal-decimal-classification-english-full-edition-engineering-technology-in-general-characteristics-and-details-of-machines-equipment-plant-processes-and-products-1.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1000'
+    year: '1986'
+    iteration: 62/62-9
+  :file: data/universal-decimal-classification-english-full-edition-engineering-technology-in-general-characteristics-and-details-of-machines-equipment-plant-processes-and-products.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    iteration: 41/435
+    base:
+      _type: pubid:bsi:british-standard
+      number: '1000'
+    supplement_number: 1e
+    supplement_year: 1999
+    supplement_word: Auxiliaries
+  :file: data/universal-decimal-classification-english-full-edition-universal-decimal-classification-auxiliary-table-1e-41-435-common-auxiliaries-of-place-for-united-kingdom-and-germany-extended-edition.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -5377,6 +5453,20 @@
     number: '1006'
     year: '1990'
   :file: data/methods-of-test-for-colour-fastness-of-textiles-and-leather.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1006'
+    year: '1978'
+    print_code: A02
+    print_code_sep: ":"
+  :file: data/methods-of-test-for-colour-fastness-of-textiles-and-leather-grey-scale-for-assessing-change-in-colour.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1006'
+    year: '1985'
+    print_code: B02
+    print_code_sep: ":"
+  :file: data/methods-of-test-for-colour-fastness-of-textiles-and-leather-humidity-test-control.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -11690,6 +11780,12 @@
     year: '1965'
     prefix: AU
   :file: data/windscreen-wiper-motor-12-or-24-volt-heavy-duty.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '102'
+    year: '1951'
+    prefix: S
+  :file: data/specification-for-aircraft-material-carbon-molybdenum-steel.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '1020'
@@ -18417,6 +18513,26 @@
       year: '1999'
   :file: data/tannery-machines-moving-platen-machinery-safety-requirements.yaml
 - :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '1035'
+      part: '40'
+    - _type: pubid:bsi:identifier
+      number: '1172'
+      part: '74'
+    - _type: pubid:bsi:identifier
+      number: '1861'
+    - _type: pubid:bsi:identifier
+      number: '1954'
+    separators:
+    - ", "
+    - ", "
+    - ", "
+    common_year:
+      year: '1964'
+  :file: data/raw-copper.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     publisher:
       body: PD
@@ -21553,6 +21669,13 @@
     year: '1942'
   :file: data/schedule-of-sizes-and-types-of-packages-of-prepacked-commodities-1.yaml
 - :id:
+    _type: pubid:bsi:british-standard
+    number: '1048'
+    year: '1942'
+    revision: 1R
+    revision_sep: "-"
+  :file: data/schedule-of-sizes-and-types-of-packages-of-prepacked-commodities.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -21583,6 +21706,13 @@
       part: '2'
       year: '1994'
   :file: data/textiles-woven-fabrics-construction-methods-of-analysis-determination-of-number-of-threads-per-unit-length.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1049'
+    year: '1942'
+    revision: 1R
+    revision_sep: "-"
+  :file: data/schedule-of-sizes-and-types-of-metal-collapsible-tubes-for-british-packers-in-the-united-kingdom-for-the-home-trade.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -25350,6 +25480,18 @@
       number: '1061'
       year: '1997'
   :file: data/respiratory-protective-devices-for-self-rescue-self-contained-closed-circuit-breathing-apparatus-chemical-oxygen-naclo-sub-3-sub-escape-apparatus-requirements-testing-marking.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10611'
+        part: '4'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-ahm1n-message-handling-systems-common-messaging-amh12-mts-access-p3.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -31507,6 +31649,17 @@
       - IEC
   :file: data/information-technology-digital-compression-and-coding-of-continuous-tone-still-images-registration-of-jpeg-profiles-spiff-profiles-spiff-tags-spiff-colour-spaces-appn-markers-spiff-compression-types-and-registration-authorities.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    reaffirmation_year: '01'
+    base:
+      _type: pubid:iso:international-standard
+      number: '10918'
+      part: '1'
+      year: '1994'
+      copublishers:
+      - IEC
+  :file: data/information-technology-digital-compression-and-coding-of-continuous-tone-still-images-requirements-and-guidelines.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -34016,6 +34169,50 @@
             part: '17'
             year: '2023'
   :file: data/biological-evaluation-of-medical-devices-toxicological-risk-assessment-of-medical-device-constituents-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10993'
+        part: '1'
+        year: '2009'
+        month: '06'
+  :file: data/biological-evaluation-of-medical-devices-evaluation-and-testing-2.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10993'
+        part: '1'
+        year: '2009'
+        month: '10'
+  :file: data/biological-evaluation-of-medical-devices-evaluation-and-testing-within-a-risk-management-process.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10993'
+        part: '9'
+        year: '2009'
+        month: '12'
+  :file: data/biological-evaluation-of-medical-devices-framework-for-identification-and-quantification-of-potential-degradation-products.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10993'
+        part: '9'
+        year: '2009'
+        month: '05'
+  :file: data/framework-for-identification-and-quantification-of-potential-degradation-products.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -42758,6 +42955,13 @@
       year: '2009'
   :file: data/soil-quality-determination-of-particle-size-distribution-in-mineral-soil-material-method-by-sieving-and-sedimentation.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '11277'
+      year: '2026'
+  :file: data/soil-quality-determination-of-particle-size-distribution-in-mineral-soil-material-method-by-sieving-and-sedimentation-4.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -43721,16 +43925,6 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '11300'
-        part: '1'
-        year: '2026'
-  :file: data/piping-systems-for-rehabilitation-of-underground-drains-sewers-and-water-supply-networks-polyethylene-pe-material-2.yaml
-- :id:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '11300'
         part: '2'
         year: '2026'
   :file: data/piping-systems-for-rehabilitation-of-underground-drains-sewers-and-water-supply-networks-thermoset-composite-materials.yaml
@@ -43741,9 +43935,19 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '11300'
+        part: '1'
+        year: '2026'
+  :file: data/piping-systems-for-rehabilitation-of-underground-drains-sewers-and-water-supply-networks-polyethylene-pe-material-3.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '11300'
         part: '3'
         year: '2026'
-  :file: data/piping-systems-for-rehabilitation-of-underground-drains-sewers-and-water-supply-networks-unplasticized-poly-vinyl-chloride-pvc-u-material-1.yaml
+  :file: data/piping-systems-for-rehabilitation-of-underground-drains-sewers-and-water-supply-networks-unplasticized-poly-vinyl-chloride-pvc-u-material-2.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -43767,7 +43971,7 @@
         number: '11301'
         part: '1'
         year: '2026'
-  :file: data/piping-systems-for-rehabilitation-of-underground-gas-supply-networks-polyethylene-pe-material-1.yaml
+  :file: data/piping-systems-for-rehabilitation-of-underground-gas-supply-networks-polyethylene-pe-material-2.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -44472,6 +44676,45 @@
         number: '1133'
         year: '2000'
   :file: data/plastics-determination-of-the-melt-mass-flow-rate-mfr-and-the-melt-volume-flow-rate-mvr-of-thermoplastics.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1133'
+    year: '1955'
+    print_code: '18'
+    print_code_sep: ":"
+  :file: data/packaging-code-glass-containers.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '1133'
+    - _type: pubid:bsi:identifier
+      number: '1133'
+      part: '1'
+    - _type: pubid:bsi:identifier
+      number: '1133'
+      part: '3'
+    separators:
+    - " to "
+    common_year:
+      year: '1989'
+    bundle_type: Sections
+  :file: data/packaging-code-introduction-to-packaging.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '1133'
+    supplement_number: '1'
+    supplement_year: 1943
+    separator: " "
+  :file: data/packaging-code-preservation-and-packaging-of-weapons-electrical-and-telecommunications-equipment-optical-and-mechanical-equipment-for-tropical-theatres-of-war.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1133'
+    year: '1967'
+    supplement_code: 9C
+  :file: data/wallchart-for-calculating-required-sizes-of-bags-and-sacks.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -60121,6 +60364,36 @@
       number: '1198'
       year: '2005'
   :file: data/chemicals-used-for-treatment-of-water-intended-for-human-consumption-sodium-dihydrogen-orthophosphate.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '1198'
+    - _type: pubid:bsi:identifier
+      number: '1199'
+    - _type: pubid:bsi:identifier
+      number: '1200'
+    separators:
+    - ", "
+    - " and "
+    common_year:
+      year: '1955'
+  :file: data/building-sands-from-natural-sources-1.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '1198'
+    - _type: pubid:bsi:identifier
+      number: '1199'
+    - _type: pubid:bsi:identifier
+      number: '1200'
+    separators:
+    - ", "
+    - " and "
+    common_year:
+      year: '1976'
+  :file: data/building-sands-from-natural-sources.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -78406,6 +78679,14 @@
       year: '2000'
   :file: data/fibre-cement-flat-sheets-product-specifications-and-test-methods.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '12467'
+      part: '3'
+      year: '2026'
+  :file: data/chemical-analysis-of-lithium-composite-oxides-determination-of-lithium-carbonate-and-lithium-hydroxide-contents.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -85496,6 +85777,14 @@
       number: '12640'
       year: '2001'
   :file: data/securing-of-cargo-on-road-vehicles-lashing-points-on-commercial-vehicles-for-goods-transportation-minimum-requirements-and-testing.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    reaffirmation_year: '03'
+    base:
+      _type: pubid:iso:international-standard
+      number: '12640'
+      year: '1997'
+  :file: data/graphic-technology-prepress-digital-data-exchange-cmyk-standard-colour-image-data-cmyk-scid-1.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -99658,6 +99947,17 @@
       part: 3-2
       year: '2014'
   :file: data/cranes-general-design-limit-states-and-proof-of-competence-of-wire-ropes-in-reeving-systems.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: DD
+    base:
+      _type: pubid:cencenelec:technical-specification
+      number: '13001'
+      part: '3.1'
+      year: '2004'
+      publisher: CEN
+  :file: data/cranes-general-design-limit-states-and-proof-of-competence-of-steel-structures.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -121877,6 +122177,35 @@
           year: '2002'
   :file: data/unfired-pressure-vessels-requirements-for-the-design-and-fabrication-of-pressure-vessels-and-pressure-parts-constructed-from-spheroidal-graphite-cast-iron.yaml
 - :id:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13445'
+          part: '3'
+          year: '2021'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13445'
+        part: '3'
+        year: '2021'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2026'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13445'
+          part: '3'
+          year: '2021'
+  :file: data/unfired-pressure-vessels-design-4.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -134293,6 +134622,42 @@
     number: '1374'
     year: '1972'
   :file: data/recommendations-on-the-use-of-british-standard-log-sheets-for-steam-and-hot-water-boiler-plants.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1374'
+    year: '1972'
+    supplement_code: "N"
+  :file: data/boilerhouse-daily-log-sheet-hot-water-boilers-1.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1374'
+    year: '1972'
+    supplement_code: M
+  :file: data/boilerhouse-daily-log-sheet-hot-water-boilers.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1374'
+    year: '1972'
+    supplement_code: L
+  :file: data/boilerhouse-daily-log-sheet-steam-boilers-1.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1374'
+    year: '1972'
+    supplement_code: K
+  :file: data/boilerhouse-daily-log-sheet-steam-boilers.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1374'
+    year: '1972'
+    supplement_code: Q
+  :file: data/boilerhouse-weekly-summary-sheet-hot-water-boilers.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1374'
+    year: '1972'
+    supplement_code: P
+  :file: data/boilerhouse-weekly-summary-sheet-steam-boilers.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -154902,6 +155267,20 @@
     year: '1952'
   :file: data/weighing-vessels-for-microchemical-analysis-microchemical-apparatus-weighing-accessories.yaml
 - :id:
+    _type: pubid:bsi:british-standard
+    number: '1428'
+    year: '1953'
+    print_code: B2
+    print_code_sep: ":"
+  :file: data/ammonia-distillation-apparatus-markham-apparatus-for-the-determination-of-elements-by-other-than-combustion-methods.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '1428'
+    year: '1952'
+    print_code: D1
+    print_code_sep: ":"
+  :file: data/burettes-with-pressure-filling-device-7-automatic-zero.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -158624,6 +159003,15 @@
       part: '9'
       year: '2009'
   :file: data/high-strength-structural-bolting-for-preloading-system-hr-or-hv-direct-tension-indicators-for-bolt-and-nut-assemblies.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:aerospace-standard
+      number: 143c
+      prefix: AU
+    supplement_year: 1984
+    supplement_word: Extract
+  :file: data/specification-for-symbols-for-controls-indicators-and-tell-tales-for-road-vehicles-print-of-symbols-for-reproduction-purposes.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
     number: '144'
@@ -178992,6 +179380,36 @@
       part: '1'
       year: '1999'
   :file: data/space-systems-fluid-characteristics-oxygen.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14951'
+        part: '9'
+        year: '1999'
+  :file: data/space-systems-fluid-characteristics-argon.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14951'
+        part: '4'
+        year: '1999'
+  :file: data/space-systems-fluid-characteristics-helium.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14951'
+        part: '10'
+        year: '1999'
+  :file: data/space-systems-fluid-characteristics-water.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -207996,6 +208414,13 @@
     prefix: 2SP
   :file: data/specification-for-solid-rivets-with-universal-head-made-from-bs-l-86-sp-157-and-163-bs-l-58-sp-160-and-161-bs-l-37-sp-162-and-dtd-204-sp-158-and-159-materials.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '157'
+    part: '163'
+    year: '2019'
+    prefix: 3SP
+  :file: data/aerospace-series-rivets-solid-universal-head-imperial-diameters-in-metric-units-aluminium-alloys-colour-coded-and-nickel-copper-alloy-cadmium-plated-or-natural-finish-specification.yaml
+- :id:
     _type: pubid:bsi:british-standard
     number: '1570'
     year: '1960'
@@ -214244,6 +214669,22 @@
     edition: G
     prefix: AU
   :file: data/specification-for-repairs-to-tyres-for-motor-vehicles-used-on-the-public-highway.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '159'
+    year: '1974'
+    prefix: AU
+    print_code: PV
+    print_code_sep: " "
+  :file: data/car-tyre-permanent-repair-chart.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '159'
+    year: '1974'
+    prefix: AU
+    print_code: CV
+    print_code_sep: " "
+  :file: data/commercial-vehicle-tyre-permanent-repair-chart.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -242861,6 +243302,13 @@
     prefix: 2SP
   :file: data/specification-for-ferrules-and-assembly-wires-for-braided-rubber-cord-assemblies-for-aerospace-use.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '168'
+    part: '169'
+    year: '2002'
+    prefix: 3SP
+  :file: data/ferrules-and-assembly-wires-for-braided-rubber-cord-assemblies-for-aerospace-use.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -248509,6 +248957,13 @@
       - '60.00'
       - '60.60'
   :file: data/vehicle-security-barriers-low-speed-impact-testing-trolley-impact-test-method-for-bollards.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '170'
+    part: '171'
+    year: '2002'
+    prefix: 3SP
+  :file: data/braided-rubber-cord-assemblies-for-aerospace-use.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -257095,6 +257550,14 @@
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
+      number: '1729'
+      part: '1'
+      year: '2026'
+  :file: data/furniture-chairs-and-tables-for-educational-institutions-part-1-functional-dimensions.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '17290'
       year: '2021'
   :file: data/non-destructive-testing-ultrasonic-testing-examination-for-loss-of-thickness-due-to-erosion-and-or-corrosion-using-the-tofd-technique.yaml
@@ -257859,6 +258322,13 @@
       number: '17324'
       year: '2020'
   :file: data/surfaces-for-sports-areas-test-method-for-the-determination-of-the-resistance-to-dynamic-fatigue-of-shock-pads-and-sports-surfaces.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '17324'
+      year: '2026'
+  :file: data/rubber-hoses-for-automotive-turbochargers-specification-3.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -259062,6 +259532,13 @@
       number: '17383'
       year: '2024'
   :file: data/road-traffic-noise-reducing-devices-sustainability-key-performance-indicators-kpis-declaration.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '17383'
+      year: '2026'
+  :file: data/road-traffic-noise-reducing-devices-sustainability-of-construction-works-environmental-product-declarations-product-category-rules-for-road-traffic-noise-reducing-devices.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -261846,6 +262323,18 @@
       year: '1964'
     bundle_type: Parts
   :file: data/methods-for-the-analysis-of-copper-alloys-methods-for-the-determination-of-copper-and-lead-in-leaded-bronze-alloys.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '1748'
+    - _type: pubid:bsi:identifier
+      number: '1748'
+      part: 1-5
+    common_year:
+      year: '1961'
+    bundle_type: Parts
+  :file: data/methods-for-the-analysis-of-copper-alloys-methods-for-the-determination-of-copper-lead-iron-aluminium-and-nickel-in-copper-alloys.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -275313,6 +275802,15 @@
     prefix: TA
   :file: data/titanium-tin-zirconium-aluminium-molybdenum-silicon-alloy-bars-for-machining-tensile-strength-111-134-hbar-limiting-ruling-section-50-mm-2-in.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:international-workshop-agreement
+      number: '18'
+      year: '2016'
+  :file: data/framework-for-integrated-community-based-life-long-health-and-care-services-in-aged-societies.yaml
+- :id:
     _type: pubid:bsi:aerospace-standard
     number: '180'
     part: '6'
@@ -275777,6 +276275,25 @@
     year: '1984'
     prefix: CECC
   :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-dry-reed-change-over-contact-units-mechanically-biased-for-general-application.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '18001'
+    year: '2007'
+    prefix: OHSAS
+    translation_lang: Paperback
+  :file: data/occupational-health-and-safety-management-systems-requirements-2.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '18001'
+    year: '2007'
+    prefix: OHSAS
+  :file: data/occupational-health-and-safety-management-systems-requirements.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '18002'
+    year: '2008'
+    prefix: OHSAS
+  :file: data/occupational-health-and-safety-management-systems-guidelines-for-the-implementation-of-ohsas-18001-2008.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -281027,6 +281544,14 @@
   :file: data/personal-identification-requirements-for-biometric-products-interoperability-tests.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18213'
+      part: '2'
+      year: '2026'
+  :file: data/district-heating-and-district-cooling-pipes-bonded-single-and-twin-pipe-systems-for-directly-buried-hot-and-cold-water-networks-qualification-testing-of-pe-welder.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
     publisher:
       body: PD
     base:
@@ -281058,6 +281583,13 @@
       number: '18215'
       year: '2015'
   :file: data/ships-and-marine-technology-vessel-machinery-operations-in-polar-waters-guidelines.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '18215'
+      year: '2026'
+  :file: data/innovation-management-professionals-competence-requirements.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -297107,6 +297639,13 @@
     year: '1952'
   :file: data/glossary-of-terms-used-by-the-light-clothing-industry.yaml
 - :id:
+    _type: pubid:bsi:flex
+    number: '1903'
+    year: '2024'
+    edition: '2.0'
+    month: 6
+  :file: data/future-flight-systems-vocabulary-1.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -311918,6 +312457,16 @@
     year: '1984'
   :file: data/wood-poles-for-overhead-power-and-telecommunication-lines-specification-for-softwood-poles.yaml
 - :id:
+    _type: pubid:bsi:national-annex
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1990'
+        part: '2'
+        year: '2026'
+  :file: data/uk-national-annex-to-eurocode-basis-of-structural-and-geotechnical-design-assessment-of-existing-structures.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -312978,6 +313527,16 @@
         part: '4'
         year: '2006'
   :file: data/uk-national-annex-to-eurocode-1-actions-on-structures-silos-and-tanks.yaml
+- :id:
+    _type: pubid:bsi:national-annex
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1991'
+        part: 1-1
+        year: '2025'
+  :file: data/uk-national-annex-to-eurocode-1-actions-on-structures-specific-weight-of-materials-self-weight-of-construction-works-and-imposed-loads-for-buildings.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -314196,6 +314755,16 @@
         year: '2006'
   :file: data/uk-national-annex-to-eurocode-3-design-of-structures-steel-bridges.yaml
 - :id:
+    _type: pubid:bsi:national-annex
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1993'
+        part: 1-1
+        year: '2022'
+  :file: data/uk-national-annex-to-eurocode-3-design-of-steel-structures-general-rules-and-rules-for-buildings-1.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
@@ -314470,6 +315039,16 @@
         part: 1-2
         year: '2005'
   :file: data/uk-national-annex-to-eurocode-4-design-of-composite-steel-and-concrete-structures-general-rules-structural-fire-design.yaml
+- :id:
+    _type: pubid:bsi:national-annex
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1994'
+        part: 1-2
+        year: '2026'
+  :file: data/uk-national-annex-to-eurocode-4-design-of-composite-steel-and-concrete-structures-structural-fire-design.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -320015,6 +320594,13 @@
     year: '1966'
   :file: data/specification-for-metal-collapsible-tubes.yaml
 - :id:
+    _type: pubid:bsi:flex
+    number: '2006'
+    year: '2025'
+    edition: '1.0'
+    month: 7
+  :file: data/bioenergy-with-carbon-capture-and-storage-beccs-quantification-of-greenhouse-gas-emissions-ghg-and-removals-specification.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -320100,6 +320686,13 @@
     number: '2007'
     year: '1975'
   :file: data/specification-for-circular-gear-shaving-cutters-1-to-8-metric-module-accuracy-requirements.yaml
+- :id:
+    _type: pubid:bsi:flex
+    number: '2007'
+    year: '2025'
+    edition: '1.0'
+    month: 7
+  :file: data/direct-air-carbon-capture-and-storage-daccs-quantification-of-greenhouse-gas-ghg-emissions-and-removals-specification.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -321472,6 +322065,90 @@
     part: 2Ea
     year: '1967'
   :file: data/the-enviromental-testing-of-electronic-components-and-electronic-equipment-shock.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 3Z
+    year: '1977'
+    supplement_code: AM & Z/BM
+  :file: data/environmental-testing-background-information-tests-z-am-z-bm-combined-temperature-low-air-pressure-tests.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.2Z
+    year: '1986'
+    supplement_code: AFc and Z/BFc
+  :file: data/environmental-testing-guidance-tests-z-afc-and-z-bfc-guidance-on-combined-temperature-cold-and-dry-heat-and-vibration-sinusoidal-tests.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1968'
+    supplement_code: ABDM
+  :file: data/environmental-testing-tests-test-z-abdm-climatic-sequence-primarily-intended-for-components-1.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1983'
+    supplement_code: ABDM
+  :file: data/environmental-testing-tests-test-z-abdm-climatic-sequence-primarily-intended-for-components.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1977'
+    supplement_code: AM
+  :file: data/environmental-testing-tests-test-z-am-combined-cold-low-air-pressure-tests.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1977'
+    supplement_code: AMD
+  :file: data/environmental-testing-tests-test-z-amd-combined-sequential-cold-low-air-pressure-and-damp-heat-test.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1977'
+    supplement_code: BM
+  :file: data/environmental-testing-tests-test-z-bm-combined-dry-heat-low-air-pressure-tests.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1977'
+    supplement_code: AD
+  :file: data/environmental-testing-tests-tests-z-ad-composite-temperature-humidity-cyclic-test.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1984'
+    supplement_code: AFc
+  :file: data/environmental-testing-tests-tests-z-afc-combined-cold-vibration-sinusoidal-tests-for-both-heat-dissipating-and-non-heat-dissipating-specimens.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    part: 2.1Z
+    year: '1984'
+    supplement_code: BFc
+  :file: data/environmental-testing-tests-tests-z-bfc-combined-dry-heat-vibration-sinusoidal-tests-for-both-heat-dissipating-and-non-heat-dissipating-specimens.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    year: '1967'
+    print_code: 2A
+    print_code_sep: ":"
+  :file: data/the-enviromental-testing-of-electronic-components-and-electronic-equipment-cold.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2011'
+    year: '1970'
+    print_code: 2Kb
+    print_code_sep: ":"
+  :file: data/the-enviromental-testing-of-electronic-components-and-electronic-equipment-industrial-atmosphere-test-for-contacts-and-connections.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -361817,6 +362494,14 @@
       year: '2021'
   :file: data/surface-chemical-analysis-electron-spectroscopies-measurement-of-the-thickness-and-composition-of-nanoparticle-coatings.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '23174'
+      part: '1'
+      year: '2026'
+  :file: data/sustainable-mobility-and-transportation-smart-operation-and-maintenance-service-role-architecture.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -366718,6 +367403,11 @@
     number: '236'
     year: '1957'
   :file: data/wire-ropes-for-colliery-winding.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '236'
+    year: '1929'
+  :file: data/flattened-strand-steel-wire-ropes-for-colliery-winding-purposes.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -380788,6 +381478,16 @@
   :file: data/systems-and-software-engineering-vocabulary.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '24765'
+      year: '2010'
+      copublishers:
+      - IEC
+      - IEEE
+  :file: data/systems-and-software-engineering-vocabulary-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
     base:
@@ -384445,6 +385145,13 @@
       year: '1994'
   :file: data/methods-of-test-for-petroleum-and-its-products-motor-and-aviation-type-fuels-determination-of-knock-characteristics-motor-method.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '25163'
+      year: '2026'
+  :file: data/black-garlic-specification-and-test-methods.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -385764,6 +386471,15 @@
         number: '2535'
         year: '2002'
   :file: data/plastics-unsaturated-polyester-resins-measurement-of-gel-time-at-ambient-temperature.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '25353'
+        year: '2026'
+  :file: data/textiles-qualitative-proteomic-analysis-of-protein-fibres-from-leather-peptide-detection-using-matrix-assisted-laser-desorption-ionization-time-of-flight-mass-spectrometry-maldi-tof-ms-1.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -390976,6 +391692,13 @@
       - '60.60'
   :file: data/water-quality-enumeration-of-micro-organisms-in-water-samples-guidance-on-the-estimation-of-variation-of-results-with-particular-reference-to-the-contribution-of-uncertainty-of-measurement-1.yaml
 - :id:
+    _type: pubid:bsi:flex
+    number: '260'
+    year: '2022'
+    edition: '1.0'
+    month: 1
+  :file: data/built-environment-digital-twins-overview-and-principles.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -394372,6 +395095,13 @@
     common_year:
       year: '1956'
   :file: data/testing-for-the-colour-fastness-of-textiles.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2661'
+    year: '1961'
+    print_code: SDG
+    print_code_sep: ":"
+  :file: data/standard-depths-glossary.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -402448,6 +403178,15 @@
       year: '2006'
   :file: data/rubber-vulcanized-or-thermoplastic-determination-of-permeability-to-gases.yaml
 - :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '2782'
+    supplement_year: 1975
+    separator: " "
+    supplement_word: Introduction
+  :file: data/methods-of-testing-plastics-1.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -402860,6 +403599,13 @@
     number: '2790'
     year: '1992'
   :file: data/specification-for-design-and-manufacture-of-shell-boilers-of-welded-construction.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2790'
+    year: '1993'
+    print_code: EQ 25
+    print_code_sep: " "
+  :file: data/enquiry-case-2790-25-july-1993-to-bs-2790-1992.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '2791'
@@ -418007,6 +418753,12 @@
   :file: data/treated-castor-oil.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
+    number: '3'
+    year: '1943'
+    prefix: 3SP
+  :file: data/specification-for-aircraft-material-fork-joints-low-tensile-type-for-sizes-no-4-b-a-to-inch-b-s-f-inclusive.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
     number: '30'
     year: '1928'
     prefix: 2L
@@ -421622,6 +422374,14 @@
     prefix: CECC
   :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-tantalum-capacitors-with-solid-electrolyte-porous-anode.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '30201'
+    part: '001'
+    year: '1981'
+    prefix: CECC
+    space_separated_part: true
+  :file: data/harmonized-detail-specification-for-fixed-tantalum-capacitors-porous-anode-solid-electrolyte-cylindrical-insulated-non-insulated-metallic-case-polar-hermetic-seal-axial-terminations-basic-plus-additional-assessment-level.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -422553,6 +423313,21 @@
     year: '1977'
     prefix: CECC
   :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-aluminium-electrolytic-capacitors-with-non-solid-electrolyte.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '30301'
+    part: '024'
+    year: '1981'
+    prefix: CECC
+    space_separated_part: true
+  :file: data/harmonized-detail-specification-for-fixed-aluminium-electrolytic-capacitors-long-life-grade-non-solid-electrolyte-cylindrical-polar-insulated-metallic-case-clamp-or-stud-mounting-screw-terminations-full-plus-additional-assessment-level.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '30301'
+      year: '2026'
+  :file: data/information-and-documentation-management-systems-for-records-requirements-5.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30301115'
@@ -428625,6 +429400,22 @@
     year: '1985'
     prefix: CECC
   :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-fixed-metallized-polyethylene-terephthalate-film-dielectric-d-c-capacitors.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '30401'
+    part: '033'
+    year: '1981'
+    prefix: CECC
+    space_separated_part: true
+  :file: data/harmonized-detail-specification-for-fixed-metallized-polyethylene-terephthalate-film-dielectric-d-c-capacitors-long-life-grade-rectangular-insulated-non-metallic-case-rigid-radial-terminations-full-assessment-level.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '30401'
+    part: '023'
+    year: '1979'
+    prefix: CECC
+    space_separated_part: true
+  :file: data/harmonized-detail-specification-for-fixed-metallized-polyethylene-terephthalate-film-dielectric-d-c-capacitors-rectangular-insulated-non-metallic-case-rigid-radial-terminations-full-assessment-level.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30401060'
@@ -460767,6 +461558,11 @@
   :file: data/draft-bs-iec-61300-3-48-ed2-fibre-optic-interconnect-devices-and-passive-components-basic-test-and-measurement-procedures-part-3-48-examinations-and-measurements-spring-compression-force-of-the-coupling-sleeve-for-rectangular-ferrule.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30509929'
+    year: '2026'
+  :file: data/bs-iso-16383-4-geotechnical-investigation-and-testing-laboratory-testing-of-rock-part-4-determination-of-the-basic-friction-angle-of-flat-rock-surfaces.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30509940'
     year: '2025'
   :file: data/bs-iso-iec-19566-6-information-technologies-jpeg-systems-part-6-jpeg-361.yaml
@@ -465770,6 +466566,11 @@
   :file: data/bs-en-1999-1-1-2023-a1-eurocode-9-design-of-aluminium-structures-part-1-1-general-rules.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30531908'
+    year: '2026'
+  :file: data/bs-iso-15614-15-specification-and-qualification-of-welding-procedures-for-metallic-materials-welding-procedure-test-part-15-manufacturing-material-using-wire-with-direct-energy.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30531912'
     year: '2026'
   :file: data/bs-iso-10701-steel-and-iron-determination-of-sulfur-content-methylene-blue-spectrophotometric-method.yaml
@@ -466949,6 +467750,26 @@
     number: '30545433'
     year: '2026'
   :file: data/bs-iso-iec-24772-1-2024-amd-1-programming-languages-avoiding-vulnerabilities-in-programming-languages-part-1-language-independent-catalogue-of-vulnerabilities-part-1-language-independent-catalogue-of-vulnerabilities-amendment-1-code.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30545440'
+    year: '2026'
+  :file: data/bs-en-iso-15366-1-nuclear-fuel-technology-chemical-separation-and-purification-of-uranium-and-plutonium-in-nitric-acid-solutions-for-isotopic-and-isotopic-dilution-analysis-part-1-samples-containing-plutonium-in-the-microgram-range-and.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30545444'
+    year: '2026'
+  :file: data/bs-en-iso-15366-2-nuclear-fuel-technology-chemical-separation-and-purification-of-uranium-and-plutonium-in-nitric-acid-solutions-for-isotopic-and-isotopic-dilution-analysis-part-2-samples-containing-plutonium-and-uranium-in-the-nanogram.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30545452'
+    year: '2026'
+  :file: data/bs-en-iso-18256-1-nuclear-fuel-technology-dissolution-of-plutonium-dioxide-containing-materials-part-1-dissolution-of-plutonium-dioxide-powders.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30545456'
+    year: '2026'
+  :file: data/bs-en-iso-18256-2-nuclear-fuel-technology-dissolution-of-plutonium-dioxide-containing-materials-part-2-dissolution-of-mox-pellets-and-powders.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30545500'
@@ -468663,6 +469484,11 @@
     number: '30550992'
     year: '2026'
   :file: data/bs-iso-25978-space-environment-natural-and-artificial-earth-standard-atmosphere-ground-level-to-120-km-for-aerospace-use.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30551013'
+    year: '2026'
+  :file: data/bs-iso-7335-iron-ores-determination-of-combined-water-content-karl-fischer-titrimetric-method.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30551049'
@@ -474488,6 +475314,26 @@
     year: '2026'
   :file: data/bs-iso-iec-11801-5-amd1-amendment-1-information-technology-generic-cabling-for-customer-premises-part-5-data-centres.yaml
 - :id:
+    _type: pubid:bsi:committee-document
+    number: '30578571'
+    year: '2026'
+  :file: data/draft-bs-en-62276-ed5-single-crystal-wafers-for-surface-acoustic-wave-saw-device-applications-specifications-and-measuring-methods.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30578741'
+    year: '2026'
+  :file: data/draft-bs-en-60601-2-45-ed4-medical-electrical-equipment-part-2-45-particular-requirements-for-the-basic-safety-and-essential-performance-of-mammographic-x-ray-equipment-and-mammographic-stereotactic-devices.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30578745'
+    year: '2026'
+  :file: data/draft-bs-en-63595-3-ed1-industrial-networks-5g-communication-technology-part-3-specification-of-features-needed-for-industrial-automation.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30578749'
+    year: '2026'
+  :file: data/draft-bs-en-63595-4-ed1-industrial-networks-5g-communication-technology-part-4-specification-for-the-deployment-of-5g-in-an-ia-plant.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -476463,6 +477309,15 @@
           number: '31'
           year: '2011'
   :file: data/wash-basins-connecting-dimensions.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:international-workshop-agreement
+      number: '31'
+      year: '2020'
+  :file: data/risk-management-guidelines-on-using-iso-31000-in-management-systems.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '310'
@@ -492574,6 +493429,22 @@
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
+      number: '3475'
+      part: '805'
+      year: '2026'
+  :file: data/aerospace-series-cables-electrical-aircraft-use-test-methods-characteristic-impedance-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '3475'
+      part: '812'
+      year: '2026'
+  :file: data/aerospace-series-cables-electrical-aircraft-use-test-methods-return-loss-vswr-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '3476'
       year: '2006'
   :file: data/aerospace-series-steel-fe-pl1501-30crmo12-air-melted-softened-forging-stock-a-or-d-300-mm.yaml
@@ -492946,6 +493817,28 @@
     part: A2
     year: '1974'
   :file: data/visual-comparison-of-line-of-powdered-white-pigment-hollow-cone-method.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '3483'
+    year: '1974'
+    print_code: "-C2"
+    print_code_sep: ":"
+  :file: data/methods-for-testing-pigments-for-paints-determination-of-matter-soluble-in-water-cold-extraction-method-1.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '3483'
+    year: '1980'
+    print_code: "-C2"
+    print_code_sep: ":"
+  :file: data/methods-for-testing-pigments-for-paints-determination-of-matter-soluble-in-water-cold-extraction-method.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3483'
+    supplement_year: 1974
+    supplement_word: Introduction
+  :file: data/methods-for-testing-pigments-for-paints-general-introduction-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -494733,6 +495626,23 @@
         year: '1991'
   :file: data/terms-relating-to-ophthalmic-lenses-and-spectacle-frames-glossary-of-terms-relating-to-spectacle-frames.yaml
 - :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '3521'
+    - _type: pubid:bsi:identifier
+      number: '3521'
+      part: '1'
+    - _type: pubid:bsi:identifier
+      number: '3521'
+      part: '2'
+    separators:
+    - " & "
+    common_year:
+      year: '1962'
+    bundle_type: Parts
+  :file: data/glossary-of-terms-relating-to-ophthalmic-lenses-and-spectacle-frames-glossary-relating-to-ophthalmic-lenses-glossary-relating-to-spectacle-frames.yaml
+- :id:
     _type: pubid:bsi:british-standard
     number: '3522'
     year: '1962'
@@ -496079,6 +496989,14 @@
     number: '3545'
     year: '1962'
   :file: data/thickness-of-photographic-papers.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '3545'
+      part: '004'
+      year: '2026'
+  :file: data/aerospace-series-connectors-electrical-rectangular-with-sealed-and-non-sealed-rear-plastic-housing-locking-device-operating-temperatures-55-c-to-175-c-connectors-with-male-contacts-product-standard-1.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '3546'
@@ -499709,6 +500627,14 @@
     number: '3646'
     year: '1963'
   :file: data/specification-for-surgical-dressing-and-stitch-scissors.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '3646'
+      part: '001'
+      year: '2026'
+  :file: data/aerospace-series-connectors-electrical-circular-bayonet-coupling-operating-temperature-175-c-or-200-c-continuous-technical-specification-2.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '3647'
@@ -508156,6 +509082,11 @@
   :file: data/specification-for-colours-for-identification-coding-and-special-purposes.yaml
 - :id:
     _type: pubid:bsi:british-standard
+    number: 381Wd
+    year: '1945'
+  :file: data/flat-colours-for-wall-decoration.yaml
+- :id:
+    _type: pubid:bsi:british-standard
     number: '382'
     year: '1930'
   :file: data/2-10-88-bronze-gun-metals-ingots-for-general-engineering-purposes.yaml
@@ -512423,6 +513354,23 @@
       year: '2023'
   :file: data/rubber-nitrile-latex-determination-of-bound-acrylonitrile-content.yaml
 - :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3900'
+    supplement_year: 1969
+    supplement_word: Introduction
+  :file: data/methods-of-test-for-paints-general-introduction-1.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3900'
+    supplement_year: 1969
+    separator: " "
+    supplement_word: Introduction
+  :file: data/methods-of-test-for-paints-general-introduction-2.yaml
+- :id:
     _type: pubid:bsi:aerospace-standard
     number: '390000'
     year: '1992'
@@ -514010,6 +514958,22 @@
     part: '12'
     year: '1985'
   :file: data/guide-for-graphical-symbols-for-electrical-power-telecommunications-and-electronics-diagrams-binary-logic-elements.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3939'
+    supplement_year: 1970
+    supplement_word: Guiding principles
+  :file: data/graphical-symbols-for-electrical-power-telecommunications-and-electronics-diagrams-guiding-principles.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3939'
+    supplement_year: 1966
+    supplement_word: Introduction
+  :file: data/graphical-symbols-for-electrical-power-telecommunications-and-electronics-diagrams-introduction.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -516220,6 +517184,13 @@
       year: '2004'
   :file: data/radiation-protection-apparatus-for-industrial-gamma-radiography-specifications-for-performance-design-and-tests.yaml
 - :id:
+    _type: pubid:bsi:british-standard
+    number: 3L
+    part: '65'
+    year: '1971'
+    dotted_part: true
+  :file: data/specification-for-bars-and-extruded-sections-of-aluminium-copper-magnesium-silicon-manganese-alloy-solution-treated-and-precipitation-treated-not-exceeding-200-mm-diameter-or-minor-sectional-dimension-cu-4-4-mg-0-5-si-0-7-mn-0-8.yaml
+- :id:
     _type: pubid:bsi:aerospace-standard
     number: '4'
     year: '1936'
@@ -516443,6 +517414,12 @@
     year: '1924'
     prefix: 3X
   :file: data/white-dope-resisting-paint.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '4'
+    year: '1944'
+    prefix: 5SP
+  :file: data/specification-for-aircraft-material-steel-pins.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
     number: '40'
@@ -517449,6 +518426,14 @@
     year: '1981'
     prefix: CECC
   :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-fixed-low-power-non-wirewound-resistors-assessment-level-s.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '40101'
+    part: '019'
+    year: '1977'
+    prefix: CECC
+    space_separated_part: true
+  :file: data/detail-specification-for-fixed-low-power-non-wirewound-insulated-resistors-metal-oxide-film-helically-cut-full-assessment-level.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '40102'
@@ -518530,6 +519515,22 @@
     year: '1988'
     prefix: CECC
   :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-fixed-precision-resistors.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '40301'
+      part: '001'
+      prefix: CECC
+      space_separated_part: true
+    - _type: pubid:bsi:identifier
+      number: '004'
+      prefix: CECC
+    separators:
+    - " to "
+    common_year:
+      year: '1977'
+  :file: data/detail-specification-for-fixed-wirewound-insulated-precision-resistors-full-assessment-level.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
     number: '40302'
@@ -522182,6 +523183,13 @@
     number: '4114'
     year: '1967'
   :file: data/specification-for-dimensional-and-quantity-tolerances-for-steel-drop-and-press-forgings-and-for-upset-forgings-made-on-horizontal-forging-machines.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4114'
+    year: '1967'
+    print_code: CI
+    print_code_sep: " "
+  :file: data/slide-rule-for-calculation-of-tolerances-inch-units.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -527208,6 +528216,15 @@
     year: '1975'
     prefix: MA
   :file: data/specification-for-ships-awnings-and-supports.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:international-workshop-agreement
+      number: '42'
+      year: '2022'
+  :file: data/net-zero-guidelines-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -533186,6 +534203,11 @@
       number: '434'
       year: '1994'
   :file: data/resilient-floor-coverings-determination-of-dimensional-stability-and-curling-after-exposure-to-heat-1.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '434'
+    year: '1931'
+  :file: data/asphaltic-bitumen-road-emulsion-for-penetration-grouting-and-semi-grouting-and-surface-dressing-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -539801,6 +540823,27 @@
       year: '2020'
   :file: data/occupational-health-and-safety-management-general-guidelines-for-safe-working-during-the-covid-19-pandemic.yaml
 - :id:
+    _type: pubid:bsi:flex
+    number: '45005'
+    year: '2020'
+    edition: '2.0'
+    month: 7
+  :file: data/safe-working-during-the-covid-19-pandemic-general-guidelines-for-organizations-1.yaml
+- :id:
+    _type: pubid:bsi:flex
+    number: '45005'
+    year: '2020'
+    edition: '1.0'
+    month: 5
+  :file: data/safe-working-during-the-covid-19-pandemic-general-guidelines-for-organizations-2.yaml
+- :id:
+    _type: pubid:bsi:flex
+    number: '45005'
+    year: '2020'
+    edition: '3.0'
+    month: 8
+  :file: data/safe-working-during-the-covid-19-pandemic-general-guidelines-for-organizations.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -546387,6 +547430,23 @@
     year: '1973'
   :file: data/recommendations-for-the-presentation-of-plastics-design-data-thermal-properties-thermal-conductivity.yaml
 - :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '4618'
+    supplement_year: 1970
+    separator: " "
+    supplement_word: Introduction
+  :file: data/recommendations-for-the-presentation-of-plastics-design-data-general-introduction-1.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '4618'
+    supplement_year: 1970
+    supplement_word: Introduction
+  :file: data/recommendations-for-the-presentation-of-plastics-design-data-general-introduction.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -548873,6 +549933,14 @@
     number: '4657'
     year: '1990'
   :file: data/method-for-determining-the-resolution-obtained-in-microcopying.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '4657'
+    supplement_number: '2'
+    supplement_word: Test Chart
+  :file: data/microcopy-resolution-test-chart-no-2.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -554295,6 +555363,21 @@
   :file: data/unplasticized-polyvinylchloride-pvc-u-profiles-for-the-fabrication-of-windows-and-doors-determination-of-heat-reversion.yaml
 - :id:
     _type: pubid:bsi:british-standard
+    number: '479'
+    year: '1939'
+  :file: data/coal-tar-naphthas-1.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '479'
+    year: '1933'
+  :file: data/coal-tar-naphthas-2.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '479'
+    year: '1953'
+  :file: data/coal-tar-naphthas.yaml
+- :id:
+    _type: pubid:bsi:british-standard
     number: '4790'
     year: '1972'
   :file: data/method-for-determination-of-the-effects-of-a-small-source-of-ignition-on-textile-floor-coverings-hot-metal-nut-method-1.yaml
@@ -554666,6 +555749,15 @@
     number: '48'
     year: '1909'
   :file: data/wrought-iron-of-smithing-quality-for-use-in-shipbuilding.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:international-workshop-agreement
+      number: '48'
+      year: '2024'
+  :file: data/framework-for-implementing-environmental-social-and-governance-esg-principles-205.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -558844,6 +559936,15 @@
   :file: data/wood-preservatives-determination-of-the-protective-effectiveness-against-i-anobium-punctatum-i-de-geer-by-egg-laying-and-larval-survival-application-by-surface-treatment-laboratory-method.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:international-workshop-agreement
+      number: '49'
+      year: '2025'
+  :file: data/child-friendly-multidisciplinary-and-interagency-response-services-for-children-who-are-victims-of-violence-requirements-and-recommendations.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
       number: '490'
@@ -561024,6 +562125,21 @@
   :file: data/welding-terms-and-symbols-welding-symbols.yaml
 - :id:
     _type: pubid:bsi:british-standard
+    number: '499'
+    part: 2C
+    year: '1999'
+    reaffirmation_year: '12'
+  :file: data/welding-terms-and-symbols-european-arc-welding-symbols-in-chart-form.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '499'
+      part: '1'
+    supplement_year: 1992
+  :file: data/welding-terms-and-symbols-supplement-definitions-for-electric-welding-equipment.yaml
+- :id:
+    _type: pubid:bsi:british-standard
     number: '4990'
     year: '1973'
   :file: data/copper-clad-aluminium-conductors-in-insulated-cables.yaml
@@ -562617,6 +563733,110 @@
     prefix: AU
   :file: data/tyres-and-wheels-wheels-and-rims-specification-for-road-wheels-manufactured-wholly-or-partly-of-light-alloy-for-mopeds-and-motor-cycles.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '50'
+      part: '481'
+      year: '1996'
+  :file: data/international-electrotechnical-vocabulary-primary-cells-and-batteries.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '50'
+      part: '806'
+      year: '1996'
+  :file: data/international-electrotechnical-vocabulary-recording-and-reproduction-of-audio-and-video.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1'
+    subpart: 4d
+    year: '1977'
+    prefix: AU
+  :file: data/tyres-and-wheels-tyres-agricultural-vehicle-tyres.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1'
+    subpart: 2e
+    year: '1986'
+    prefix: AU
+  :file: data/tyres-and-wheels-tyres-commercial-vehicle-tyres.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1'
+    subpart: 0c
+    year: '1977'
+    prefix: AU
+  :file: data/tyres-and-wheels-tyres-general-1.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1'
+    subpart: 5d
+    year: '1977'
+    prefix: AU
+  :file: data/tyres-and-wheels-tyres-industrial-vehicle-tyres.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1'
+    subpart: 6b
+    year: '1977'
+    prefix: AU
+  :file: data/tyres-and-wheels-tyres-motor-cycle-and-scooter-tyres.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1'
+    subpart: 3c
+    year: '1981'
+    prefix: AU
+  :file: data/tyres-and-wheels-tyres-off-the-road-tyres.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1'
+    subpart: 2G
+    year: '1990'
+    prefix: AU
+  :file: data/tyres-and-wheels-tyres-section.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1'
+    subpart: 2f
+    year: '1987'
+    prefix: AU
+  :file: data/tyres-and-wheels-tyres-specification-for-sizes-loads-inflation-pressures-and-rims-for-commercial-vehicle-tyres.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '3'
+    subpart: 1a
+    year: '1985'
+    prefix: AU
+  :file: data/tyres-and-wheels-valves-specification-for-valve-dimensions.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '2'
+    subpart: 1b
+    year: '1980'
+    prefix: AU
+  :file: data/tyres-and-wheels-wheels-and-rims-rim-profiles-and-dimensions-including-openings-for-valves.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '2'
+    subpart: 5b
+    year: '1976'
+    prefix: AU
+  :file: data/tyres-and-wheels-wheels-and-rims-road-wheels-manufactured-wholly-or-partly-of-cast-light-alloy-for-passenger-cars.yaml
+- :id:
     _type: pubid:bsi:aerospace-standard
     number: '500'
     year: '2010'
@@ -563102,6 +564322,13 @@
       number: '5000'
       year: '2019'
   :file: data/steel-sheet-aluminium-silicon-alloy-coated-by-the-continuous-hot-dip-process-of-commercial-and-drawing-qualities.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '5000'
+    part: '11'
+    year: '1973'
+    reaffirmation_year: '12'
+  :file: data/specification-for-rotating-electrical-machines-of-particular-types-or-for-particular-applications-small-power-electric-motors-and-generators.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
     number: '50000'
@@ -565605,6 +566832,16 @@
       number: '50119'
       year: '2020'
   :file: data/railway-applications-fixed-installations-electric-traction-overhead-contact-lines-3.yaml
+- :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5012'
+    supplement_number: XVII
+    supplement_year: 1923
+    separator: " "
+    supplement_word: Division
+  :file: data/automobile-coachwork.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -584444,6 +585681,14 @@
       year: '2015'
   :file: data/tractors-for-agriculture-and-forestry-measurement-of-noise-at-the-operator-s-position-survey-method.yaml
 - :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5131'
+    supplement_year: 1975
+    supplement_word: Introduction
+  :file: data/methods-of-test-for-footwear-and-footwear-materials-introduction.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -592715,6 +593960,14 @@
       year: '2007'
   :file: data/pulps-estimation-of-dirt-and-shives-visual-inspection-by-reflected-light-using-equivalent-black-area-eba-method.yaml
 - :id:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5350'
+    supplement_year: 1976
+    supplement_word: General Introduction
+  :file: data/methods-of-tests-for-adhesives-general-introduction.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -598746,6 +599999,53 @@
         common_year:
           year: '1953'
   :file: data/specification-for-washers-spring-double-coil-inch-sizes-steel-cadmium-plated-and-phosphor-bronze-for-aircraft.yaml
+- :id:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '55'
+          prefix: A
+        - _type: pubid:bsi:identifier
+          number: '56'
+          prefix: A
+        separators:
+        - " and "
+        common_year:
+          year: '1951'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '55'
+        prefix: A
+      - _type: pubid:bsi:identifier
+        number: '56'
+        prefix: A
+      separators:
+      - " and "
+      common_year:
+        year: '1951'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2012'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '55'
+          prefix: A
+        - _type: pubid:bsi:identifier
+          number: '56'
+          prefix: A
+        separators:
+        - " and "
+        common_year:
+          year: '1951'
+  :file: data/specifications-for-grub-screws-for-aeronautical-purposes.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '550'
@@ -604811,6 +606111,33 @@
     number: '5593'
     year: '1978'
   :file: data/specification-for-impregnated-paper-insulated-cables-with-aluminium-sheath-neutral-conductor-and-three-shaped-solid-aluminium-phase-conductors-consac-600-1000-v-for-electricity-supply.yaml
+- :id:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '5593'
+          year: '1997'
+    identifiers:
+    - _type: pubid:bsi:adopted-international-standard
+      base:
+        _type: pubid:iso:international-standard
+        number: '5593'
+        year: '1997'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2007'
+      base:
+        _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '5593'
+          year: '1997'
+      separator: "/"
+  :file: data/rolling-bearings-vocabulary-amendment-to-bs-iso-5593.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -611343,6 +612670,11 @@
   :file: data/dibutyl-phthalate.yaml
 - :id:
     _type: pubid:bsi:british-standard
+    number: '573'
+    year: '1964'
+  :file: data/di-n-butyl-phthalate.yaml
+- :id:
+    _type: pubid:bsi:british-standard
     number: '5730'
     year: '1979'
   :file: data/code-of-practice-for-maintenance-of-insulating-oil.yaml
@@ -611585,6 +612917,12 @@
     part: '2'
     year: '1990'
   :file: data/evaluation-of-medical-devices-for-biological-hazards-methods-of-testing-by-tissue-implantation.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '5736'
+    year: '1986'
+    supplement_code: 2PRS
+  :file: data/evaluation-of-medical-devices-for-biological-hazards-positive-control-plastic-reference-standard-for-implantation.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '5737'
@@ -620811,6 +622149,13 @@
     year: '1979'
   :file: data/specification-for-sampling-procedures-and-charts-for-inspection-by-variables-for-percent-defective.yaml
 - :id:
+    _type: pubid:bsi:british-standard
+    number: '6002'
+    part: '2'
+    year: '2007'
+    dotted_part: true
+  :file: data/sampling-procedures-for-inspection-by-variablesgeneral-guide-to-single-sampling-plans-indexed-by-acceptance-quality-limit-aql-for-lot-by-lot-inspection-of-independent-quality-characteristics.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -622232,6 +623577,54 @@
       part: '821'
       year: '1998'
   :file: data/international-electrotechnical-vocabulary-signalling-and-security-apparatus-for-railways-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '60050'
+      part: '723'
+      year: '1997'
+  :file: data/international-electrotechnical-vocabulary-broadcasting-sound-television-data.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '60050'
+      part: '121'
+      year: '1998'
+  :file: data/international-electrotechnical-vocabulary-electromagnetism.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '60050'
+      part: '111'
+      year: '1996'
+  :file: data/international-electrotechnical-vocabulary-physics-and-chemistry.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '60050'
+      part: '705'
+      year: '1995'
+  :file: data/international-electrotechnical-vocabulary-radio-wave-propagation.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '60050'
+      part: '411'
+      year: '1996'
+  :file: data/international-electrotechnical-vocabulary-rotating-machines.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '60050'
+      part: '715'
+      year: '1996'
+  :file: data/international-electrotechnical-vocabulary-telecommunication-networks-teletraffic-and-operation.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -629482,6 +630875,18 @@
     common_year:
       year: '1970'
   :file: data/specifications-for-lead-and-lead-alloy-pipes-for-other-than-chemical-purposes.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '602'
+    - _type: pubid:bsi:identifier
+      number: '1085'
+    separators:
+    - ", "
+    common_year:
+      year: '1956'
+  :file: data/lead-pipes-for-other-than-chemical-purposes.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -648825,6 +650230,14 @@
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
+      _type: pubid:cencenelec:european-norm
+      number: '6049'
+      part: '004'
+      year: '2026'
+  :file: data/aerospace-series-electrical-cables-installation-protection-sleeve-in-meta-aramid-fibres-braided-tubular-high-expandable-product-standard-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iec:international-standard
@@ -653761,15 +655174,31 @@
       year: '2001'
   :file: data/medical-electrical-equipment-particular-requirements-for-safety-particular-requirements-for-the-safety-of-x-ray-equipment-for-interventional-procedures.yaml
 - :id:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60601'
+          part: 2-17
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
       base:
         _type: pubid:cencenelec:european-norm
         number: '60601'
         part: 2-17
+    - _type: pubid:bsi:amendment
+      number: '1'
       year: '1996'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60601'
+          part: 2-17
+      separator: "/"
   :file: data/medical-electrical-equipment-particular-requirements-for-safety-revised-and-additional-text-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
@@ -653948,15 +655377,31 @@
       year: '1997'
   :file: data/medical-electrical-equipment-particular-requirements-for-safety-specification-for-patient-contact-dosemeters-used-in-radiotherapy-with-electrically-connected-radiation-detectors.yaml
 - :id:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60601'
+          part: 2-29
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
       base:
         _type: pubid:cencenelec:european-norm
         number: '60601'
         part: 2-29
+    - _type: pubid:bsi:amendment
+      number: '1'
       year: '1997'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60601'
+          part: 2-29
+      separator: "/"
   :file: data/medical-electrical-equipment-particular-requirements-for-safety-specification-for-radiotherapy-simulators-revised-and-additional-text.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
@@ -656198,6 +657643,15 @@
         number: '60619'
         year: '1993'
   :file: data/electrically-operated-food-preparation-appliances-methods-for-measuring-the-performance.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iec:international-standard
+        number: '60619'
+        year: '2026'
+  :file: data/electrically-operated-food-preparation-appliances-methods-for-measuring-the-performance-1.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '6062'
@@ -724108,6 +725562,14 @@
   :file: data/semiconductor-devices-micro-electromechanical-devices-wafer-to-wafer-bonding-strength-measurement-for-mems.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '62047'
+      part: '51'
+      year: '2026'
+  :file: data/semiconductor-devices-micro-electromechanical-devices-test-method-of-electrical-characteristics-under-two-directional-cyclic-bending-deformation-for-flexible-micro-electromechanical-devices.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
     base:
@@ -732014,6 +733476,20 @@
     number: '6228'
     year: '1985'
   :file: data/guide-to-format-and-content-of-manuals-on-operation-and-maintenance-for-earth-moving-machinery.yaml
+- :id:
+    _type: pubid:bsi:flex
+    number: '6228'
+    year: '2022'
+    edition: '2.0'
+    month: 4
+  :file: data/plastic-packaging-assessment-of-recycled-content-within-polyethylene-terephthalate-pet-virgin-material-and-recyclate-blended-packaging-materials-produced-from-mechanical-recycling-methods-specification-and-test-methods.yaml
+- :id:
+    _type: pubid:bsi:flex
+    number: '6228'
+    year: '2022'
+    edition: '1'
+    month: 3
+  :file: data/plastic-packaging-determination-of-recycled-content-within-polyethylene-terephthalate-pet-virgin-material-and-recyclate-blended-packaging-materials-produced-from-mechanical-recycling-methods-specifi-cation-and-test-methods.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -794822,6 +796298,20 @@
   :file: data/specification-for-gerber-method-for-the-determination-of-fat-in-milk-and-milk-products-apparatus.yaml
 - :id:
     _type: pubid:bsi:british-standard
+    number: '696'
+    part: '1'
+    year: '1936'
+    dotted_part: true
+  :file: data/determining-the-percentage-of-fat-in-milk-amd-milk-products-by-the-gerber-method.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '696'
+    part: '2'
+    year: '1955'
+    dotted_part: true
+  :file: data/gerber-method-for-the-determination-of-fat-content-of-milk-and-milk-products-methods.yaml
+- :id:
+    _type: pubid:bsi:british-standard
     number: '6960'
     year: '1988'
   :file: data/open-systems-interconnection-basic-connection-oriented-session-service-definition.yaml
@@ -803048,6 +804538,12 @@
     prefix: T
   :file: data/specifications-for-18-10-chromium-nickel-corrosion-resisting-steel-tube-for-hydraulic-purposes-niobium-titanium-stabilized-550-mpa.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '72'
+    year: '1952'
+    prefix: L
+  :file: data/aluminium-coated-aluminium-copper-magnesium-silicon-manganese-alloy-sheets-and-strips.yaml
+- :id:
     _type: pubid:bsi:british-standard
     number: '720'
     year: '1937'
@@ -806416,6 +807912,12 @@
       year: '2014'
   :file: data/wood-preservatives-accelerated-ageing-of-treated-wood-prior-to-biological-testing-evaporative-ageing-procedure-1.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '73'
+    year: '1952'
+    prefix: L
+  :file: data/aluminium-coated-aluminium-copper-magnesium-silicon-manganese-alloy-sheets-and-strips-solution-treated-and-precipitation-treated.yaml
+- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -808470,6 +809972,16 @@
     number: '7376'
     year: '1990'
   :file: data/specification-for-inclusion-of-glass-in-the-construction-of-tables-or-trolleys.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '7376'
+        year: '2009'
+        month: '08'
+  :file: data/anaesthetic-and-respiratory-equipment-laryngoscopes-for-tracheal-intubation-1.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '7377'
@@ -824178,6 +825690,12 @@
     number: '7894'
     year: '2003'
   :file: data/mv-impregnated-paper-insulated-distribution-cables-of-rated-voltages-of-3-8-6-6-kv-to-19-33-kv.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '7895'
+    year: '1997'
+    reaffirmation_year: '12'
+  :file: data/specification-for-bayonet-lampholders-with-enhanced-safety.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '7896'
@@ -839893,6 +841411,15 @@
       year: '2021'
   :file: data/robotics-vocabulary.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '8373'
+        year: '2012'
+  :file: data/robots-and-robotic-devices-vocabulary.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -846423,6 +847950,32 @@
     year: '2016'
   :file: data/security-consultancy-code-of-practice.yaml
 - :id:
+    _type: pubid:bsi:published-document
+    number: 854a
+    year: '1951'
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    stage:
+      name: Published Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: PD
+    typed_stage:
+      name: Published Document
+      code: pubpd
+      type_code: pd
+      stage_code: published
+      abbr:
+      - PD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  :file: data/safety-recommendations-for-the-use-care-and-maintenance-of-chain-and-chain-slings.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -846873,6 +848426,12 @@
       part: '2'
       year: '2005'
   :file: data/welding-and-allied-processes-vocabulary-soldering-and-brazing-processes-and-related-terms.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '857'
+    year: '1967'
+    reaffirmation_year: '12'
+  :file: data/specification-for-safety-glass-for-land-transport.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -849663,6 +851222,29 @@
   :file: data/metal-containers-for-food-products.yaml
 - :id:
     _type: pubid:bsi:british-standard
+    number: '866'
+    part: '2'
+    year: '1940'
+    revision: 1R
+    revision_sep: "-"
+  :file: data/tins-and-cans-commodities-other-than-food-products.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '866'
+    part: '1'
+    year: '1940'
+    revision: 1R
+    revision_sep: "-"
+  :file: data/tins-and-cans-for-food-products.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '866'
+    year: '1940'
+    revision: 3R
+    revision_sep: "-"
+  :file: data/tins-and-cans.yaml
+- :id:
+    _type: pubid:bsi:british-standard
     number: '8660'
     part: '1'
     year: '2011'
@@ -850021,6 +851603,13 @@
         part: '2'
         year: '1997'
   :file: data/ostomy-collection-bags-requirements-and-test-methods.yaml
+- :id:
+    _type: pubid:bsi:flex
+    number: '8670'
+    year: '2020'
+    edition: '1.0'
+    month: 9
+  :file: data/built-environment-overarching-framework-for-competence-of-individuals-specification.yaml
 - :id:
     _type: pubid:bsi:publicly-available-specification
     number: '8671'
@@ -853286,6 +854875,17 @@
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
+      number: '8802'
+      part: '22'
+      year: '2022'
+      copublishers:
+      - IEC
+      - IEEE
+  :file: data/telecommunications-and-information-exchange-between-systems-wireless-regional-area-networks-wran-specific-requirements-cognitive-wireless-ran-medium-access-control-mac-and-physical-layer-phy-specifications-policies-and-procedures-for.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
       number: '8803'
       year: '2025'
       copublishers:
@@ -853623,6 +855223,24 @@
     number: '882'
     year: '1983'
   :file: data/specification-for-aggregates-from-natural-sources-for-concrete.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '882'
+    - _type: pubid:bsi:identifier
+      number: '1198'
+    - _type: pubid:bsi:identifier
+      number: '1199'
+    - _type: pubid:bsi:identifier
+      number: '1200'
+    separators:
+    - ", "
+    - ", "
+    - " and "
+    common_year:
+      year: '1944'
+  :file: data/concrete-aggregates-and-building-sands-from-natural-sources-1.yaml
 - :id:
     _type: pubid:bsi:publicly-available-specification
     number: '8820'
@@ -855816,6 +857434,12 @@
     number: '89'
     year: '1977'
   :file: data/specification-for-direct-acting-indicating-electrical-measuring-instruments-and-their-accessories.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '89'
+    year: '1983'
+    prefix: 3SP
+  :file: data/specification-for-characteristics-boundary-dimensions-tolerances-and-static-load-ratings-of-airframe-bearings.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -858225,6 +859849,18 @@
     year: '1985'
   :file: data/specification-for-general-procedures-to-be-followed-for-the-capability-approval-of-electronic-components-covered-by-bs-9000-part-1.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9006'
+    year: '1976'
+    prefix: E
+  :file: data/harmonized-system-of-quality-assessment-for-electronic-components-basic-specification-environmental-test-procedures.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9007'
+    year: '1975'
+    prefix: E
+  :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-basic-specification-sampling-plans-and-procedures-for-inspection-by-attributes.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -860347,6 +861983,74 @@
       year: '1994'
   :file: data/water-quality-determination-of-anionic-surfactants-by-measurement-of-the-methylene-blue-index-mbas.yaml
 - :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '903'
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: D1
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: D2
+    separators:
+    - " & "
+    common_year:
+      year: '1957'
+    bundle_type: Parts
+  :file: data/methods-of-testing-vulcanized-rubber-determination-of-plastic-yield-of-ebonite.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '903'
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: B1
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: B5
+    separators:
+    - " to "
+    common_year:
+      year: '1958'
+    bundle_type: Parts
+  :file: data/methods-of-testing-vulcanized-rubber-preparation-of-material-and-extraction-methods.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '903'
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: B6
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: B10
+    separators:
+    - " to "
+    common_year:
+      year: '1958'
+    bundle_type: Parts
+  :file: data/physical-testing-of-rubber-determination-of-sulphur.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '903'
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: B11
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: B12
+    separators:
+    - " & "
+    common_year:
+      year: '1960'
+    bundle_type: Parts
+  :file: data/physical-testing-of-rubber-rubber-polymer-determinations.yaml
+- :id:
     _type: pubid:bsi:british-standard
     number: '9030'
     year: '1971'
@@ -860824,10 +862528,22 @@
     year: '1983'
   :file: data/blank-detail-specification-for-circulators-or-isolators-of-assessed-quality-qa-full-and-basic-assessment-level.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9063'
+    year: '1976'
+    prefix: E
+  :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-industrial-heating-triodes.yaml
+- :id:
     _type: pubid:bsi:british-standard
     number: '9064'
     year: '1983'
   :file: data/sectional-specification-for-circulators-or-isolators-of-assessed-quality-for-capability-approval.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9065'
+    year: '1976'
+    prefix: E
+  :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-small-power-transmitting-tubes-of-anode-dissipation-up-to-1-kw.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -860986,6 +862702,12 @@
     section_id: '9'
     section_format: space
   :file: data/vitreous-dielectric-capacitors.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9070'
+    year: '1975'
+    prefix: E
+  :file: data/harmonized-system-of-quality-assessment-for-electronic-components-generic-specification-for-fixed-capacitors.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -861306,6 +863028,12 @@
       part: '11'
       year: '2002'
   :file: data/textiles-test-methods-for-nonwovens-run-off.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9073'
+    year: '1976'
+    prefix: E
+  :file: data/specification-harmonized-system-of-quality-assessment-for-electronic-components-sectional-specification-for-tantalum-capacitors.yaml
 - :id:
     _type: pubid:bsi:detailed-specification
     number: '9074'
@@ -861658,6 +863386,13 @@
     spec_code:
       value: N005
   :file: data/detail-specification-for-fixed-polyethylene-terephthalate-film-foil-dielectric-capacitors-cylindrical-non-metallic-case-axial-terminations-full-assessment-level.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9076'
+    part: '1'
+    year: '1976'
+    prefix: E
+  :file: data/specification-harmonized-system-of-quality-assessment-for-electronic-components-sectional-specification-for-polycarbonatedielectric-capacitors-and-polyethylene-terephthalate-dielectric-capacitors-for-d-c-use-polyester-film-capacitors-with.yaml
 - :id:
     _type: pubid:bsi:detailed-specification
     number: '9078'
@@ -862691,6 +864426,12 @@
     year: '1969'
   :file: data/specification-for-fixed-resistors-of-assessed-quality-generic-data-and-methods-of-test.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9110'
+    year: '1974'
+    prefix: E
+  :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-generic-specification-for-fixed-resistors.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -862745,6 +864486,12 @@
       year: '2024'
   :file: data/water-reuse-in-urban-areas-guidelines-for-benefit-evaluation-of-reclaimed-water-use.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9111'
+    year: '1975'
+    prefix: E
+  :file: data/harmonized-system-of-quality-assessment-for-electronic-components-sectional-specification-for-fixed-low-power-non-wirewound-resistors.yaml
+- :id:
     _type: pubid:bsi:detailed-specification
     number: '9112'
     year: '1970'
@@ -862789,6 +864536,12 @@
     number: '9113'
     year: '1970'
   :file: data/rules-for-the-preparation-of-detail-specifications-for-fixed-wirewound-precision-resistors-of-assessed-quality-general-application-category.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9113'
+    year: '1975'
+    prefix: E
+  :file: data/harmonized-system-of-quality-assessment-for-electronic-components-sectional-specification-for-fixed-precision-resistors.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -862836,6 +864589,12 @@
     number: '9114'
     year: '1970'
   :file: data/rules-for-the-preparation-of-detail-specifications-for-fixed-wirewound-resistors-type-2-of-assessed-quality.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9114'
+    year: '1975'
+    prefix: E
+  :file: data/harmonized-system-of-quality-assessment-for-electronic-components-sectional-specification-for-fixed-power-resistors.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -868538,6 +870297,12 @@
     year: '1969'
   :file: data/specification-for-semiconductor-devices-of-assessed-quality-generic-data-and-methods-of-test.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9300'
+    year: '1975'
+    prefix: E
+  :file: data/harmonized-system-of-quality-assessment-for-electronic-components-generic-specification-for-discrete-semi-conductor-devices.yaml
+- :id:
     _type: pubid:bsi:detailed-specification
     number: '9301'
     year: '1971'
@@ -870149,6 +871914,18 @@
         year: '1995'
   :file: data/plastics-phenolic-resins-in-the-liquid-state-or-in-solution-determination-of-viscosity.yaml
 - :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9371'
+    year: '1975'
+    prefix: E
+  :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-general-purpose-signal-and-or-switching-semiconductor-diodes.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9372'
+    year: '1976'
+    prefix: E
+  :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-ambient-rated-bipolar-transistors-for-low-and-high-frequency-amplification.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -870172,6 +871949,12 @@
       part: '5'
       year: '2021'
   :file: data/cranes-information-to-be-provided-overhead-travelling-cranes-and-portal-bridge-cranes.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9375'
+    year: '1975'
+    prefix: E
+  :file: data/specification-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-voltage-regulator-diodes-and-voltage-reference-diodes-excluding-precision-voltage-temperature-compensated-reference-diodes.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -873372,6 +875155,13 @@
       - IEC
   :file: data/information-technology-open-systems-interconnection-lotos-description-of-the-session-service.yaml
 - :id:
+    _type: pubid:bsi:british-standard
+    number: '9571'
+    year: '1973'
+    print_code: N/F000
+    print_code_sep: " "
+  :file: data/detail-specification-for-lever-operated-switches-quick-make-quick-break-assessment-levels-as-in-individual-detail-specifications.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:technical-report
@@ -873506,6 +875296,13 @@
       copublishers:
       - IEC
   :file: data/information-technology-communication-interface-connectors-used-in-local-area-networks.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '9578'
+    year: '1973'
+    print_code: N/F000
+    print_code_sep: " "
+  :file: data/detail-specification-for-microswitches-sensitive-switches-30-mm-nominal-body-dimension-plunger-actuated-assessment-levels-as-in-individual-detail-specifications.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -879611,6 +881408,24 @@
       year: '1997'
   :file: data/zinc-and-zinc-alloys-specification-for-rolled-flat-products-for-building.yaml
 - :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '988'
+    - _type: pubid:bsi:identifier
+      number: '1097'
+    - _type: pubid:bsi:identifier
+      number: '1076'
+    - _type: pubid:bsi:identifier
+      number: '1451'
+    separators:
+    - ", "
+    - ", "
+    - ", "
+    common_year:
+      year: '1966'
+  :file: data/specification-for-mastic-asphalt-for-building-limestone-aggregate-1.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -880701,6 +882516,21 @@
     part: '03.0'
     year: '1988'
   :file: data/harmonized-system-of-quality-assessment-for-electronic-components-inductor-and-transformer-cores-for-telecommunications-sectional-specification-magnetic-oxide-cores-for-transformers-and-chokes-for-power-applications.yaml
+- :id:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '9925'
+    - _type: pubid:bsi:identifier
+      number: '9925'
+      part: '02.01'
+    - _type: pubid:bsi:identifier
+      number: '9925'
+      part: '02.02'
+    common_year:
+      year: '1988'
+    bundle_type: Part
+  :file: data/harmonized-system-of-quality-assessment-for-electronic-components-inductor-and-transformer-cores-for-telecommunications-blank-detail-specification-magnetic-oxide-cores-for-broad-band-transformers-assessment-levels-a-and-b.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -882760,3 +884590,10 @@
       - '60.00'
       - '60.60'
   :file: data/ec-directives-functional-safety-and-the-role-of-cenelec-standardization.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: SET
+    year: '1996'
+    prefix: 381C
+    reaffirmation_year: '2002'
+  :file: data/specification-for-colours-for-identification-coding-and-special-purposes-3.yaml
