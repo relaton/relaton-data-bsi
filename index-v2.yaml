@@ -3004,6 +3004,32 @@
     supplement_word: Auxiliaries
   :file: data/universal-decimal-classification-english-full-edition-universal-decimal-classification-auxiliary-table-1e-41-435-common-auxiliaries-of-place-for-united-kingdom-and-germany-extended-edition.yaml
 - :id:
+    _type: pubid:bsi:published-document
+    number: '1000'
+    year: '2003'
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    stage:
+      name: Published Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: PD
+    typed_stage:
+      name: Published Document
+      code: pubpd
+      type_code: pd
+      stage_code: published
+      abbr:
+      - PD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  :file: data/universal-decimal-classification-abridged-edition.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:technical-report
@@ -396129,18 +396155,6 @@
           year: '2009'
   :file: data/springs-shot-peening-general-procedures.yaml
 - :id:
-    _type: pubid:bsi:expert-commentary
-    base:
-      _type: pubid:bsi:adopted-european-norm
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '2692'
-          year: '2021'
-    format: abbr
-  :file: data/expert-commentary-for-bs-en-iso-2692-2021-geometrical-product-specifications-gps-geometrical-tolerancing-maximum-material-requirement-mmr-least-material-requirement-lmr-and-reciprocity-requirement-rpr.yaml
-- :id:
     _type: pubid:bsi:british-standard
     number: '2692'
     year: '1956'
@@ -396197,6 +396211,18 @@
       number: '2692'
       year: '1988'
   :file: data/technical-drawings-geometrical-tolerancing-maximum-material-principle.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '2692'
+          year: '2021'
+    format: abbr
+  :file: data/geometrical-product-specifications-gps-geometrical-tolerancing-maximum-material-requirement-mmr-least-material-requirement-lmr-and-reciprocity-requirement-rpr-3.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -463293,6 +463319,11 @@
   :file: data/draft-bs-en-iec-63640-horticultural-lighting-led-modules-for-horticultural-lighting-safety.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30512976'
+    year: '2026'
+  :file: data/en-203-2-7-gas-heated-catering-equipment-part-2-7-specific-requirements-salamanders-and-rotisseries.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30512982'
     year: '2025'
   :file: data/bs-en-15011-cranes-bridge-and-gantry-cranes.yaml
@@ -463521,6 +463552,11 @@
     number: '30513378'
     year: '2026'
   :file: data/bs-en-iso-13297-1-small-craft-alternating-and-direct-current-installations-of-electrical-systems-part-1-single-phase-ac-craft-low-voltage-dc.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30513387'
+    year: '2026'
+  :file: data/iso-12482-cranes-monitoring-for-crane-design-working-period.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30513390'
@@ -465552,9 +465588,19 @@
   :file: data/iso-9448-3-tools-for-pressing-guide-bushes-part-3-form-b-ball-cage-bushes-plain-type-1.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30529440'
+    year: '2026'
+  :file: data/iso-9448-4-tools-for-pressing-guide-bushes-part-4-form-c-gliding-bushes-headed-type-1.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30529443'
     year: '2026'
   :file: data/iso-9448-5-tools-for-pressing-guide-bushes-part-5-form-d-ball-cage-bushes-headed-type-1.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30529446'
+    year: '2026'
+  :file: data/iso-9448-6-tools-for-pressing-guide-bushes-part-6-form-e-gliding-bushes-flanged-type-1.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30529452'
@@ -473036,6 +473082,11 @@
   :file: data/bs-en-1127-2-explosive-atmospheres-explosion-prevention-and-protection-part-2-basic-concepts-and-methodology-for-mining.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30565850'
+    year: '2026'
+  :file: data/en-14243-3-materials-obtained-from-end-of-life-tyres-part-3-shreds-cuts-and-chips-methods-for-determining-their-dimensions-including-protruding-filaments-dimensions.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30565859'
     year: '2026'
   :file: data/bs-iso-iec-29110-2-1-2015-amd-2-software-engineering-lifecycle-profiles-for-very-small-entities-vses-part-2-1-framework-and-taxonomy-amendment-2-removal-of-definitions-not-used-in-the-document.yaml
@@ -474873,6 +474924,11 @@
     number: '30573601'
     year: '2026'
   :file: data/bs-en-iec-60068-2-89-environmental-testing-part-2-89-tests-test-xd-immersion-cooling.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30573606'
+    year: '2026'
+  :file: data/en-599-1-biological-durability-of-wood-and-wood-based-products-efficacy-of-preventive-wood-preservatives-as-determined-by-biological-tests-part-1-specification-according-to-use-class.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30573609'
@@ -601033,6 +601089,180 @@
           - '60.60'
   :file: data/specification-for-unfired-pressure-vessels.yaml
 - :id:
+    _type: pubid:bsi:consolidated-identifier
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:published-document
+        number: '5500'
+        year: '2021'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+    identifiers:
+    - _type: pubid:bsi:published-document
+      number: '5500'
+      year: '2021'
+      type:
+        name: Published Document
+        abbr: PD
+        type_code: pd
+      stage:
+        name: Published Document
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: PD
+      typed_stage:
+        name: Published Document
+        code: pubpd
+        type_code: pd
+        stage_code: published
+        abbr:
+        - PD
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2023'
+      base:
+        _type: pubid:bsi:published-document
+        number: '5500'
+        year: '2021'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+  :file: data/specification-for-unfired-pressure-vessels-1.yaml
+- :id:
+    _type: pubid:bsi:consolidated-identifier
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:published-document
+        number: '5500'
+        year: '2024'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+    identifiers:
+    - _type: pubid:bsi:published-document
+      number: '5500'
+      year: '2024'
+      type:
+        name: Published Document
+        abbr: PD
+        type_code: pd
+      stage:
+        name: Published Document
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: PD
+      typed_stage:
+        name: Published Document
+        code: pubpd
+        type_code: pd
+        stage_code: published
+        abbr:
+        - PD
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2026'
+      base:
+        _type: pubid:bsi:published-document
+        number: '5500'
+        year: '2024'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+  :file: data/specification-for-unfired-pressure-vessels-7.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -601178,35 +601408,6 @@
       year: '2024'
   :file: data/asset-management-guidance-for-the-development-of-public-policy-to-enable-asset-management.yaml
 - :id:
-    _type: pubid:bsi:expert-commentary
-    base:
-      _type: pubid:bsi:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:bsi:adopted-european-norm
-          base:
-            _type: pubid:cencenelec:european-norm
-            number: '55011'
-            year: '2016'
-      identifiers:
-      - _type: pubid:bsi:adopted-european-norm
-        base:
-          _type: pubid:cencenelec:european-norm
-          number: '55011'
-          year: '2016'
-      - _type: pubid:bsi:amendment
-        number: '2'
-        year: '2021'
-        base:
-          _type: pubid:bsi:adopted-european-norm
-          base:
-            _type: pubid:cencenelec:european-norm
-            number: '55011'
-            year: '2016'
-    format: abbr
-  :file: data/expert-commentary-for-bs-en-55011-2016-a2-2021-industrial-scientific-and-medical-equipment-radio-frequency-disturbance-characteristics-limits-and-methods-of-measurement.yaml
-- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -601340,6 +601541,35 @@
       number: '55011'
       year: '1991'
   :file: data/specification-for-limits-and-methods-of-measurement-of-radio-disturbance-characteristics-of-industrial-scientific-and-medical-ism-radio-frequency-equipment.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:bsi:adopted-european-norm
+          base:
+            _type: pubid:cencenelec:european-norm
+            number: '55011'
+            year: '2016'
+      identifiers:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55011'
+          year: '2016'
+      - _type: pubid:bsi:amendment
+        number: '2'
+        year: '2021'
+        base:
+          _type: pubid:bsi:adopted-european-norm
+          base:
+            _type: pubid:cencenelec:european-norm
+            number: '55011'
+            year: '2016'
+    format: abbr
+  :file: data/industrial-scientific-and-medical-equipment-radio-frequency-disturbance-characteristics-limits-and-methods-of-measurement-4.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -704797,32 +705027,6 @@
         year: '1998'
   :file: data/secondary-cells-and-batteries-containing-alkaline-or-other-non-acid-electrolytes-sealed-nickel-metal-hydride-rechargeable-single-cells.yaml
 - :id:
-    _type: pubid:bsi:expert-commentary
-    base:
-      _type: pubid:bsi:adopted-european-norm
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iec:international-standard
-          number: '61439'
-          part: '1'
-          year: '2021'
-    format: abbr
-  :file: data/expert-commentary-for-bs-en-iec-61439-1-2021-low-voltage-switchgear-and-controlgear-assemblies-general-rules.yaml
-- :id:
-    _type: pubid:bsi:expert-commentary
-    base:
-      _type: pubid:bsi:adopted-european-norm
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iec:international-standard
-          number: '61439'
-          part: '2'
-          year: '2021'
-    format: abbr
-  :file: data/expert-commentary-for-bs-en-iec-61439-2-2021-low-voltage-switchgear-and-controlgear-assemblies-power-switchgear-and-controlgear-assemblies.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -704994,6 +705198,32 @@
       part: '2'
       year: '2009'
   :file: data/low-voltage-switchgear-and-controlgear-assemblies-power-switchgear-and-controlgear-assemblies.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '61439'
+          part: '1'
+          year: '2021'
+    format: abbr
+  :file: data/low-voltage-switchgear-and-controlgear-assemblies-general-rules-3.yaml
+- :id:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '61439'
+          part: '2'
+          year: '2021'
+    format: abbr
+  :file: data/low-voltage-switchgear-and-controlgear-assemblies-power-switchgear-and-controlgear-assemblies-3.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:

@@ -1,0 +1,80 @@
+---
+id: 2630565850DC
+schema_version: v1.5.6
+fetched: '2026-12-26'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EN 14243-3 Materials obtained from end of life tyres.
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3: Shreds, cuts and chips. Methods for determining their dimension(s)
+    including protruding filaments dimensions'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'EN 14243-3 Materials obtained from end of life tyres. - Part 3: Shreds,
+    cuts and chips. Methods for determining their dimension(s) including protruding
+    filaments dimensions'
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/en-14243-3-materials-obtained-from-end-of-life-tyres-part-3-shreds-cuts-and-chips-methods-for-determining-their-dimensions-including-protruding-filaments-dimensions
+docidentifier:
+- content: 26/30565850 DC
+  type: BSI
+  primary: true
+docnumber: '26'
+date:
+- type: published
+  from: '2026-12-24'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: standard
+  flavor: bsi
+  ics:
+  - code: 13.030.50
+    text: Recycling
+  structuredidentifier:
+  - project_number:
+      content: 26/30565850 DC
