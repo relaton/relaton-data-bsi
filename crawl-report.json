@@ -364,18 +364,18 @@
         "message": "PD CLC IEC/TR 62453-52-150:2019: the fetched document does not carry that designation (it carries [\"PD CLC IEC TR 62453-52-150:2019\"])"
       },
       {
-        "id": "BS EN 62571:2011",
-        "url": "https://shop.bsigroup.com/products/digital-audiobook-file-format-and-player-requirements",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "BS EN 62571:2011: the fetched document does not carry that designation (it carries [\"BS EN IEC 62571:2011\"])"
-      },
-      {
         "id": "BS EN 62784:2018",
         "url": "https://shop.bsigroup.com/products/vacuum-cleaners-and-dust-extractors-providing-equipment-protection-level-dc-for-the-collection-of-combustible-dusts-particular-requirements",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "BS EN 62784:2018: the fetched document does not carry that designation (it carries [\"BS EN IEC 62784:2018\"])"
+      },
+      {
+        "id": "BS EN 62571:2011",
+        "url": "https://shop.bsigroup.com/products/digital-audiobook-file-format-and-player-requirements",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN 62571:2011: the fetched document does not carry that designation (it carries [\"BS EN IEC 62571:2011\"])"
       },
       {
         "id": "BS EN 60901:1996+A6:2017",
@@ -497,18 +497,18 @@
         "message": "BS EN 60676:2012: the fetched document does not carry that designation (it carries [\"BS EN IEC 60676:2012\"])"
       },
       {
-        "id": "PD CEN/CLC TR 16103:2010",
-        "url": "https://shop.bsigroup.com/products/energy-management-and-energy-efficiency-glossary-of-terms",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "PD CEN/CLC TR 16103:2010: the fetched document does not carry that designation (it carries [\"PD CEN/CLC/TR 16103:2010\"])"
-      },
-      {
         "id": "BIP 2207:2010",
         "url": "https://shop.bsigroup.com/products/building-information-management-a-standard-framework-and-guide-to-bs-1192",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "BIP 2207:2010: the fetched document does not carry that designation (it carries [\"BS 2207:2010\"])"
+      },
+      {
+        "id": "PD CEN/CLC TR 16103:2010",
+        "url": "https://shop.bsigroup.com/products/energy-management-and-energy-efficiency-glossary-of-terms",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "PD CEN/CLC TR 16103:2010: the fetched document does not carry that designation (it carries [\"PD CEN/CLC/TR 16103:2010\"])"
       },
       {
         "id": "BS EN 61977:2010",
@@ -847,18 +847,18 @@
         "message": "BS EN 61526:2007: the fetched document does not carry that designation (it carries [\"BS EN IEC 61526:2007\"])"
       },
       {
-        "id": "BS EN 62034:2006",
-        "url": "https://shop.bsigroup.com/products/automatic-test-systems-for-battery-powered-emergency-escape-lighting",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "BS EN 62034:2006: the fetched document does not carry that designation (it carries [\"BS EN IEC 62034:2006\"])"
-      },
-      {
         "id": "DD IEC/PAS 62500:2006",
         "url": "https://shop.bsigroup.com/products/process-management-for-avionics-guide-for-defining-and-performing-highly-accelerated-tests-in-avionic-systems",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "DD IEC/PAS 62500:2006: the fetched document does not carry that designation (it carries [\"DD IEC PAS 62500:2006\"])"
+      },
+      {
+        "id": "BS EN 62034:2006",
+        "url": "https://shop.bsigroup.com/products/automatic-test-systems-for-battery-powered-emergency-escape-lighting",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN 62034:2006: the fetched document does not carry that designation (it carries [\"BS EN IEC 62034:2006\"])"
       },
       {
         "id": "DD IEC/TS 62396-1:2006",
@@ -3353,13 +3353,6 @@
         "message": "BS EN 60526:2004: the fetched document does not carry that designation (it carries [\"BS EN IEC 60526:2004\"])"
       },
       {
-        "id": "PD IEC/TR 62325-102:2005",
-        "url": "https://shop.bsigroup.com/products/framework-for-energy-market-communications-energy-market-model-example",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "PD IEC/TR 62325-102:2005: the fetched document does not carry that designation (it carries [\"PD IEC TR 62325-102:2005\"])"
-      },
-      {
         "id": "PD IEC/TR 62325-501:2005",
         "url": "https://shop.bsigroup.com/products/framework-for-energy-market-communications-general-guidelines-for-use-of-ebxml",
         "phase": "fetch",
@@ -3372,6 +3365,13 @@
         "phase": "fetch",
         "error": "ValidationError",
         "message": "BS 7000-6:2005: the fetched document does not carry that designation (it carries [\"BS 7000-6:2005 (large print version)\"])"
+      },
+      {
+        "id": "PD IEC/TR 62325-102:2005",
+        "url": "https://shop.bsigroup.com/products/framework-for-energy-market-communications-energy-market-model-example",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "PD IEC/TR 62325-102:2005: the fetched document does not carry that designation (it carries [\"PD IEC TR 62325-102:2005\"])"
       },
       {
         "id": "PD IEC/TR 62325-101:2005",
@@ -5434,14 +5434,14 @@
   "lists_truncated": [
     "failed"
   ],
-  "started_at": "2026-12-27T13:02:01+00:00",
-  "finished_at": "2026-12-27T14:05:49+00:00",
-  "duration_seconds": 3828.274,
+  "started_at": "2026-12-27T19:05:39+00:00",
+  "finished_at": "2026-12-27T20:30:05+00:00",
+  "duration_seconds": 5066.229,
   "version": 1,
   "dataset": "bsi",
   "repository": "relaton/relaton-data-bsi",
-  "run_id": "52112300791",
-  "source_revision": "848c555505f817878d23f5cfe3d9472541c5f408",
+  "run_id": "52156852611",
+  "source_revision": "791d3a9a152274aba494e326b965ddbd96cb80a3",
   "options": {
     "output": ".",
     "limit": null,
@@ -5467,7 +5467,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 576,
-    "slept": 0.147,
+    "slept": 0.2,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
