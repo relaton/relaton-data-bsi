@@ -2,11 +2,11 @@
   "counts": {
     "records_seen": 189523,
     "records_enumerated": 189523,
-    "records_skipped": 186639,
+    "records_skipped": 186634,
     "records_fetched": 0,
     "records_unchanged": 0,
     "records_written": 0,
-    "records_failed": 2884,
+    "records_failed": 2889,
     "records_unindexed": 381,
     "records_pruned": 0,
     "prune_refused": 0,
@@ -16,7 +16,7 @@
   },
   "timings": {},
   "upstream_errors": {
-    "ValidationError": 2884
+    "ValidationError": 2889
   },
   "lists": {
     "failed": [
@@ -266,13 +266,6 @@
         "message": "BS EN 60065:2002+A12:2011: the fetched document does not carry that designation (it carries [\"BS EN IEC 60065:2002+A12:2011\"])"
       },
       {
-        "id": "BIP 2109:2020",
-        "url": "https://shop.bsigroup.com/products/the-design-installation-commissioning-and-maintenance-of-fire-detection-and-fire-alarm-systems-in-non-domestic-premises-a-guide-to-bs-5839-1-2017-5th-edition",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "BIP 2109:2020: the fetched document does not carry that designation (it carries [\"BS 2109:2020\"])"
-      },
-      {
         "id": "BIP 2044:2020",
         "url": "https://shop.bsigroup.com/products/the-design-installation-commissioning-and-maintenance-of-fire-detection-and-fire-alarm-systems-in-domestic-premises-a-guide-to-bs-5839-6-2019-4th-edition",
         "phase": "fetch",
@@ -280,11 +273,18 @@
         "message": "BIP 2044:2020: the fetched document does not carry that designation (it carries [\"BS 2044:2020\"])"
       },
       {
-        "id": "BIP 0009:2020 (PDF)",
+        "id": "BIP 2109:2020",
+        "url": "https://shop.bsigroup.com/products/the-design-installation-commissioning-and-maintenance-of-fire-detection-and-fire-alarm-systems-in-non-domestic-premises-a-guide-to-bs-5839-1-2017-5th-edition",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BIP 2109:2020: the fetched document does not carry that designation (it carries [\"BS 2109:2020\"])"
+      },
+      {
+        "id": "BIP 0009:2020",
         "url": "https://shop.bsigroup.com/products/evidential-weight-and-legal-admissibility-of-electronically-stored-information-esi-compliance-checklist-for-use-with-bs-10008-1-2020",
         "phase": "fetch",
         "error": "ValidationError",
-        "message": "BIP 0009:2020 (PDF): the fetched document does not carry that designation (it carries [\"BS 0009:2020 (Pdf)\"])"
+        "message": "BIP 0009:2020: the fetched document does not carry that designation (it carries [\"BS 0009:2020 (Pdf)\"])"
       },
       {
         "id": "BIP 2081:2020",
@@ -847,18 +847,18 @@
         "message": "BS EN 61526:2007: the fetched document does not carry that designation (it carries [\"BS EN IEC 61526:2007\"])"
       },
       {
-        "id": "DD IEC/PAS 62500:2006",
-        "url": "https://shop.bsigroup.com/products/process-management-for-avionics-guide-for-defining-and-performing-highly-accelerated-tests-in-avionic-systems",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "DD IEC/PAS 62500:2006: the fetched document does not carry that designation (it carries [\"DD IEC PAS 62500:2006\"])"
-      },
-      {
         "id": "BS EN 62034:2006",
         "url": "https://shop.bsigroup.com/products/automatic-test-systems-for-battery-powered-emergency-escape-lighting",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "BS EN 62034:2006: the fetched document does not carry that designation (it carries [\"BS EN IEC 62034:2006\"])"
+      },
+      {
+        "id": "DD IEC/PAS 62500:2006",
+        "url": "https://shop.bsigroup.com/products/process-management-for-avionics-guide-for-defining-and-performing-highly-accelerated-tests-in-avionic-systems",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "DD IEC/PAS 62500:2006: the fetched document does not carry that designation (it carries [\"DD IEC PAS 62500:2006\"])"
       },
       {
         "id": "DD IEC/TS 62396-1:2006",
@@ -1820,18 +1820,18 @@
         "message": "BS EN 61325:1996: the fetched document does not carry that designation (it carries [\"BS EN IEC 61325:1996\"])"
       },
       {
-        "id": "BS ISO TR 10194:1989",
-        "url": "https://shop.bsigroup.com/products/non-round-general-use-light-gauge-metal-containers-nominal-filling-volumes-and-nominal-cross-sections",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "BS ISO TR 10194:1989: the fetched document does not carry that designation (it carries [\"BS ISO/TR 10194:1989\"])"
-      },
-      {
         "id": "BS ISO TR 11761:1992",
         "url": "https://shop.bsigroup.com/products/light-gauge-metal-containers-round-open-top-cans-classification-of-can-sizes-by-construction-type",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "BS ISO TR 11761:1992: the fetched document does not carry that designation (it carries [\"BS ISO/TR 11761:1992\"])"
+      },
+      {
+        "id": "BS ISO TR 10194:1989",
+        "url": "https://shop.bsigroup.com/products/non-round-general-use-light-gauge-metal-containers-nominal-filling-volumes-and-nominal-cross-sections",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS ISO TR 10194:1989: the fetched document does not carry that designation (it carries [\"BS ISO/TR 10194:1989\"])"
       },
       {
         "id": "BS ISO TR 10193:1989",
@@ -2219,18 +2219,18 @@
         "message": "BS 4727-2:Group 17:1992: the fetched document does not carry that designation (it carries [\"BS 4727-2-17:1992\"])"
       },
       {
-        "id": "BS EN 61030:1993",
-        "url": "https://shop.bsigroup.com/products/specification-for-domestic-digital-bus-d2b-for-audio-video-and-audiovisual-systems",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "BS EN 61030:1993: the fetched document does not carry that designation (it carries [\"BS EN IEC 61030:1993\"])"
-      },
-      {
         "id": "BS 4727-3:Group 12:1991",
         "url": "https://shop.bsigroup.com/products/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-telecommunications-channels-and-networks",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "BS 4727-3:Group 12:1991: the fetched document does not carry that designation (it carries [\"BS 4727-3-12:1991\"])"
+      },
+      {
+        "id": "BS EN 61030:1993",
+        "url": "https://shop.bsigroup.com/products/specification-for-domestic-digital-bus-d2b-for-audio-video-and-audiovisual-systems",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN 61030:1993: the fetched document does not carry that designation (it carries [\"BS EN IEC 61030:1993\"])"
       },
       {
         "id": "BS 4727-2:Group 16:1991",
@@ -3360,18 +3360,18 @@
         "message": "PD IEC/TR 62325-501:2005: the fetched document does not carry that designation (it carries [\"PD IEC TR 62325-501:2005\"])"
       },
       {
-        "id": "BS 7000-6:2005",
-        "url": "https://shop.bsigroup.com/products/design-management-systems-managing-inclusive-design-guide-1",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "BS 7000-6:2005: the fetched document does not carry that designation (it carries [\"BS 7000-6:2005 (large print version)\"])"
-      },
-      {
         "id": "PD IEC/TR 62325-102:2005",
         "url": "https://shop.bsigroup.com/products/framework-for-energy-market-communications-energy-market-model-example",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "PD IEC/TR 62325-102:2005: the fetched document does not carry that designation (it carries [\"PD IEC TR 62325-102:2005\"])"
+      },
+      {
+        "id": "BS 7000-6:2005",
+        "url": "https://shop.bsigroup.com/products/design-management-systems-managing-inclusive-design-guide-1",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS 7000-6:2005: the fetched document does not carry that designation (it carries [\"BS 7000-6:2005 (large print version)\"])"
       },
       {
         "id": "PD IEC/TR 62325-101:2005",
@@ -5434,14 +5434,14 @@
   "lists_truncated": [
     "failed"
   ],
-  "started_at": "2026-12-27T19:05:39+00:00",
-  "finished_at": "2026-12-27T20:30:05+00:00",
-  "duration_seconds": 5066.229,
+  "started_at": "2026-12-28T17:05:23+00:00",
+  "finished_at": "2026-12-28T18:40:56+00:00",
+  "duration_seconds": 5733.217,
   "version": 1,
   "dataset": "bsi",
   "repository": "relaton/relaton-data-bsi",
-  "run_id": "52156852611",
-  "source_revision": "791d3a9a152274aba494e326b965ddbd96cb80a3",
+  "run_id": "52343328767",
+  "source_revision": "c37cb4f0b9fca37bdd575770116a0ff70c958a9f",
   "options": {
     "output": ".",
     "limit": null,
@@ -5467,7 +5467,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 576,
-    "slept": 0.2,
+    "slept": 0.317,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
