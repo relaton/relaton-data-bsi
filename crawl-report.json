@@ -847,18 +847,18 @@
         "message": "BS EN 61526:2007: the fetched document does not carry that designation (it carries [\"BS EN IEC 61526:2007\"])"
       },
       {
-        "id": "BS EN 62034:2006",
-        "url": "https://shop.bsigroup.com/products/automatic-test-systems-for-battery-powered-emergency-escape-lighting",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "BS EN 62034:2006: the fetched document does not carry that designation (it carries [\"BS EN IEC 62034:2006\"])"
-      },
-      {
         "id": "DD IEC/PAS 62500:2006",
         "url": "https://shop.bsigroup.com/products/process-management-for-avionics-guide-for-defining-and-performing-highly-accelerated-tests-in-avionic-systems",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "DD IEC/PAS 62500:2006: the fetched document does not carry that designation (it carries [\"DD IEC PAS 62500:2006\"])"
+      },
+      {
+        "id": "BS EN 62034:2006",
+        "url": "https://shop.bsigroup.com/products/automatic-test-systems-for-battery-powered-emergency-escape-lighting",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN 62034:2006: the fetched document does not carry that designation (it carries [\"BS EN IEC 62034:2006\"])"
       },
       {
         "id": "DD IEC/TS 62396-1:2006",
@@ -1701,18 +1701,18 @@
         "message": "BS EN ISP 10607-4:1997: the fetched document does not carry that designation (it carries [\"BS EN ISO/IEC ISP 10607-4:1997\"])"
       },
       {
-        "id": "BS EN ISP 10607-5:1997",
-        "url": "https://shop.bsigroup.com/products/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-aft22-positional-file-access-service-flat-regional-variant-of-iso-iec-isp-10607-5-1995",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "BS EN ISP 10607-5:1997: the fetched document does not carry that designation (it carries [\"BS EN ISO/IEC ISP 10607-5:1997\"])"
-      },
-      {
         "id": "BS EN ISP 10607-6:1997",
         "url": "https://shop.bsigroup.com/products/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-aft3-file-management-service",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "BS EN ISP 10607-6:1997: the fetched document does not carry that designation (it carries [\"BS EN ISO/IEC ISP 10607-6:1997\"])"
+      },
+      {
+        "id": "BS EN ISP 10607-5:1997",
+        "url": "https://shop.bsigroup.com/products/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-aft22-positional-file-access-service-flat-regional-variant-of-iso-iec-isp-10607-5-1995",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN ISP 10607-5:1997: the fetched document does not carry that designation (it carries [\"BS EN ISO/IEC ISP 10607-5:1997\"])"
       },
       {
         "id": "BS EN ISP 10607-3:1997",
@@ -1820,18 +1820,18 @@
         "message": "BS EN 61325:1996: the fetched document does not carry that designation (it carries [\"BS EN IEC 61325:1996\"])"
       },
       {
-        "id": "BS ISO TR 11761:1992",
-        "url": "https://shop.bsigroup.com/products/light-gauge-metal-containers-round-open-top-cans-classification-of-can-sizes-by-construction-type",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "BS ISO TR 11761:1992: the fetched document does not carry that designation (it carries [\"BS ISO/TR 11761:1992\"])"
-      },
-      {
         "id": "BS ISO TR 10194:1989",
         "url": "https://shop.bsigroup.com/products/non-round-general-use-light-gauge-metal-containers-nominal-filling-volumes-and-nominal-cross-sections",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "BS ISO TR 10194:1989: the fetched document does not carry that designation (it carries [\"BS ISO/TR 10194:1989\"])"
+      },
+      {
+        "id": "BS ISO TR 11761:1992",
+        "url": "https://shop.bsigroup.com/products/light-gauge-metal-containers-round-open-top-cans-classification-of-can-sizes-by-construction-type",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS ISO TR 11761:1992: the fetched document does not carry that designation (it carries [\"BS ISO/TR 11761:1992\"])"
       },
       {
         "id": "BS ISO TR 10193:1989",
@@ -5434,14 +5434,14 @@
   "lists_truncated": [
     "failed"
   ],
-  "started_at": "2026-12-28T17:05:23+00:00",
-  "finished_at": "2026-12-28T18:40:56+00:00",
-  "duration_seconds": 5733.217,
+  "started_at": "2026-12-28T23:57:03+00:00",
+  "finished_at": "2026-12-29T01:25:41+00:00",
+  "duration_seconds": 5317.742,
   "version": 1,
   "dataset": "bsi",
   "repository": "relaton/relaton-data-bsi",
-  "run_id": "52343328767",
-  "source_revision": "c37cb4f0b9fca37bdd575770116a0ff70c958a9f",
+  "run_id": "52412469315",
+  "source_revision": "e27ea8fca232cdc69a8a0760810e9ef9c74249ef",
   "options": {
     "output": ".",
     "limit": null,
@@ -5467,7 +5467,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 576,
-    "slept": 0.317,
+    "slept": 0.614,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
