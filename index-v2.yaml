@@ -4910,6 +4910,13 @@
     letter: C
   :file: data/standard-test-method-for-radiochemical-determination-of-plutonium-in-soil-by-alpha-spectroscopy.yaml
 - :id:
+    _type: pubid:sae:identifier
+    number: '1001'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/integrated-project-processes-for-engineering-a-system.yaml
+- :id:
     _type: pubid:bsi:british-standard
     number: '10010'
     year: '2017'
@@ -5352,6 +5359,13 @@
     letter: D
     reapproval: '2019'
   :file: data/standard-test-method-for-apparent-shear-strength-of-single-lap-joint-adhesively-bonded-metal-specimens-by-tension-loading-metal-to-metal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1002'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/u-s-national-grid-standard.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -6593,22 +6607,20 @@
     year: '2011'
   :file: data/laminated-veneer-lumber-lvl-bonding-quality-requirements.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
+      - _type: pubid:iso:international-standard
         number: '10033'
         part: '1'
         year: '2011'
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
+    - _type: pubid:iso:international-standard
       number: '10033'
       part: '1'
       year: '2011'
-    - _type: pubid:iec:amendment
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2024'
   :file: data/laminated-veneer-lumber-lvl-bonding-quality-test-methods-1.yaml
@@ -8546,6 +8558,14 @@
     letter: E
   :file: data/standard-test-method-for-field-measurement-of-tapping-machine-impact-sound-transmission-through-floor-ceiling-assemblies-and-associated-support-structures.yaml
 - :id:
+    _type: pubid:sae:identifier
+    number: '1007'
+    year: '2024'
+    type:
+      abbr: SAE
+    revision: A
+  :file: data/standard-practice-for-habitability.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -9377,6 +9397,13 @@
     letter: B
   :file: data/standard-test-method-for-stress-strain-testing-for-overhead-electrical-conductors.yaml
 - :id:
+    _type: pubid:sae:identifier
+    number: '1008'
+    year: '2022'
+    type:
+      abbr: SAE
+  :file: data/standard-practice-for-force-protection-and-survivability.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -9597,6 +9624,13 @@
     part: '2'
     year: '2004'
   :file: data/iso10086-2-2004-coal-methods-for-evaluating-flocculants-for-use-in-coal-preparation-part-2-flocculants-as-filter-aids-in-vacuum-filtration.yaml
+- :id:
+    _type: pubid:iso:international-standard
+    number: '10086'
+    part: '1'
+    year: '2000'
+    reaffirmation_year: '05'
+  :file: data/soil-quality-soil-water-and-the-unsaturated-zone-definitions-symbols-and-theory.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -10674,6 +10708,14 @@
     dual_m: true
     reapproval: '2018'
   :file: data/standard-specification-for-higher-strength-martensitic-stainless-steel-plate-sheet-and-strip.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1010'
+    year: '2023'
+    type:
+      abbr: SAE
+    revision: A
+  :file: data/standard-practice-for-manpower-and-personnel.yaml
 - :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -21238,6 +21280,13 @@
     reapproval: '2018'
   :file: data/standard-test-method-for-measuring-the-resistance-of-ceramic-and-glass-tile-to-freeze-thaw-cycling.yaml
 - :id:
+    _type: pubid:sae:identifier
+    number: '1026'
+    year: '2023'
+    type:
+      abbr: SAE
+  :file: data/toughening-a-pnt-system-with-cots-inline-gps-gnss-jamming-protection.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -25006,6 +25055,13 @@
     part: '224'
     year: '2001'
   :file: data/iso10303-224-2001-cd-rom-industrial-automation-systems-and-integration-product-data-representation-and-exchange-part-224-application-protocol-mechanical-product-definition-for-process-planning-using-machining-features.yaml
+- :id:
+    _type: pubid:iso:international-standard
+    number: '10303'
+    part: '44'
+    year: '2000'
+    reaffirmation_year: '05'
+  :file: data/industrial-automation-systems-and-integration-product-data-representation-and-exchange-integrated-generic-resource-product-structure-configuration.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -97182,6 +97238,16 @@
     year: '2025'
   :file: data/transportation-of-carbon-dioxide-by-pipeline.yaml
 - :id:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2013'
+    month: '03'
+    base:
+      _type: pubid:iso:pas
+      number: '1192'
+      part: '2'
+  :file: data/specification-for-information-management-for-the-capital-delivery-phase-of-construction-projects-using-building-information-modelling-1.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -156868,22 +156934,20 @@
     year: '2022'
   :file: data/physical-and-mechanical-properties-of-wood-test-methods-for-small-clear-wood-specimens-determination-of-ultimate-strength-in-shearing-parallel-to-grain-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
+      - _type: pubid:iso:international-standard
         number: '13061'
         part: '3'
         year: '2014'
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
+    - _type: pubid:iso:international-standard
       number: '13061'
       part: '3'
       year: '2014'
-    - _type: pubid:iec:amendment
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2017'
   :file: data/physical-and-mechanical-properties-of-wood-test-methods-for-small-clear-wood-specimens-determination-of-ultimate-strength-in-static-bending.yaml
@@ -238104,6 +238168,33 @@
     - IEC
   :file: data/iso-iec14443-1-2008-identification-cards-contactless-integrated-circuit-cards-proximity-cards-part-1-physical-characteristics.yaml
 - :id:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2007'
+    month: '11'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:amendment
+      number: '1'
+      copublishers:
+      - IEC
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '14443'
+          part: '2'
+          copublishers:
+          - IEC
+      base:
+        _type: pubid:iso:international-standard
+        number: '14443'
+        part: '2'
+        copublishers:
+        - IEC
+  :file: data/identification-cards-contactless-integrated-circuits-cards-proximity-cards-radio-frequency-power-and-signal-interface-1.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -240850,26 +240941,24 @@
     - IEC
   :file: data/information-technology-coding-of-audio-visual-objects-animation-framework-extension-afx-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '14496'
         part: '3'
         year: '2009'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '14496'
       part: '3'
       year: '2009'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '7'
       year: '2018'
   :file: data/information-technology-coding-of-audio-visual-objects-audio-1.yaml
@@ -240898,26 +240987,24 @@
     - IEC
   :file: data/information-technology-coding-of-audio-visual-objects-audio-conformance-201.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '14496'
         part: '26'
         year: '2010'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '14496'
       part: '26'
       year: '2010'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '5'
       year: '2018'
   :file: data/information-technology-coding-of-audio-visual-objects-audio-conformance.yaml
@@ -308088,6 +308175,14 @@
     number: '15694'
     year: '2004'
   :file: data/mechanical-vibration-and-shock-measurement-and-evaluation-of-single-shocks-transmitted-from-hand-held-and-hand-guided-machines-to-the-hand-arm-system.yaml
+- :id:
+    _type: pubid:cencenelec:adopted-european-norm
+    publisher: CEN
+    adopted:
+      _type: pubid:iso:technical-specification
+      number: '15694'
+      year: '2004'
+  :file: data/ceniso-ts15694-2004-mechanical-vibration-and-shock-measurement-and-evaluation-of-single-shocks-transmitted-from-hand-held-and-hand-guided-machines-to-the-hand-arm-system.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -468255,98 +468350,90 @@
       - IEC
   :file: data/information-technology-jpeg-systems-packaging-of-information-using-codestreams-and-file-formats.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '19566'
         part: '6'
         year: '2019'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '19566'
       part: '6'
       year: '2019'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '2'
       year: '2025'
   :file: data/information-technologies-jpeg-systems-jpeg-362.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '19566'
         part: '7'
         year: '2022'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '19566'
       part: '7'
       year: '2022'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technologies-jpeg-systems-jpeg-linked-media-format-jlink.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '19566'
         part: '8'
         year: '2023'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '19566'
       part: '8'
       year: '2023'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technologies-jpeg-systems-jpeg-snack.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '19566'
         part: '5'
         year: '2023'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '19566'
       part: '5'
       year: '2023'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technologies-jpeg-systems-jpeg-universal-metadata-box-format-jumbf.yaml
@@ -468399,26 +468486,24 @@
     - IEC
   :file: data/information-technology-jpeg-systems-part-10-reference-software.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '19566'
         part: '10'
         year: '2024'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '19566'
       part: '10'
       year: '2024'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-jpeg-systems-reference-software.yaml
@@ -518775,26 +518860,24 @@
     - IEC
   :file: data/information-technology-multimedia-framework-mpeg-21-part-3-digital-item-identification.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '21000'
         part: '8'
         year: '2008'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '21000'
       part: '8'
       year: '2008'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '4'
       year: '2018'
   :file: data/information-technology-multimedia-framework-mpeg-21-reference-software-amendment-4-media-value-chain-ontology-extensions-on-time-segments-and-multi-track-audio.yaml
@@ -518815,26 +518898,24 @@
     - IEC
   :file: data/information-technology-multimedia-framework-mpeg-21-test-bed-for-mpeg-21-resource-delivery.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '21000'
         part: '22'
         year: '2016'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '21000'
       part: '22'
       year: '2016'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2018'
   :file: data/information-technology-multimedia-framework-mpeg-21-user-description-1.yaml
@@ -571970,26 +572051,24 @@
     - IEC
   :file: data/information-technology-multimedia-application-format-mpeg-a-mpeg-photo-player-application-format.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23000'
         part: '22'
         year: '2025'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23000'
       part: '22'
       year: '2025'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-multimedia-application-format-mpeg-a-multi-image-application-format-miaf-1.yaml
@@ -572249,50 +572328,46 @@
     - IEC
   :file: data/information-technology-mpeg-systems-technologies-carriage-of-timed-metadata-metrics-of-media-in-iso-base-media-file-format.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23001'
         part: '17'
         year: '2024'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23001'
       part: '17'
       year: '2024'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-mpeg-systems-technologies-carriage-of-uncompressed-video-and-images-in-iso-base-media-file-format-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23001'
         part: '17'
         year: '2024'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23001'
       part: '17'
       year: '2024'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '2'
       year: '2025'
   :file: data/information-technology-mpeg-systems-technologies-carriage-of-uncompressed-video-and-images-in-iso-base-media-file-format-2.yaml
@@ -572377,26 +572452,24 @@
     - IEC
   :file: data/information-technology-mpeg-systems-technologies-derived-visual-tracks-in-the-iso-base-media-file-format.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23001'
         part: '11'
         year: '2023'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23001'
       part: '11'
       year: '2023'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '2'
       year: '2025'
   :file: data/information-technology-mpeg-systems-technologies-energy-efficient-media-consumption-green-metadata-3.yaml
@@ -572767,26 +572840,24 @@
     revision: A
   :file: data/gages-inspection-for-ms23002-crimping-dies-for-use-with-ms25036-insulated-terminals.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23003'
         part: '4'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23003'
       part: '4'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '2'
       year: '2023'
   :file: data/information-technology-mpeg-audio-technologies-dynamic-range-control-3.yaml
@@ -572829,26 +572900,24 @@
     - IEC
   :file: data/information-technology-mpeg-audio-technologies-uncompressed-audio-in-mpeg-4-file-format.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23003'
         part: '3'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23003'
       part: '3'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2021'
   :file: data/information-technology-mpeg-audio-technologies-unified-speech-and-audio-coding-2.yaml
@@ -573438,26 +573507,24 @@
     - IEC
   :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-conversion-and-coding-practices-for-hdr-wcg-y-cbcr-4-2-0-video-with-pq-transfer-characteristics.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23008'
         part: '2'
         year: '2017'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23008'
       part: '2'
       year: '2017'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '3'
       year: '2018'
   :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-high-efficiency-video-coding-1.yaml
@@ -573541,50 +573608,46 @@
     - IEC
   :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-high-efficiency-video-coding-9.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23008'
         part: '12'
         year: '2025'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23008'
       part: '12'
       year: '2025'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-image-file-format-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23008'
         part: '12'
         year: '2025'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23008'
       part: '12'
       year: '2025'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '2'
       year: '2026'
   :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-image-file-format-2.yaml
@@ -573645,26 +573708,24 @@
     - IEC
   :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-mpeg-media-transport-mmt.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23008'
         part: '1'
         year: '2023'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23008'
       part: '1'
       year: '2023'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-high-efficiency-coding-and-media-delivery-in-heterogeneous-environments-mpeg-media-transport-mmt-3.yaml
@@ -575496,74 +575557,68 @@
     dual_m: true
   :file: data/standard-practices-for-verification-of-displacement-measuring-systems-and-devices-used-in-material-testing-machines.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23090'
         part: '18'
         year: '2024'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23090'
       part: '18'
       year: '2024'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2024'
   :file: data/information-technology-coded-representation-of-immersive-media-carriage-of-geometry-based-point-cloud-compression-data-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23090'
         part: '18'
         year: '2024'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23090'
       part: '18'
       year: '2024'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '2'
       year: '2026'
   :file: data/information-technology-coded-representation-of-immersive-media-carriage-of-geometry-based-point-cloud-compression-data-2.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23090'
         part: '10'
         year: '2022'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23090'
       part: '10'
       year: '2022'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2022'
   :file: data/information-technology-coded-representation-of-immersive-media-carriage-of-visual-volumetric-video-based-coding-data-amendment-1-support-of-packed-video-data-1.yaml
@@ -575616,50 +575671,46 @@
     - IEC
   :file: data/information-technology-coded-representation-of-immersive-media-haptics-coding.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23090'
         part: '7'
         year: '2022'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23090'
       part: '7'
       year: '2022'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2024'
   :file: data/information-technology-coded-representation-of-immersive-media-immersive-media-metadata.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23090'
         part: '6'
         year: '2021'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23090'
       part: '6'
       year: '2021'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '2'
       year: '2025'
   :file: data/information-technology-coded-representation-of-immersive-media-immersive-media-metrics.yaml
@@ -575880,26 +575931,24 @@
     - IEC
   :file: data/information-technology-coded-representation-of-immersive-media-part-5-visual-volumetric-video-based-coding-v3c-and-video-based-point-cloud-compression-v-pcc.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23090'
         part: '6'
         year: '2021'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23090'
       part: '6'
       year: '2021'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2024'
   :file: data/information-technology-coded-representation-of-immersive-media-part-6-immersive-media-metrics.yaml
@@ -576064,26 +576113,24 @@
     - IEC
   :file: data/information-technology-genomic-information-representation-coding-of-genomic-information.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23092'
         part: '5'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23092'
       part: '5'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2026'
   :file: data/information-technology-genomic-information-representation-conformance-1.yaml
@@ -576256,74 +576303,68 @@
     - IEC
   :file: data/information-technology-internet-of-media-things-reference-software-and-conformance.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23094'
         part: '3'
         year: '2022'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23094'
       part: '3'
       year: '2022'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2024'
   :file: data/information-technology-general-video-coding-conformance-and-reference-software-for-low-complexity-enhancement-video-coding.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23094'
         part: '1'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23094'
       part: '1'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2023'
   :file: data/information-technology-general-video-coding-essential-video-coding-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '23094'
         part: '2'
         year: '2021'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '23094'
       part: '2'
       year: '2021'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2024'
   :file: data/information-technology-general-video-coding-low-complexity-enhancement-video-coding-1.yaml
@@ -579290,20 +579331,18 @@
     year: '2009'
   :file: data/rubber-vulcanized-or-thermoplastic-determination-of-resistance-to-abrasion-using-a-driven-vertical-abrasive-disc-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
+      - _type: pubid:iso:international-standard
         number: '23233'
         year: '2016'
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
+    - _type: pubid:iso:international-standard
       number: '23233'
       year: '2016'
-    - _type: pubid:iec:amendment
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2017'
   :file: data/rubber-vulcanized-or-thermoplastic-determination-of-resistance-to-abrasion-using-a-driven-vertical-abrasive-disc.yaml
@@ -602544,20 +602583,18 @@
     year: '2020'
   :file: data/pao-cai-salted-fermented-vegetables-specification-and-test-methods-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
+      - _type: pubid:iso:international-standard
         number: '24221'
         year: '2024'
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
+    - _type: pubid:iso:international-standard
       number: '24221'
       year: '2024'
-    - _type: pubid:iec:amendment
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2026'
   :file: data/railway-applications-brake-system-general-requirements.yaml
@@ -663762,6 +663799,14 @@
     letter: E
   :file: data/standard-test-methods-for-softening-point-of-resins-derived-from-pine-chemicals-and-hydrocarbons-by-ring-and-ball-apparatus.yaml
 - :id:
+    _type: pubid:iso:guide
+    number: '28'
+    year: '2004'
+    copublishers:
+    - IEC
+    reaffirmation_year: '10'
+  :file: data/iso-iec-guide28-2004-conformity-assessment-guidance-on-a-third-party-certification-system-for-products.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -701520,26 +701565,24 @@
     - IEC
   :file: data/information-technology-data-centres-key-performance-indicators-power-usage-effectiveness-pue-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '30134'
         part: '2'
         year: '2016'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '30134'
       part: '2'
       year: '2016'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2018'
   :file: data/information-technology-data-centres-key-performance-indicators-power-usage-effectiveness-pue-2.yaml
@@ -930488,20 +930531,18 @@
     year: '2009'
   :file: data/resilient-textile-and-laminate-floor-coverings-castor-chair-test-3.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
+      - _type: pubid:iso:international-standard
         number: '4918'
         year: '2016'
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
+    - _type: pubid:iso:international-standard
       number: '4918'
       year: '2016'
-    - _type: pubid:iec:amendment
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2018'
   :file: data/resilient-textile-and-laminate-floor-coverings-castor-chair-test.yaml
@@ -1023136,6 +1023177,20 @@
     part: '1'
     year: '2019'
   :file: data/water-quality-determination-of-biochemical-oxygen-demand-after-n-days-bodn-dilution-and-seeding-method-with-allylthiourea-addition-2.yaml
+- :id:
+    _type: pubid:iso:international-standard
+    number: '5815'
+    part: '1'
+    year: '2003'
+    reaffirmation_year: '08'
+  :file: data/water-quality-determination-of-biochemical-oxygen-demand-afer-n-days-bodn-dilution-and-seeding-method-with-allylthiourea-addition.yaml
+- :id:
+    _type: pubid:iso:international-standard
+    number: '5815'
+    part: '2'
+    year: '2003'
+    reaffirmation_year: '08'
+  :file: data/water-quality-determination-of-biochemical-oxygen-demand-after-n-days-bodn-method-for-undiluted-samples-1.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '5816'
@@ -1249492,6 +1249547,13 @@
     dual_m: true
   :file: data/standard-test-method-for-maximum-specific-gravity-and-density-of-bituminous-paving-mixtures-using-automatic-vacuum-sealing-method.yaml
 - :id:
+    _type: pubid:sae:identifier
+    number: '6857'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/requirements-for-a-terrestrial-based-positioning-navigation-and-timing-pnt-system-to-improve-navigation-solutions-and-ensure-critical-infrastructure-security.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standard
@@ -1253110,6 +1253172,14 @@
       abbr: AMS
     revision: D
   :file: data/titanium-alloy-bars-forgings-and-forging-stock-6-0al-2-0sn-4-0zr-6-0mo-solution-heat-treated-and-aged.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '6906'
+    year: '2023'
+    type:
+      abbr: SAE
+    revision: A
+  :file: data/standard-practice-for-human-systems-integration.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '6907'
@@ -1368414,6 +1368484,13 @@
     letter: D
   :file: data/standard-specification-for-polyalkylene-glycol-lubricants-used-in-gas-turbines-2.yaml
 - :id:
+    _type: pubid:sae:identifier
+    number: '8579'
+    year: '2023'
+    type:
+      abbr: SAE
+  :file: data/the-evolution-of-configuration-management-cm-into-an-accelerating-digital-world.yaml
+- :id:
     _type: pubid:bsi:british-standard
     number: '858'
     year: '1939'
@@ -1379879,28 +1379956,26 @@
     - IEEE
   :file: data/information-technology-telecommunications-and-information-exchange-between-systems-local-and-metropolitan-area-networks-specific-requirements-link-aggregation.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
-        - IEEE
+      - _type: pubid:iso:international-standard
         number: '8802'
         part: 1AE
         year: '2013'
+        copublishers:
+        - IEC
+        - IEEE
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
-      - IEEE
+    - _type: pubid:iso:international-standard
       number: '8802'
       part: 1AE
       year: '2013'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+      - IEEE
+    - _type: pubid:iso:amendment
       number: '2'
       year: '2015'
   :file: data/information-technology-telecommunications-and-information-exchange-between-systems-local-and-metropolitan-area-networks-media-access-control-mac-security-1.yaml
@@ -1379942,28 +1380017,26 @@
     - IEEE
   :file: data/information-technology-telecommunications-and-information-exchange-between-systems-local-and-metropolitan-area-networks-overview-and-architecture-2.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
-        - IEEE
+      - _type: pubid:iso:international-standard
         number: '8802'
         part: A
         year: '2015'
+        copublishers:
+        - IEC
+        - IEEE
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
-      - IEEE
+    - _type: pubid:iso:international-standard
       number: '8802'
       part: A
       year: '2015'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+      - IEEE
+    - _type: pubid:iso:amendment
       number: '3'
       year: '2025'
   :file: data/information-technology-telecommunications-and-information-exchange-between-systems-local-and-metropolitan-area-networks-overview-and-architecture-amendment-3-yang-data-model-for-ethertypes.yaml
@@ -1380056,54 +1380129,50 @@
     - IEEE
   :file: data/information-technology-telecommunications-and-information-exchange-between-systems-local-and-metropolitan-area-networks-specific-requirements-cognitive-wireless-ran-medium-access-control-mac-and-physical-layer-phy-specifications-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
-        - IEEE
+      - _type: pubid:iso:international-standard
         number: '8802'
         part: 1CB
         year: '2019'
+        copublishers:
+        - IEC
+        - IEEE
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
-      - IEEE
+    - _type: pubid:iso:international-standard
       number: '8802'
       part: 1CB
       year: '2019'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+      - IEEE
+    - _type: pubid:iso:amendment
       number: '2'
       year: '2023'
   :file: data/information-technology-telecommunications-and-information-exchange-between-systems-local-and-metropolitan-area-networks-specific-requirements-frame-replication-and-elimination-for-reliability-1.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
-        - IEEE
+      - _type: pubid:iso:international-standard
         number: '8802'
         part: 1CB
         year: '2019'
+        copublishers:
+        - IEC
+        - IEEE
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
-      - IEEE
+    - _type: pubid:iso:international-standard
       number: '8802'
       part: 1CB
       year: '2019'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+      - IEEE
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2023'
   :file: data/information-technology-telecommunications-and-information-exchange-between-systems-local-and-metropolitan-area-networks-specific-requirements-frame-replication-and-elimination-for-reliability.yaml
@@ -1380238,28 +1380307,26 @@
     - IEEE
   :file: data/information-technology-telecommunications-and-information-exchange-between-systems-local-and-metropolitan-area-networks-timing-and-synchronization-for-time-sensitive-applications-in-bridged-local-area-networks-2.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
-        - IEEE
+      - _type: pubid:iso:international-standard
         number: '8802'
         part: 1AS
         year: '2021'
+        copublishers:
+        - IEC
+        - IEEE
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
-      - IEEE
+    - _type: pubid:iso:international-standard
       number: '8802'
       part: 1AS
       year: '2021'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+      - IEEE
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-telecommunications-and-information-exchange-between-systems-local-and-metropolitan-area-networks-timing-and-synchronization-for-time-sensitive-applications-in-bridged-local-area-networks-3.yaml
@@ -1380334,28 +1380401,26 @@
     - IEEE
   :file: data/telecommunications-and-exchange-between-information-technology-systems-requirements-for-local-and-metropolitan-area-networks-bridges-and-bridged-networks-2.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
-        - IEEE
+      - _type: pubid:iso:international-standard
         number: '8802'
         part: 1Q
         year: '2024'
+        copublishers:
+        - IEC
+        - IEEE
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
-      - IEEE
+    - _type: pubid:iso:international-standard
       number: '8802'
       part: 1Q
       year: '2024'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+      - IEEE
+    - _type: pubid:iso:amendment
       number: '37'
       year: '2025'
   :file: data/telecommunications-and-exchange-between-information-technology-systems-requirements-for-local-and-metropolitan-area-networks-bridges-and-bridged-networks-amendment-37-automatic-attachment-to-provider-backbone-bridging-pbb-services.yaml
@@ -1380385,28 +1380450,26 @@
       - IEEE
   :file: data/telecommunications-and-exchange-between-information-technology-systems-requirements-for-local-and-metropolitan-area-networks-link-local-registration-protocol-2.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
-        - IEEE
+      - _type: pubid:iso:international-standard
         number: '8802'
         part: 1AE
         year: '2020'
+        copublishers:
+        - IEC
+        - IEEE
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
-      - IEEE
+    - _type: pubid:iso:international-standard
       number: '8802'
       part: 1AE
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+      - IEEE
+    - _type: pubid:iso:amendment
       number: '4'
       year: '2024'
   :file: data/telecommunications-and-exchange-between-information-technology-systems-requirements-for-local-and-metropolitan-area-networks-media-access-control-mac-security-1.yaml
@@ -1419369,26 +1419432,24 @@
     - IEC
   :file: data/information-technology-open-systems-interconnection-the-directory-abstract-service-definition-3.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '9594'
         part: '3'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '9594'
       part: '3'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-open-systems-interconnection-the-directory-abstract-service-definition-4.yaml
@@ -1419433,26 +1419494,24 @@
     - IEC
   :file: data/information-technology-open-systems-interconnection-the-directory-models-4.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '9594'
         part: '2'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '9594'
       part: '2'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '2'
       year: '2025'
   :file: data/information-technology-open-systems-interconnection-the-directory-models-5.yaml
@@ -1419489,26 +1419548,24 @@
     - IEC
   :file: data/information-technology-open-systems-interconnection-the-directory-overview-of-concepts-models-and-services-4.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '9594'
         part: '1'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '9594'
       part: '1'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-open-systems-interconnection-the-directory-overview-of-concepts-models-and-services-5.yaml
@@ -1419601,26 +1419658,24 @@
     - IEC
   :file: data/information-technology-open-systems-interconnection-the-directory-procedures-for-distributed-operation-5.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '9594'
         part: '4'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '9594'
       part: '4'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-open-systems-interconnection-the-directory-procedures-for-distributed-operation-6.yaml
@@ -1419673,26 +1419728,24 @@
     - IEC
   :file: data/information-technology-open-systems-interconnection-the-directory-protocol-specifications-6.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '9594'
         part: '5'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '9594'
       part: '5'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-open-systems-interconnection-the-directory-protocol-specifications-7.yaml
@@ -1419735,26 +1419788,24 @@
     - IEC
   :file: data/information-technology-open-systems-interconnection-the-directory-public-key-and-attribute-certificate-frameworks-4.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '9594'
         part: '8'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '9594'
       part: '8'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-open-systems-interconnection-the-directory-public-key-and-attribute-certificate-frameworks-6.yaml
@@ -1419845,26 +1419896,24 @@
     - IEC
   :file: data/information-technology-open-systems-interconnection-the-directory-selected-attribute-types-5.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '9594'
         part: '6'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '9594'
       part: '6'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-open-systems-interconnection-the-directory-selected-attribute-types-6.yaml
@@ -1419907,26 +1419956,24 @@
     - IEC
   :file: data/information-technology-open-systems-interconnection-the-directory-selected-object-classes-5.yaml
 - :id:
-    _type: pubid:iec:consolidated-identifier
+    _type: pubid:iso:consolidated-identifier
     relations:
     - type: consolidates
       targets:
-      - _type: pubid:iec:international-standard
-        publisher: ISO
-        copublishers:
-        - IEC
+      - _type: pubid:iso:international-standard
         number: '9594'
         part: '7'
         year: '2020'
+        copublishers:
+        - IEC
     identifiers:
-    - _type: pubid:iec:international-standard
-      publisher: ISO
-      copublishers:
-      - IEC
+    - _type: pubid:iso:international-standard
       number: '9594'
       part: '7'
       year: '2020'
-    - _type: pubid:iec:amendment
+      copublishers:
+      - IEC
+    - _type: pubid:iso:amendment
       number: '1'
       year: '2025'
   :file: data/information-technology-open-systems-interconnection-the-directory-selected-object-classes-6.yaml
@@ -1428852,6 +1428899,20 @@
     - IEC
   :file: data/uncertainty-of-measurement-role-of-measurement-uncertainty-in-conformity-assessment.yaml
 - :id:
+    _type: pubid:iso:supplement
+    number: '1'
+    year: '2008'
+    month: '11'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:guide
+      number: '98'
+      part: '3'
+      copublishers:
+      - IEC
+  :file: data/soil-quality-soil-water-and-the-unsaturated-zone-definitions-symbols-and-theory-1.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1436097,6 +1436158,29 @@
     number: '9990'
     year: '2015'
   :file: data/non-automatic-fire-fighting-systems-in-buildings-code-of-practice.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '9990'
+    part: '2'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/transmitted-enhanced-loran-eloran-signal-standard-for-9th-pulse-modulation.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '9990'
+    part: '1'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/transmitted-enhanced-loran-eloran-signal-standard-for-tri-state-pulse-position-modulation.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '9990'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/transmitted-enhanced-loran-eloran-signal-standard.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
     base:

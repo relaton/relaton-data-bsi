@@ -2,12 +2,12 @@
   "counts": {
     "records_seen": 189523,
     "records_enumerated": 189523,
-    "records_skipped": 106,
-    "records_fetched": 187728,
+    "records_skipped": 187798,
+    "records_fetched": 2,
     "records_unchanged": 0,
-    "records_written": 187728,
-    "records_failed": 1689,
-    "records_unindexed": 308,
+    "records_written": 2,
+    "records_failed": 1723,
+    "records_unindexed": 287,
     "records_pruned": 0,
     "prune_refused": 0,
     "collisions": 0,
@@ -16,7 +16,7 @@
   },
   "timings": {},
   "upstream_errors": {
-    "ValidationError": 1689
+    "ValidationError": 1723
   },
   "lists": {
     "failed": [
@@ -39,7 +39,7 @@
         "url": "https://shop.bsigroup.com/products/evidential-weight-and-legal-admissibility-of-electronically-stored-information-esi-compliance-checklist-for-use-with-bs-10008-1-2020",
         "phase": "fetch",
         "error": "ValidationError",
-        "message": "BIP 0009:2020: the fetched document does not carry that designation (it carries [\"BS 0009:2020\"])"
+        "message": "BIP 0009:2020: the fetched document does not carry that designation (it carries [\"BS 0009:2020 (Pdf)\"])"
       },
       {
         "id": "BIP 2081:2020",
@@ -294,6 +294,13 @@
         "message": "DD CLC TS 50349:2004: the fetched document does not carry that designation (it carries [\"DD CLC/TS 50349:2004\"])"
       },
       {
+        "id": "BS EN 61526:2007",
+        "url": "https://shop.bsigroup.com/products/radiation-protection-instrumentation-measurement-of-personal-dose-equivalents-hp10-and-hp0-07-for-x-gamma-neutron-and-beta-radiations-direct-reading-personal-dose-equivalent-meters-and-monitors",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN 61526:2007: the fetched document does not carry that designation (it carries [\"BS EN IEC 61526:2007\"])"
+      },
+      {
         "id": "DD IEC/PAS 62500:2006",
         "url": "https://shop.bsigroup.com/products/process-management-for-avionics-guide-for-defining-and-performing-highly-accelerated-tests-in-avionic-systems",
         "phase": "fetch",
@@ -355,6 +362,13 @@
         "phase": "fetch",
         "error": "ValidationError",
         "message": "DD IEC/TS 61000-1-2:2008: the fetched document does not carry that designation (it carries [\"DD IEC TS 61000-1-2:2008\"])"
+      },
+      {
+        "id": "BS EN 61109:2008",
+        "url": "https://shop.bsigroup.com/products/insulators-for-overhead-lines-composite-suspension-and-tension-insulators-for-a-c-systems-with-a-nominal-voltage-greater-than-1000-v-definitions-test-methods-and-acceptance-criteria",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN 61109:2008: the fetched document does not carry that designation (it carries [\"BS EN IEC 61109:2008\"])"
       },
       {
         "id": "PD IEC/TR 60601-4-3:2018",
@@ -1015,6 +1029,13 @@
         "message": "PD IEC/TR 61908:2004: the fetched document does not carry that designation (it carries [\"PD IEC TR 61908:2004\"])"
       },
       {
+        "id": "BS EN 62252:2004",
+        "url": "https://shop.bsigroup.com/products/maritime-navigation-and-radiocommunication-equipment-and-systems-radar-for-craft-not-in-compliance-with-imo-solas-chapter-v-performance-requirements-methods-of-test-and-required-test-results",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN 62252:2004: the fetched document does not carry that designation (it carries [\"BS EN IEC 62252:2004\"])"
+      },
+      {
         "id": "DD IEC/TS 61804-1:2003",
         "url": "https://shop.bsigroup.com/products/function-blocks-fb-for-process-control-overview-of-system-aspects",
         "phase": "fetch",
@@ -1251,6 +1272,13 @@
         "phase": "fetch",
         "error": "ValidationError",
         "message": "DD IEC/TS 62306:2006: the fetched document does not carry that designation (it carries [\"DD IEC TS 62306:2006\"])"
+      },
+      {
+        "id": "BS EN 61023:2007",
+        "url": "https://shop.bsigroup.com/products/maritime-navigation-and-radiocommunication-equipment-and-systems-marine-speed-and-distance-measuring-equipment-sdme-performance-requirements-methods-of-testing-and-required-test-results",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN 61023:2007: the fetched document does not carry that designation (it carries [\"BS EN IEC 61023:2007\"])"
       },
       {
         "id": "PD IEC/TR 62469:2007",
@@ -2070,6 +2098,13 @@
         "phase": "fetch",
         "error": "ValidationError",
         "message": "PD IEC/TR 62513:2008: the fetched document does not carry that designation (it carries [\"PD IEC TR 62513:2008\"])"
+      },
+      {
+        "id": "BS EN 60915:2007",
+        "url": "https://shop.bsigroup.com/products/capacitors-and-resistors-for-use-in-electronic-equipment-preferred-dimensions-of-shaft-ends-bushes-and-for-the-mounting-of-single-hole-bush-mounted-shaft-operated-electronic-components",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN 60915:2007: the fetched document does not carry that designation (it carries [\"BS EN IEC 60915:2007\"])"
       },
       {
         "id": "PD IEC/TS 62600-100:2012",
@@ -2989,6 +3024,13 @@
         "message": "BS 2A 110:1962+A4:2013: the fetched document does not carry that designation (it carries [\"BS 2A 110:1962\"])"
       },
       {
+        "id": "BS EN 61174:2015",
+        "url": "https://shop.bsigroup.com/products/maritime-navigation-and-radiocommunication-equipment-and-systems-electronic-chart-display-and-information-system-ecdis-operational-and-performance-requirements-methods-of-testing-and-required-test-results",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS EN 61174:2015: the fetched document does not carry that designation (it carries [\"BS EN IEC 61174:2015\"])"
+      },
+      {
         "id": "PD IEC/TS 62791:2015",
         "url": "https://shop.bsigroup.com/products/ultrasonics-pulse-echo-scanners-low-echo-sphere-phantoms-and-method-for-performance-testing-of-gray-scale-medical-ultrasound-scanners-applicable-to-a-broad-range-of-transducer-types",
         "phase": "fetch",
@@ -3477,48 +3519,6 @@
         "phase": "fetch",
         "error": "ValidationError",
         "message": "PD IEC/PAS 61182-12:2014: the fetched document does not carry that designation (it carries [\"PD IEC PAS 61182-12:2014\"])"
-      },
-      {
-        "id": "PD IEC/TR 62914:2014",
-        "url": "https://shop.bsigroup.com/products/secondary-cells-and-batteries-containing-alkaline-or-other-non-acid-electrolytes-experimental-procedure-for-the-forced-internal-short-circuit-test-of-iec-62133-2012",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "PD IEC/TR 62914:2014: the fetched document does not carry that designation (it carries [\"PD IEC TR 62914:2014\"])"
-      },
-      {
-        "id": "PD IEC/TR 62354:2014",
-        "url": "https://shop.bsigroup.com/products/general-testing-procedures-for-medical-electrical-equipment",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "PD IEC/TR 62354:2014: the fetched document does not carry that designation (it carries [\"PD IEC TR 62354:2014\"])"
-      },
-      {
-        "id": "PD IEC/TR 61788-20:2014",
-        "url": "https://shop.bsigroup.com/products/superconductivity-superconducting-wires-categories-of-practical-superconducting-wires-general-characteristics-and-guidance",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "PD IEC/TR 61788-20:2014: the fetched document does not carry that designation (it carries [\"PD IEC TR 61788-20:2014\"])"
-      },
-      {
-        "id": "PD IEC/TR 62726:2014",
-        "url": "https://shop.bsigroup.com/products/guidance-on-quantifying-greenhouse-gas-emission-reductions-from-the-baseline-for-electrical-and-electronic-products-and-systems",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "PD IEC/TR 62726:2014: the fetched document does not carry that designation (it carries [\"PD IEC TR 62726:2014\"])"
-      },
-      {
-        "id": "PD IEC/TR 62343-6-5:2014",
-        "url": "https://shop.bsigroup.com/products/dynamic-modules-design-guide-investigation-of-operating-mechanical-shock-and-vibration-tests-for-dynamic-modules",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "PD IEC/TR 62343-6-5:2014: the fetched document does not carry that designation (it carries [\"PD IEC TR 62343-6-5:2014\"])"
-      },
-      {
-        "id": "PD IEC/TR 62918:2014",
-        "url": "https://shop.bsigroup.com/products/nuclear-power-plants-instrumentation-and-control-important-to-safety-use-and-selection-of-wireless-devices-to-be-integrated-in-systems-important-to-safety",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "PD IEC/TR 62918:2014: the fetched document does not carry that designation (it carries [\"PD IEC TR 62918:2014\"])"
       }
     ],
     "unindexed": [
@@ -3601,11 +3601,6 @@
         "file": "data/cecc-quality-assessment-procedure-for-electronic-components-rule-of-procedure-14-quality-assessment-procedures-approval-of-manufacturers-and-other-organizations.yaml",
         "id": "BS EN 100114-1/Issue 1:1994",
         "error": "BS EN 100114-1/Issue 1:1994: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/ceniso-ts15694-2004-mechanical-vibration-and-shock-measurement-and-evaluation-of-single-shocks-transmitted-from-hand-held-and-hand-guided-machines-to-the-hand-arm-system.yaml",
-        "id": "CEN ISO/TS 15694 (ISO/TS 15694:2004) AS",
-        "error": "CEN ISO/TS 15694 (ISO/TS 15694:2004) AS: not a BSI identifier, and no reseller grammar reads it"
       },
       {
         "file": "data/central-heating-by-low-pressure-hot-water.yaml",
@@ -4213,11 +4208,6 @@
         "error": "CP 2:1943: not a BSI identifier, and no reseller grammar reads it"
       },
       {
-        "file": "data/identification-cards-contactless-integrated-circuits-cards-proximity-cards-radio-frequency-power-and-signal-interface-1.yaml",
-        "id": "ISO/IEC 14443-2 AMD 1 CORR 1 (11/07)",
-        "error": "ISO/IEC 14443-2 AMD 1 CORR 1 (11/07): not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
         "file": "data/in-situ-floor-finishes-metric-units.yaml",
         "id": "CP 204-2:1970",
         "error": "CP 204-2:1970: not a BSI identifier, and no reseller grammar reads it"
@@ -4231,11 +4221,6 @@
         "file": "data/industrial-automation-systems-and-integration-product-data-representation-and-exchange-integrated-application-resource-parameterization-and-constraints-for-explicit-geometric-product-models.yaml",
         "id": "ISO 10303-108:2005 CD-ROM Ed 1",
         "error": "ISO 10303-108:2005 CD-ROM Ed 1: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/industrial-automation-systems-and-integration-product-data-representation-and-exchange-integrated-generic-resource-product-structure-configuration.yaml",
-        "id": "ISO 10303-44:2000 (R05) Ed 2",
-        "error": "ISO 10303-44:2000 (R05) Ed 2: not a BSI identifier, and no reseller grammar reads it"
       },
       {
         "file": "data/information-security-management-systems-a-practical-guide-for-smes-1.yaml",
@@ -4338,11 +4323,6 @@
         "error": "ISO Integrated management systems:2026: not a BSI identifier, and no reseller grammar reads it"
       },
       {
-        "file": "data/integrated-project-processes-for-engineering-a-system.yaml",
-        "id": "SAE 1001:2018",
-        "error": "SAE 1001:2018: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
         "file": "data/internal-plastering.yaml",
         "id": "CP 211:1966",
         "error": "CP 211:1966: not a BSI identifier, and no reseller grammar reads it"
@@ -4356,11 +4336,6 @@
         "file": "data/iso-9001-2000-insight-guidance-cd.yaml",
         "id": "ISO 9001:2000 Insight Guidance CD",
         "error": "ISO 9001:2000 Insight Guidance CD: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/iso-iec-guide28-2004-conformity-assessment-guidance-on-a-third-party-certification-system-for-products.yaml",
-        "id": "ISO/IEC GUIDE28:2004 (R10)Ed 2",
-        "error": "ISO/IEC GUIDE28:2004 (R10)Ed 2: not a BSI identifier, and no reseller grammar reads it"
       },
       {
         "file": "data/lighting-artificial-lighting.yaml",
@@ -4618,11 +4593,6 @@
         "error": "QPL 9002:1999: not a BSI identifier, and no reseller grammar reads it"
       },
       {
-        "file": "data/requirements-for-a-terrestrial-based-positioning-navigation-and-timing-pnt-system-to-improve-navigation-solutions-and-ensure-critical-infrastructure-security.yaml",
-        "id": "SAE 6857:2018",
-        "error": "SAE 6857:2018: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
         "file": "data/road-traffic-noise-reducing-devices-non-acoustic-performance-general-safety-and-environmental-requirements-2.yaml",
         "id": "BS EN 1794-2:2003 v1",
         "error": "BS EN 1794-2:2003 v1: not a BSI identifier, and no reseller grammar reads it"
@@ -4728,16 +4698,6 @@
         "error": "CP 302:1972: not a BSI identifier, and no reseller grammar reads it"
       },
       {
-        "file": "data/soil-quality-soil-water-and-the-unsaturated-zone-definitions-symbols-and-theory-1.yaml",
-        "id": "ISO/IEC Guide 98-3 SUPP1 (11/08)",
-        "error": "ISO/IEC Guide 98-3 SUPP1 (11/08): not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/soil-quality-soil-water-and-the-unsaturated-zone-definitions-symbols-and-theory.yaml",
-        "id": "ISO 10086-1:2000 (R05) Ed 1",
-        "error": "ISO 10086-1:2000 (R05) Ed 1: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
         "file": "data/specification-for-100-countersunk-head-titanium-alloy-bolts-160-000-lbf-in-sup-2-sup-1100-mpa-with-hi-torque-speed-drive-recesses.yaml",
         "id": "BS A 266; A 267 [...]:1977",
         "error": "BS A 266; A 267 [...]:1977: not a BSI identifier, and no reseller grammar reads it"
@@ -4761,11 +4721,6 @@
         "file": "data/specification-for-hexagon-thin-self-locking-nuts-with-non-metallic-locking-inserts-metric-series.yaml",
         "id": "BS A 281; A 282 [...]:1981",
         "error": "BS A 281; A 282 [...]:1981: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/specification-for-information-management-for-the-capital-delivery-phase-of-construction-projects-using-building-information-modelling-1.yaml",
-        "id": "PAS 1192-2 Corr 1 (03/13)",
-        "error": "PAS 1192-2 Corr 1 (03/13): not a BSI identifier, and no reseller grammar reads it"
       },
       {
         "file": "data/specification-for-it-service-management-1.yaml",
@@ -4813,26 +4768,6 @@
         "error": "ASME RA-Sc:2007(Addenda to RA-S:2002): not a BSI identifier, and no reseller grammar reads it"
       },
       {
-        "file": "data/standard-practice-for-force-protection-and-survivability.yaml",
-        "id": "SAE 1008:2022",
-        "error": "SAE 1008:2022: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/standard-practice-for-habitability.yaml",
-        "id": "SAE 1007A:2024",
-        "error": "SAE 1007A:2024: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/standard-practice-for-human-systems-integration.yaml",
-        "id": "SAE 6906A:2023",
-        "error": "SAE 6906A:2023: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/standard-practice-for-manpower-and-personnel.yaml",
-        "id": "SAE 1010A:2023",
-        "error": "SAE 1010A:2023: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
         "file": "data/standard-practice-for-sampling-preservation-and-mitigating-interferences-in-water-samples-for-analysis-of-cyanide.yaml",
         "id": "ASTM D7365 - 09A(2015",
         "error": "ASTM D7365 - 09A(2015: not a BSI identifier, and no reseller grammar reads it"
@@ -4866,11 +4801,6 @@
         "file": "data/the-electrical-equipment-of-industrial-machines.yaml",
         "id": "CP 1015:1967",
         "error": "CP 1015:1967: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/the-evolution-of-configuration-management-cm-into-an-accelerating-digital-world.yaml",
-        "id": "SAE 8579:2023",
-        "error": "SAE 8579:2023: not a BSI identifier, and no reseller grammar reads it"
       },
       {
         "file": "data/the-little-book-of-quality-management-for-small-businesses.yaml",
@@ -4983,34 +4913,9 @@
         "error": "BSI ROOT Thesaurus: not a BSI identifier, and no reseller grammar reads it"
       },
       {
-        "file": "data/toughening-a-pnt-system-with-cots-inline-gps-gnss-jamming-protection.yaml",
-        "id": "SAE 1026:2023",
-        "error": "SAE 1026:2023: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
         "file": "data/traffic-bearing-structures-pavings.yaml",
         "id": "CP 2006:1960",
         "error": "CP 2006:1960: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/transmitted-enhanced-loran-eloran-signal-standard-for-9th-pulse-modulation.yaml",
-        "id": "SAE 9990/2:2018",
-        "error": "SAE 9990/2:2018: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/transmitted-enhanced-loran-eloran-signal-standard-for-tri-state-pulse-position-modulation.yaml",
-        "id": "SAE 9990/1:2018",
-        "error": "SAE 9990/1:2018: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/transmitted-enhanced-loran-eloran-signal-standard.yaml",
-        "id": "SAE 9990:2018",
-        "error": "SAE 9990:2018: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/u-s-national-grid-standard.yaml",
-        "id": "SAE 1002:2018",
-        "error": "SAE 1002:2018: not a BSI identifier, and no reseller grammar reads it"
       },
       {
         "file": "data/using-standards-to-make-your-organization-more-innovative.yaml",
@@ -5021,16 +4926,6 @@
         "file": "data/v-couplings-including-v-band-and-v-retainer-coupling-assemblies-flange-and-seal-design-application-of.yaml",
         "id": "SAE AIR 869B:08",
         "error": "SAE AIR 869B:08: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/water-quality-determination-of-biochemical-oxygen-demand-afer-n-days-bodn-dilution-and-seeding-method-with-allylthiourea-addition.yaml",
-        "id": "ISO 5815-1:2003 (R08) Ed 1",
-        "error": "ISO 5815-1:2003 (R08) Ed 1: not a BSI identifier, and no reseller grammar reads it"
-      },
-      {
-        "file": "data/water-quality-determination-of-biochemical-oxygen-demand-after-n-days-bodn-method-for-undiluted-samples-1.yaml",
-        "id": "ISO 5815-2:2003 (R08) Ed 1",
-        "error": "ISO 5815-2:2003 (R08) Ed 1: not a BSI identifier, and no reseller grammar reads it"
       },
       {
         "file": "data/water-supply-1.yaml",
@@ -5069,20 +4964,20 @@
   "lists_truncated": [
     "failed"
   ],
-  "started_at": "2026-12-29T01:36:44+00:00",
-  "finished_at": "2026-12-29T03:23:57+00:00",
-  "duration_seconds": 6432.364,
+  "started_at": "2026-12-29T21:29:51+00:00",
+  "finished_at": "2026-12-29T22:21:14+00:00",
+  "duration_seconds": 3083.481,
   "version": 1,
   "dataset": "bsi",
   "repository": "relaton/relaton-data-bsi",
-  "run_id": "52424820276",
-  "source_revision": "e27ea8fca232cdc69a8a0760810e9ef9c74249ef",
+  "run_id": "52617685167",
+  "source_revision": "edb326848e0b183ef32f346314b665aca59063fe",
   "options": {
     "output": ".",
     "limit": null,
     "resume": false,
     "skip_existing": false,
-    "force": true,
+    "force": false,
     "prune": false,
     "workers": 4,
     "delay": 0.5,
@@ -5102,7 +4997,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 576,
-    "slept": 0.204,
+    "slept": 0.661,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
