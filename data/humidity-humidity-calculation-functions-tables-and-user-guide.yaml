@@ -1,7 +1,7 @@
 ---
-id: BS133922009CDROM
+id: BS133922009
 schema_version: v1.5.6
-fetched: '2026-12-16'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -20,7 +20,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/humidity-humidity-calculation-functions-tables-and-user-guide
 docidentifier:
-- content: BS 1339-2:2009 (CD-ROM)
+- content: BS 1339-2:2009
   type: BSI
   primary: true
 docnumber: '1339'
@@ -78,5 +78,5 @@ ext:
     text: Temperature-measuring instruments
   structuredidentifier:
   - project_number:
-      origyr: 2009 (CD-ROM)
+      origyr: '2009'
       content: BS 1339-2

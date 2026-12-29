@@ -1,7 +1,7 @@
 ---
-id: BSIEC6169152004CDROM
+id: BSIEC6169152004
 schema_version: v1.5.6
-fetched: '2026-12-16'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -21,7 +21,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/behavioural-langages-vitalasic-application-specific-integrated-circuit-modeling-specification-1
 docidentifier:
-- content: BS IEC 61691-5:2004 (CD ROM)
+- content: BS IEC 61691-5:2004
   type: BSI
   primary: true
 docnumber: '61691'
@@ -77,5 +77,5 @@ ext:
     text: Languages used in information technology
   structuredidentifier:
   - project_number:
-      origyr: 2004 (CD ROM)
+      origyr: '2004'
       content: BS IEC 61691-5

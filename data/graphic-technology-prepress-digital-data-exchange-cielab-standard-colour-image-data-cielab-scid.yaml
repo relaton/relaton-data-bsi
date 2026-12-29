@@ -1,7 +1,7 @@
 ---
-id: BSISO1264032007CDROM
+id: BSISO1264032007
 schema_version: v1.5.6
-fetched: '2026-12-16'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -21,7 +21,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/graphic-technology-prepress-digital-data-exchange-cielab-standard-colour-image-data-cielab-scid
 docidentifier:
-- content: BS ISO 12640-3:2007 (CD-ROM)
+- content: BS ISO 12640-3:2007
   type: BSI
   primary: true
 docnumber: '12640'
@@ -77,5 +77,5 @@ ext:
     text: Other standards related to graphic technology
   structuredidentifier:
   - project_number:
-      origyr: 2007 (CD-ROM)
+      origyr: '2007'
       content: BS ISO 12640-3

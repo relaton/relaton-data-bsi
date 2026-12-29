@@ -1,7 +1,7 @@
 ---
-id: BSISO1536012000SET
+id: BSISO1536012000
 schema_version: v1.5.6
-fetched: '2026-12-16'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -20,7 +20,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/recycled-pulps-estimation-of-stickies-and-plastics-visual-method
 docidentifier:
-- content: BS ISO 15360-1:2000 - SET
+- content: BS ISO 15360-1:2000
   type: BSI
   primary: true
 docnumber: '15360'
@@ -74,5 +74,5 @@ ext:
     text: Pulps
   structuredidentifier:
   - project_number:
-      origyr: 2000 - SET
+      origyr: '2000'
       content: BS ISO 15360-1

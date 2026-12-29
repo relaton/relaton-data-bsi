@@ -1,7 +1,7 @@
 ---
-id: BSEN503612001CADfiles
+id: BSEN503612001
 schema_version: v1.5.6
-fetched: '2026-12-16'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -22,7 +22,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/basic-standard-for-the-measurement-of-specific-absorption-rate-related-to-human-exposure-to-electromagnetic-fields-from-mobile-phones-300-mhz-3-ghz-1
 docidentifier:
-- content: BS EN 50361:2001 (CAD files)
+- content: BS EN 50361:2001
   type: BSI
   primary: true
 docnumber: '50361'
@@ -78,5 +78,5 @@ ext:
     text: Telephone equipment
   structuredidentifier:
   - project_number:
-      origyr: 2001 (CAD files)
+      origyr: '2001'
       content: BS EN 50361

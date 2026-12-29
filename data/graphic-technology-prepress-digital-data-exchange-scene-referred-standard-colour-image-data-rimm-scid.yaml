@@ -1,7 +1,7 @@
 ---
-id: BSISO1264052013CDROM
+id: BSISO1264052013
 schema_version: v1.5.6
-fetched: '2026-12-16'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -21,7 +21,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/graphic-technology-prepress-digital-data-exchange-scene-referred-standard-colour-image-data-rimm-scid
 docidentifier:
-- content: BS ISO 12640-5:2013 (CD-ROM)
+- content: BS ISO 12640-5:2013
   type: BSI
   primary: true
 docnumber: '12640'
@@ -77,5 +77,5 @@ ext:
     text: Other standards related to graphic technology
   structuredidentifier:
   - project_number:
-      origyr: 2013 (CD-ROM)
+      origyr: '2013'
       content: BS ISO 12640-5

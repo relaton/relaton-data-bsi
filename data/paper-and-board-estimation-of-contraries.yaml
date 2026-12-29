@@ -1,7 +1,7 @@
 ---
-id: BSENISO157552000SET
+id: BSENISO157552000
 schema_version: v1.5.6
-fetched: '2026-12-16'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -16,7 +16,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/paper-and-board-estimation-of-contraries
 docidentifier:
-- content: BS EN ISO 15755:2000 - SET
+- content: BS EN ISO 15755:2000
   type: BSI
   primary: true
 docnumber: '15755'
@@ -70,5 +70,5 @@ ext:
     text: Paper and board
   structuredidentifier:
   - project_number:
-      origyr: 2000 - SET
+      origyr: '2000'
       content: BS EN ISO 15755

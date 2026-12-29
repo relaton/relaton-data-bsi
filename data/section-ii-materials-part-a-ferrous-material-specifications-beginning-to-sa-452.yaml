@@ -1,7 +1,7 @@
 ---
-id: ASME2A2025Hardcopy
+id: ASME2A2025
 schema_version: v1.5.6
-fetched: '2026-12-10'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -18,7 +18,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/section-ii-materials-part-a-ferrous-material-specifications-beginning-to-sa-452
 docidentifier:
-- content: ASME 2A:2025 (Hardcopy)
+- content: ASME 2A:2025
   type: BSI
   primary: true
 docnumber: '2'
@@ -56,5 +56,5 @@ ext:
     text: Boilers and heat exchangers
   structuredidentifier:
   - project_number:
-      origyr: 2025 (Hardcopy)
+      origyr: '2025'
       content: ASME 2A

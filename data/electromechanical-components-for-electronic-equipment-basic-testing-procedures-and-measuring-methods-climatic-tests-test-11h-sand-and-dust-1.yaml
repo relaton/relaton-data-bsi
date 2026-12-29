@@ -1,7 +1,7 @@
 ---
-id: BSEN605121181999SET
+id: BSEN605121181999
 schema_version: v1.5.6
-fetched: '2026-12-16'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -22,7 +22,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/electromechanical-components-for-electronic-equipment-basic-testing-procedures-and-measuring-methods-climatic-tests-test-11h-sand-and-dust-1
 docidentifier:
-- content: BS EN 60512-11-8:1999 - SET
+- content: BS EN 60512-11-8:1999
   type: BSI
   primary: true
 docnumber: '60512'
@@ -76,5 +76,5 @@ ext:
     text: Electromechanical components in general
   structuredidentifier:
   - project_number:
-      origyr: 1999 - SET
+      origyr: '1999'
       content: BS EN 60512-11-8

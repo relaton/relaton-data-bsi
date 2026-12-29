@@ -1,7 +1,7 @@
 ---
-id: BS88882017CDROM
+id: BS88882017
 schema_version: v1.5.6
-fetched: '2026-12-16'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -16,7 +16,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/technical-product-documentation-and-specification-5
 docidentifier:
-- content: BS 8888:2017 CDROM
+- content: BS 8888:2017
   type: BSI
   primary: true
 docnumber: '8888'
@@ -72,5 +72,5 @@ ext:
     text: Technical product documentation
   structuredidentifier:
   - project_number:
-      origyr: 2017 CDROM
+      origyr: '2017'
       content: BS 8888

@@ -1,7 +1,7 @@
 ---
-id: ASME3AAppendices2025Hardcopy
+id: ASME3AAppendices2025
 schema_version: v1.5.6
-fetched: '2026-12-10'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -16,7 +16,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/section-iii-rules-for-construction-of-nuclear-facility-components-appendices-2
 docidentifier:
-- content: ASME 3A Appendices:2025 (Hardcopy)
+- content: ASME 3A Appendices:2025
   type: BSI
   primary: true
 docnumber: '3'
@@ -54,5 +54,5 @@ ext:
     text: Boilers and heat exchangers
   structuredidentifier:
   - project_number:
-      origyr: 2025 (Hardcopy)
+      origyr: '2025'
       content: ASME 3A Appendices

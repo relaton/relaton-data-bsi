@@ -1,7 +1,7 @@
 ---
-id: BSENISO90012000A5Laminated
+id: BSENISO90012000
 schema_version: v1.5.6
-fetched: '2026-12-10'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -16,7 +16,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/quality-management-systems-requirements-4
 docidentifier:
-- content: BS EN ISO 9001:2000 (A5 Laminated)
+- content: BS EN ISO 9001:2000
   type: BSI
   primary: true
 docnumber: '9001'
@@ -72,5 +72,5 @@ ext:
     text: Quality management and quality assurance
   structuredidentifier:
   - project_number:
-      origyr: 2000 (A5 Laminated)
+      origyr: '2000'
       content: BS EN ISO 9001
