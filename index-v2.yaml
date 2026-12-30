@@ -747408,6 +747408,11 @@
   :file: data/draft-bs-iec-61800-5-1-amd1-amendment-1-adjustable-speed-electrical-power-drive-systems.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30514915'
+    year: '2026'
+  :file: data/iso-21256-5-fine-bubble-technology-cleaning-applications-part-5-test-method-for-household-mould-rhodotorula-removal-using-ultrafine-bubble-water.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30514918'
     year: '2026'
   :file: data/bs-en-iso-20126-dentistry-manual-toothbrushes-general-requirements-and-test-methods-1.yaml
@@ -750035,6 +750040,11 @@
   :file: data/bs-en-17837-postal-services-parcel-delivery-environmental-footprint-methodology-for-calculation-and-declaration-of-ghg-emissions-and-air-pollutants-of-parcel-logistics-delivery-services-1.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30531613'
+    year: '2026'
+  :file: data/iso-15752-ophthalmic-instruments-endoilluminators-fundamental-requirements-and-test-methods-for-optical-radiation-safety.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30531620'
     year: '2026'
   :file: data/bs-iso-iec-15963-1-information-technology-radio-frequency-identification-for-item-management-part-1-unique-identification-for-rf-tags-numbering-systems.yaml
@@ -751264,6 +751274,11 @@
   :file: data/bs-iso-8793-steel-wire-ropes-ferrule-secured-eye-terminations.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30544929'
+    year: '2026'
+  :file: data/iso-25982-bamboo-veneers-specifications.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30544941'
     year: '2026'
   :file: data/bs-en-1366-14-fire-resistance-tests-for-service-installations-part-14-partial-penetration-seals.yaml
@@ -751652,6 +751667,11 @@
     number: '30546397'
     year: '2026'
   :file: data/bs-en-iso-15703-leather-tests-for-colour-fastness-colour-fastness-to-mild-washing.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30546410'
+    year: '2026'
+  :file: data/bs-iso-3400-cigarettes-determination-of-alkaloids-in-the-mainstream-smoke-with-a-smoking-regime-according-to-iso-3308-standard-smoking-regime-spectrometric-method.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30546421'
@@ -752984,6 +753004,11 @@
   :file: data/draft-bs-en-40000-1-3-cybersecurity-requirements-for-products-with-digital-elements-part-1-3-vulnerability-handling.yaml
 - :id:
     _type: pubid:bsi:committee-document
+    number: '30550635'
+    year: '2026'
+  :file: data/iso-iec-ieee-29119-14-software-and-systems-engineering-software-testing-part-14-data-migration-testing.yaml
+- :id:
+    _type: pubid:bsi:committee-document
     number: '30550676'
     year: '2026'
   :file: data/bs-en-iso-15195-2018-amd-1-laboratory-medicine-requirements-for-the-competence-of-calibration-laboratories-using-reference-measurement-procedures-amendment-1.yaml
@@ -753782,6 +753807,11 @@
     number: '30554154'
     year: '2026'
   :file: data/bs-iso-22768-rubber-raw-and-latex-synthetic-determination-of-the-glass-transition-temperature-by-differential-scanning-calorimetry-dsc.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30554174'
+    year: '2026'
+  :file: data/iso-13847-oil-and-gas-industries-including-lower-carbon-energy-pipeline-transportation-systems-welding-of-pipelines.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30554178'
@@ -758683,6 +758713,11 @@
     number: '30574643'
     year: '2026'
   :file: data/en-60335-2-89-2022-praa-household-and-similar-electrical-appliances-safety-part-2-89-particular-requirements-for-commercial-refrigerating-appliances-and-ice-makers-with-an-incorporated-or-remote-refrigerant-unit-or-motor-compressor.yaml
+- :id:
+    _type: pubid:bsi:committee-document
+    number: '30574722'
+    year: '2026'
+  :file: data/bs-en-18508-energy-performance-requirements-operational-rating-requirements-for-assessing-operational-rating.yaml
 - :id:
     _type: pubid:bsi:committee-document
     number: '30574743'
@@ -804275,6 +804310,14 @@
     year: '2020'
     letter: D
   :file: data/standard-classification-of-child-resistant-packages.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '3475'
+      part: '804'
+      year: '2026'
+  :file: data/aerospace-series-cables-electrical-aircraft-use-test-methods-velocity-of-propagation-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -897987,6 +898030,22 @@
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
+      number: '4533'
+      part: '003'
+      year: '2026'
+  :file: data/aerospace-series-fibre-optic-systems-handbook-looming-and-installation-practices-2.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '4533'
+      part: '001'
+      year: '2026'
+  :file: data/aerospace-series-fibre-optic-systems-handbook-termination-methods-and-tools-2.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '4534'
       part: '2'
       year: '2009'
@@ -907922,6 +907981,14 @@
     year: '2017'
     letter: D
   :file: data/standard-practice-for-calculation-of-pore-size-distributions-of-catalysts-and-catalyst-carriers-from-nitrogen-desorption-isotherms.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '4641'
+      part: '001'
+      year: '2026'
+  :file: data/aerospace-series-cables-optical-125-μm-diameter-cladding-technical-specification-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1039660,10 +1039727,14 @@
       year: '1993'
   :file: data/specification-for-lamp-caps-and-holders-together-with-gauges-for-the-control-of-interchangeability-and-safety-lampholders.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60061'
-    part: '1'
-    year: '1969'
+    _type: pubid:iec:amendment
+    number: '62'
+    year: '2022'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60061'
+      part: '1'
+      year: '1969'
   :file: data/lamp-caps-and-holders-together-with-gauges-for-the-control-of-interchangeability-and-safety-lamp-caps-2.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
@@ -1049909,10 +1049980,14 @@
         year: '2023'
   :file: data/sound-system-equipment-tvs-and-monitors-loudspeaker-systems-1.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60268'
-    part: '16'
-    year: '2020'
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60268'
+      part: '16'
+      year: '2020'
   :file: data/corrigendum-1-sound-system-equipment-part-16-objective-rating-of-speech-intelligibility-by-speech-transmission-index.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
@@ -1062932,18 +1063007,26 @@
       year: '1998'
   :file: data/specification-for-safety-of-household-and-similar-electrical-appliances-particular-requirements-whirlpool-baths.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '36'
-    year: '2021'
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '2026'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '36'
+      year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-cooking-ranges-ovens-hobs-and-hob-elements-190.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '47'
-    year: '2021'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '47'
+      year: '2021'
   :file: data/amendment-1-household-and-similar-electrical-appliances-safety-part-2-47-particular-requirements-for-commercial-electric-boiling-pans.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1063041,11 +1063124,15 @@
     - CMV
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-blankets-pads-clothing-and-similar-flexible-heating-appliances-6.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '49'
-    year: '2021'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '49'
+      year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-appliances-for-keeping-food-and-crockery-warm-3.yaml
 - :id:
     _type: pubid:iec:vap-identifier
@@ -1063059,32 +1063146,48 @@
     - CMV
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-cooking-ranges-ovens-hobs-and-hob-elements-2.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '37'
-    year: '2021'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '37'
+      year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-doughnut-fryers-and-deep-fat-fryers-186.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '42'
-    year: '2021'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '42'
+      year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-forced-convection-ovens-steam-cookers-and-steam-convection-ovens-3.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '38'
-    year: '2021'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '38'
+      year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-griddles-and-griddle-grills-4.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '48'
-    year: '2021'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '48'
+      year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-grillers-and-toasters-4.yaml
 - :id:
     _type: pubid:iec:vap-identifier
@@ -1063105,11 +1063208,15 @@
     year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-kitchen-machines-2.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '39'
-    year: '2021'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '39'
+      year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-multi-purpose-cooking-pans-2.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1063130,11 +1063237,15 @@
       year: '2010'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-refrigerating-appliances-with-an-incorporated-or-remote-refigerant-unit-or-compressor.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '119'
-    year: '2021'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '119'
+      year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-vacuum-packaging-appliances-2.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1063288,11 +1063399,15 @@
     - CMV
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-fixed-immersion-heaters-2.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '96'
-    year: '2024'
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '96'
+      year: '2024'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-flexible-sheet-heating-elements-for-room-heating-3.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1063352,11 +1063467,15 @@
     - CMV
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-food-waste-disposers-3.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '106'
-    year: '2021'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '106'
+      year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-heated-carpets-and-for-heating-units-for-room-heating-installed-under-removable-floor-coverings-3.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1063405,11 +1063524,15 @@
     year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-oral-hygiene-appliances-3.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60335'
-    part: '2'
-    subpart: '78'
-    year: '2021'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '78'
+      year: '2021'
   :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-outdoor-barbecues-3.yaml
 - :id:
     _type: pubid:iec:consolidated-identifier
@@ -1063693,6 +1063816,88 @@
     subpart: '11'
     year: '2000'
   :file: data/safety-of-household-and-similar-electrical-appliances-particular-requirements-for-tumble-dryers.yaml
+- :id:
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '36'
+      year: '2021'
+  :file: data/amendment-1-household-and-similar-electrical-appliances-safety-part-2-36-particular-requirements-for-commercial-electric-cooking-ranges-ovens-hobs-and-hob-elements.yaml
+- :id:
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '50'
+      year: '2021'
+  :file: data/amendment-1-household-and-similar-electrical-appliances-safety-part-2-50-particular-requirements-for-commercial-electric-bains-marie.yaml
+- :id:
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '99'
+      year: '2021'
+  :file: data/amendment-1-household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-hoods.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60335'
+    part: '2'
+    subpart: '36'
+    year: '2021'
+  :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-cooking-ranges-ovens-hobs-and-hob-elements-189.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60335'
+    part: '2'
+    subpart: '37'
+    year: '2021'
+  :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-doughnut-fryers-and-deep-fat-fryers-185.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60335'
+    part: '2'
+    subpart: '38'
+    year: '2021'
+  :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-griddles-and-griddle-grills-3.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60335'
+    part: '2'
+    subpart: '48'
+    year: '2021'
+  :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-grillers-and-toasters-3.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60335'
+    part: '2'
+    subpart: '39'
+    year: '2021'
+  :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-commercial-electric-multi-purpose-cooking-pans-1.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60335'
+    part: '2'
+    subpart: '96'
+    year: '2024'
+  :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-flexible-sheet-heating-elements-for-room-heating-1.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60335'
+    part: '2'
+    subpart: '78'
+    year: '2021'
+  :file: data/household-and-similar-electrical-appliances-safety-particular-requirements-for-outdoor-barbecues-2.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1067284,6 +1067489,17 @@
     year: '2009'
   :file: data/magnetic-materials-specifications-for-individual-materials-magnetic-materials-iron-and-steel-for-use-in-relays.yaml
 - :id:
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2024'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60404'
+      part: '1'
+      subpart: '1'
+      year: '2004'
+  :file: data/amendment-1-magnetic-materials-part-1-1-classification-surface-insulations-of-electrical-steel-strip-sheet-and-laminations.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -1068659,9 +1068875,13 @@
       implicit_adoption: true
   :file: data/man-machine-interface-mmi-actuating-principles.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60449'
-    year: '1973'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '1979'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60449'
+      year: '1973'
   :file: data/voltage-bands-for-electrical-installations-of-buildings.yaml
 - :id:
     _type: pubid:bsi:british-standard
@@ -1069893,6 +1070113,14 @@
     letter: D
     reapproval: '2017'
   :file: data/standard-test-method-for-rubber-property-measurement-of-the-viscous-and-elastic-behavior-of-unvulcanized-raw-rubbers-and-rubber-compounds-by-compression-between-parallel-plates.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '6049'
+      part: '007'
+      year: '2026'
+  :file: data/aerospace-series-electrical-cables-installation-protection-sleeve-in-meta-aramid-fibres-self-wrapping-mechanical-and-electrical-protective-sleeve-flexible-post-installatio-87b20bc5.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1077532,11 +1077760,15 @@
       year: '1998'
   :file: data/medical-electrical-equipment-particular-requirements-for-the-safety-specification-for-gamma-beam-therapy-equipment.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60601'
-    part: '2'
-    subpart: '45'
-    year: '2011'
+    _type: pubid:iec:amendment
+    number: '2'
+    year: '2022'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60601'
+      part: '2'
+      subpart: '45'
+      year: '2011'
   :file: data/amendment-2-medical-electrical-equipment-part-2-45-particular-requirements-for-the-basic-safety-and-essential-performance-of-mammographic-x-ray-equipment-and-mammographic-stereotactic-devices.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1102568,10 +1102800,14 @@
         year: '2019'
   :file: data/arc-welding-equipment-wire-feeders.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '60974'
-    part: '10'
-    year: '2020'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2026'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60974'
+      part: '10'
+      year: '2020'
   :file: data/amendment-1-arc-welding-equipment-part-10-electromagnetic-compatibility-emc-requirements.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1131356,6 +1131592,41 @@
     letter: D
   :file: data/standard-test-method-for-analysis-of-phenol-by-capillary-gas-chromatography.yaml
 - :id:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '6142'
+            part: '1'
+            year: '2015'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '6142'
+          part: '1'
+          year: '2015'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2026'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '6142'
+            part: '1'
+            year: '2015'
+  :file: data/gas-analysis-preparation-of-calibration-gas-mixtures-gravimetric-method-for-class-i-mixtures-3.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -1158633,9 +1158904,13 @@
           implicit_adoption: true
   :file: data/electric-toys-safety.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62115'
-    year: '2017'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62115'
+      year: '2017'
   :file: data/electric-toys-safety-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
@@ -1186029,11 +1186304,15 @@
     year: '2024'
   :file: data/measurement-procedures-for-materials-used-in-photovoltaic-modules-encapsulants-polymeric-materials-used-for-encapsulants.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62788'
-    part: '2'
-    subpart: '1'
-    year: '2023'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2026'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62788'
+      part: '2'
+      subpart: '1'
+      year: '2023'
   :file: data/measurement-procedures-for-materials-used-in-photovoltaic-modules-polymeric-materials-frontsheet-and-backsheet-safety-requirements-1.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
@@ -1189108,67 +1189387,103 @@
             year: '2021'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-transportable-wall-saws.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '2'
-    subpart: '10'
-    year: '2017'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2024'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '2'
+      subpart: '10'
+      year: '2017'
   :file: data/amendment-1-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-2-10-particular-requirements-for-hand-held-mixers.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '2'
-    subpart: '17'
-    year: '2017'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '2'
+      subpart: '17'
+      year: '2017'
   :file: data/amendment-1-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-2-17-particular-requirements-for-hand-held-routers.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '2'
-    subpart: '21'
-    year: '2017'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2024'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '2'
+      subpart: '21'
+      year: '2017'
   :file: data/amendment-1-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-2-21-particular-requirements-for-hand-held-drain-cleaners.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '2'
-    subpart: '4'
-    year: '2014'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '2'
+      subpart: '4'
+      year: '2014'
   :file: data/amendment-1-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-2-4-particular-requirements-for-hand-held-sanders-and-polishers-other-than-disc-type.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '2'
-    subpart: '5'
-    year: '2014'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '2'
+      subpart: '5'
+      year: '2014'
   :file: data/amendment-1-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-2-5-particular-requirements-for-hand-held-circular-saws.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '2'
-    subpart: '8'
-    year: '2016'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '2'
+      subpart: '8'
+      year: '2016'
   :file: data/amendment-1-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-2-8-particular-requirements-for-hand-held-shears-and-nibblers.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '2'
-    subpart: '9'
-    year: '2015'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '2'
+      subpart: '9'
+      year: '2015'
   :file: data/amendment-1-electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-2-9-particular-requirements-for-hand-held-tappers-and-threaders.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '4'
-    subpart: '1'
-    year: '2017'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2024'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '4'
+      subpart: '1'
+      year: '2017'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-particular-requirements-for-chain-saws.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '3'
-    subpart: '4'
-    year: '2016'
+    _type: pubid:iec:amendment
+    number: '2'
+    year: '2024'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '3'
+      subpart: '4'
+      year: '2016'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-part-3-4-particular-requirements-for-transportable-bench-grinders.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1189185,11 +1189500,15 @@
     year: '2026'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-edgers.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '2'
-    subpart: '22'
-    year: '2025'
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '2026'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '2'
+      subpart: '22'
+      year: '2025'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-hand-held-cut-off-machines-1.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1189199,22 +1189518,30 @@
     year: '2024'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-hand-held-die-grinders-and-small-rotary-tools.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '2'
-    subpart: '16'
-    year: '2024'
-  :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-hand-held-fastener-driving-tools-2.yaml
-- :id:
     _type: pubid:iec:amendment
     number: '1'
-    year: '2024'
+    year: '2026'
     base:
       _type: pubid:iec:international-standard
       number: '62841'
       part: '2'
-      subpart: '3'
-      year: '2020'
+      subpart: '16'
+      year: '2024'
+  :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-hand-held-fastener-driving-tools-2.yaml
+- :id:
+    _type: pubid:iec:corrigendum
+    number: '2'
+    year: '2026'
+    base:
+      _type: pubid:iec:amendment
+      number: '1'
+      year: '2024'
+      base:
+        _type: pubid:iec:international-standard
+        number: '62841'
+        part: '2'
+        subpart: '3'
+        year: '2020'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-hand-held-grinders-disc-type-polishers-and-disc-type-sanders-3.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1189224,18 +1189551,26 @@
     year: '2026'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-hand-held-oscillating-multifunction-tools.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '2'
-    subpart: '14'
-    year: '2015'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '2'
+      subpart: '14'
+      year: '2015'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-hand-held-planers-1.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '4'
-    subpart: '3'
-    year: '2020'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '4'
+      subpart: '3'
+      year: '2020'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-pedestrian-controlled-walk-behind-lawnmowers-1.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1189245,11 +1189580,15 @@
     year: '2026'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-pole-mounted-pruners.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '3'
-    subpart: '14'
-    year: '2017'
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2024'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '3'
+      subpart: '14'
+      year: '2017'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-transportable-drain-cleaners-1.yaml
 - :id:
     _type: pubid:iec:international-standard
@@ -1189266,12 +1189605,31 @@
     year: '2026'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-transportable-table-masonry-saws.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    number: '62841'
-    part: '3'
-    subpart: '1'
-    year: '2014'
+    _type: pubid:iec:amendment
+    number: '2'
+    year: '2025'
+    base:
+      _type: pubid:iec:international-standard
+      number: '62841'
+      part: '3'
+      subpart: '1'
+      year: '2014'
   :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-transportable-table-saws-2.yaml
+- :id:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '2024'
+    base:
+      _type: pubid:iec:amendment
+      number: '1'
+      year: '2024'
+      base:
+        _type: pubid:iec:international-standard
+        number: '62841'
+        part: '2'
+        subpart: '3'
+        year: '2020'
+  :file: data/electric-motor-operated-hand-held-tools-transportable-tools-and-lawn-and-garden-machinery-safety-particular-requirements-for-hand-held-grinders-disc-type-polishers-and-disc-type-sanders-2.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
