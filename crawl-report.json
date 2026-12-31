@@ -2,10 +2,10 @@
   "counts": {
     "records_seen": 189536,
     "records_enumerated": 189536,
-    "records_skipped": 187350,
-    "records_fetched": 458,
+    "records_skipped": 187808,
+    "records_fetched": 0,
     "records_unchanged": 0,
-    "records_written": 458,
+    "records_written": 0,
     "records_failed": 1728,
     "records_unindexed": 0,
     "records_pruned": 0,
@@ -2996,18 +2996,18 @@
         "message": "BS 2SP 83-85:1973+A3:2013: the fetched document does not carry that designation (it carries [\"BS 2SP 83-85:1973\"])"
       },
       {
-        "id": "BS S 537:1970+A2:2013",
-        "url": "https://shop.bsigroup.com/products/specification-for-low-carbon-17-12-chromium-nickel-molybdenum-corrosion-resisting-steel-sheet-and-strip-500-mpa",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "BS S 537:1970+A2:2013: the fetched document does not carry that designation (it carries [\"BS S 537:1970\"])"
-      },
-      {
         "id": "BS 2SP 91-92:1973+A4:2015",
         "url": "https://shop.bsigroup.com/products/specification-for-carbon-steel-worm-drive-clamps-for-aircraft",
         "phase": "fetch",
         "error": "ValidationError",
         "message": "BS 2SP 91-92:1973+A4:2015: the fetched document does not carry that designation (it carries [\"BS 2SP 91-92:1973\"])"
+      },
+      {
+        "id": "BS S 537:1970+A2:2013",
+        "url": "https://shop.bsigroup.com/products/specification-for-low-carbon-17-12-chromium-nickel-molybdenum-corrosion-resisting-steel-sheet-and-strip-500-mpa",
+        "phase": "fetch",
+        "error": "ValidationError",
+        "message": "BS S 537:1970+A2:2013: the fetched document does not carry that designation (it carries [\"BS S 537:1970\"])"
       },
       {
         "id": "BS S 536:1970+A2:2013",
@@ -3528,14 +3528,14 @@
   "lists_truncated": [
     "failed"
   ],
-  "started_at": "2026-12-31T18:58:18+00:00",
-  "finished_at": "2026-12-31T20:24:46+00:00",
-  "duration_seconds": 5188.031,
+  "started_at": "2026-12-31T21:01:17+00:00",
+  "finished_at": "2026-12-31T22:17:48+00:00",
+  "duration_seconds": 4590.958,
   "version": 1,
   "dataset": "bsi",
   "repository": "relaton/relaton-data-bsi",
-  "run_id": "53021052542",
-  "source_revision": "eba93d3c521deec3a03ff76fba7ee098dc4d2ce8",
+  "run_id": "53037493965",
+  "source_revision": "ca62438a7b88efefb9f528832d3c87aca5a0935d",
   "options": {
     "output": ".",
     "limit": null,
@@ -3561,7 +3561,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 576,
-    "slept": 0.09,
+    "slept": 0.733,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
