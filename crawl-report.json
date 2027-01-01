@@ -1,12 +1,12 @@
 {
   "counts": {
-    "records_seen": 189536,
-    "records_enumerated": 189536,
-    "records_skipped": 189491,
-    "records_fetched": 44,
+    "records_seen": 189538,
+    "records_enumerated": 189538,
+    "records_skipped": 189535,
+    "records_fetched": 3,
     "records_unchanged": 0,
-    "records_written": 44,
-    "records_failed": 1,
+    "records_written": 3,
+    "records_failed": 0,
     "records_unindexed": 0,
     "records_pruned": 0,
     "prune_refused": 0,
@@ -15,32 +15,22 @@
     "files_written": 0
   },
   "timings": {},
-  "upstream_errors": {
-    "ValidationError": 1
-  },
+  "upstream_errors": {},
   "lists": {
-    "failed": [
-      {
-        "id": "NA+A1:2014 to BSEN1991-1-7:2006+A1:2014",
-        "url": "https://shop.bsigroup.com/products/national-annex-to-eurocode-1-actions-on-structures-accidental-actions",
-        "phase": "fetch",
-        "error": "ValidationError",
-        "message": "NA+A1:2014 to BSEN1991-1-7:2006+A1:2014: the fetched document does not carry that designation (it carries [\"NA+A1:2014 to BS EN 1991-1-7:2006+A1:2014\"])"
-      }
-    ],
+    "failed": [],
     "unindexed": [],
     "pruned": [],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2027-01-01T06:08:52+00:00",
-  "finished_at": "2027-01-01T07:10:58+00:00",
-  "duration_seconds": 3726.164,
+  "started_at": "2027-01-01T08:50:35+00:00",
+  "finished_at": "2027-01-01T09:53:29+00:00",
+  "duration_seconds": 3773.903,
   "version": 1,
   "dataset": "bsi",
   "repository": "relaton/relaton-data-bsi",
-  "run_id": "53098499237",
-  "source_revision": "595eec1183eb3ecbe630b9c11ae9a8fe645d20f2",
+  "run_id": "53115296331",
+  "source_revision": "c685b6f725f81b4c021dba2955250fdcab78954b",
   "options": {
     "output": ".",
     "limit": null,
@@ -66,7 +56,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 578,
-    "slept": 0.155,
+    "slept": 0.444,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
