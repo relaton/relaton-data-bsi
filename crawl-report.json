@@ -1,11 +1,11 @@
 {
   "counts": {
-    "records_seen": 189538,
-    "records_enumerated": 189538,
-    "records_skipped": 189535,
-    "records_fetched": 3,
+    "records_seen": 189546,
+    "records_enumerated": 189546,
+    "records_skipped": 189538,
+    "records_fetched": 8,
     "records_unchanged": 0,
-    "records_written": 3,
+    "records_written": 8,
     "records_failed": 0,
     "records_unindexed": 0,
     "records_pruned": 0,
@@ -23,14 +23,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2027-01-01T08:50:35+00:00",
-  "finished_at": "2027-01-01T09:53:29+00:00",
-  "duration_seconds": 3773.903,
+  "started_at": "2027-01-01T21:27:07+00:00",
+  "finished_at": "2027-01-01T22:26:02+00:00",
+  "duration_seconds": 3534.932,
   "version": 1,
   "dataset": "bsi",
   "repository": "relaton/relaton-data-bsi",
-  "run_id": "53115296331",
-  "source_revision": "c685b6f725f81b4c021dba2955250fdcab78954b",
+  "run_id": "53202067688",
+  "source_revision": "429f70481ca0ffc63b70063cff3947b7622d178c",
   "options": {
     "output": ".",
     "limit": null,
@@ -56,7 +56,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 578,
-    "slept": 0.444,
+    "slept": 0.026,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
