@@ -398,7 +398,6 @@
     _type: pubid:bsi:british-standard
     number: '0009'
     year: '2020'
-    translation_lang: Pdf
   :file: data/evidential-weight-and-legal-admissibility-of-electronically-stored-information-esi-compliance-checklist-for-use-with-bs-10008-1-2020.yaml
 - :id:
     _type: pubid:sae:identifier
@@ -303859,6 +303858,7 @@
     _type: pubid:iso:international-standard
     number: '15605'
     year: '2000'
+    reaffirmation_year: '10'
   :file: data/adhesives-sampling-2.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
@@ -339810,6 +339810,7 @@
     number: '1628'
     part: '5'
     year: '1998'
+    reaffirmation_year: '07'
   :file: data/plastics-determination-of-the-viscosity-of-polymers-in-dilute-solution-using-capillary-viscometers-thermoplastic-polyester-tp-homopolymers-and-copolymers-1.yaml
 - :id:
     _type: pubid:iso:international-standard
@@ -483849,6 +483850,41 @@
       year: '2002'
   :file: data/set-of-bs-en-1991-1-2-2002-national-annex.yaml
 - :id:
+    _type: pubid:bsi:national-annex
+    na_supplements:
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2014'
+    base:
+      _type: pubid:bsi:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:bsi:adopted-european-norm
+          base:
+            _type: pubid:cencenelec:european-norm
+            number: '1991'
+            part: 1-7
+            year: '2006'
+      identifiers:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1991'
+          part: 1-7
+          year: '2006'
+      - _type: pubid:bsi:amendment
+        number: '1'
+        year: '2014'
+        base:
+          _type: pubid:bsi:adopted-european-norm
+          base:
+            _type: pubid:cencenelec:european-norm
+            number: '1991'
+            part: 1-7
+            year: '2006'
+  :file: data/national-annex-to-eurocode-1-actions-on-structures-accidental-actions.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
       body: DD
@@ -489270,13 +489306,55 @@
       abbr: J
   :file: data/coolant-hose.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '200'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-quality-management-systems-2.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '200'
     year: '1997'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-quality-management-systems.yaml
 - :id:
     _type: pubid:bsi:publicly-available-specification
@@ -494595,18 +494673,81 @@
       year: '1993'
   :file: data/light-gauge-metal-containers-definitions-and-determination-methods-for-dimensions-and-capacities-open-top-cans.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '201'
     year: '1998'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-information-security-management-1.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '201'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-information-security-management-2.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '201'
     year: '1995'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-information-security-management.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
@@ -498017,23 +498158,107 @@
       year: '2026'
   :file: data/metallic-materials-steel-method-of-test-for-the-determination-of-brittle-crack-arrest-temperature-cat.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '202'
     year: '1996'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-environmental-management-systems-1.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '202'
     year: '1997'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-environmental-management-systems-2.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '202'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-environmental-management-systems-3.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '202'
     year: '1995'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-environmental-management-systems.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
@@ -500657,18 +500882,81 @@
     year: '1924'
   :file: data/best-select-copper.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '203'
     year: '2000'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-project-management-1.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '203'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-project-management-2.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '203'
     year: '1997'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-project-management.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
@@ -508717,8 +509005,29 @@
     year: '2024'
   :file: data/manually-portable-hand-held-powered-lawn-and-garden-equipment-and-forest-machinery-engine-performance-and-fuel-consumption-1.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '206'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-quality-management-2000-conversion-cd-rom.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
@@ -511067,8 +511376,29 @@
     year: '2018'
   :file: data/catheter-systems-for-neuraxial-application-sterile-and-single-use-catheters-and-accessories-1.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '207'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-quality-management-2000-implementation-cd-rom.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
@@ -520363,8 +520693,29 @@
     prefix: 3A
   :file: data/aerospace-series-nuts-hexagonal-ordinary-and-thin-unified-threads-below-250-inch-in-brass-tin-plated-specification.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '210'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-knowledge-management.yaml
 - :id:
     _type: pubid:bsi:british-standard
@@ -546280,8 +546631,29 @@
     section: '1'
   :file: data/testing-protocols-general-guidelines-for-developing-testing-protocols-for-devices-used-in-the-measurement-of-hydrocarbon-fluids.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '220'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-ps-9000.yaml
 - :id:
     _type: pubid:bsi:british-standard
@@ -573350,6 +573722,7 @@
     year: '1982'
     copublishers:
     - IEC
+    reaffirmation_year: '10'
   :file: data/methods-of-indicating-conformity-with-standards-for-third-party-certification-systems.yaml
 - :id:
     _type: pubid:api:mpms
@@ -573453,8 +573826,29 @@
       year: '2005'
   :file: data/automatic-burner-control-systems-for-oil-burners.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '230'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-disability-access-bs-8300-2001-cd-rom-bs-8300-2001-as-amended-2005-is-only-available-in-hard-copy-new-updated-cd-will-be-available-autumn-2005.yaml
 - :id:
     _type: pubid:bsi:draft-document
@@ -650566,6 +650960,7 @@
     _type: pubid:iso:guide
     number: '27'
     year: '1983'
+    reaffirmation_year: '10'
   :file: data/guidelines-for-corrective-action-to-be-taken-by-a-certification-body-in-the-event-of-misuse-of-its-mark-of-conformity.yaml
 - :id:
     _type: pubid:iso:international-workshop-agreement
@@ -854468,8 +854863,29 @@
     - body: ANSI
   :file: data/table-top-dry-heat-heated-air-sterilization-and-sterility-assurance-in-health-care-facilities.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '400'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-catalogue-2008-cd-rom-one-off-version.yaml
 - :id:
     _type: pubid:bsi:british-standard
@@ -940745,13 +941161,55 @@
       year: '2004'
   :file: data/agricultural-tractors-rear-mounted-power-take-offs-types-1-2-and-3-general-specifications-safety-requirements-dimensions-for-master-shield-and-clearance-zone.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '500'
     year: '1996'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-manager-for-iso-14001.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '500'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-manager-for-iso-14002.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
@@ -960151,8 +960609,29 @@
       year: '2014'
   :file: data/generic-cabling-systems-specification-for-the-testing-of-balanced-communication-cabling-in-accordance-with-en-50173-4-screened-straight-patch-cords-and-straight-work-area--0655ee5f.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '506'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-manager-for-iso-9001.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
@@ -965807,8 +966286,29 @@
     letter: D
   :file: data/standard-test-methods-for-copper-clad-thermosetting-laminates-for-printed-wiring-boards.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '511'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-occupational-health-and-safety.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
@@ -976931,13 +977431,55 @@
     letter: D
   :file: data/standard-test-method-for-isolation-and-enumeration-of-enterococci-from-water-by-the-membrane-filter-procedure.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '526'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-information-security-management-toolkit-1.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '526'
     year: '2001'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/bsi-electronic-book-information-security-management-toolkit.yaml
 - :id:
     _type: pubid:bsi:british-standard
@@ -981409,8 +981951,29 @@
     year: '1937'
   :file: data/graphical-symbols-for-telephony-telegraphy-and-radio-communication.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '530'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/iso-dis-9000-quality-management-systems.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
@@ -1014135,6 +1014698,7 @@
     number: '5667'
     part: '9'
     year: '1992'
+    reaffirmation_year: '08'
   :file: data/water-quality-sampling-guidance-on-sampling-from-marine-waters-1.yaml
 - :id:
     _type: pubid:iso:international-standard
@@ -1014177,6 +1014741,7 @@
     number: '5667'
     part: '7'
     year: '1993'
+    reaffirmation_year: '04'
   :file: data/water-quality-sampling-guidance-on-sampling-of-water-and-steam-in-boiler-plants-1.yaml
 - :id:
     _type: pubid:iso:international-standard
@@ -1014213,6 +1014778,7 @@
     number: '5667'
     part: '8'
     year: '1993'
+    reaffirmation_year: '04'
   :file: data/water-quality-sampling-guidance-on-the-sampling-of-wet-deposition.yaml
 - :id:
     _type: pubid:iso:international-standard
@@ -1036772,6 +1037338,7 @@
     _type: pubid:iso:international-standard
     number: '5963'
     year: '1985'
+    reaffirmation_year: '07'
   :file: data/documentation-methods-for-examining-documents-determining-their-subjects-and-selecting-indexing-terms.yaml
 - :id:
     _type: pubid:sae:identifier
@@ -1255493,40 +1256060,22 @@
     year: '1987'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-methods-of-test.yaml
 - :id:
-    _type: pubid:bsi:bundled-identifier
-    identifiers:
-    - _type: pubid:bsi:identifier
-      number: '6893'
-    - _type: pubid:bsi:identifier
-      number: '105'
-    separators:
-    - " to "
-    common_year:
-      year: '1995'
+    _type: pubid:bsi:british-standard
+    number: '6893'
+    part: 3 to 105
+    year: '1995'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-specification-for-requirements-for-individual-types-of-sleeving-extruded-pvc-sleeving.yaml
 - :id:
-    _type: pubid:bsi:bundled-identifier
-    identifiers:
-    - _type: pubid:bsi:identifier
-      number: '6893'
-    - _type: pubid:bsi:identifier
-      number: '122'
-    separators:
-    - " and "
-    common_year:
-      year: '1995'
+    _type: pubid:bsi:british-standard
+    number: '6893'
+    part: 3 and 122
+    year: '1995'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-specification-for-requirements-for-individual-types-of-sleeving-extruded-silicone-sleeving.yaml
 - :id:
-    _type: pubid:bsi:bundled-identifier
-    identifiers:
-    - _type: pubid:bsi:identifier
-      number: '6893'
-    - _type: pubid:bsi:identifier
-      number: '118'
-    separators:
-    - " to "
-    common_year:
-      year: '1995'
+    _type: pubid:bsi:british-standard
+    number: '6893'
+    part: 3 to 118
+    year: '1995'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-specification-for-requirements-for-individual-types-of-sleeving-general-purpose-extruded-polychloroprene.yaml
 - :id:
     _type: pubid:bsi:british-standard
@@ -1255541,52 +1256090,28 @@
     year: '1995'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-specification-for-requirements-for-individual-types-of-sleeving-glass-textile-fibre-sleeving-braided-uncoated.yaml
 - :id:
-    _type: pubid:bsi:bundled-identifier
-    identifiers:
-    - _type: pubid:bsi:identifier
-      number: '6893'
-    - _type: pubid:bsi:identifier
-      number: '405'
-    separators:
-    - " to "
-    common_year:
-      year: '1995'
+    _type: pubid:bsi:british-standard
+    number: '6893'
+    part: 3 to 405
+    year: '1995'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-specification-for-requirements-for-individual-types-of-sleeving-glass-textile-sleeving-with-acrylic-based-coating.yaml
 - :id:
-    _type: pubid:bsi:bundled-identifier
-    identifiers:
-    - _type: pubid:bsi:identifier
-      number: '6893'
-    - _type: pubid:bsi:identifier
-      number: '408'
-    separators:
-    - " to "
-    common_year:
-      year: '1995'
+    _type: pubid:bsi:british-standard
+    number: '6893'
+    part: 3 to 408
+    year: '1995'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-specification-for-requirements-for-individual-types-of-sleeving-glass-textile-sleeving-with-pvc-based-coating.yaml
 - :id:
-    _type: pubid:bsi:bundled-identifier
-    identifiers:
-    - _type: pubid:bsi:identifier
-      number: '6893'
-    - _type: pubid:bsi:identifier
-      number: '402'
-    separators:
-    - " to "
-    common_year:
-      year: '1995'
+    _type: pubid:bsi:british-standard
+    number: '6893'
+    part: 3 to 402
+    year: '1995'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-specification-for-requirements-for-individual-types-of-sleeving-glass-textile-sleeving-with-silicone-elastomer-coating.yaml
 - :id:
-    _type: pubid:bsi:bundled-identifier
-    identifiers:
-    - _type: pubid:bsi:identifier
-      number: '6893'
-    - _type: pubid:bsi:identifier
-      number: '243'
-    separators:
-    - " to "
-    common_year:
-      year: '1995'
+    _type: pubid:bsi:british-standard
+    number: '6893'
+    part: 3 to 243
+    year: '1995'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-specification-for-requirements-for-individual-types-of-sleeving-heat-shrinkable-ptfe-sleeving.yaml
 - :id:
     _type: pubid:bsi:british-standard
@@ -1255595,16 +1256120,10 @@
     year: '1995'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-specification-for-requirements-for-individual-types-of-sleeving-polyethylene-terephthalate-textile-lightly-impregnated.yaml
 - :id:
-    _type: pubid:bsi:bundled-identifier
-    identifiers:
-    - _type: pubid:bsi:identifier
-      number: '6893'
-    - _type: pubid:bsi:identifier
-      number: '422'
-    separators:
-    - " to "
-    common_year:
-      year: '1995'
+    _type: pubid:bsi:british-standard
+    number: '6893'
+    part: 3 to 422
+    year: '1995'
   :file: data/flexible-insulating-sleeving-for-electrical-purposes-specification-for-requirements-for-individual-types-of-sleeving-polyethylene-terephthalate-textile-with-acrylic-based-coating.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
@@ -1308395,6 +1308914,7 @@
     _type: pubid:iso:international-standard
     number: '7704'
     year: '1985'
+    reaffirmation_year: '15'
   :file: data/water-quality-evaluation-of-membrane-filters-used-for-microbiological-analyses.yaml
 - :id:
     _type: pubid:iso:international-standard
@@ -1401998,8 +1402518,29 @@
     year: '1972'
   :file: data/specification-for-high-alumina-cement-metric-units.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '915'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/the-sci-guide-to-the-amendments-to-bs-5950-1-2000.yaml
 - :id:
     _type: pubid:sae:identifier
@@ -1403802,8 +1404343,29 @@
     revision: M
   :file: data/metric-involute-splines-and-inspection-standard.yaml
 - :id:
-    _type: pubid:bsi:british-standard
+    _type: pubid:bsi:electronic-book
     number: '920'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
   :file: data/gmdn-cd-rom-global-medical-devices-nomenclature.yaml
 - :id:
     _type: pubid:bsi:british-standard

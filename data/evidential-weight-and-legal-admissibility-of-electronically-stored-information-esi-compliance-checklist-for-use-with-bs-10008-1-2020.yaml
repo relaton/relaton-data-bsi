@@ -1,7 +1,7 @@
 ---
-id: BS00092020Pdf
+id: BS00092020
 schema_version: v1.5.6
-fetched: '2026-12-16'
+fetched: '2027-01-01'
 type: standard
 title:
 - language: en
@@ -18,7 +18,7 @@ source:
 - type: src
   content: https://shop.bsigroup.com/products/evidential-weight-and-legal-admissibility-of-electronically-stored-information-esi-compliance-checklist-for-use-with-bs-10008-1-2020
 docidentifier:
-- content: BS 0009:2020 (Pdf)
+- content: BS 0009:2020
   type: BSI
   primary: true
 docnumber: '0009'
@@ -74,5 +74,5 @@ ext:
     text: IT applications in information, documentation and publishing
   structuredidentifier:
   - project_number:
-      origyr: 2020 (PDF)
+      origyr: '2020'
       content: BIP 0009
