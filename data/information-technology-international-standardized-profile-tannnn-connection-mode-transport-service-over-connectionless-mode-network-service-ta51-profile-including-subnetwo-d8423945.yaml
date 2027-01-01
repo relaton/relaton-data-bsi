@@ -1,0 +1,84 @@
+---
+id: BSENISOIECISP1060821995
+schema_version: v1.5.6
+fetched: '2027-01-01'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology. International standardized profile TAnnnn. Connection-mode
+    transport service over connectionless-mode network service
+  type: title-intro
+- language: en
+  script: Latn
+  content: TA51 profile including subnetwork-dependent requirements for CSMA/CD Local
+    area networks (LANs)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology. International standardized profile TAnnnn. Connection-mode
+    transport service over connectionless-mode network service - TA51 profile including
+    subnetwork-dependent requirements for CSMA/CD Local area networks (LANs)
+  type: main
+source:
+- type: src
+  content: https://shop.bsigroup.com/products/information-technology-international-standardized-profile-tannnn-connection-mode-transport-service-over-connectionless-mode-network-service-ta51-profile-including-subnetwork-dependent-requirements-for-csma-cd-local-area-networks-lans
+docidentifier:
+- content: BS EN ISO/IEC ISP 10608-2:1995
+  type: BSI
+  primary: true
+docnumber: '10608'
+date:
+- type: published
+  from: '1995-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.bsigroup.com/
+    name:
+    - language: en
+      script: Latn
+      content: British Standards Institution
+    abbreviation:
+      language: en
+      script: Latn
+      content: BSI
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: Current
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.bsigroup.com/
+      name:
+      - language: en
+        script: Latn
+        content: British Standards Institution
+      abbreviation:
+        language: en
+        script: Latn
+        content: BSI
+place:
+- city: London
+ext:
+  schema_version: v1.1.3
+  doctype:
+    content: product
+  flavor: bsi
+  ics:
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - project_number:
+      origyr: '1995'
+      content: BS EN ISP 10608-2

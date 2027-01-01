@@ -10474,12 +10474,6 @@
 - :id:
     _type: pubid:bsi:aerospace-standard
     number: '101'
-    year: '1989'
-    prefix: 2HC
-  :file: data/specification-for-precipitation-hardening-chromium-nickel-copper-molybdenum-steel-castings-950-mpa-cr-14-0-ni-4-5-cu-2-5-mo-1-5-specification-for-precipitation-hardening-chromium-nickel-copper-molybdenum-steel-castings-950-mpa-cr.yaml
-- :id:
-    _type: pubid:bsi:aerospace-standard
-    number: '101'
     year: '1973'
     prefix: HC
   :file: data/specification-for-precipitation-hardening-chromium-nickel-copper-molybdenum-steel-castings-950-n-mm-sup-2-sup-cr-14-0-ni-4-5-cu-2-5-mo-1-5.yaml
@@ -10601,6 +10595,12 @@
     publisher:
       body: CP
   :file: data/foundations-and-substructures-for-non-industrial-buildings-of-not-more-than-four-storeys.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '101'
+    year: '1989'
+    prefix: 2HC
+  :file: data/specification-for-precipitation-hardening-chromium-nickel-copper-molybdenum-steel-castings-950-mpa-cr-14-0-ni-4-5-cu-2-5-mo-1-5-specification-for-precipitation-hardening-c-c21da330.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '1010'
@@ -39709,6 +39709,102 @@
       - IEC
   :file: data/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-specification-of-acse-presentation-and-session-protocols-for-the-use-by-ftam.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10607'
+        part: '3'
+        year: '1994'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-aft-11-simple-file-transfer-service-unstructured.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10607'
+        part: '3'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-aft11-simple-file-transfer-service-unstructured-regional-variant-of-is-b6a35284.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10607'
+        part: '4'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-aft12-positional-file-transfer-service-flat-regional-variant-of-iso-ie-21bb09ed.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10607'
+        part: '5'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-aft22-positional-file-access-service-flat-regional-variant-of-iso-iec--1e845c6f.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10607'
+        part: '6'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-aft3-file-management-service.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10607'
+        part: '2'
+        year: '1994'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-definition-of-document-types-constraint-sets-and-syntaxes-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10607'
+        part: '2'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-definition-of-document-types-constraint-sets-and-syntaxes.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10607'
+        part: '1'
+        year: '1994'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aftnn-file-transfer-access-and-management-specification-of-acse-presentation-and-session-protocols-for-the-use-by-ftam-1.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standardized-profile
@@ -39729,6 +39825,66 @@
       - IEC
   :file: data/information-technology-international-standardized-profile-tannnn-connection-mode-transport-service-over-connectionless-mode-network-service-ta1111-ta1121-profiles-includin-92b15024.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10608'
+        part: '4'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-tannnn-connection-mode-transport-service-over-connectionless-mode-network-service-definition-of-profile-ta53-oper-2e0e2f7c.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10608'
+        part: '6'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-tannnn-connection-mode-transport-service-over-connectionless-mode-network-service-definition-of-profile-ta54-oper-4dc6eeae.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10608'
+        part: '1'
+        year: '1995'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-tannnn-connection-mode-transport-service-over-connectionless-mode-network-service-general-overview-and-subnetwork-e9c0d11d.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10608'
+        part: '13'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-tannnn-connection-mode-transport-service-over-connectionless-mode-network-service-mac-sublayer-and-physical-layer-3fe80469.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10608'
+        part: '2'
+        year: '1995'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-tannnn-connection-mode-transport-service-over-connectionless-mode-network-service-ta51-profile-including-subnetwo-d8423945.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standardized-profile
@@ -39748,6 +39904,138 @@
       copublishers:
       - IEC
   :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-subnetwork-type-independe-bfd4594f.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '11'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-csma-cd-subnetwork-depend-0443f27f.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '12'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-definition-of-profile-tc5-17407341.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '14'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-definition-of-profile-tc5-6e9f8659.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '6'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-definition-of-profiles-tc-c4de9d8b.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '7'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-definition-of-profiles-td-133e8bf1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '8'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-definition-of-profiles-te-b53e2e08.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '10'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-lan-subnetwork-dependent--65c8bcfc.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '9'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-subnetwork-type-dependent-6f8bbad8.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '2'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-subnetwork-type-independe-0cd68b93.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '4'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-subnetwork-type-independe-bee54715.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10609'
+        part: '3'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-tb-tc-td-and-te-connection-mode-transport-service-over-connection-mode-network-service-subnetwork-type-independe-c3a513cd.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -39851,6 +40139,18 @@
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iso:international-standardized-profile
+        number: '10610'
+        part: '1'
+        year: '1995'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-fod11-open-document-format-simple-document-structure-character-content-architecture-only-document-application-profile-dap.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
         number: '10611'
         part: '4'
         year: '1996'
@@ -39905,6 +40205,270 @@
     copublishers:
     - IEC
   :file: data/information-technology-international-standardized-profiles-amh1n-message-handling-systems-common-messaging-specification-of-rose-rtse-acse-presentation-and-session-protoco-35b05747.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10611'
+        part: '3'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-ahm1n-message-handling-systems-common-messaging-amh11-message-transfer-p1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10611'
+        part: '5'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-ahm1n-message-handling-systems-common-messaging-amh13-ms-access-p7.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10611'
+        part: '1'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-ahm1n-message-handling-systems-common-messaging-mhs-service-support.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10611'
+        part: '2'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-ahm1n-message-handling-systems-common-messaging-specification-of-rose-rtse-acse-presentation-and-session-protoco-b5a0e226.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10612'
+        part: '2'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-rd-relaying-the-mac-service-using-transparent-bridging-csma-cd-lan-subnetwork-dependent-media-dependent-requirements.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10612'
+        part: '4'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-rd-relaying-the-mac-service-using-transparent-bridging-profile-rd51-51-csma-cd-lan-csma-cd-lan.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10612'
+        part: '7'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-rd-relaying-the-mac-service-using-transparent-bridging-profile-rd51-53-csma-cd-lan-token-ring-lan.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10612'
+        part: '5'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-rd-relaying-the-mac-service-using-transparent-bridging-profile-rd51-54-csma-cd-lan-fddi-lan.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10612'
+        part: '8'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-rd-relaying-the-mac-service-using-transparent-bridging-profile-rd53-53-token-ring-lan-token-ring-lan.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10612'
+        part: '9'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-rd-relaying-the-mac-service-using-transparent-bridging-profile-rd53-54-token-ring-lan-fddi-lan.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10612'
+        part: '6'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-rd-relaying-the-mac-service-using-transparent-bridging-profile-rd54-54-fddi-lan-fddi-lan.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10612'
+        part: '1'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-rd-relaying-the-mac-service-using-transparent-bridging-subnetwork-independent-requirements.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10612'
+        part: '3'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-rd-relaying-the-mac-service-using-transparent-bridging-token-ring-lan-subnetwork-dependent-media-dependent-requirements.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10613'
+        part: '3'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-ra-relaying-the-connectionless-mode-network-service-csma-cd-lan-subnetwork-dependent-media-dependent-requirements.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10613'
+        part: '8'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-ra-relaying-the-connectionless-mode-network-service-definition-of-profile-ra51-1111-relaying-the-connectionless-m-e1ecf065.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10613'
+        part: '9'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-ra-relaying-the-connectionless-mode-network-service-definition-of-profile-ra51-1121-relaying-the-connectionless-m-8dddc813.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10613'
+        part: '5'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-ra-relaying-the-connectionless-mode-network-service-definition-of-profile-ra51-51-relaying-the-connectionless-mod-0c616e8b.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10613'
+        part: '6'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-ra-relaying-the-connectionless-mode-network-service-definition-of-profile-ra51-54-relaying-the-connectionless-mod-7c34c524.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10613'
+        part: '4'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-ra-relaying-the-connectionless-mode-network-service-fddi-lan-subnetwork-dependent-media-dependent-requirements.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10613'
+        part: '2'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-ra-relaying-the-connectionless-mode-network-service-lan-subnetwork-dependent-media-independent-requirements.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10613'
+        part: '7'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-ra-relaying-the-connectionless-mode-network-service-psdn-subnetwork-dependent-media-dependent-requirements-for-vi-dea86ae0.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '10613'
+        part: '1'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-ra-relaying-the-connectionless-mode-network-service-subnetwork-independent-requirements.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -59674,13 +60238,6 @@
     base:
       _type: pubid:iso:international-standard
       number: '11076'
-      year: '2000'
-  :file: data/aerospace-aircraft-de-icing-anti-icing-methods-with-fluids-1.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    base:
-      _type: pubid:iso:international-standard
-      number: '11076'
       year: '2012'
   :file: data/aircraft-de-icing-anti-icing-methods-on-the-ground.yaml
 - :id:
@@ -59707,6 +60264,13 @@
     number: '11076'
     year: '2020'
   :file: data/aircraft-deicing-anti-icing-methods-on-the-ground-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iso:international-standard
+      number: '11076'
+      year: '2000'
+  :file: data/aircraft-de-icing-anti-icing-methods-with-fluids.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -66540,6 +67104,66 @@
     reapproval: '2017'
   :file: data/standard-test-method-for-magnetic-rating-of-asbestos-fiber-and-asbestos-textiles.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11181'
+        part: '1'
+        year: '1995'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-fod26-open-document-format-enhanced-document-structure-character-raster-graphics-and-geometric-graphics-content-a-063a3b0b.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11182'
+        part: '1'
+        year: '1995'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-fod36-open-document-format-extended-document-structure-character-raster-graphics-and-geometric-graphics-content-a-51773b19.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11183'
+        part: '3'
+        year: '1995'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aom1n-osi-management-management-communications-cmise-rose-for-aom11-basic-management-communications.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11183'
+        part: '2'
+        year: '1995'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aom1n-osi-management-management-communications-cmise-rose-for-aom12-enhanced-management-communications.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11183'
+        part: '1'
+        year: '1995'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-aom1n-osi-management-management-communications-specification-of-acse-presentation-and-session-protocols-for-the--50411b26.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standardized-profile
@@ -66629,6 +67253,138 @@
       copublishers:
       - IEC
   :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt2116-generalized-telnet-synch-ba053072.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '1'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt211-fvt212-sequenced-and-unse-7baef43a.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '7'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt2110-entry-control-control-object.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '2'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt213-fvt214-sequenced-and-unse-91196a54.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '3'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt215-fvt216-application-rio-re-1b9dd525.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '4'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt217-horizontal-tabulation-con-8b416e5c.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '5'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt218-logical-image-control-object.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '6'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt219-status-message-control-object.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '8'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt221-forms-feico-field-entry-i-7467bfe0.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '9'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt222-paged-feico-field-entry-i-cb7d5c13.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '10'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt231-forms-fepco-field-entry-p-044417ac.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11185'
+        part: '11'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fvt2nn-virtual-terminal-basic-class-register-of-control-object-type-definitions-fvt232-paged-fepco-field-entry-p-ad07d4aa.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -66747,6 +67503,18 @@
       copublishers:
       - IEC
   :file: data/information-technology-international-standardized-profiles-common-upper-layer-requirements-minimal-osi-upper-layer-facilities.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11188'
+        part: '1'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-common-upper-layer-requirements-basic-connection-oriented-requirements.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -66903,6 +67671,17 @@
     type:
       abbr: J
   :file: data/steel-products-for-rollover-protective-structures-rops-and-falling-object-protective-structures-fops.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '11190'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-fd13-directory-data-definitions-ftam-use-of-the-directory.yaml
 - :id:
     _type: pubid:iso:international-standard
     number: '11191'
@@ -104651,6 +105430,126 @@
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12061'
+        part: '5'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-open-systems-interconnection-international-standardized-profiles-osi-distributed-transaction-procesing-application-supported-transactions-polarized--c57ea593.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12061'
+        part: '6'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-open-systems-interconnection-international-standardized-profiles-osi-distributed-transaction-procesing-application-supported-transactions-shared-con-2b699390.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12061'
+        part: '1'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-open-systems-interconnection-international-standardized-profiles-osi-distributed-transaction-procesing-introduction-to-the-transaction-processing-profiles.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12061'
+        part: '9'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-open-systems-interconnection-international-standardized-profiles-osi-distributed-transaction-procesing-provider-supported-chained-transactions-polar-2b362d15.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12061'
+        part: '10'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-open-systems-interconnection-international-standardized-profiles-osi-distributed-transaction-procesing-provider-supported-chained-transactions-share-6126e035.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12061'
+        part: '7'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-open-systems-interconnection-international-standardized-profiles-osi-distributed-transaction-procesing-provider-supported-unchained-transactions-pol-339f1082.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12061'
+        part: '8'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-open-systems-interconnection-international-standardized-profiles-osi-distributed-transaction-procesing-provider-supported-unchained-transactions-sha-b5cc4aae.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12061'
+        part: '3'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-open-systems-interconnection-international-standardized-profiles-osi-distributed-transaction-procesing-support-of-ccr-apdus.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12061'
+        part: '2'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-open-systems-interconnection-international-standardized-profiles-osi-distributed-transaction-procesing-support-of-osi-tp-apdus.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12061'
+        part: '4'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-open-systems-interconnection-international-standardized-profiles-osi-distributed-transaction-procesing-support-of-session-presentation-and-acse-pdus.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
       _type: pubid:cencenelec:european-norm
       number: '12062'
       year: '1998'
@@ -104706,6 +105605,66 @@
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12062'
+        part: '2'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/international-technology-international-standardized-profiles-amh2n-message-handling-systems-interpersonal-messaging-amh2-ipm-content.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12062'
+        part: '3'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/international-technology-international-standardized-profiles-amh2n-message-handling-systems-interpersonal-messaging-amh22-ipm-requirements-for-message-transfer-p1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12062'
+        part: '4'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/international-technology-international-standardized-profiles-amh2n-message-handling-systems-interpersonal-messaging-amh23-ipm-requirements-for-mts-access-p3.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12062'
+        part: '5'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/international-technology-international-standardized-profiles-amh2n-message-handling-systems-interpersonal-messaging-amh24-ipm-requirements-for-enhanced-ms-access-p7.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12062'
+        part: '1'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/international-technology-international-standardized-profiles-amh2n-message-handling-systems-interpersonal-messaging-ipm-mhs-service-support.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
       _type: pubid:cencenelec:european-norm
       number: '12063'
       year: '2024'
@@ -104757,6 +105716,78 @@
     copublishers:
     - IEC
   :file: data/information-technology-international-standardized-profiles-amh3n-message-handling-systems-edi-messaging-edimg-mhs-service-support.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12063'
+        part: '2'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-amh3n-message-handling-systems-edi-messaging-amh31-edimg-content.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12063'
+        part: '3'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-amh3n-message-handling-systems-edi-messaging-amh32-edimg-requirements-for-message-transfer-p1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12063'
+        part: '4'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-amh3n-message-handling-systems-edi-messaging-amh33-edimg-requirements-for-mts-access-p3.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12063'
+        part: '5'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-amh3n-message-handling-systems-edi-messaging-amh34-edimg-requirements-for-enhanced-ms-access-p7.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12063'
+        part: '1'
+        year: '1996'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-amh3n-message-handling-systems-edi-messaging-edimg-mhs-service-support-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12064'
+        part: '1'
+        year: '1998'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-fod112-open-document-format-image-applications-simple-documentstructure-raster-graphics-content-architecture-docu-9a919b47.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -104852,6 +105883,30 @@
       number: '12068'
       year: '1999'
   :file: data/cathodic-protection-external-organic-coatings-for-the-corrosion-protection-of-buried-or-immersed-steel-pipelines-used-in-conjunction-with-cathodic-protection-tapes-and-shr-97c13c53.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12068'
+        part: '1'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-fdi-4-directory-data-definitions-use-of-the-directory-for-osi-tp-fdi-41-basic-naming-and-addressing.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12068'
+        part: '2'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-fdi-4-directory-data-definitions-use-of-the-directory-for-osi-tp-fdi-42-enhanced-naming-and-addressing.yaml
 - :id:
     _type: pubid:iso:international-standardized-profile
     number: '12069'
@@ -104976,6 +106031,18 @@
       number: '12070'
       year: '2000'
   :file: data/welding-consumables-wire-electrodes-wires-and-rods-for-arc-welding-of-creep-resisting-steels-classification.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '12070'
+        part: '1'
+        year: '1997'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profiles-fcsnnn-character-set-8-bit-code-structure-based-on-iso-iec-2022-fcs111-2022-option-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -228496,23 +229563,6 @@
       abbr: AS
   :file: data/clamp-loop-cushioned-center-mounting-metric.yaml
 - :id:
-    _type: pubid:iso:amendment
-    number: '1'
-    year: '2019'
-    relations:
-    - type: amends
-      targets:
-      - _type: pubid:iso:international-standard
-        number: '14242'
-        part: '3'
-        year: '2009'
-    base:
-      _type: pubid:iso:international-standard
-      number: '14242'
-      part: '3'
-      year: '2009'
-  :file: data/implants-for-surgery-wear-of-total-hip-joint-prostheses-loading-and-displacement-parameters-for-orbital-bearing-type-wear-testing-machines-and-corresponding-environmental-conditions-for-test-1.yaml
-- :id:
     _type: pubid:iso:international-standard
     number: '14242'
     part: '1'
@@ -228553,6 +229603,23 @@
     part: '2'
     year: '2000'
   :file: data/iso-14242-2-implants-for-surgery-wear-of-total-hip-joint-prostheses-methods-of-measurement.yaml
+- :id:
+    _type: pubid:iso:amendment
+    number: '1'
+    year: '2019'
+    relations:
+    - type: amends
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '14242'
+        part: '3'
+        year: '2009'
+    base:
+      _type: pubid:iso:international-standard
+      number: '14242'
+      part: '3'
+      year: '2009'
+  :file: data/implants-for-surgery-wear-of-total-hip-joint-prostheses-loading-and-displacement-parameters-for-orbital-bearing-type-wear-testing-machines-and-corresponding-environmental--694f503a.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -277563,6 +278630,18 @@
     - IEC
   :file: data/information-technology-international-standardized-profile-fod126-open-document-format-image-applications-enhanced-document-structure-character-raster-graphics-and-geometri-82d3ee33.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standardized-profile
+        number: '15124'
+        part: '1'
+        year: '1999'
+        copublishers:
+        - IEC
+  :file: data/information-technology-international-standardized-profile-fod126-open-document-format-image-applications-enhanced-document-structure-character-raster-graphics-and-geometri-9097c850.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iso:international-standardized-profile
@@ -324383,30 +325462,6 @@
           year: '2006'
   :file: data/specification-for-radio-disturbance-and-immunity-measuring-apparatus-and-methods-uncertainties-statistics-and-limit-modelling-conditions-for-the-use-of-alternative-test-methods-1.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      publisher: CISPR
-      number: '16'
-      part: '4'
-      subpart: '3'
-      year: '2003'
-  :file: data/specification-for-radio-disturbance-and-immunity-measuring-apparatus-and-methods-uncertainties-statistics-and-limit-modelling-statistical-considerations-in-the-determination-of-emc-compliance-of-mass-produced-products-1.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      publisher: CISPR
-      number: '16'
-      part: '4'
-      subpart: '3'
-      year: '2004'
-  :file: data/specification-for-radio-disturbance-and-immunity-measuring-apparatus-and-methods-uncertainties-statistics-and-limit-modelling-statistical-considerations-in-the-determination-of-emc-compliance-of-mass-produced-products.yaml
-- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -324447,18 +325502,6 @@
           subpart: '4'
           year: '2007'
   :file: data/specification-for-radio-disturbance-and-immunity-measuring-apparatus-and-methods-uncertainties-statistics-and-limit-modelling-statistics-of-complaints-and-a-model-for-the--a94a69e6.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      publisher: CISPR
-      number: '16'
-      part: '4'
-      subpart: '4'
-      year: '2003'
-  :file: data/specification-for-radio-disturbance-and-immunity-measuring-apparatus-and-methods-uncertainties-statistics-and-limit-modelling-statistics-of-complaints-and-a-model-for-the-calculation-of-limits.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -324686,6 +325729,42 @@
     letter: F
     reapproval: '2017'
   :file: data/standard-test-methods-for-measuring-diameter-or-thickness-of-wire-and-ribbon-for-electronic-devices-and-lamps.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      publisher: CISPR
+      number: '16'
+      part: '4'
+      subpart: '3'
+      year: '2003'
+  :file: data/specification-for-radio-disturbance-and-immunity-measuring-apparatus-and-methods-uncertainties-statistics-and-limit-modelling-statistical-considerations-in-the-determinati-59516a01.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      publisher: CISPR
+      number: '16'
+      part: '4'
+      subpart: '3'
+      year: '2004'
+  :file: data/specification-for-radio-disturbance-and-immunity-measuring-apparatus-and-methods-uncertainties-statistics-and-limit-modelling-statistical-considerations-in-the-determinati-c01c11d5.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      publisher: CISPR
+      number: '16'
+      part: '4'
+      subpart: '4'
+      year: '2003'
+  :file: data/specification-for-radio-disturbance-and-immunity-measuring-apparatus-and-methods-uncertainties-statistics-and-limit-modelling-statistics-of-complaints-and-a-model-for-the--79083cde.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '160'
@@ -385440,7 +386519,7 @@
     _type: pubid:iso:international-standard
     number: '17266'
     year: '2002'
-  :file: data/iso17266-2002-cinematography-multichannel-analogue-and-digital-photogrpahic-sound-and-control-records-on-35mm-motion-picture-prints-and-negatives-and-digital-sound-control-records-on-7mm-motion-picture-prints-and-negatives-position-and.yaml
+  :file: data/iso17266-2002-cinematography-multichannel-analogue-and-digital-photogrpahic-sound-and-control-records-on-35mm-motion-picture-prints-and-negatives-and-digital-sound-control-6535b806.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -409052,7 +410131,7 @@
       number: '17849'
       year: '2022'
       publisher: CEN
-  :file: data/resilient-textile-laminate-and-modular-mechanical-locked-floor-coverings-guidance-on-how-to-implement-en-14041-2004-ac-2006-under-the-construction-products-regulation-eu-305-2011-cpr.yaml
+  :file: data/resilient-textile-laminate-and-modular-mechanical-locked-floor-coverings-guidance-on-how-to-implement-en-14041-2004-ac-2006-under-the-construction-products-regulation-eu-3-cba5b869.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -466861,6 +467940,11 @@
             year: '2022'
   :file: data/quality-management-systems-specific-requirements-for-the-application-of-iso-9001-2015-by-organizations-in-the-supply-chain-of-the-nuclear-energy-sector-supplying-products--d81c2cdf.yaml
 - :id:
+    _type: pubid:iso:international-standard
+    number: '19443'
+    year: '2018'
+  :file: data/quality-management-systems-specific-requirements-for-the-application-of-iso-9001-2015-by-organizations-in-the-supply-chain-of-the-nuclear-energy-sector-supplying-products--da5977fd.yaml
+- :id:
     _type: pubid:iso:amendment
     number: '1'
     year: '2024'
@@ -466874,12 +467958,7 @@
       _type: pubid:iso:international-standard
       number: '19443'
       year: '2018'
-  :file: data/quality-management-systems-specific-requirements-for-the-application-of-iso-9001-2015-by-organizations-in-the-supply-chain-of-the-nuclear-energy-sector-supplying-products-and-services-important-to-nuclear-safety-itns-2.yaml
-- :id:
-    _type: pubid:iso:international-standard
-    number: '19443'
-    year: '2018'
-  :file: data/quality-management-systems-specific-requirements-for-the-application-of-iso-9001-2015-by-organizations-in-the-supply-chain-of-the-nuclear-energy-sector-supplying-products--da5977fd.yaml
+  :file: data/quality-management-systems-specific-requirements-for-the-application-of-iso-9001-2015-by-organizations-in-the-supply-chain-of-the-nuclear-energy-sector-supplying-products--5afc67f6.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -489511,13 +490590,6 @@
     _type: pubid:bsi:british-standard
     number: '2000'
     part: '71'
-    subpart: '71'
-    year: '1995'
-  :file: data/methods-of-test-for-petroleum-and-its-products-kinematic-viscosity-petroleum-products-transparent-and-opaque-liquids-determination-of-kinematic-viscosity-and-calculation-of-dynamic-viscosity.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '2000'
-    part: '71'
     subpart: '2'
     year: '1995'
   :file: data/methods-of-test-for-petroleum-and-its-products-kinematic-viscosity-specifications-and-operating-instructions-for-glass-capillary-kinematic-viscometers.yaml
@@ -490145,6 +491217,13 @@
     number: '2000'
     year: '2020'
   :file: data/venting-atmospheric-and-low-pressure-storage-tanks.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '2000'
+    part: '71'
+    subpart: '71'
+    year: '1995'
+  :file: data/methods-of-test-for-petroleum-and-its-products-kinematic-viscosity-petroleum-products-transparent-and-opaque-liquids-determination-of-kinematic-viscosity-and-calculation-o-036366f8.yaml
 - :id:
     _type: pubid:bsi:aerospace-standard
     number: '20000'
@@ -562022,13 +563101,13 @@
 - :id:
     _type: pubid:iso:international-standard
     number: '22610'
-    year: '2006'
-  :file: data/iso-22610-surgical-drapes-gowns-and-clean-air-suits-used-as-medical-devices-for-patients-clinical-staff-and-equipment-test-method-to-determine-the-resistance-to-wet-bacterial-penetration.yaml
+    year: '2018'
+  :file: data/surgical-drapes-gowns-and-clean-air-suits-used-as-medical-devices-for-patients-clinical-staff-and-equipment-test-method-to-determine-the-resistance-to-wet-bacterial-penetration-1.yaml
 - :id:
     _type: pubid:iso:international-standard
     number: '22610'
-    year: '2018'
-  :file: data/surgical-drapes-gowns-and-clean-air-suits-used-as-medical-devices-for-patients-clinical-staff-and-equipment-test-method-to-determine-the-resistance-to-wet-bacterial-penetration-1.yaml
+    year: '2006'
+  :file: data/iso-22610-surgical-drapes-gowns-and-clean-air-suits-used-as-medical-devices-for-patients-clinical-staff-and-equipment-test-method-to-determine-the-resistance-to-wet-bacter-5859b393.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -610203,6 +611282,12 @@
     year: '2010'
   :file: data/automatic-vehicle-and-equipment-identification-electronic-registration-identification-eri-for-vehicles-vehicle-data-2.yaml
 - :id:
+    _type: pubid:iso:international-standard
+    number: '24534'
+    part: '3'
+    year: '2016'
+  :file: data/intelligent-transport-systems-automatic-vehicle-and-equipment-identification-electronic-registration-identification-eri-for-vehicles-vehicle-data-1.yaml
+- :id:
     _type: pubid:iso:amendment
     number: '1'
     year: '2019'
@@ -610218,13 +611303,7 @@
       number: '24534'
       part: '5'
       year: '2011'
-  :file: data/intelligent-transport-systems-automatic-vehicle-and-equipment-identification-electronic-registration-identification-eri-for-vehicles-secure-communications-using-symmetrical-techniques-1.yaml
-- :id:
-    _type: pubid:iso:international-standard
-    number: '24534'
-    part: '3'
-    year: '2016'
-  :file: data/intelligent-transport-systems-automatic-vehicle-and-equipment-identification-electronic-registration-identification-eri-for-vehicles-vehicle-data-1.yaml
+  :file: data/intelligent-transport-systems-automatic-vehicle-and-equipment-identification-electronic-registration-identification-eri-for-vehicles-secure-communications-using-symmetrica-a86b1ec2.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -650091,6 +651170,17 @@
       copublishers:
       - IEC
   :file: data/information-technology-security-techniques-information-security-management-systems-requirements.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:international-standard
+      number: '27001'
+      year: '2022'
+      copublishers:
+      - IEC
+  :file: data/information-security-management-systems-a-practical-guide-for-smes.yaml
 - :id:
     _type: pubid:bsi:expert-commentary
     base:
@@ -780302,18 +781392,6 @@
     section_format: space
   :file: data/specification-for-lighting-fittings-for-civil-land-aerodromes-approach-lights-high-intensity-elevated-approach-lighting-fittings.yaml
 - :id:
-    _type: pubid:bsi:british-standard
-    number: '3224'
-    part: D
-    year: '1962'
-  :file: data/specification-for-lighting-fittings-for-civil-land-aerodromes-runway-lights-blister-type-runway-edge-lighting-fittings.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '3224'
-    part: D
-    year: '1961'
-  :file: data/specification-for-lighting-fittings-for-civil-land-aerodromes-runway-lights-elevated-runway-threshold-and-runway-edge-omni-directional-lighting-fittings.yaml
-- :id:
     _type: pubid:bsi:section
     number: '3224'
     year: '1960'
@@ -780405,6 +781483,18 @@
     type:
       abbr: J
   :file: data/v2x-sensor-sharing-for-cooperative-and-automated-driving.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '3224'
+    part: D
+    year: '1962'
+  :file: data/specification-for-lighting-fittings-for-civil-land-aerodromes-runway-lights-blister-type-runway-threshold-lighting-fittings.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '3224'
+    part: D
+    year: '1961'
+  :file: data/specification-for-lighting-fittings-for-civil-land-aerodromes-runway-lights-elevated-runway-threshold-directional-lighting-fittings.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '3225'
@@ -917040,23 +918130,9 @@
     _type: pubid:bsi:british-standard
     number: '4727'
     part: '1'
-    subpart: '02'
-    year: '1980'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-electrical-and-magnetic-devices-terminology.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '1'
     subpart: '09'
     year: '1991'
   :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-electromagnetic-compatibility.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '1'
-    subpart: '13'
-    year: '1991'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-electromechanical-components-for-electronic-equipment.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '4727'
@@ -917087,23 +918163,9 @@
     _type: pubid:bsi:british-standard
     number: '4727'
     part: '1'
-    subpart: '10'
-    year: '1991'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-insulating-solids-liquids-and-gases.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '1'
     subpart: '12'
     year: '1991'
   :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-insulators.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '1'
-    subpart: '07'
-    year: '1991'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-magnetic-materials-and-components.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '4727'
@@ -917133,13 +918195,6 @@
     _type: pubid:bsi:british-standard
     number: '4727'
     part: '1'
-    subpart: '08'
-    year: '1992'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-piezoelectric-devices-for-frequency-control-and-selection.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '1'
     subpart: '11'
     year: '1991'
   :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-printed-circuits.yaml
@@ -917163,13 +918218,6 @@
     subpart: '05'
     year: '1985'
   :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-semiconductor-terminology.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '5'
-    subpart: '01'
-    year: '1985'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-electromedical-equipment-radiology-and-radiological-physics-terminology.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '4727'
@@ -917209,13 +918257,6 @@
     subpart: '13'
     year: '1991'
   :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-power-engineering-electrical-apparatus-for-explosive-atmospheres.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '2'
-    subpart: '11'
-    year: '1986'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-power-engineering-generation-transmission-and-distribution-of-electricity-terminology.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '4727'
@@ -917278,13 +918319,6 @@
     subpart: '17'
     year: '1992'
   :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-power-engineering-secondary-cells-and-batteries.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '2'
-    subpart: '06'
-    year: '1985'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-power-engineering-switchgear-and-controlgear-terminology-including-fuse-terminology.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '4727'
@@ -917354,43 +918388,15 @@
     _type: pubid:bsi:british-standard
     number: '4727'
     part: '3'
-    subpart: '04'
-    year: '1976'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-broadcasting-and-television-terminology.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '3'
-    subpart: '01'
-    year: '1971'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-general-telecommunication-and-electronics-terminology.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '3'
     subpart: '13'
     year: '1992'
   :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-optical-fibre-communication.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '4727'
-    part: '3'
-    subpart: '14'
-    year: '1992'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-oscillations-signals-and-related-devices.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
     part: 3 Group 05
     year: '1971'
   :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-propagation-and-media-terminology.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '3'
-    subpart: '06'
-    year: '1971'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-radio-location-and-navigation-terminology.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '4727'
@@ -917404,34 +918410,6 @@
     part: 3 Group 10
     year: '1979'
   :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-recording-and-reproductio-3be03033.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '3'
-    subpart: '11'
-    year: '1983'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-space-radiocommunications-terminology.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '3'
-    subpart: '16'
-    year: '1992'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-switching-and-signalling-in-telecommunications.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '3'
-    subpart: '12'
-    year: '1991'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-telecommunications-channels-and-networks.yaml
-- :id:
-    _type: pubid:bsi:british-standard
-    number: '4727'
-    part: '3'
-    subpart: '03'
-    year: '1992'
-  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-telegraphy-facsimile-and-data-communication.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '4727'
@@ -917492,6 +918470,118 @@
     letter: D
     dual_m: true
   :file: data/standard-specification-for-corrugated-and-solid-fiberboard-sheet-stock-container-grade-and-cut-shapes.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '1'
+    subpart: '02'
+    year: '1980'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-electrical-and-magnetic-804abe5d.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '1'
+    subpart: '13'
+    year: '1991'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-electromechanical-compo-59ab6dc2.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '1'
+    subpart: '10'
+    year: '1991'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-insulating-solids-liqui-56295db6.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '1'
+    subpart: '07'
+    year: '1991'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-magnetic-materials-and--032c3497.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '1'
+    subpart: '08'
+    year: '1992'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-common-to-power-telecommunications-and-electronics-piezoelectric-devices-f-a092bbae.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '5'
+    subpart: '01'
+    year: '1985'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-electromedical-equipment-radiology-and-radiological-physics--5170ecbb.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '2'
+    subpart: '11'
+    year: '1986'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-power-engineering-generation-transmission-and-distribution-o-d53c0b66.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '2'
+    subpart: '06'
+    year: '1985'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-power-engineering-switchgear-and-controlgear-terminology-inc-170b516f.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '3'
+    subpart: '04'
+    year: '1976'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-broadcasting-and-televisi-40f9240f.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '3'
+    subpart: '01'
+    year: '1971'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-general-telecommunication-f54f385f.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '3'
+    subpart: '14'
+    year: '1992'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-oscillations-signals-and--8002eecc.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '3'
+    subpart: '06'
+    year: '1971'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-radio-location-and-naviga-a6859759.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '3'
+    subpart: '11'
+    year: '1983'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-space-radiocommunications-53e7329a.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '3'
+    subpart: '16'
+    year: '1992'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-switching-and-signalling--08e72e93.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '3'
+    subpart: '12'
+    year: '1991'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-telecommunications-channe-2ccc2523.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '4727'
+    part: '3'
+    subpart: '03'
+    year: '1992'
+  :file: data/glossary-of-electrotechnical-power-telecommunication-electronics-lighting-and-colour-terms-terms-particular-to-telecommunications-and-electronics-telegraphy-facsimile-and--d17129ea.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -980894,6 +981984,16 @@
     reapproval: '2018'
   :file: data/standard-test-method-for-linear-flame-propagation-rate-of-lubricating-oils-and-hydraulic-fluids.yaml
 - :id:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5306'
+      part: '9'
+      year: '2015'
+    format: abbr_with_topic
+    topic: Fire
+  :file: data/expert-commentary-on-bs-5306-9-2015-fire-extinguishing-installations-and-equipment-on-premises-recharging-of-portable-fire-extinguishers-code-of-practice.yaml
+- :id:
     _type: pubid:bsi:british-standard
     number: '5307'
     year: '1976'
@@ -1040259,14 +1041359,6 @@
       year: '2004'
   :file: data/rotating-electrical-machines-thermal-protection.yaml
 - :id:
-    _type: pubid:iec:international-standard
-    edition: '1'
-    number: '60034'
-    part: '18'
-    subpart: '41'
-    year: '2006'
-  :file: data/iec-60034-18-41-rotating-electrical-machines-part-18-41-qualification-and-type-tests-for-type-i-electrical-insulation-systems-used-in-rotating-electrical-machines-fed-from-voltage-converters.yaml
-- :id:
     _type: pubid:iec:technical-specification
     number: '60034'
     part: '27'
@@ -1040342,6 +1041434,14 @@
         part: '7'
         year: '2022'
   :file: data/rotating-electrical-machines-classification-of-types-of-construction-mounting-arrangements-and-terminal-box-position-im-code.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    edition: '1'
+    number: '60034'
+    part: '18'
+    subpart: '41'
+    year: '2006'
+  :file: data/iec-60034-18-41-rotating-electrical-machines-part-18-41-qualification-and-type-tests-for-type-i-electrical-insulation-systems-used-in-rotating-electrical-machines-fed-from-e894039b.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1049996,28 +1051096,6 @@
       year: '2002'
   :file: data/electrical-insulating-materials-thermal-endurance-properties-instructions-for-calculating-thermal-endurance-characteristics.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '60216'
-      part: '7'
-      subpart: '2'
-      year: '2016'
-  :file: data/electrical-insulating-materials-thermal-endurance-properties-results-of-the-round-robin-tests-to-validate-procedures-of-iec-ts-60216-7-1-by-non-isothermal-kinetic-analysis-of-thermogravimetric-data.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '60216'
-      part: '7'
-      subpart: '1'
-      year: '2015'
-  :file: data/electrical-insulation-materials-thermal-endurance-properties-accelerated-determination-of-relative-thermal-endurance-using-analytical-test-methods-rte-sub-a-sub-instructions-for-calculations-based-on-activation-energy.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1050059,6 +1051137,28 @@
     vap:
     - CMV
   :file: data/electrical-insulating-materials-thermal-endurance-properties-determination-of-relative-temperature-index-rti-of-an-insulating-material-2.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '60216'
+      part: '7'
+      subpart: '2'
+      year: '2016'
+  :file: data/electrical-insulating-materials-thermal-endurance-properties-results-of-the-round-robin-tests-to-validate-procedures-of-iec-ts-60216-7-1-by-non-isothermal-kinetic-analysis-7c37c1d0.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '60216'
+      part: '7'
+      subpart: '1'
+      year: '2015'
+  :file: data/electrical-insulation-materials-thermal-endurance-properties-accelerated-determination-of-relative-thermal-endurance-using-analytical-test-methods-rte-sub-a-sub-instructio-91b64389.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '6022'
@@ -1069431,6 +1070531,32 @@
     year: '2000'
   :file: data/graphical-symbols-for-use-on-equipment-overview-and-application-1.yaml
 - :id:
+    _type: pubid:bsi:published-document
+    number: '60417'
+    year: '2013'
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    stage:
+      name: Published Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: PD
+    typed_stage:
+      name: Published Document
+      code: pubpd
+      type_code: pd
+      stage_code: published
+      abbr:
+      - PD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  :file: data/graphical-symbols-for-use-on-equipment.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1081256,17 +1082382,6 @@
       year: '2026'
   :file: data/insulation-coordination-for-equipment-within-low-voltage-systems-application-guide-explanation-of-the-application-of-the-iec-60664-series-dimensioning-examples-and-dielect-ac9512cc.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '60664'
-      part: '2'
-      subpart: '1'
-      year: '2011'
-  :file: data/insulation-coordination-for-equipment-within-low-voltage-systems-application-guide-explanation-of-the-application-of-the-iec-60664-series-dimensioning-examples-and-dielectric-testing.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1081342,6 +1082457,17 @@
     subpart: '2'
     year: '2002'
   :file: data/insulation-coordination-for-equipment-within-low-voltage-systems-part-2-interface-considerations-section-2-application-guide.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '60664'
+      part: '2'
+      subpart: '1'
+      year: '2011'
+  :file: data/insulation-coordination-for-equipment-within-low-voltage-systems-application-guide-explanation-of-the-application-of-the-iec-60664-series-dimensioning-examples-and-dielect-7db42f43.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1086936,34 +1088062,12 @@
     publisher:
       body: PD
     base:
-      _type: pubid:iec:technical-specification
-      number: '60721'
-      part: '4'
-      subpart: '3'
-      year: '2023'
-  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-3-to-the-environmental-tests-of-iec-60068-stationary-use-at-weather-protected-locations.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
       _type: pubid:iec:technical-report
       number: '60721'
       part: '4'
       subpart: '5'
       year: '2002'
   :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of--3a3e7d11.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '60721'
-      part: '4'
-      subpart: '0'
-      year: '2002'
-  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of-iec-60068-introduction.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1086991,34 +1088095,12 @@
     publisher:
       body: PD
     base:
-      _type: pubid:iec:technical-report
-      number: '60721'
-      part: '4'
-      subpart: '4'
-      year: '2002'
-  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of-iec-60068-stationary-use-at-non-weatherprotected-locations.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
+      _type: pubid:iec:technical-specification
       number: '60721'
       part: '4'
       subpart: '3'
-      year: '2002'
-  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of-iec-60068-stationary-use-at-weatherprotected-locations.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '60721'
-      part: '4'
-      subpart: '1'
-      year: '2002'
-  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of-iec-60068-storage.yaml
+      year: '2023'
+  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-3-to-the-environmental-tests-o-6c2a7562.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1087029,7 +1088111,51 @@
       part: '4'
       subpart: '2'
       year: '2002'
-  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of-iec-60068-transportation.yaml
+  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of--01516a79.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '60721'
+      part: '4'
+      subpart: '4'
+      year: '2002'
+  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of--5dd07ad5.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '60721'
+      part: '4'
+      subpart: '0'
+      year: '2002'
+  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of--5e62e228.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '60721'
+      part: '4'
+      subpart: '1'
+      year: '2002'
+  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of--840cd1e5.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '60721'
+      part: '4'
+      subpart: '3'
+      year: '2002'
+  :file: data/classification-of-environmental-conditions-guidance-for-the-correlation-and-transformation-of-environmental-condition-classes-of-iec-60721-3-to-the-environmental-tests-of--bfaa5ec7.yaml
 - :id:
     _type: pubid:iec:international-standard
     number: '60724'
@@ -1087043,7 +1088169,7 @@
       _type: pubid:iec:technical-report
       number: '60725'
       year: '2012'
-  :file: data/consideration-of-reference-impedances-and-public-supply-network-impedances-for-use-in-determining-disturbance-characteristics-of-electrical-equipment-having-a-rated-current-75-a-per-phase.yaml
+  :file: data/consideration-of-reference-impedances-and-public-supply-network-impedances-for-use-in-determining-disturbance-characteristics-of-electrical-equipment-having-a-rated-curren-2161c54b.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1087052,7 +1088178,7 @@
       _type: pubid:iec:technical-report
       number: '60725'
       year: '2005'
-  :file: data/consideration-on-reference-impedances-and-public-supply-network-impedances-for-use-in-determinig-disturbance-characteristics-of-electrical-equipment-having-a-rated-current-75-a-per-phase.yaml
+  :file: data/consideration-on-reference-impedances-and-public-supply-network-impedances-for-use-in-determinig-disturbance-characteristics-of-electrical-equipment-having-a-rated-current-02050cb9.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1106075,17 +1107201,6 @@
       year: '2023'
   :file: data/electromagnetic-compatibility-description-of-the-characteristics-of-networks-with-high-penetration-of-power-electronic-converters.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '61000'
-      part: '3'
-      subpart: '14'
-      year: '2011'
-  :file: data/electromagnetic-compatibility-emc-assessment-of-emission-limits-for-harmonics-interharmonics-voltage-fluctuations-and-unbalance-for-the-connection-of-disturbing-installations-to-lv-power-systems.yaml
-- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -1106319,17 +1107434,6 @@
       year: '2022'
   :file: data/electromagnetic-compatibility-emc-general-historical-rationale-for-the-limitation-of-power-frequency-conducted-harmonic-current-emissions-from-equipment-in-the-frequency-r-cb3cdbb2.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '61000'
-      part: '1'
-      subpart: '4'
-      year: '2005'
-  :file: data/electromagnetic-compatibility-emc-general-historical-rationale-for-the-limitation-of-power-frequency-conducted-harmonic-current-emmissions-from-equipment-in-the-frequency-range-up-to-2-khz.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1106337,17 +1107441,6 @@
       part: 1-2
       year: '2016'
   :file: data/electromagnetic-compatibility-emc-general-methodology-for-the-achievement-of-functional-safety-of-electrical-and-electronic-systems-including-equipment-with-regard-to-elec-3dba231d.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '61000'
-      part: '1'
-      subpart: '2'
-      year: '2008'
-  :file: data/electromagnetic-compatibility-emc-general-methodology-for-the-achievement-of-functional-safety-of-electrical-and-electronic-systems-including-equipment-with-regard-to-electromagnetic-phenomena.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1108264,6 +1109357,39 @@
           year: '2013'
   :file: data/electromagnetic-compatibility-emc-limits-limitation-of-voltage-changes-voltage-fluctuations-and-flicker-in-public-low-voltage-supply-systems-for-equipment-with-rated-current-16-a-per-phase-and-not-subject-to-conditional-connection-4.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '61000'
+      part: '3'
+      subpart: '14'
+      year: '2011'
+  :file: data/electromagnetic-compatibility-emc-assessment-of-emission-limits-for-harmonics-interharmonics-voltage-fluctuations-and-unbalance-for-the-connection-of-disturbing-installati-ebf3e77b.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '61000'
+      part: '1'
+      subpart: '4'
+      year: '2005'
+  :file: data/electromagnetic-compatibility-emc-general-historical-rationale-for-the-limitation-of-power-frequency-conducted-harmonic-current-emmissions-from-equipment-in-the-frequency--dfac5d5e.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '61000'
+      part: '1'
+      subpart: '2'
+      year: '2008'
+  :file: data/electromagnetic-compatibility-emc-general-methodology-for-the-achievement-of-functional-safety-of-electrical-and-electronic-systems-including-equipment-with-regard-to-elec-6ba5b645.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1108772,18 +1109898,6 @@
     _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
-    translation_lang: header
-    base:
-      _type: pubid:iec:technical-report
-      number: '61010'
-      part: '3'
-      subpart: '032'
-      year: '2002'
-  :file: data/pdiec-tr61010-3-032-2002-safety-rquirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-part-3-032-conformity-verification-report-for-iec-61010-2-032-1994-particular-requirements-for-hand-held-current-clamps-for.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
     base:
       _type: pubid:iec:technical-report
       number: '61010'
@@ -1108826,18 +1109940,6 @@
       subpart: '010'
       year: '1999'
   :file: data/safety-requirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-conformity-verification-report-for-iec-61010-2-010-particular-requirements-for-labo-eb6c30de.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    translation_lang: Disk
-    base:
-      _type: pubid:iec:technical-report
-      number: '61010'
-      part: '3'
-      subpart: '042'
-      year: '2002'
-  :file: data/safety-requirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-conformity-verification-report-for-iec-61010-2-042-1997-particular-requirements-for-autoclaves-and-sterilizers-using-toxic-gas-for-the-treatment-of-1.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1109741,17 +1110843,6 @@
   :file: data/safety-requirements-for-electrical-equipment-for-measurement-controland-laboratory-use-particular-requirements-for-laboratory-equipment-for-mixing-and-stirring.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '61010'
-      part: '3'
-      subpart: '041'
-      year: '2002'
-  :file: data/safety-requirements-for-electrical-equipment-for-measurment-control-and-laboratory-use-conformity-verification-report-for-iec-61010-2-041-1995-particular-requirements-for-autoclaves-using-steam-for-the-treatment-of-medical-materials-and.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
     base:
       _type: pubid:iec:international-standard
       number: '61010'
@@ -1109797,6 +1110888,41 @@
     vap:
     - CMV
   :file: data/safety-requirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-safety-requirements-for-hand-held-and-hand-manipulated-probe-assemblies-for-electri-5b1bf849.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    translation_lang: header
+    base:
+      _type: pubid:iec:technical-report
+      number: '61010'
+      part: '3'
+      subpart: '032'
+      year: '2002'
+  :file: data/pdiec-tr61010-3-032-2002-safety-rquirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-part-3-032-conformity-verification-report-for-iec-61010-2-0-6d467a13.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    translation_lang: Disk
+    base:
+      _type: pubid:iec:technical-report
+      number: '61010'
+      part: '3'
+      subpart: '042'
+      year: '2002'
+  :file: data/safety-requirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-conformity-verification-report-for-iec-61010-2-042-1997-particular-requirements-for-9edc434b.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '61010'
+      part: '3'
+      subpart: '041'
+      year: '2002'
+  :file: data/safety-requirements-for-electrical-equipment-for-measurment-control-and-laboratory-use-conformity-verification-report-for-iec-61010-2-041-1995-particular-requirements-for--abb9bf38.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1112207,17 +1113333,6 @@
         year: '2019'
   :file: data/connectors-for-electrical-and-electronic-equipment-product-requirements-rectangular-connectors-detail-specification-for-10-way-shielded-free-and-fixed-connectors-for-i-o-a-df20d7f3.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61076'
-      part: '3'
-      subpart: '126'
-      year: '2018'
-  :file: data/connectors-for-electrical-and-electronic-equipment-product-requirements-rectangular-connectors-detail-specification-for-5-pole-power-connector-for-industrial-environments-with-push-pull-locking.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -1112421,17 +1113536,6 @@
       year: '2011'
   :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-blank-detail-specification.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61076'
-      part: '2'
-      subpart: '110'
-      year: '2010'
-  :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-circular-connectors-m-12-x-1-with-screw-locking-for-high-speed-ethernet-and-high-speed-data-communication-with-frequencies-up-to-500-mhz.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1112447,28 +1113551,6 @@
       part: 2-104
       year: '2014'
   :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-circular-connectors-with-m8-screw-locking-or-snap-locking.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61076'
-      part: '2'
-      subpart: '107'
-      year: '2007'
-  :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-circular-hybrid-connectors-m12-with-electrical-and-fibre-optic-contacts-with-screw-locking.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61076'
-      part: '2'
-      subpart: '109'
-      year: '2010'
-  :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-connectors-m-12-1-with-screw-locking-for-data-transmissions-with-frequencies-up-to-500-mhz.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1112504,17 +1113586,6 @@
       subpart: '114'
       year: '2016'
   :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-data-and-power-connectors-with-m8-screw-locking.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61076'
-      part: '2'
-      subpart: '108'
-      year: '2009'
-  :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-glass-to-metal-seal-style-m12-connectors-with-screw-locking-intended-to-mate-with-connectors-conforming-to-iec-61076-2-101.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1112962,6 +1114033,61 @@
         subpart: '118'
         year: '2026'
   :file: data/connectors-for-electrical-and-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-shielded-and-unshielded-free-and-fixed-connectors-with-d16d4437.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61076'
+      part: '3'
+      subpart: '126'
+      year: '2018'
+  :file: data/connectors-for-electrical-and-electronic-equipment-product-requirements-rectangular-connectors-detail-specification-for-5-pole-power-connector-for-industrial-environments--12586130.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61076'
+      part: '2'
+      subpart: '110'
+      year: '2010'
+  :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-circular-connectors-m-12-x-1-with-screw-locking-for-high-speed-ethern-48405f40.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61076'
+      part: '2'
+      subpart: '107'
+      year: '2007'
+  :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-circular-hybrid-connectors-m12-with-electrical-and-fibre-optic-contac-4281c097.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61076'
+      part: '2'
+      subpart: '109'
+      year: '2010'
+  :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-connectors-m-12-1-with-screw-locking-for-data-transmissions-with-freq-591cfd7e.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61076'
+      part: '2'
+      subpart: '108'
+      year: '2009'
+  :file: data/connectors-for-electronic-equipment-product-requirements-circular-connectors-detail-specification-for-glass-to-metal-seal-style-m12-connectors-with-screw-locking-intended--fbd6eb1f.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1115289,17 +1116415,6 @@
       year: '2024'
   :file: data/multicore-and-symmetrical-pair-quad-cables-for-digital-communications-symmetrical-pair-quad-cables-for-horizontal-floor-wiring-with-transmission-characteristics-up-to-1-00-0cb3dd0f.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61156'
-      part: '1'
-      subpart: '4'
-      year: '2010'
-  :file: data/multicore-and-symmetrical-pair-quad-cables-for-digital-communications-symmetrical-pair-quad-cables-with-transmission-characteristics-up-to-1000-mhz-conductor-heating-of-bundled-data-grade-cables-for-limited-power-transmission-based-on-ieee.yaml
-- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -1115602,6 +1116717,17 @@
     subpart: '2'
     year: '2003'
   :file: data/multiucore-and-symmetrical-pair-qyad-cables-for-digital-communications-symmetrical-pair-cables-for-digital-and-analog-communications-with-transmission-characteristics-up-t-45a48bc1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61156'
+      part: '1'
+      subpart: '4'
+      year: '2010'
+  :file: data/multicore-and-symmetrical-pair-quad-cables-for-digital-communications-symmetrical-pair-quad-cables-with-transmission-characteristics-up-to-1000-mhz-conductor-heating-of-bu-a5aa8a21.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1118007,16 +1119133,6 @@
       year: '2002'
   :file: data/maritime-navigation-and-radiocommunication-equipment-and-systems-digital-interfaces-single-talker-and-multiple-listeners-extra-requirements-to-iec-61162-1-for-the-uais.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61162'
-      part: '102'
-      year: '2003'
-  :file: data/maritime-navigation-and-radiocommunication-equipment-and-systems-digital-interfaces-single-talker-and-multiple-listeners-extra-requirements-to-iec-61162-1-for-the-voyage-data-recorder.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -1118102,6 +1119218,16 @@
     vap:
     - CMV
   :file: data/maritime-navigation-and-radiocommunication-equipment-and-systems-digital-interfaces-single-talker-and-multiple-listeners-high-speed-transmission-3.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61162'
+      part: '102'
+      year: '2003'
+  :file: data/maritime-navigation-and-radiocommunication-equipment-and-systems-digital-interfaces-single-talker-and-multiple-listeners-extra-requirements-to-iec-61162-1-for-the-voyage-d-7f129904.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1118832,16 +1119958,6 @@
       year: '2011'
   :file: data/radio-frequency-connectors-sectional-specification-radio-frequency-coaxial-connectors-of-type-ssmb.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61169'
-      part: '4'
-      year: '2006'
-  :file: data/radio-frequency-connectors-sectional-specification-radio-frequency-coaxial-connectors-with-inner-diameter-of-outer-conductor-16-mm-0-63-in-with-screw-lock-characteristic-impedance-50-ω-type-7-16.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -1118942,6 +1120058,16 @@
       subpart: '51'
       year: '2020'
   :file: data/radio-frequency-connectors-technical-specification-of-electrical-tests-uncertainty-specification-of-frequency-domain-test-for-return-loss.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61169'
+      part: '4'
+      year: '2006'
+  :file: data/radio-frequency-connectors-sectional-specification-radio-frequency-coaxial-connectors-with-inner-diameter-of-outer-conductor-16-mm-0-63-in-with-screw-lock-characteristic-i-c59d486a.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -1119746,17 +1120872,6 @@
       year: '2013'
   :file: data/test-methods-for-electrical-materials-printed-boards-and-other-interconnection-structures-and-assemblies-measurement-of-melting-temperature-or-melting-temperature-ranges-o-7de3a6b3.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '61189'
-      part: '3'
-      subpart: '914'
-      year: '2017'
-  :file: data/test-methods-for-electrical-materials-printed-boards-and-other-interconnection-structures-and-assemblies-test-method-for-thermal-conductivity-of-printed-circuit-boards-for-high-brightness-leds-guidelines.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1119764,17 +1120879,6 @@
       part: '3'
       year: '1997'
   :file: data/test-methods-for-electrical-materials-printed-boards-and-other-interconnection-structures-and-assemblies-test-methods-for-interconnection-structures-printed-boards-1.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '61189'
-      part: '3'
-      subpart: '301'
-      year: '2016'
-  :file: data/test-methods-for-electrical-materials-printed-boards-and-other-interconnection-structures-and-assemblies-test-methods-for-interconnection-structures-printed-boards-appearance-inspection-method-for-plated-surfaces-on-pwb.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1119892,6 +1120996,28 @@
     subpart: '913'
     year: '2011'
   :file: data/test-methods-for-electrical-materials-printed-boards-and-other-interconnection-structures-and-assemblies-test-methods-for-interconnection-structures-printed-boards-electro-1782762f.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '61189'
+      part: '3'
+      subpart: '914'
+      year: '2017'
+  :file: data/test-methods-for-electrical-materials-printed-boards-and-other-interconnection-structures-and-assemblies-test-method-for-thermal-conductivity-of-printed-circuit-boards-for-4b825b42.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '61189'
+      part: '3'
+      subpart: '301'
+      year: '2016'
+  :file: data/test-methods-for-electrical-materials-printed-boards-and-other-interconnection-structures-and-assemblies-test-methods-for-interconnection-structures-printed-boards-appeara-3858a376.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '6119'
@@ -1126719,17 +1127845,6 @@
       year: '2010'
   :file: data/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-examinations-and-measurements-fibre-optic-connector-endface-visual-and-aut-7e09425b.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61300'
-      part: '3'
-      subpart: '35'
-      year: '2002'
-  :file: data/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-examinations-and-measurements-fibre-optic-cylindrical-connector-endface-visual-inspection.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1126833,28 +1127948,6 @@
       part: 3-29
       year: '2006'
   :file: data/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-examinations-and-measurements-measurement-techniques-for-characterizing-th-04772f64.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61300'
-      part: '3'
-      subpart: '29'
-      year: '2002'
-  :file: data/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-examinations-and-measurements-measurement-techniques-for-characterizing-the-amplitude-of-the-spectral-transfer-function-of-dwdm-components.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61300'
-      part: '3'
-      subpart: '43'
-      year: '2006'
-  :file: data/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-examinations-and-measurements-mode-transfer-function-measurement-for-fibre-optic-sources-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1128420,6 +1129513,39 @@
       year: '2008'
   :file: data/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-examinations-and-measurements-attenuation-of-single-mode-alignment-sleeves-bfe00d4e.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61300'
+      part: '3'
+      subpart: '35'
+      year: '2002'
+  :file: data/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-examinations-and-measurements-fibre-optic-cylindrical-connector-endface-vi-1b7b514a.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61300'
+      part: '3'
+      subpart: '29'
+      year: '2002'
+  :file: data/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-examinations-and-measurements-measurement-techniques-for-characterizing-th-261b5381.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61300'
+      part: '3'
+      subpart: '43'
+      year: '2006'
+  :file: data/fibre-optic-interconnecting-devices-and-passive-components-basic-test-and-measurement-procedures-examinations-and-measurements-mode-transfer-function-measurement-for-fibre-9ee4d6ff.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -1129551,17 +1130677,6 @@
       year: '2006'
   :file: data/waveguide-type-dielectric-resonators-general-information-and-test-conditions-measurement-method-of-complex-relative-permittivity-for-dielectric-resonator-materials-at-mill-4ae58157.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61338'
-      part: '1'
-      subpart: '5'
-      year: '2010'
-  :file: data/waveguide-type-dielectric-resonators-general-information-and-test-conditions-measurement-method-of-conductivity-at-interface-between-conductor-layer-and-dielectric-substrate-at-microwave-frequency-1.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1129599,6 +1130714,17 @@
     part: '2'
     year: '2000'
   :file: data/waveguide-type-dielectric-resonators-guide-to-the-use-of-waveguide-type-dielectric-resonators.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61338'
+      part: '1'
+      subpart: '5'
+      year: '2010'
+  :file: data/waveguide-type-dielectric-resonators-general-information-and-test-conditions-measurement-method-of-conductivity-at-interface-between-conductor-layer-and-dielectric-substra-f3006a3a.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1135065,31 +1136191,9 @@
       _type: pubid:iec:technical-specification
       number: '61496'
       part: '4'
-      subpart: '2'
-      year: '2014'
-  :file: data/safety-of-machinery-electro-sensitive-protective-equipment-particular-requirements-for-equipment-using-vision-based-protective-devices-vbpd-additional-requirements-when-using-reference-pattern-techniques-vbpdpp.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '61496'
-      part: '4'
       subpart: '3'
       year: '2022'
   :file: data/safety-of-machinery-electro-sensitive-protective-equipment-particular-requirements-for-equipment-using-vision-based-protective-devices-vbpd-additional-requirements-when-us-ece24bf2.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '61496'
-      part: '4'
-      subpart: '3'
-      year: '2015'
-  :file: data/safety-of-machinery-electro-sensitive-protective-equipment-particular-requirements-for-equipment-using-vision-based-protective-devices-vbpd-additional-requirements-when-using-stereo-vision-techniques-vbpdst.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1135110,6 +1136214,28 @@
       part: '5'
       year: '2023'
   :file: data/safety-of-machinery-electro-sensitive-protective-equipment-particular-requirements-for-radar-based-protective-devices.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '61496'
+      part: '4'
+      subpart: '3'
+      year: '2015'
+  :file: data/safety-of-machinery-electro-sensitive-protective-equipment-particular-requirements-for-equipment-using-vision-based-protective-devices-vbpd-additional-requirements-when-us-2cf09a4e.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '61496'
+      part: '4'
+      subpart: '2'
+      year: '2014'
+  :file: data/safety-of-machinery-electro-sensitive-protective-equipment-particular-requirements-for-equipment-using-vision-based-protective-devices-vbpd-additional-requirements-when-us-361a9631.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -1135577,17 +1136703,6 @@
       year: '2010'
   :file: data/functional-safety-of-electrical-electronic-programmable-electronic-safety-related-systems-software-requirements-1.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '61508'
-      part: '3'
-      subpart: '1'
-      year: '2016'
-  :file: data/functional-safety-of-electrical-electronic-programmable-electronic-safety-related-systems-software-requirements-reuse-of-pre-existing-software-elements-to-implement-all-or-part-of-a-safety-function.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1135604,6 +1136719,17 @@
     vap:
     - CMV
   :file: data/functional-safety-of-electrical-electronic-programmable-electronic-safety-related-systems-part-1-7-commented-version.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '61508'
+      part: '3'
+      subpart: '1'
+      year: '2016'
+  :file: data/functional-safety-of-electrical-electronic-programmable-electronic-safety-related-systems-software-requirements-reuse-of-pre-existing-software-elements-to-implement-all-or-3594ad9c.yaml
 - :id:
     _type: pubid:bsi:british-standard
     number: '6151'
@@ -1141702,17 +1142828,6 @@
       year: '2011'
   :file: data/fibre-optic-interconnecting-devices-and-passive-components-performance-standard-fibre-optic-passive-chromatic-dispersion-compensator-using-single-mode-dispersion-compensat-c6341324.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61753'
-      part: '1'
-      subpart: '3'
-      year: '2009'
-  :file: data/fibre-optic-interconnecting-devices-and-passive-components-performance-standard-general-and-guidance-for-performance-standards-single-mode-fibre-optic-connector-performance-for-harsh-industrial-operating-conditions.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1141868,17 +1142983,6 @@
       part: '083-2'
       year: '2008'
   :file: data/fibre-optic-interconnecting-devices-and-passive-components-performance-standard-non-connectorised-single-mode-fibre-optic-c-band-l-band-wdm-devices-for-category-c-controll-e9e86591.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61753'
-      part: '088'
-      subpart: '2'
-      year: '2010'
-  :file: data/fibre-optic-interconnecting-devices-and-passive-components-performance-standard-non-connectorised-single-mode-fibre-optic-lan-wdm-devices-with-channel-spacing-of-800-ghz-for-category-c-controlled-environments.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1142450,6 +1143554,28 @@
     subpart: '2'
     year: '2008'
   :file: data/iec61753-2008-fibre-optic-interconnecting-devices-and-passive-components-performance-standard-part-082-2-pigtailed-single-mode-fibre-optic-1-31-1-55-um-wwdm-devices-for-ca-95d56861.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61753'
+      part: '1'
+      subpart: '3'
+      year: '2009'
+  :file: data/fibre-optic-interconnecting-devices-and-passive-components-performance-standard-general-and-guidance-for-performance-standards-single-mode-fibre-optic-connector-performanc-4aa13719.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61753'
+      part: '088'
+      subpart: '2'
+      year: '2010'
+  :file: data/fibre-optic-interconnecting-devices-and-passive-components-performance-standard-non-connectorised-single-mode-fibre-optic-lan-wdm-devices-with-channel-spacing-of-800-ghz-f-5271a1ff.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1148214,17 +1149340,6 @@
           year: '2010'
   :file: data/communication-networks-and-systems-for-power-utility-automation-basic-information-and-communication-structure-abstract-communication-service-interface-acsi-1.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '61850'
-      part: '7'
-      subpart: '500'
-      year: '2017'
-  :file: data/communication-networks-and-systems-for-power-utility-automation-basic-information-and-communication-structure-use-of-logical-nodes-for-modeling-application-functions-and-related-concepts-and-guidelines-for-substations.yaml
-- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -1149179,6 +1150294,17 @@
           year: '2010'
   :file: data/communication-networks-and-systems-for-power-utility-automation-basic-communication-structure-compatible-logical-node-classes-and-data-object-classes.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '61850'
+      part: '7'
+      subpart: '500'
+      year: '2017'
+  :file: data/communication-networks-and-systems-for-power-utility-automation-basic-information-and-communication-structure-use-of-logical-nodes-for-modeling-application-functions-and-r-57b8e594.yaml
+- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1149251,34 +1150377,6 @@
         subpart: '3'
         year: '2026'
   :file: data/electric-vehicle-conductive-charging-system-dc-electric-vehicle-supply-equipment-megawatt-charging-systems-1.yaml
-- :id:
-    _type: pubid:bsi:adopted-european-norm
-    publisher:
-      body: PD
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      publisher: CLC
-      adopted:
-        _type: pubid:iec:technical-specification
-        number: '61851'
-        part: '3'
-        subpart: '1'
-        year: '2023'
-  :file: data/electric-vehicle-conductive-charging-system-dc-ev-supply-equipment-where-protection-relies-on-double-or-reinforced-insulation-general-rules-and-requirements-for-stationary-equipment.yaml
-- :id:
-    _type: pubid:bsi:adopted-european-norm
-    publisher:
-      body: PD
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      publisher: CLC
-      adopted:
-        _type: pubid:iec:technical-specification
-        number: '61851'
-        part: '3'
-        subpart: '2'
-        year: '2023'
-  :file: data/electric-vehicle-conductive-charging-system-dc-ev-supply-equipment-where-protection-relies-on-double-or-reinforced-insulation-particular-requirements-for-portable-and-mobile-equipment.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1149427,9 +1150525,9 @@
         _type: pubid:iec:technical-specification
         number: '61851'
         part: '3'
-        subpart: '5'
+        subpart: '6'
         year: '2023'
-  :file: data/electric-vehicles-conductive-charging-system-dc-ev-supply-equipment-where-protection-relies-on-double-or-reinforced-insulation-pre-defined-communication-parameters-and-general-application-objects-1.yaml
+  :file: data/electric-vehicles-conductive-charging-system-dc-ev-supply-equipment-where-protection-relies-on-double-or-reinforced-insulation-voltage-converter-unit-communication-1.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     publisher:
@@ -1149441,9 +1150539,37 @@
         _type: pubid:iec:technical-specification
         number: '61851'
         part: '3'
-        subpart: '6'
+        subpart: '1'
         year: '2023'
-  :file: data/electric-vehicles-conductive-charging-system-dc-ev-supply-equipment-where-protection-relies-on-double-or-reinforced-insulation-voltage-converter-unit-communication-1.yaml
+  :file: data/electric-vehicle-conductive-charging-system-dc-ev-supply-equipment-where-protection-relies-on-double-or-reinforced-insulation-general-rules-and-requirements-for-stationary-d049eb88.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      publisher: CLC
+      adopted:
+        _type: pubid:iec:technical-specification
+        number: '61851'
+        part: '3'
+        subpart: '2'
+        year: '2023'
+  :file: data/electric-vehicle-conductive-charging-system-dc-ev-supply-equipment-where-protection-relies-on-double-or-reinforced-insulation-particular-requirements-for-portable-and-mobi-b9df8611.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      publisher: CLC
+      adopted:
+        _type: pubid:iec:technical-specification
+        number: '61851'
+        part: '3'
+        subpart: '5'
+        year: '2023'
+  :file: data/electric-vehicles-conductive-charging-system-dc-ev-supply-equipment-where-protection-relies-on-double-or-reinforced-insulation-pre-defined-communication-parameters-and-gen-2436a622.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1152995,17 +1154121,6 @@
       year: '2002'
   :file: data/integrated-circuits-measurement-of-electromagnetic-emissions-150-khz-to-1-ghz-general-conditions-and-definitions.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '61967'
-      part: '4'
-      subpart: '1'
-      year: '2005'
-  :file: data/integrated-circuits-measurement-of-electromagnetic-emissions-150-khz-to-1-ghz-measurement-of-conducted-emissions-1-ohm-150-ohm-direct-coupling-method-application-guidance-to-iec-61967-4.yaml
-- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -1153159,6 +1154274,17 @@
       part: '3'
       year: '2014'
   :file: data/integrated-circuits-measurement-of-electromagnetic-emissions-measurement-of-radiated-emissions-surface-scan-method.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '61967'
+      part: '4'
+      subpart: '1'
+      year: '2005'
+  :file: data/integrated-circuits-measurement-of-electromagnetic-emissions-150-khz-to-1-ghz-measurement-of-conducted-emissions-1-ohm-150-ohm-direct-coupling-method-application-guidance--3e58b679.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1154804,17 +1155930,6 @@
     base:
       _type: pubid:iec:technical-specification
       number: '61994'
-      part: '4'
-      subpart: '2'
-      year: '2011'
-  :file: data/piezoelectric-dielectric-and-electrostatic-devices-and-associated-materials-for-frequency-control-selection-and-detection-glossary-piezoelectric-and-dielectric-materials-piezoelectric-ceramics.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '61994'
       part: '3'
       year: '2011'
   :file: data/piezoelectric-dielectric-and-electrostatic-devices-and-associated-materials-for-frequency-control-selection-and-detection-glossary-piezoelectric-and-dielectric-oscillators.yaml
@@ -1154880,6 +1155995,17 @@
     subpart: '1'
     year: '2001'
   :file: data/piezoelectric-and-dielectric-devices-for-frequency-control-and-selection-glossary-piezoelectric-materials-synthetic-quartz-crystal-1.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '61994'
+      part: '4'
+      subpart: '2'
+      year: '2011'
+  :file: data/piezoelectric-dielectric-and-electrostatic-devices-and-associated-materials-for-frequency-control-selection-and-detection-glossary-piezoelectric-and-dielectric-materials-p-acc20c7b.yaml
 - :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1155056,16 +1156182,6 @@
       year: '2013'
   :file: data/maritime-navigation-and-radiocommunication-equipment-and-systems-shipborne-voyage-data-recorder-vdr-performance-requirements-methods-of-testing-and-required-test-results.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:publicly-available-specification
-      number: '61996'
-      part: '2'
-      year: '2005'
-  :file: data/maritime-navigation-and-radiocommunication-equipment-and-systems-shipborne-voyage-data-recorder-vdr-simplified-voyage-data-recorder-s-vdr-performance-requirements-methods-of-testing-and-required-test-results-1.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1155089,6 +1156205,16 @@
       part: '1'
       year: '2008'
   :file: data/maritime-navigation-and-radiocommunication-equipment-and-systems-shipborne-voyage-data-recorder-vdr-voyage-data-recorder-vdr-performance-requirements-methods-of-testing-an-35289311.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:publicly-available-specification
+      number: '61996'
+      part: '2'
+      year: '2005'
+  :file: data/maritime-navigation-and-radiocommunication-equipment-and-systems-shipborne-voyage-data-recorder-vdr-simplified-voyage-data-recorder-s-vdr-performance-requirements-methods--e7225122.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1165330,28 +1166456,6 @@
     base:
       _type: pubid:iec:technical-specification
       number: '62257'
-      part: '8'
-      subpart: '1'
-      year: '2007'
-  :file: data/recommendations-for-small-renewable-energy-and-hybrid-systems-for-rural-electrification-selection-of-batteries-and-battery-management-systems-for-stand-alone-electrification-systems-specific-case-of-automotive-flooded-lead-acid-batteries.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '62257'
-      part: '12'
-      subpart: '1'
-      year: '2007'
-  :file: data/recommendations-for-small-renewable-energy-and-hybrid-systems-for-rural-electrification-selection-of-self-ballasted-lamps-cfl-for-rural-electrification-systems-and-recommendations-for-household-lighting-equipment.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: DD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '62257'
       part: '4'
       year: '2005'
   :file: data/recommendations-for-small-renewable-energy-and-hybrid-systems-for-rural-electrification-system-selection-and-design.yaml
@@ -1165496,6 +1166600,28 @@
     subpart: '1'
     year: '2010'
   :file: data/recommendations-for-small-renewable-energy-and-hybrid-systems-for-rural-electrification-generators-photovoltaic-generators.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62257'
+      part: '8'
+      subpart: '1'
+      year: '2007'
+  :file: data/recommendations-for-small-renewable-energy-and-hybrid-systems-for-rural-electrification-selection-of-batteries-and-battery-management-systems-for-stand-alone-electrificati-0eb2e71e.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: DD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62257'
+      part: '12'
+      subpart: '1'
+      year: '2007'
+  :file: data/recommendations-for-small-renewable-energy-and-hybrid-systems-for-rural-electrification-selection-of-self-ballasted-lamps-cfl-for-rural-electrification-systems-and-recomme-0090fc8e.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1166714,19 +1167840,6 @@
       year: '2024'
   :file: data/high-voltage-switchgear-and-controlgear-guidance-for-the-extension-of-validity-of-type-tests-of-ac-metal-and-solid-insulation-enclosed-switchgear-and-controlgear-for-rated-71f256a1.yaml
 - :id:
-    _type: pubid:bsi:adopted-european-norm
-    publisher:
-      body: PD
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      publisher: CLC
-      adopted:
-        _type: pubid:iec:technical-report
-        number: '62271'
-        part: '307'
-        year: '2019'
-  :file: data/high-voltage-switchgear-and-controlgear-guidance-for-the-extension-of-validity-of-type-tests-of-ac-metal-and-solid-insulation-enclosed-switchgear-and-controlgear-for-rated-voltages-above-1-kv-and-up-to-and-including-52-kv.yaml
-- :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
@@ -1167025,16 +1168138,6 @@
         year: '2023'
   :file: data/high-voltage-switchgear-and-controlgear-seismic-qualification-for-gas-insulated-switchgear-assemblies-metal-enclosed-and-solid-insulation-enclosed-switchgear-for-rated-vol-5ca33d0f.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '62271'
-      part: '210'
-      year: '2013'
-  :file: data/high-voltage-switchgear-and-controlgear-seismic-qualification-for-metal-enclosed-and-solid-insulation-enclosed-switchgear-and-controlgear-assemblies-for-rated-voltages-above-1-kv-and-up-to-and-including-52-kv.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:european-norm
@@ -1167248,6 +1168351,29 @@
         part: '214'
         year: '2024'
   :file: data/high-voltage-switchgear-and-controlgear-internal-arc-classification-for-ac-metal-enclosed-pole-mounted-switchgear-and-controlgear-for-rated-voltages-above-1-kv-and-up-to-a-e3b972b4.yaml
+- :id:
+    _type: pubid:bsi:adopted-european-norm
+    publisher:
+      body: PD
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      publisher: CLC
+      adopted:
+        _type: pubid:iec:technical-report
+        number: '62271'
+        part: '307'
+        year: '2019'
+  :file: data/high-voltage-switchgear-and-controlgear-guidance-for-the-extension-of-validity-of-type-tests-of-ac-metal-and-solid-insulation-enclosed-switchgear-and-controlgear-for-rated-ab47fc35.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62271'
+      part: '210'
+      year: '2013'
+  :file: data/high-voltage-switchgear-and-controlgear-seismic-qualification-for-metal-enclosed-and-solid-insulation-enclosed-switchgear-and-controlgear-assemblies-for-rated-voltages-abo-cd7c47ff.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1171371,16 +1172497,6 @@
       year: '2007'
   :file: data/power-systems-management-and-associated-information-exchange-data-and-communications-security-profiles-including-mms.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '62351'
-      part: '12'
-      year: '2016'
-  :file: data/power-systems-management-and-associated-information-exchange-data-and-communications-security-resilience-and-security-recommendations-for-power-systems-with-distributed-energy-resources-der-cyber-physical-systems.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -1171468,6 +1172584,16 @@
       part: '11'
       year: '2017'
   :file: data/power-systems-management-and-associated-information-exchange-data-and-communications-security-security-for-xml-documents.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '62351'
+      part: '12'
+      year: '2016'
+  :file: data/power-systems-management-and-associated-information-exchange-data-and-communications-security-resilience-and-security-recommendations-for-power-systems-with-distributed-en-5cfae0e5.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1175697,7 +1176823,7 @@
       _type: pubid:iec:technical-specification
       number: '62454'
       year: '2007'
-  :file: data/mechanical-structures-for-electronic-equipment-design-guide-interface-dimensions-and-provisions-for-water-cooling-of-electronic-equipment-within-cabinets-of-the-iec-60297-and-iec-60917-series.yaml
+  :file: data/mechanical-structures-for-electronic-equipment-design-guide-interface-dimensions-and-provisions-for-water-cooling-of-electronic-equipment-within-cabinets-of-the-iec-60297--60a1ae8d.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1176856,16 +1177982,6 @@
           implicit_adoption: true
   :file: data/assessment-of-lighting-equipment-related-to-human-exposure-to-electromagnetic-fields-1.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '62493'
-      part: '1'
-      year: '2013'
-  :file: data/assessment-of-lighting-equipment-related-to-human-exposure-to-electromagnetic-fields-results-of-the-emf-measurement-campaign-from-the-vde-test-and-certification-institute-and-zvei-the-german-electrical-and-electronic-manufacturers.yaml
-- :id:
     _type: pubid:bsi:adopted-european-norm
     base:
       _type: pubid:cencenelec:adopted-european-norm
@@ -1176875,6 +1177991,16 @@
         year: '2010'
       implicit_adoption: true
   :file: data/assessment-of-lighting-equipment-related-to-human-exposure-to-electromagnetic-fields.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '62493'
+      part: '1'
+      year: '2013'
+  :file: data/assessment-of-lighting-equipment-related-to-human-exposure-to-electromagnetic-fields-results-of-the-emf-measurement-campaign-from-the-vde-test-and-certification-institute--449d0408.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1179121,7 +1180247,7 @@
       _type: pubid:iec:technical-specification
       number: '62558'
       year: '2011'
-  :file: data/ultrasonics-real-time-pulse-echo-scanners-phantom-with-cylindrical-artificial-cysts-in-tissue-mimicking-material-and-method-for-evaluation-and-periodic-testing-of-3d-distributions-of-void-detectability-ratio-vdr.yaml
+  :file: data/ultrasonics-real-time-pulse-echo-scanners-phantom-with-cylindrical-artificial-cysts-in-tissue-mimicking-material-and-method-for-evaluation-and-periodic-testing-of-3d-distr-8abcdf6f.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -1179879,21 +1181005,21 @@
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '62578'
-      year: '2015'
-  :file: data/power-electronics-systems-and-equipment-operation-conditions-and-characteristics-of-active-infeed-converter-aic-applications-including-design-recommendations-for-their-emission-values-below-150-khz.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
       body: DD
     base:
       _type: pubid:iec:technical-specification
       number: '62578'
       year: '2009'
   :file: data/power-electronics-systems-and-equipment-operation-conditions-and-characteristics-of-active-infeed-converter-applications.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62578'
+      year: '2015'
+  :file: data/power-electronics-systems-and-equipment-operation-conditions-and-characteristics-of-active-infeed-converter-aic-applications-including-design-recommendations-for-their-emi-df558b39.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1181898,7 +1183024,7 @@
       number: '62610'
       part: '3'
       year: '2009'
-  :file: data/mechanical-structures-for-electronic-equipment-thermal-management-for-cabinets-in-accordance-with-iec-60297-and-iec-60917-series-design-guide-evaluation-method-for-thermoelectrical-cooling-systems-peltier-effect.yaml
+  :file: data/mechanical-structures-for-electronic-equipment-thermal-management-for-cabinets-in-accordance-with-iec-60297-and-iec-60917-series-design-guide-evaluation-method-for-thermoe-04c0d00a.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1181908,7 +1183034,7 @@
       number: '62610'
       part: '1'
       year: '2009'
-  :file: data/mechanical-structures-for-electronic-equipment-thermal-management-for-cabinets-in-accordance-with-iec-60297-and-iec-60917-series-design-guide-interface-dimension-and-provision-for-thermoelectrical-cooling-systems-peltier-effect.yaml
+  :file: data/mechanical-structures-for-electronic-equipment-thermal-management-for-cabinets-in-accordance-with-iec-60297-and-iec-60917-series-design-guide-interface-dimension-and-provi-97a2f94a.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1181918,7 +1183044,7 @@
       number: '62610'
       part: '2'
       year: '2011'
-  :file: data/mechanical-structures-for-electronic-equipment-thermal-management-for-cabinets-in-accordance-with-iec-60297-and-iec-60917-series-design-guide-method-for-the-determination-of-forced-air-cooling-structure.yaml
+  :file: data/mechanical-structures-for-electronic-equipment-thermal-management-for-cabinets-in-accordance-with-iec-60297-and-iec-60917-series-design-guide-method-for-the-determination--a4307cbd.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1182438,16 +1183564,6 @@
       year: '2016'
   :file: data/fibre-optic-interconnecting-devices-and-passive-components-fibre-optic-connector-cleaning-methods.yaml
 - :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '62627'
-      part: '05'
-      year: '2013'
-  :file: data/fibre-optic-interconnecting-devices-and-passive-components-investigation-on-impact-of-contamination-and-scratches-on-optical-performance-of-single-mode-sm-and-multimode-mm-connectors.yaml
-- :id:
     _type: pubid:bsi:consolidated-identifier
     relations:
     - type: consolidates
@@ -1182482,17 +1183598,6 @@
           part: '09'
           year: '2016'
   :file: data/fibre-optic-interconnecting-devices-and-passive-components-part-09-vocabulary-for-passive-optical-devices.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '62627'
-      part: '03'
-      subpart: '01'
-      year: '2011'
-  :file: data/fibre-optic-interconnecting-devices-and-passive-components-reliability-design-of-an-acceptance-test-for-fibre-pistoning-failure-of-connectors-during-temperature-and-humidity-cycling-demarcation-analysis.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1182541,6 +1183646,27 @@
     part: '06'
     year: '2014'
   :file: data/fibre-optic-interconnecting-devices-and-passive-components-mechanical-design-proving-nutation-test-results-for-reinforced-fibre-cable-terminated-with-optical-connectors-fo-5497de5a.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '62627'
+      part: '05'
+      year: '2013'
+  :file: data/fibre-optic-interconnecting-devices-and-passive-components-investigation-on-impact-of-contamination-and-scratches-on-optical-performance-of-single-mode-sm-and-multimode-mm-9e01529a.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '62627'
+      part: '03'
+      subpart: '01'
+      year: '2011'
+  :file: data/fibre-optic-interconnecting-devices-and-passive-components-reliability-design-of-an-acceptance-test-for-fibre-pistoning-failure-of-connectors-during-temperature-and-humidi-dda2ca1a.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1183258,9 +1184384,29 @@
     base:
       _type: pubid:iec:technical-specification
       number: '62647'
+      part: '22'
+      year: '2013'
+  :file: data/process-management-for-avionics-aerospace-and-defence-electronic-systems-containing-lead-free-solder-technical-guidelines.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62647'
       part: '21'
       year: '2013'
-  :file: data/process-management-for-avionics-aerospace-and-defence-electronic-systems-containing-lead-free-solder-program-management-systems-engineering-guidelines-for-managing-the-transition-to-lead-free-electronics.yaml
+  :file: data/process-management-for-avionics-aerospace-and-defence-electronic-systems-containing-lead-free-solder-program-management-systems-engineering-guidelines-for-managing-the-tra-4de9fc36.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62647'
+      part: '23'
+      year: '2013'
+  :file: data/process-management-for-avionics-aerospace-and-defence-electronic-systems-containing-lead-free-solder-rework-and-repair-guidance-to-address-the-implications-of-lead-free-el-4d2dbc8d.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1183270,27 +1184416,7 @@
       number: '62647'
       part: '23'
       year: '2011'
-  :file: data/process-management-for-avionics-aerospace-and-defence-electronic-systems-containing-lead-free-solder-rework-and-repair-guidance-to-address-the-implications-of-lead-free-electronics-and-mixed-assemblies-1.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '62647'
-      part: '23'
-      year: '2013'
-  :file: data/process-management-for-avionics-aerospace-and-defence-electronic-systems-containing-lead-free-solder-rework-and-repair-guidance-to-address-the-implications-of-lead-free-electronics-and-mixed-assemblies.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '62647'
-      part: '22'
-      year: '2013'
-  :file: data/process-management-for-avionics-aerospace-and-defence-electronic-systems-containing-lead-free-solder-technical-guidelines.yaml
+  :file: data/process-management-for-avionics-aerospace-and-defence-electronic-systems-containing-lead-free-solder-rework-and-repair-guidance-to-address-the-implications-of-lead-free-el-a0256709.yaml
 - :id:
     _type: pubid:iec:international-standard
     number: '62648'
@@ -1184759,26 +1185885,6 @@
       _type: pubid:iec:technical-specification
       number: '62686'
       part: '1'
-      year: '2012'
-  :file: data/process-management-for-avionics-electronic-components-for-aerospace-defence-and-high-performance-adhp-applications-general-requirements-for-high-reliability-integrated-circuits-and-discrete-semiconductors-1.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '62686'
-      part: '1'
-      year: '2015'
-  :file: data/process-management-for-avionics-electronic-components-for-aerospace-defence-and-high-performance-adhp-applications-general-requirements-for-high-reliability-integrated-circuits-and-discrete-semiconductors-2.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-specification
-      number: '62686'
-      part: '1'
       year: '2020'
   :file: data/process-management-for-avionics-electronic-components-for-aerospace-defence-and-high-performance-adhp-applications-general-requirements-for-high-reliability-integrated-cir-57e3ae83.yaml
 - :id:
@@ -1184802,6 +1185908,26 @@
       year: '2019'
   :file: data/process-management-for-avionics-electronic-components-for-aerospace-defence-and-high-performance-adhp-applications-general-requirements-for-passive-components.yaml
 - :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62686'
+      part: '1'
+      year: '2015'
+  :file: data/process-management-for-avionics-electronic-components-for-aerospace-defence-and-high-performance-adhp-applications-general-requirements-for-high-reliability-integrated-cir-c798f814.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62686'
+      part: '1'
+      year: '2012'
+  :file: data/process-management-for-avionics-electronic-components-for-aerospace-defence-and-high-performance-adhp-applications-general-requirements-for-high-reliability-integrated-cir-e59c5334.yaml
+- :id:
     _type: pubid:iec:technical-report
     number: '62687'
     year: '2015'
@@ -1184824,6 +1185950,14 @@
       year: '2016'
   :file: data/current-and-voltage-sensors-or-detectors-to-be-used-for-fault-passage-indication-purposes-general-principles-and-requirements.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '62689'
+      part: '2'
+      year: '2017'
+  :file: data/current-and-voltage-sensors-or-detectors-to-be-used-for-fault-passage-indication-purposes-system-aspects.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
@@ -1184832,15 +1185966,7 @@
       number: '62689'
       part: '100'
       year: '2016'
-  :file: data/current-and-voltage-sensors-or-detectors-to-be-used-for-fault-passage-indication-purposes-requirements-and-proposals-for-the-iec-61850-series-data-model-extensions-to-support-fault-passage-indicators-applications.yaml
-- :id:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '62689'
-      part: '2'
-      year: '2017'
-  :file: data/current-and-voltage-sensors-or-detectors-to-be-used-for-fault-passage-indication-purposes-system-aspects.yaml
+  :file: data/current-and-voltage-sensors-or-detectors-to-be-used-for-fault-passage-indication-purposes-requirements-and-proposals-for-the-iec-61850-series-data-model-extensions-to-supp-f0300170.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1184927,6 +1186053,14 @@
       year: '2018'
   :file: data/test-methods-for-quantitative-determination-of-corrosive-sulfur-compounds-in-unused-and-used-insulating-liquids-test-method-for-quantitative-determination-of-elemental-sulfur.yaml
 - :id:
+    _type: pubid:bsi:adopted-european-norm
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '62697'
+      part: '1'
+      year: '2012'
+  :file: data/test-methods-for-quantitative-determination-of-corrosive-sulphur-compounds-in-unused-and-used-insulating-liquids-test-method-for-quantitative-determination-of-dibenzyldisu-f9dc104d.yaml
+- :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
       body: PD
@@ -1184935,15 +1186069,7 @@
       number: '62697'
       part: '2'
       year: '2018'
-  :file: data/test-methods-for-quantitative-determination-of-corrosive-sulfur-compounds-in-unused-and-used-insulating-liquids-test-method-for-quantitative-determination-of-total-corrosive-sulfur-tcs.yaml
-- :id:
-    _type: pubid:bsi:adopted-european-norm
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '62697'
-      part: '1'
-      year: '2012'
-  :file: data/test-methods-for-quantitative-determination-of-corrosive-sulphur-compounds-in-unused-and-used-insulating-liquids-test-method-for-quantitative-determination-of-dibenzyldisu-f9dc104d.yaml
+  :file: data/test-methods-for-quantitative-determination-of-corrosive-sulfur-compounds-in-unused-and-used-insulating-liquids-test-method-for-quantitative-determination-of-total-corrosi-b3ba67f5.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1186204,7 +1187330,7 @@
       number: '62735'
       part: '1'
       year: '2015'
-  :file: data/direct-current-dc-plugs-and-socket-outlets-for-information-and-communication-technology-ict-equipment-installed-in-data-centres-and-telecom-central-offices-plug-and-socket-outlet-system-for-2-6-kw.yaml
+  :file: data/direct-current-dc-plugs-and-socket-outlets-for-information-and-communication-technology-ict-equipment-installed-in-data-centres-and-telecom-central-offices-plug-and-socket-0b981396.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1186214,7 +1187340,7 @@
       number: '62735'
       part: '2'
       year: '2016'
-  :file: data/direct-current-dc-plugs-and-socket-outlets-for-information-and-communication-technology-ict-equipment-installed-in-data-centres-and-telecom-central-offices-plug-and-socket-outlet-system-for-5-2-kw.yaml
+  :file: data/direct-current-dc-plugs-and-socket-outlets-for-information-and-communication-technology-ict-equipment-installed-in-data-centres-and-telecom-central-offices-plug-and-socket-b388ba0a.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1188292,8 +1189418,8 @@
     base:
       _type: pubid:iec:technical-specification
       number: '62791'
-      year: '2015'
-  :file: data/ultrasonics-pulse-echo-scanners-low-echo-sphere-phantoms-and-method-for-performance-testing-of-gray-scale-medical-ultrasound-scanners-applicable-to-a-broad-range-of-transducer-types.yaml
+      year: '2022'
+  :file: data/ultrasonics-pulse-echo-scanners-low-echo-sphere-phantoms-and-method-for-performance-testing-of-grey-scale-medical-ultrasound-scanners-applicable-to-a-broad-range-of-transd-872f250c.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1188301,8 +1189427,8 @@
     base:
       _type: pubid:iec:technical-specification
       number: '62791'
-      year: '2022'
-  :file: data/ultrasonics-pulse-echo-scanners-low-echo-sphere-phantoms-and-method-for-performance-testing-of-grey-scale-medical-ultrasound-scanners-applicable-to-a-broad-range-of-transd-872f250c.yaml
+      year: '2015'
+  :file: data/ultrasonics-pulse-echo-scanners-low-echo-sphere-phantoms-and-method-for-performance-testing-of-gray-scale-medical-ultrasound-scanners-applicable-to-a-broad-range-of-transd-1bab5d36.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -1191593,7 +1192719,7 @@
       _type: pubid:iec:technical-specification
       number: '62850'
       year: '2013'
-  :file: data/safety-requirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-general-requirements-for-equipment-intended-to-be-used-in-educational-establishments-by-children.yaml
+  :file: data/safety-requirements-for-electrical-equipment-for-measurement-control-and-laboratory-use-general-requirements-for-equipment-intended-to-be-used-in-educational-establishment-74195235.yaml
 - :id:
     _type: pubid:iec:international-standard
     number: '62851'
@@ -1194926,17 +1196052,6 @@
     publisher:
       body: PD
     base:
-      _type: pubid:iec:technical-specification
-      number: '62933'
-      part: '3'
-      subpart: '2'
-      year: '2022'
-  :file: data/electrical-energy-storage-ees-systems-planning-and-performance-assessment-of-electrical-energy-storage-systems-additional-requirements-for-power-intensive-and-renewable-energy-sources-integration-related-applications.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
       _type: pubid:iec:technical-report
       number: '62933'
       part: '3'
@@ -1195102,6 +1196217,17 @@
     subpart: '4'
     year: '2026'
   :file: data/electrical-energy-storage-ess-systems-safety-test-methods-and-procedures-for-grid-integrated-ees-systems-lithium-ion-battery-based-systems.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-specification
+      number: '62933'
+      part: '3'
+      subpart: '2'
+      year: '2022'
+  :file: data/electrical-energy-storage-ees-systems-planning-and-performance-assessment-of-electrical-energy-storage-systems-additional-requirements-for-power-intensive-and-renewable-en-36c41b11.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1196173,7 +1197299,7 @@
       _type: pubid:iec:technical-report
       number: '62987'
       year: '2015'
-  :file: data/nuclear-power-plants-instrumentation-and-control-systems-important-to-safety-use-of-failure-mode-and-effects-analysis-fmea-and-related-methods-to-support-the-justification-of-systems.yaml
+  :file: data/nuclear-power-plants-instrumentation-and-control-systems-important-to-safety-use-of-failure-mode-and-effects-analysis-fmea-and-related-methods-to-support-the-justification-af8defc2.yaml
 - :id:
     _type: pubid:bsi:adopted-european-norm
     base:
@@ -1200304,7 +1201430,7 @@
       _type: pubid:iec:publicly-available-specification
       number: '63151'
       year: '2018'
-  :file: data/measurement-procedure-for-the-assessment-of-specific-absorption-rate-of-human-exposure-to-radio-frequency-fields-from-hand-held-and-body-mounted-wireless-communication-devices-vector-measurement-based-systems-frequency-range-of-30-mhz-to-6.yaml
+  :file: data/measurement-procedure-for-the-assessment-of-specific-absorption-rate-of-human-exposure-to-radio-frequency-fields-from-hand-held-and-body-mounted-wireless-communication-dev-3eb83b33.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -1330827,31 +1331953,9 @@
       _type: pubid:iec:technical-report
       number: '80001'
       part: '2'
-      subpart: '9'
-      year: '2017'
-  :file: data/application-of-risk-management-for-it-networks-incorporating-medical-devices-application-guidance-guidance-for-use-of-security-assurance-cases-to-demonstrate-confidence-in-iec-tr-80001-2-2-security-capabilities.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '80001'
-      part: '2'
       subpart: '5'
       year: '2014'
   :file: data/application-of-risk-management-for-it-networks-incorporating-medical-devices-application-guidance-guidance-on-distributed-alarm-systems.yaml
-- :id:
-    _type: pubid:bsi:adopted-international-standard
-    publisher:
-      body: PD
-    base:
-      _type: pubid:iec:technical-report
-      number: '80001'
-      part: '2'
-      subpart: '8'
-      year: '2016'
-  :file: data/application-of-risk-management-for-it-networks-incorporating-medical-devices-application-guidance-guidance-on-standards-for-establishing-the-security-capabilities-identified-in-iec-tr-80001-2-2.yaml
 - :id:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1330928,6 +1332032,28 @@
     - body: AAMI
     - body: IEC
   :file: data/application-of-risk-management-for-it-networks-incorporating-medical-devices.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '80001'
+      part: '2'
+      subpart: '9'
+      year: '2017'
+  :file: data/application-of-risk-management-for-it-networks-incorporating-medical-devices-application-guidance-guidance-for-use-of-security-assurance-cases-to-demonstrate-confidence-in-fb93bc22.yaml
+- :id:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iec:technical-report
+      number: '80001'
+      part: '2'
+      subpart: '8'
+      year: '2016'
+  :file: data/application-of-risk-management-for-it-networks-incorporating-medical-devices-application-guidance-guidance-on-standards-for-establishing-the-security-capabilities-identifi-a674ae87.yaml
 - :id:
     _type: pubid:aami:standard
     number: 80001-2-1
@@ -1387151,6 +1388277,18 @@
     year: '2002'
   :file: data/technical-product-documentation-tpd-specification-for-defining-specifying-and-graphically-representing-products-2.yaml
 - :id:
+    _type: pubid:bsi:british-standard
+    number: '8888'
+    part: '1'
+    year: '2007'
+  :file: data/a-guide-for-schools-and-colleges-to-bs8888-2006-technical-product-specification.yaml
+- :id:
+    _type: pubid:bsi:british-standard
+    number: '8888'
+    part: '2'
+    year: '2007'
+  :file: data/engineering-drawing-practice-a-guide-for-further-and-higher-education-to-bs-8888-2006-technical-product-specification-tps.yaml
+- :id:
     _type: pubid:iso:international-standard
     number: '8889'
     year: '1988'
@@ -1412737,12 +1413875,6 @@
     revision: C
   :file: data/gasket-metal-o-ring-035-tube-x-006-wall-silver-plated-cres-uns-s32100.yaml
 - :id:
-    _type: pubid:bsi:aerospace-standard
-    number: '9372'
-    year: '1976'
-    prefix: E
-  :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-ambient-rated-bipolar-transistors-for-low-and-high-frequency-amplification.yaml
-- :id:
     _type: pubid:sae:identifier
     number: '9372'
     year: '2018'
@@ -1412750,6 +1413882,12 @@
       abbr: AS
     revision: C
   :file: data/gasket-metal-o-ring-062-tube-x-006-wall-silver-plated-cres-uns-s32100.yaml
+- :id:
+    _type: pubid:bsi:aerospace-standard
+    number: '9372'
+    year: '1976'
+    prefix: E
+  :file: data/specification-for-harmonized-system-of-quality-assessment-for-electronic-components-blank-detail-specification-ambient-rated-bipolar-transistors-for-low-and-high-frequency-d1137729.yaml
 - :id:
     _type: pubid:iso:international-standard
     number: '9373'
@@ -1445393,6 +1446531,33 @@
     publisher: ASME
     year: '2010'
   :file: data/guidance-for-asme-ea-4-energy-assessment-for-compressed-air-systems.yaml
+- :id:
+    _type: pubid:bsi:published-document
+    number: EAS
+    part: '18433'
+    year: '2026'
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    stage:
+      name: Published Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: PD
+    typed_stage:
+      name: Published Document
+      code: pubpd
+      type_code: pd
+      stage_code: published
+      abbr:
+      - PD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  :file: data/quantum-computing-high-level-programming-language.yaml
 - :id:
     _type: pubid:sae:identifier
     number: EDIF1
